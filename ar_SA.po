@@ -70744,6 +70744,7 @@ msgid "In force"
 msgstr "الساري"
 
 #: os-filetypes
+#: os-hotspotpolicy
 msgid "Inspection"
 msgstr "الفحص"
 
@@ -70828,6 +70829,7 @@ msgid "Suricata has not taken the last Apply's reload yet: it is asked again onc
 msgstr "لم يأخذ Suricata بعدُ بإعادة التحميل التي طلبها آخر «تطبيق»: فتُطلب من جديد حالما يكتمل بدء Suricata، أو عند «تطبيق» التالي."
 
 #: os-filetypes
+#: os-hotspotpolicy
 msgid "Suricata is not running"
 msgstr "Suricata لا يعمل"
 
@@ -71310,3 +71312,95 @@ msgstr "قنوات غُيّرت يدويًا:"
 #: os-hotspotpolicy
 msgid "zones on in Captive Portal"
 msgstr "مناطق مفعّلة في بوابة الدخول (Captive Portal)"
+
+#: os-hotspotpolicy
+msgid "A pf tag, set by a zone's rules that carry a limit or are inspected. Named in XGS: Settings, Never offloaded by a rule's tag, it makes os-xgs-npu keep those connections with the host, where their pipes apply and Suricata sees them whole: a connection the coprocessor takes over leaves its pipe behind, and Suricata sees only how it starts. This plugin never changes XGS: Settings itself. Without os-xgs-npu it changes nothing. A letter first, then letters, digits, \"_\", \"-\" and \".\"; empty: none."
+msgstr "وسم pf تضعه قواعد المنطقة التي تحمل حدًّا أو التي تُفحص. وإذا ذُكر في «XGS: الإعدادات»، في «لا تُفرَّغ أبدًا بوسم قاعدة»، جعل os-xgs-npu يُبقي تلك الاتصالات مع المضيف، حيث تسري قنواتها ويراها Suricata كاملة: فالاتصال الذي يتولاه المعالج المساعد يترك قناته خلفه، ولا يرى Suricata منه إلا بدايته. ولا يغيّر هذا المكوّن الإضافي «XGS: الإعدادات» بنفسه أبدًا. ودون os-xgs-npu لا يغيّر الوسم شيئًا. حرف أولًا، ثم حروف وأرقام و\"_\" و\"-\" و\".\"؛ فارغ: لا وسم."
+
+#: os-hotspotpolicy
+msgid "A policy asks for inspection and Intrusion Detection is not on in Divert mode: pf's rules for its zone hand nothing to Suricata, so the zone is not inspected. Turn Intrusion Detection on in Services: Intrusion Detection: Administration with Divert (IPS) as its mode, then Apply here; this plugin never changes it."
+msgstr "سياسةٌ تطلب الفحص وكشف التسلل غير مُفعَّل في وضع Divert: فقواعد pf لمنطقتها لا تسلّم شيئًا إلى Suricata، فلا تُفحص المنطقة. فعّل كشف التسلل في «الخدمات: كشف التسلل: الإدارة» واجعل وضعه Divert ‏(IPS)، ثم نفّذ «تطبيق» هنا؛ فهذا المكوّن الإضافي لا يغيّره أبدًا."
+
+#: os-hotspotpolicy
+msgid "A zone's rules still hand its traffic to Suricata, and Intrusion Detection is not on in Divert mode now: the zone's clients reach nothing past this firewall over IPv4 until you Apply here. Intrusion Detection's own Apply does not load the firewall's rules again."
+msgstr "ما زالت قواعد منطقةٍ تسلّم حركتها إلى Suricata، وكشف التسلل غير مُفعَّل في وضع Divert الآن: لا يصل عملاء المنطقة إلى شيء وراء جدار الحماية هذا عبر IPv4 حتى تنفّذ «تطبيق» هنا. و«تطبيق» الخاص بكشف التسلل لا يعيد تحميل قواعد جدار الحماية."
+
+#: os-hotspotpolicy
+msgid "Hand what the zone's logged-in clients send past this firewall, and the replies, to Suricata (Services: Intrusion Detection) in its Divert (IPS) mode: through this zone's rules alone, so Intrusion Detection's list of interfaces is not changed and Suricata is not restarted. It needs Intrusion Detection on, with Divert (IPS) as its mode, which this plugin never changes; until then the policy is in force without inspection, and its row says so. Intrusion Detection's own Apply does not load this plugin's rules again: after you turn it on or off or change its mode, Apply here, or a zone stays as it was - one still handed to Suricata reaches nothing past this firewall. While Suricata is not running, what is handed to it is dropped: the zone's clients reach nothing past this firewall over IPv4. IPv6 is not inspected: pf's divert of it is not measured yet, so it passes as without inspection. What they send to the firewall itself is not inspected by it. Not run on an appliance with this plugin yet."
+msgstr "تسليم ما يرسله عملاء المنطقة المسجَّل دخولهم وراء جدار الحماية هذا، والردود عليه، إلى Suricata («الخدمات: كشف التسلل») في وضعه Divert ‏(IPS): عبر قواعد هذه المنطقة وحدها، فلا تتغيّر قائمة واجهات كشف التسلل ولا يُعاد تشغيل Suricata. ويحتاج ذلك كشفَ التسلل مُفعَّلًا ووضعُه Divert ‏(IPS)، وهو ما لا يغيّره هذا المكوّن الإضافي أبدًا؛ وحتى ذلك الحين تسري السياسة دون فحص، ويذكر ذلك صفُّها. و«تطبيق» الخاص بكشف التسلل لا يعيد تحميل قواعد هذا المكوّن الإضافي: بعد أن تفعّله أو تطفئه أو تغيّر وضعه، نفّذ «تطبيق» هنا، وإلا بقيت المنطقة على حالها - فالمنطقة التي ما زالت تُسلَّم إلى Suricata لا يصل عملاؤها إلى شيء وراء جدار الحماية هذا. وما دام Suricata لا يعمل، يُسقَط ما يُسلَّم إليه: فلا يصل عملاء المنطقة إلى شيء وراء جدار الحماية هذا عبر IPv4. ولا يُفحص IPv6: لم يُقس بعد تحويل pf له، فيمرّ كما يمرّ دون فحص. وما يرسلونه إلى جدار الحماية نفسه لا يفحصه هذا الخيار. ولم يُجرَّب بعد على جهاز مع هذا المكوّن الإضافي."
+
+#: os-hotspotpolicy
+msgid "IPv4 handed to Suricata"
+msgstr "IPv4 مُسلَّم إلى Suricata"
+
+#: os-hotspotpolicy
+msgid "Inspect with Suricata"
+msgstr "الفحص بـ Suricata"
+
+#: os-hotspotpolicy
+msgid "Inspected zones' connections carry the tag %s too, which XGS: Settings names, so they stay with the host, where Suricata sees them whole; not measured with this plugin yet."
+msgstr "تحمل اتصالات المناطق المفحوصة الوسم %s أيضًا، الذي تذكره «XGS: الإعدادات»، فتبقى مع المضيف، حيث يراها Suricata كاملة؛ ولم يُقس ذلك مع هذا المكوّن الإضافي بعد."
+
+#: os-hotspotpolicy
+msgid "Inspection hands a zone's IPv4 traffic past this firewall to Suricata through its own rules, in Intrusion Detection's Divert (IPS) mode: each zone on its own, and Intrusion Detection's settings as you set them. IPv6 is not inspected: pf's divert of it is not measured yet, so it passes as without inspection. Intrusion Detection's own Apply does not load these rules again: after you turn it on or off or change its mode, Apply here. Suricata's alerts and blocks are on its own pages, Services: Intrusion Detection. Turning inspection on or off cuts the zone's connections at Apply, so each opens again under the new rules."
+msgstr "يسلّم الفحص حركة IPv4 للمنطقة وراء جدار الحماية هذا إلى Suricata عبر قواعد المنطقة نفسها، في وضع Divert ‏(IPS) لكشف التسلل: كل منطقة على حدة، وإعدادات كشف التسلل كما ضبطتها أنت. ولا يُفحص IPv6: لم يُقس بعد تحويل pf له، فيمرّ كما يمرّ دون فحص. و«تطبيق» الخاص بكشف التسلل لا يعيد تحميل هذه القواعد: بعد أن تفعّله أو تطفئه أو تغيّر وضعه، نفّذ «تطبيق» هنا. وتنبيهات Suricata وما يحظره في صفحاته الخاصة، «الخدمات: كشف التسلل». ويقطع تفعيل الفحص أو إطفاؤه اتصالات المنطقة عند «تطبيق»، فيُفتح كل منها من جديد بالقواعد الجديدة."
+
+#: os-hotspotpolicy
+msgid "Intrusion Detection is not on in Divert mode"
+msgstr "كشف التسلل غير مُفعَّل في وضع Divert"
+
+#: os-hotspotpolicy
+msgid "Suricata is not running: what the inspected zones' clients send past this firewall over IPv4 is dropped until it runs, as an intrusion prevention system that is down drops what is handed to it."
+msgstr "Suricata لا يعمل: يُسقَط ما يرسله عملاء المناطق المفحوصة وراء جدار الحماية هذا عبر IPv4 حتى يعمل، كما يُسقط نظامُ منع التسلل المتوقف ما يُسلَّم إليه."
+
+#: os-hotspotpolicy
+msgid "Suricata is running"
+msgstr "Suricata يعمل"
+
+#: os-hotspotpolicy
+msgid "Tag of limited and inspected connections"
+msgstr "وسم الاتصالات المحدودة والمفحوصة"
+
+#: os-hotspotpolicy
+msgid "Zones inspected"
+msgstr "المناطق المفحوصة"
+
+#: os-hotspotpolicy
+msgid "asked"
+msgstr "مطلوب"
+
+#: os-hotspotpolicy
+msgid "handed to Suricata at the next Apply"
+msgstr "يُسلَّم إلى Suricata عند «تطبيق» التالي"
+
+#: os-hotspotpolicy
+msgid "its rules still hand it to Suricata, which is not in Divert mode: Apply"
+msgstr "ما زالت قواعدها تسلّمها إلى Suricata، وهو ليس في وضع Divert: نفّذ «تطبيق»"
+
+#: os-hotspotpolicy
+msgid "not known: pf's rules could not be read"
+msgstr "غير معروف: تعذّرت قراءة قواعد pf"
+
+#: os-hotspotpolicy
+msgid "os-xgs-npu is installed: Suricata sees only how a connection the coprocessor takes over starts - in the lab on an XGS 3300 its last alert came in a connection's first 10 seconds, on less than a tenth of its bytes. To inspect a zone whole, set a tag in Settings and name it in XGS: Settings, Never offloaded by a rule's tag; this plugin never changes XGS: Settings."
+msgstr "os-xgs-npu مثبت: لا يرى Suricata من الاتصال الذي يتولاه المعالج المساعد إلا بدايته - في المختبر على XGS 3300 جاء آخر تنبيه له في أول 10 ثوانٍ من الاتصال، على أقل من عُشر بايتاته. ولفحص منطقة كاملة، اضبط وسمًا في «الإعدادات» واذكره في «XGS: الإعدادات»، في «لا تُفرَّغ أبدًا بوسم قاعدة»؛ فهذا المكوّن الإضافي لا يغيّر «XGS: الإعدادات» أبدًا."
+
+#: os-hotspotpolicy
+msgid "waits: Intrusion Detection is not in Divert mode"
+msgstr "ينتظر: كشف التسلل ليس في وضع Divert"
+
+#: os-hotspotpolicy
+msgid "waits: Intrusion Detection is off"
+msgstr "ينتظر: كشف التسلل مُطفأ"
+
+#: os-hotspotpolicy
+msgid "whether Suricata runs is not known"
+msgstr "لا يُعرف هل يعمل Suricata"
+
+#: os-hotspotpolicy
+msgid "No policy yet: add one for a captive portal zone with the + button, then Apply."
+msgstr "لا سياسة بعد: أضف واحدة لمنطقة في بوابة الدخول بالزر +، ثم «تطبيق»."
+
+#: os-hotspotpolicy
+msgid "Where the logged-in clients of each captive portal zone may go past this firewall, and how fast."
+msgstr "إلى أين يمكن أن يذهب العملاء المسجَّل دخولهم في كل منطقة من بوابة الدخول وراء جدار الحماية هذا، وبأي سرعة."
