@@ -62868,6 +62868,14 @@ msgstr "كلمة المرور التي تُشفَّر بها النسخة الا
 msgid "Warn when the last remote configuration backup, or the last weekly backup by mail, is older than this. 0 disables the check."
 msgstr "التحذير عندما تكون آخر نسخة احتياطية بعيدة للإعدادات، أو آخر نسخة أسبوعية بالبريد، أقدم من هذه المدة. القيمة 0 تعطّل الفحص."
 
+# ---- os-netreport: the schedule dialog's heading over Repeat, the days, Time and Period covered.
+# Its own words, because OPNsense's "When" is also a column of its NTP status, so the plugin
+# could not fill it where a language lacks it without changing that column too (issue 28).
+
+#: os-netreport
+msgid "When to send"
+msgstr "موعد الإرسال"
+
 # ---- os-frontpanel: the keys card says whether the buttons beside the screen are being read.
 # Its own two strings, because "read" and "not read" mean "was read" and "has not been read"
 # elsewhere (os-xgs-npu, os-fanctl), and one msgid has one Arabic.
@@ -66857,6 +66865,14 @@ msgid "NXLog Community Edition reads the Security log and sends the two events a
 msgstr "يقرأ NXLog Community Edition سجل الأمان، ويرسل الحدثين بصيغة JSON عبر TCP. وهذا إعداده كما شغّله مختبر المرحلة 0، يوضع في nxlog.conf على كل متحكم نطاق مسمّى في الإعدادات، ثم يُعاد تشغيل خدمته:"
 
 #: os-useridentity
+msgid "NXLog Community Edition reads the Security log and sends the two events as JSON over TCP. Its configuration, to put in nxlog.conf on each domain controller named in Settings, then restart its service:"
+msgstr "يقرأ NXLog Community Edition سجل الأمان، ويرسل الحدثين بصيغة JSON عبر TCP. وهذا إعداده، يوضع في nxlog.conf على كل متحكم نطاق مسمّى في الإعدادات، ثم يُعاد تشغيل خدمته:"
+
+#: os-useridentity
+msgid "Not copied: the configuration is selected, press Ctrl+C to copy it."
+msgstr "لم يُنسخ: الإعداد محدَّد، فاضغط Ctrl+C لنسخه."
+
+#: os-useridentity
 msgid "Nested groups (Active Directory)"
 msgstr "المجموعات المتداخلة (Active Directory)"
 
@@ -69491,3 +69507,3540 @@ msgstr "HTTP العادي"
 #: os-modsecurity
 msgid "signed release, %s"
 msgstr "إصدار موقَّع، %s"
+
+#: os-blocklists
+msgid "%s addresses held by the policies now"
+msgstr "%s عنوان تشمله السياسات الآن"
+
+#: os-blocklists
+msgid "%s addresses not given to Unbound DNS, %s for a category and a family at most: by server name alone"
+msgstr "%s عنوان لم يُعطَ لـ Unbound DNS، إذ الحد الأقصى %s لكل فئة وعائلة عناوين: لا يُحظر إلا حسب اسم الخادم"
+
+#: os-blocklists
+msgid "%s categories kept for the web policies by user"
+msgstr "%s فئة محفوظة لسياسات الويب حسب المستخدم"
+
+#: os-blocklists
+msgid "%s connections cut now, %s in all"
+msgstr "%s اتصال قُطع الآن، و%s إجمالًا"
+
+#: os-blocklists
+msgid "%s dropped in hardware now"
+msgstr "%s أُسقط في العتاد الآن"
+
+#: os-blocklists
+msgid "Addresses now"
+msgstr "العناوين الآن"
+
+#: os-blocklists
+msgid "Addresses now: those User Identity maps to the users of the policy now - for a policy of one user, whether that user is logged on, shown to whoever may see this page. Cut by name: the connections cut for it by their server name. By DNS, a mapping reaches Unbound DNS within about six minutes. By server name, the Intrusion Detection must log TLS with the server name - Services: Intrusion Detection: Administration, advanced mode: Enable eve TLS logging, and sni in Eve TLS custom logging (with ja4 there too where JA4 fingerprints are cut), or Eve TLS extended logging, which writes the certificates of every connection too. Either way its log keeps the server names of every client, in a policy or not, for as long as the Intrusion Detection keeps its logs. It must listen on the interfaces the users are on; QUIC and a hidden server name (Encrypted Client Hello) are not read."
+msgstr "«العناوين الآن»: العناوين التي تربطها هوية المستخدم الآن بمستخدمي السياسة - وفي سياسة لمستخدم واحد، يُظهر ذلك هل هو مسجَّل الدخول، لكل من يحق له رؤية هذه الصفحة. «المقطوع حسب الاسم»: الاتصالات التي قُطعت لها حسب اسم الخادم. وعبر DNS، يصل الربط إلى Unbound DNS خلال نحو ست دقائق. وحسب اسم الخادم، يجب أن يسجّل كشف التسلل TLS مع اسم الخادم - الخدمات: كشف التسلل: الإدارة، الوضع المتقدم: «تفعيل تسجيل eve TLS»، وsni في «Eve TLS: التسجيل المخصص» (ومعه ja4 هناك أيضًا حيث تُقطع الاتصالات ببصمات JA4)، أو «Eve TLS: التسجيل الموسّع»، الذي يكتب أيضًا شهادات كل اتصال. وفي الحالتين يحفظ سجله أسماء الخوادم لكل عميل، أكان في سياسة أم لا، طوال المدة التي يحفظ فيها كشف التسلل سجلاته. ويجب أن يستمع على الواجهات التي عليها المستخدمون؛ ولا يُقرأ QUIC ولا اسم الخادم المخفي (Encrypted Client Hello)."
+
+#: os-blocklists
+msgid "By DNS"
+msgstr "عبر DNS"
+
+#: os-blocklists
+msgid "By server name"
+msgstr "حسب اسم الخادم"
+
+#: os-blocklists
+msgid "Cut by name"
+msgstr "المقطوع حسب الاسم"
+
+#: os-blocklists
+msgid "Each policy blocks its groups and users of User Identity from its web categories: by DNS, at the addresses User Identity maps to them now, and by cutting their TLS connections to a name of those categories, read from the TLS log of the Intrusion Detection. An address User Identity maps to one user is held as that user, with all that reaches the firewall from it - the devices behind a router or NAT inside the network, the clients of a proxy or of a DNS forwarder: put such machines in Never map of User Identity. Never held: an address it marks shared, an address of the firewall itself, and its gateways, DNS servers and VPN peers. The exceptions of the Web categories tab apply here too."
+msgstr "تحظر كل سياسة فئاتِ الويب الخاصة بها على مجموعاتها ومستخدميها من هوية المستخدم: عبر DNS، على العناوين التي تربطها بهم هوية المستخدم الآن، وبقطع اتصالات TLS التي يفتحونها إلى اسم من تلك الفئات، يُقرأ من سجل TLS في كشف التسلل. والعنوان الذي تربطه هوية المستخدم بمستخدم واحد يُعامَل على أنه ذلك المستخدم، مع كل ما يصل منه إلى جدار الحماية - الأجهزة خلف موجّه أو NAT داخل الشبكة، وعملاء الوكيل أو معيد توجيه DNS: ضع هذه الأجهزة في «لا تُربط أبداً» في هوية المستخدم. ولا تشمل السياسات أبدًا: عنوانًا تَسِمه هوية المستخدم بأنه مشترك، ولا عنوانًا لجدار الحماية نفسه، ولا بواباته وخوادم DNS ونظراء VPN لديه. واستثناءات تبويب «فئات الويب» تسري هنا أيضًا."
+
+#: os-blocklists
+msgid "Edit a web policy"
+msgstr "تعديل سياسة ويب"
+
+#: os-blocklists
+msgid "Held now"
+msgstr "المشمول الآن"
+
+#: os-blocklists
+msgid "Open User Identity"
+msgstr "فتح هوية المستخدم"
+
+#: os-blocklists
+msgid "Saved. The policies reach Unbound DNS in the background, within a minute or two; the cut by server name takes them within seconds."
+msgstr "تم الحفظ. تصل السياسات إلى Unbound DNS في الخلفية، خلال دقيقة أو دقيقتين؛ ويأخذ بها القطع حسب اسم الخادم خلال ثوانٍ."
+
+#: os-blocklists
+msgid "Unbound DNS knows a client by the address its query comes from, so by DNS a policy holds only a client that asks Unbound itself. A domain member that asks its domain controllers, as an Active Directory network usually has it, reaches Unbound through them and is not filtered by DNS: point the DNS of the members at the firewall and, in Unbound DNS: Query Forwarding, forward the domain, the _msdcs zone of its forest and its reverse zones to the domain controllers - or rely on the cut by server name. A client that asks another resolver, or uses DNS over HTTPS, is not filtered by DNS either."
+msgstr "يعرف Unbound DNS العميل بالعنوان الذي يأتي منه استعلامه، فلا تشمل السياسة عبر DNS إلا عميلًا يسأل Unbound نفسه. والجهاز العضو في النطاق الذي يسأل متحكمات نطاقه، كما هو المعتاد في شبكة Active Directory، يصل إلى Unbound من خلالها فلا تشمله التصفية عبر DNS: وجِّه DNS لدى الأجهزة الأعضاء إلى جدار الحماية، وفي Unbound DNS: تحويل الاستعلامات، حوِّل النطاق ومنطقة _msdcs لغابته (forest) ومناطقه العكسية إلى متحكمات النطاق - أو اعتمد على القطع حسب اسم الخادم. والعميل الذي يسأل محلّلًا آخر، أو يستعمل DNS عبر HTTPS، لا تشمله التصفية عبر DNS كذلك."
+
+#: os-blocklists
+msgid "User Identity (os-useridentity) is not installed: a policy is for its groups and users, so none can be chosen, and no policy holds anyone."
+msgstr "هوية المستخدم (os-useridentity) غير مثبّتة: السياسة تخص مجموعاتها ومستخدميها، فلا يمكن اختيار أيٍّ منهم، ولا تشمل أي سياسة أحدًا."
+
+#: os-blocklists
+msgid "User Identity (os-useridentity) is not installed: no policy holds anyone"
+msgstr "هوية المستخدم (os-useridentity) غير مثبّتة: لا تشمل أي سياسة أحدًا"
+
+#: os-blocklists
+msgid "User Identity is off: no policy holds anyone"
+msgstr "هوية المستخدم مُطفأة: لا تشمل أي سياسة أحدًا"
+
+#: os-blocklists
+msgid "Web policies"
+msgstr "سياسات الويب"
+
+#: os-blocklists
+msgid "addresses given to Unbound DNS"
+msgstr "عنوان أُعطي لـ Unbound DNS"
+
+#: os-blocklists
+msgid "addresses of their users, as User Identity maps them now"
+msgstr "عنوان لمستخدمي السياسات، كما تربطها هوية المستخدم الآن"
+
+#: os-blocklists
+msgid "entries"
+msgstr "إدخال"
+
+#: os-blocklists
+msgid "for the web policies by user"
+msgstr "لسياسات الويب حسب المستخدم"
+
+#: os-blocklists
+msgid "how many were dropped in hardware now is not known (the system log says why)"
+msgstr "لا يُعرف كم أُسقط في العتاد الآن (يذكر سجل النظام السبب)"
+
+#: os-blocklists
+msgid "last changed %s"
+msgstr "آخر تغيير في %s"
+
+#: os-blocklists
+msgid "no Query Forwarding of Unbound DNS goes to the domain controllers of User Identity: domain members that ask their domain controllers for DNS - the usual setting of an Active Directory network - reach Unbound from those, and by DNS no policy holds them. Point their DNS at the firewall and forward the domain's zones to the domain controllers there, or rely on the cut by server name"
+msgstr "لا يذهب شيء من «تحويل الاستعلامات» في Unbound DNS إلى متحكمات النطاق في هوية المستخدم: الأجهزة الأعضاء في النطاق التي تسأل متحكمات نطاقها عن DNS - وهو الإعداد المعتاد في شبكة Active Directory - تصل إلى Unbound من تلك المتحكمات، فلا تشملها أي سياسة عبر DNS. وجِّه DNS لديها إلى جدار الحماية وحوِّل هناك مناطق النطاق إلى متحكمات النطاق، أو اعتمد على القطع حسب اسم الخادم"
+
+#: os-blocklists
+msgid "off: nothing is cut by server name"
+msgstr "مُطفأ: لا يُقطع شيء حسب اسم الخادم"
+
+#: os-blocklists
+msgid "the IPv4 TLS lines read come only from the firewall's own address: the Intrusion Detection sees the users after NAT, so none of their IPv4 connections is cut by server name - add the interfaces they are on to its Interfaces"
+msgstr "أسطر TLS المقروءة في IPv4 لا تأتي إلا من عنوان جدار الحماية نفسه: إذ يرى كشف التسلل المستخدمين بعد NAT، فلا يُقطع أي من اتصالاتهم في IPv4 حسب اسم الخادم - أضف الواجهات التي هم عليها إلى «الواجهات» فيه"
+
+#: os-blocklists
+msgid "the Intrusion Detection does not log TLS (Enable eve TLS logging): no server name is read"
+msgstr "كشف التسلل لا يسجّل TLS («تفعيل تسجيل eve TLS»): لا يُقرأ أي اسم خادم"
+
+#: os-blocklists
+msgid "the Intrusion Detection is off: no server name is read, so nothing is cut by it"
+msgstr "كشف التسلل مُطفأ: لا يُقرأ أي اسم خادم، فلا يُقطع به شيء"
+
+#: os-blocklists
+msgid "the Intrusion Detection listens only on interfaces that lead to a gateway (its Interfaces, WAN by default): it sees the users' IPv4 connections after NAT, from the firewall's own address, so none of them is cut by server name - add the interfaces the users are on"
+msgstr "كشف التسلل لا يستمع إلا على واجهات تؤدي إلى بوابة («الواجهات» فيه، وهي WAN افتراضيًا): فهو يرى اتصالات المستخدمين في IPv4 بعد NAT، آتيةً من عنوان جدار الحماية نفسه، ولذلك لا يُقطع أي منها حسب اسم الخادم - أضف الواجهات التي عليها المستخدمون"
+
+#: os-blocklists
+msgid "the TLS log of the Intrusion Detection has no server name: add sni to Eve TLS custom logging, or turn on Eve TLS extended logging, which writes the certificates too"
+msgstr "سجل TLS في كشف التسلل لا يحوي اسم الخادم: أضف sni إلى «Eve TLS: التسجيل المخصص»، أو فعِّل «Eve TLS: التسجيل الموسّع»، الذي يكتب الشهادات أيضًا"
+
+#: os-blocklists
+msgid "the firewall addresses could not be read: no policy holds anyone"
+msgstr "تعذّرت قراءة عناوين جدار الحماية: لا تشمل أي سياسة أحدًا"
+
+#: os-blocklists
+msgid "the firewall addresses could not be read: nothing is cut"
+msgstr "تعذّرت قراءة عناوين جدار الحماية: لا يُقطع شيء"
+
+#: os-blocklists
+msgid "the groups of User Identity could not be read: no group row holds anyone"
+msgstr "تعذّرت قراءة مجموعات هوية المستخدم: لا يشمل أي صف مجموعة أحدًا"
+
+#: os-blocklists
+msgid "the map of User Identity could not be read"
+msgstr "تعذّرت قراءة خريطة هوية المستخدم"
+
+#: os-blocklists
+msgid "the map of User Identity is of a form not known here"
+msgstr "خريطة هوية المستخدم بصيغة غير معروفة هنا"
+
+#: os-blocklists
+msgid "the rebuild of the Unbound blocklist is owed to the next run"
+msgstr "إعادة بناء قائمة حظر Unbound مؤجلة إلى التشغيل التالي"
+
+#: os-blocklists
+msgid "the web policies by user"
+msgstr "سياسات الويب حسب المستخدم"
+
+#: os-blocklists
+msgid "Web policies by user"
+msgstr "سياسات الويب حسب المستخدم"
+
+#: os-blocklists
+msgid "Block the users of each policy below from its web categories, by who they are rather than by their address: their addresses are those User Identity (os-useridentity) maps to them now, from the logons its domain controllers saw. By DNS, through the Unbound blocklist of OPNsense itself - a policy of this plugin's for their addresses, ahead of the policy for every client, which holds only a client that asks Unbound itself: a domain member that asks its domain controllers for DNS is not filtered by it (the line under By DNS says what to do) - and by the server name their TLS clients ask for, read from the TLS log of the Intrusion Detection: a connection to a name of a category blocked for its user is cut within seconds. An address User Identity maps to a single user now, through a group or a user switched on there, is held as that user's, with all that reaches the firewall from it - the devices behind a router or NAT inside the network, the clients of a proxy or of a DNS forwarder: put such machines in Never map of User Identity. Never one it marks shared, nor the firewall's own or one it depends on: its gateways, DNS servers and VPN peers. The exceptions of the Web categories tab apply here too. Off by default; off, or Block Lists off, nothing of it applies."
+msgstr "حظر فئات الويب الخاصة بكل سياسة أدناه على مستخدميها، بحسب هويتهم لا بحسب عناوينهم: فعناوينهم هي التي تربطها بهم هوية المستخدم (os-useridentity) الآن، من حالات الدخول التي رأتها متحكمات النطاق لديها. عبر DNS، من خلال قائمة حظر Unbound في OPNsense نفسه - سياسة خاصة بهذا المكوّن الإضافي لعناوينهم، تسبق السياسة الخاصة بكل العملاء، ولا تشمل إلا عميلًا يسأل Unbound نفسه: فالجهاز العضو في النطاق الذي يسأل متحكمات نطاقه عن DNS لا تشمله تصفيتها (ويبيّن السطر تحت «عبر DNS» ما العمل) - وحسب اسم الخادم الذي يطلبه عملاء TLS لديهم، يُقرأ من سجل TLS في كشف التسلل: يُقطع خلال ثوانٍ كل اتصال إلى اسم من فئة محظورة على مستخدمه. والعنوان الذي تربطه هوية المستخدم الآن بمستخدم واحد، عبر مجموعة أو مستخدم مفعّل فيها، يُعدّ عنوانَ ذلك المستخدم، مع كل ما يصل منه إلى جدار الحماية - الأجهزة خلف موجّه أو NAT داخل الشبكة، وعملاء الوكيل أو معيد توجيه DNS: ضع هذه الأجهزة في «لا تُربط أبداً» في هوية المستخدم. ولا يُعدّ كذلك أبدًا عنوانٌ تَسِمه هوية المستخدم بأنه مشترك، ولا عنوان لجدار الحماية نفسه أو عنوان يعتمد عليه: بواباته وخوادم DNS ونظراء VPN لديه. واستثناءات تبويب «فئات الويب» تسري هنا أيضًا. مُطفأ افتراضيًا؛ وحين يكون مُطفأً، أو تكون قوائم الحظر مُطفأة، لا يسري منه شيء."
+
+#: os-blocklists
+msgid "Apply this policy while Web policies by user is on. Off, it holds no one, and its categories are fetched only where another policy or the Web categories tab chooses them."
+msgstr "تطبيق هذه السياسة ما دامت «سياسات الويب حسب المستخدم» مفعّلة. وعند إطفائها لا تشمل أحدًا، ولا تُجلب فئاتها إلا حيث تختارها سياسة أخرى أو تبويب «فئات الويب»."
+
+#: os-blocklists
+msgid "A name for this policy, such as Staff: no gambling. It names the policy in the system log, beside each connection cut by it."
+msgstr "اسم لهذه السياسة، مثل «الموظفون: بلا قمار». ويسمّي السياسة في سجل النظام، بجانب كل اتصال تقطعه."
+
+#: os-blocklists
+msgid "The groups and users of User Identity (Firewall: User Identity, or XGS: User Identity) this policy is for: a group holds the users its directory puts in it, a user that user. Their addresses are those User Identity maps to them now. A user in several policies is blocked from the categories of all of them."
+msgstr "مجموعات هوية المستخدم ومستخدموها (جدار الحماية: هوية المستخدم، أو XGS: هوية المستخدم) الذين تخصهم هذه السياسة: تشمل المجموعةُ المستخدمين الذين يضعهم دليلها فيها، ويشمل المستخدمُ ذلك المستخدمَ وحده. وعناوينهم هي التي تربطها بهم هوية المستخدم الآن. والمستخدم الذي في عدة سياسات تُحظر عليه فئاتها كلها."
+
+#: os-blocklists
+msgid "The categories of UT1 these users are blocked from, as the Web categories tab offers them - each with its size. A category chosen here and not on the Web categories tab is fetched for the policies alone; one chosen there too is blocked for every client already, by DNS, and here it adds the cut by server name for these users."
+msgstr "فئات UT1 التي تُحظر على هؤلاء المستخدمين، كما يعرضها تبويب «فئات الويب» - كلٌّ منها بحجمها. والفئة المختارة هنا وغير المختارة في تبويب «فئات الويب» تُجلب للسياسات وحدها؛ أما المختارة هناك أيضًا فمحظورة على كل عميل أصلًا، عبر DNS، وتضيف هنا القطع حسب اسم الخادم لهؤلاء المستخدمين."
+
+#: os-blocklists
+msgid "Choose the groups and users of User Identity this policy is for."
+msgstr "اختر مجموعات هوية المستخدم ومستخدميها الذين تخصهم هذه السياسة."
+
+#: os-blocklists
+msgid "Choose the web categories this policy blocks."
+msgstr "اختر فئات الويب التي تحظرها هذه السياسة."
+
+#: os-blocklists
+msgid "Allow access to the block lists: choosing lists, countries, web categories and web policies by user - which name the groups and users of User Identity and show how many addresses each policy holds now, so whether its users are logged on - the firewall aliases and rules they make, and cutting connections"
+msgstr "السماح بالوصول إلى قوائم الحظر: اختيار القوائم والدول وفئات الويب وسياسات الويب حسب المستخدم - التي تسمّي مجموعات هوية المستخدم ومستخدميها وتُظهر كم عنوانًا تشمله كل سياسة الآن، ومن ثَمّ هل مستخدموها مسجَّلو الدخول - والأسماء المستعارة والقواعد التي تنشئها في جدار الحماية، وقطع الاتصالات"
+
+#: os-blocklists
+msgid "An exception is a name such as example.com: letters, digits, hyphens and dots."
+msgstr "الاستثناء اسم مثل example.com: حروف وأرقام وشرطات ونقاط."
+
+#: os-blocklists
+msgid "ThreatFox: command-and-control addresses"
+msgstr "ThreatFox: عناوين القيادة والتحكم"
+
+#: os-blocklists
+msgid "Names blocked by DNS, by category: the categories of UT1, Universite Toulouse 1 Capitole, under the licence CC BY-SA 4.0."
+msgstr "أسماء تُحظر عبر DNS حسب الفئة: فئات UT1، Universite Toulouse 1 Capitole، بموجب الرخصة CC BY-SA 4.0."
+
+#: os-blocklists
+msgid "Block what the IPS drops is off: turn it on in Settings."
+msgstr "«حظر ما يُسقطه IPS» متوقف: فعّله في «الإعدادات»."
+
+#: os-blocklists
+msgid "No address held yet: one is held when the IPS policy drops what it sends."
+msgstr "لا عنوان محتجز بعد: يُحتجز العنوان حين تُسقط سياسة IPS ما يرسله."
+
+#: os-blocklists
+msgid "No fingerprint seen: the end of the TLS log of the Intrusion Detection holds none."
+msgstr "لم تُرَ أي بصمة: لا تحوي نهاية سجل TLS في كشف التسلل أيًّا منها."
+
+#: os-blocklists
+msgid "No web policy yet: add one with the + button, then Apply."
+msgstr "لا سياسة ويب بعد: أضف واحدة بالزر +، ثم «تطبيق»."
+
+#: os-blocklists
+msgid "The address lists blocked, each an alias of its own, with what its rules blocked."
+msgstr "قوائم العناوين المحظورة، لكل منها اسم مستعار خاص بها، مع ما حظرته قواعدها."
+
+#: os-blocklists
+msgid "The addresses held for what the IPS policy of the Intrusion Detection dropped."
+msgstr "العناوين المحتجزة لما أسقطته سياسة IPS في كشف التسلل."
+
+#: os-blocklists
+msgid "Web categories blocked for groups and users of User Identity, by DNS and by server name."
+msgstr "فئات ويب محظورة على مجموعات «هوية المستخدم» ومستخدميها، عبر DNS وحسب اسم الخادم."
+
+#: os-portguard
+msgid "An isolated device has been seen at an address it did not have when it was isolated - it may have changed its address to get around its isolation: %s, isolated at %s, seen since at %s. The Isolated devices tab shows the addresses held for it."
+msgstr "شوهد جهاز معزول على عنوان لم يكن له حين عُزل - ربما غيّر عنوانه ليلتفّ على عزله: %s، عُزل على %s، ويُرى منذ ذلك على %s. يعرض تبويب «الأجهزة المعزولة» العناوين المسجّلة له."
+
+#: os-portguard
+msgid "Static neighbour"
+msgstr "جار ثابت"
+
+#: os-portguard
+msgid "The device is let through at once. Neither automatic isolation nor a call by API isolates it again before its isolation would have ended."
+msgstr "يُسمح للجهاز بالمرور فوراً، ولا يعزله العزل التلقائي ولا طلب عبر API مرة أخرى قبل الموعد الذي كان سينتهي فيه عزله."
+
+#: os-portguard
+msgid "With Isolate devices by API on under Settings, a caller holding the privilege Firewall: Port Guard: isolate by API - Wazuh's active response, say - isolates a device the same way, for the time it gives; its reason is shown after its name. Never the addresses above, nor the address the call comes from."
+msgstr "مع تشغيل «عزل الأجهزة عبر API» في «الإعدادات»، يعزل الجهازَ بالطريقة نفسها مَن يحمل صلاحية «الجدار الناري: حارس المنافذ: العزل عبر API» - كالاستجابة النشطة في Wazuh مثلاً - للمدة التي يحددها، ويظهر سببه بعد اسمه. ولا يعزل أبداً العناوين أعلاه، ولا العنوان الذي يأتي منه الطلب."
+
+#: os-portguard
+msgid "How long a device stays isolated by automatic isolation, from 1 to 720 hours; a shorter time set ends the isolations already running sooner. A device isolated by API stays for the minutes its call gives. Undo on the Isolated devices tab lets a device go at once, and holds until its isolation would have ended."
+msgstr "المدة التي يبقى فيها الجهاز معزولاً بالعزل التلقائي، من 1 إلى 720 ساعة؛ وضبط مدة أقصر يُنهي العزل الجاري أبكر. أما الجهاز المعزول عبر API فيبقى الدقائق التي يحددها طلبه. زر «تراجع» في تبويب «الأجهزة المعزولة» يفك عزل الجهاز فوراً، ويبقى أثره حتى الموعد الذي كان سينتهي فيه عزله."
+
+#: os-portguard
+msgid "Isolate devices by API"
+msgstr "عزل الأجهزة عبر API"
+
+#: os-portguard
+msgid "Lets a caller isolate a device through the API, and let it go - POST /api/portguard/service/isolate and /api/portguard/service/release, with the device's IP address or MAC address, a reason, and a time from 1 to 43200 minutes - as Wazuh's active response does (see the plugin's README). Its key is that of a user made under System: Access: Users holding the privilege Firewall: Port Guard: isolate by API alone, which reaches those two calls and nothing else. An IP address is taken to the MAC address the ARP or NDP table shows at it at the time of the call: a device behind another router, and one not in those tables, is refused, and so is everything automatic isolation never isolates, the address the call comes from, and an address the same caller isolated a device for that another device has now. The device is isolated as above, shown on the Isolated devices tab with the caller's name and reason, and let go when its time ends, when its caller lets it go, or by Undo. The caller is told only whether it was done and a short reason; every call refused is written to the system log. Turned off, every device isolated by API is let go. Off by default."
+msgstr "يسمح لطالبٍ أن يعزل جهازاً عبر API وأن يفك عزله - POST إلى /api/portguard/service/isolate و/api/portguard/service/release، بعنوان IP للجهاز أو عنوان MAC، وسبب، ومدة من 1 إلى 43200 دقيقة - كما تفعل الاستجابة النشطة في Wazuh (انظر README الإضافة). ومفتاحه مفتاح مستخدم يُنشأ في «النظام: الوصول: المستخدمون» ولا يحمل إلا صلاحية «الجدار الناري: حارس المنافذ: العزل عبر API»، فلا يصل إلا إلى هذين الطلبين. ويُترجم عنوان IP إلى عنوان MAC الذي يظهره له جدول ARP أو NDP وقت الطلب: فيُرفض الجهاز الذي خلف موجّه آخر، والجهاز الذي ليس في هذين الجدولين، ويُرفض كذلك كل ما لا يعزله العزل التلقائي أبداً، والعنوان الذي يأتي منه الطلب، وعنوانٌ عزل الطالب نفسه جهازاً عليه ثم صار لجهاز آخر. ويُعزل الجهاز كما سبق، ويظهر في تبويب «الأجهزة المعزولة» باسم الطالب وسببه، ويُفك عزله حين تنتهي مدته، أو حين يفكه طالبه، أو بزر «تراجع». ولا يُخبَر الطالب إلا هل نُفّذ طلبه، مع سبب قصير؛ ويُكتب كل طلب مرفوض في سجل النظام. وعند الإطفاء يُفك عزل كل جهاز عُزل عبر API. مطفأ افتراضياً."
+
+#: os-portguard
+msgid "Devices isolated by API at most"
+msgstr "أقصى عدد للأجهزة المعزولة عبر API"
+
+#: os-portguard
+msgid "How many devices isolation by API keeps isolated at once, from 1 to 100: a call that would isolate one more is refused, and written to the system log. A device its caller isolated already is not counted twice."
+msgstr "كم جهازاً يبقيه العزل عبر API معزولاً في وقت واحد، من 1 إلى 100: يُرفض الطلب الذي يزيد جهازاً فوق ذلك، ويُكتب في سجل النظام. والجهاز الذي عزله طالبه من قبل لا يُعدّ مرتين."
+
+#: os-portguard
+msgid "From 1 to 100 devices."
+msgstr "من 1 إلى 100 جهاز."
+
+#: os-portguard
+msgid "Firewall: Port Guard: isolate by API"
+msgstr "الجدار الناري: حارس المنافذ: العزل عبر API"
+
+#: os-portguard
+msgid "No device is listed yet: add one with the + button, or Block one in Devices seen, then Apply in Settings."
+msgstr "لا جهاز مُدرج بعد: أضف واحدًا بالزر +، أو احظر واحدًا بزر «حظر» في «الأجهزة المرئية»، ثم «تطبيق» في «الإعدادات»."
+
+#: os-portguard
+msgid "No device is seen: the firewall's ARP and NDP tables, or the last day of its host discovery, hold none."
+msgstr "لا جهاز مرئي: لا يحوي جدولا ARP وNDP في جدار الحماية، ولا اليوم الأخير من اكتشاف المضيفين فيه، أي جهاز."
+
+#: os-portguard
+msgid "The devices isolated for reaching a command-and-control list or by API, and those that were not."
+msgstr "الأجهزة المعزولة لاتصالها بقائمة قيادة وتحكم أو عبر API، والأجهزة التي لم تُعزل."
+
+#: os-portguard
+msgid "The devices stopped at the firewall, each by its MAC address."
+msgstr "الأجهزة الموقوفة عند جدار الحماية، كلٌّ بعنوان MAC الخاص به."
+
+#: os-portguard
+msgid "The devices the firewall sees now or its host discovery saw in the last day, each with a button to block it."
+msgstr "الأجهزة التي يراها جدار الحماية الآن أو رآها اكتشاف المضيفين فيه خلال اليوم الأخير، ولكلٍّ منها زر لحظره."
+
+#: os-portguard
+msgid "Isolate a device and let it go through the API alone, as Wazuh's active response does: api/portguard/service/isolate and api/portguard/service/release"
+msgstr "عزل جهاز وفك عزله عبر API وحدها، كما تفعل الاستجابة النشطة في Wazuh: api/portguard/service/isolate وapi/portguard/service/release"
+
+#: os-appcontrol
+msgid "A rule of Firewall: Rules sends an application or a category by a gateway when its table is the destination and the gateway is its Gateway: a pass rule on the interface the devices come in on, above the rule that passes that network to any. A connection keeps the gateway it began with: a server joins an application's table once nDPI names a connection to it, so that first connection takes the main route, and those after it, while the server is in the table, the rule's gateway. Nothing is cut for a rule with a gateway. A server that several applications share is sent by the gateway for all of them. The name that puts a server in the table is the one a connection to it carried, which the device writes; unlike a blocked application, it is not checked against the resolver of the firewall: a device can so put an address of its choosing in the table, and the connections of every device to that address then take the gateway of the rule while it is there."
+msgstr "ترسل قاعدةٌ في «جدار الحماية: القواعد» تطبيقًا أو فئة عبر بوابة حين يكون جدوله الوجهة وتكون تلك البوابة «البوابة» فيها: قاعدة سماح على الواجهة التي تدخل منها الأجهزة، فوق القاعدة التي تسمح لتلك الشبكة إلى أي وجهة. ويحتفظ الاتصال بالبوابة التي بدأ بها: ينضم الخادم إلى جدول التطبيق حين يسمّي nDPI اتصالًا إليه، فيأخذ ذلك الاتصال الأول المسار الرئيسي، وتأخذ الاتصالات التي تليه، ما دام الخادم في الجدول، بوابة القاعدة. ولا يُقطع شيء لقاعدة ذات بوابة. والخادم الذي تتشاركه عدة تطبيقات يُرسل عبر البوابة لها كلها. والاسم الذي يضع الخادم في الجدول هو الذي حمله اتصال إليه، ويكتبه الجهاز؛ وخلافًا للتطبيق المحظور، لا يُقارن بمحلّل جدار الحماية: فيستطيع جهاز بذلك أن يضع في الجدول عنوانًا من اختياره، فتأخذ اتصالات كل جهاز إلى ذلك العنوان بوابة القاعدة ما دام فيه."
+
+#: os-appcontrol
+#: os-useridentity
+msgid "IPv4 and IPv6 in one rule: only the family of its gateway goes by the gateway; OPNsense loads the other half switched off, and that family goes on to the rules below"
+msgstr "IPv4 وIPv6 في قاعدة واحدة: عائلة بوابتها وحدها تمرّ عبر البوابة؛ ويحمّل OPNsense النصف الآخر مطفأً، فتمضي تلك العائلة إلى القواعد التي تحتها"
+
+#: os-appcontrol
+#: os-useridentity
+msgid "In hardware a connection keeps the gateway of its rule"
+msgstr "في العتاد يحتفظ الاتصال ببوابة قاعدته"
+
+#: os-appcontrol
+#: os-useridentity
+msgid "Rules with a gateway"
+msgstr "القواعد ذات البوابة"
+
+#: os-appcontrol
+#: os-useridentity
+msgid "The driver loaded takes a connection in hardware by the main route, whatever the gateway of its rule: these rules need an os-xgs-npu whose driver keeps the gateway of a rule in hardware (#1184)."
+msgstr "التعريف المحمَّل يمرّر الاتصال في العتاد عبر المسار الرئيسي، أيًّا كانت بوابة قاعدته: تحتاج هذه القواعد إلى os-xgs-npu يحفظ تعريفه بوابة القاعدة في العتاد (#1184)."
+
+#: os-appcontrol
+#: os-useridentity
+msgid "a block or reject rule: OPNsense sends nothing by a gateway on it"
+msgstr "قاعدة حظر أو رفض: لا يرسل OPNsense عليها شيئًا عبر بوابة"
+
+#: os-appcontrol
+#: os-useridentity
+msgid "a gateway of the other family: OPNsense loads the rule switched off"
+msgstr "بوابة من العائلة الأخرى: يحمّل OPNsense القاعدة مطفأة"
+
+#: os-appcontrol
+#: os-useridentity
+msgid "an older rule, not checked against pf: the migration page moves it to Firewall: Rules"
+msgstr "قاعدة أقدم، لم تُقارن بـpf: صفحة الترحيل تنقلها إلى «جدار الحماية: القواعد»"
+
+#: os-appcontrol
+#: os-useridentity
+msgid "connections made with the next hop of a rule (route-to or reply-to, any rule) since the driver was loaded"
+msgstr "اتصالات أُنشئت بالقفزة التالية لقاعدة (route-to أو reply-to، أي قاعدة) منذ تحميل التعريف"
+
+#: os-appcontrol
+#: os-useridentity
+msgid "its gateway is switched off in System: Gateways"
+msgstr "بوابتها مطفأة في «النظام: البوابات»"
+
+#: os-appcontrol
+#: os-useridentity
+msgid "loaded without its gateway: its connections take the main route"
+msgstr "حُمّلت بلا بوابتها: اتصالاتها تأخذ المسار الرئيسي"
+
+#: os-appcontrol
+#: os-useridentity
+msgid "not in pf: not applied yet, or its gateway is down and Firewall: Settings: Advanced skips the rules of a gateway down"
+msgstr "ليست في pf: لم تُطبَّق بعد، أو أن بوابتها معطّلة و«جدار الحماية: الإعدادات: متقدم» يتخطى قواعد البوابة المعطّلة"
+
+#: os-appcontrol
+#: os-useridentity
+msgid "pf's rules could not be read"
+msgstr "تعذّرت قراءة قواعد pf"
+
+#: os-appcontrol
+msgid "the table holds servers and is the source: there it matches connections from them, not to them"
+msgstr "الجدول يحوي خوادم وهو المصدر: هناك يطابق الاتصالات منها، لا إليها"
+
+#: os-appcontrol
+#: os-useridentity
+msgid "the table it names is switched off"
+msgstr "الجدول الذي تسمّيه مطفأ"
+
+#: os-appcontrol
+#: os-useridentity
+msgid "times one was left to the host"
+msgstr "مرة تُرك فيها اتصال للمضيف"
+
+#: os-appcontrol
+msgid "Classifying is off: turn on Classify connections in Settings."
+msgstr "التصنيف متوقف: فعّل «تصنيف الاتصالات» في «الإعدادات»."
+
+#: os-appcontrol
+msgid "No application named yet: one is listed once nDPI names a connection to it."
+msgstr "لم يُسمَّ أي تطبيق بعد: يُدرج التطبيق حين يسمّي nDPI اتصالًا إليه."
+
+#: os-appcontrol
+msgid "No category table yet: Apply in Settings makes one for each nDPI category."
+msgstr "لا جدول لفئة بعد: يُنشئ «تطبيق» في «الإعدادات» جدولًا لكل فئة من فئات nDPI."
+
+#: os-appcontrol
+msgid "No rule of Firewall: Rules sends an application or a category by a gateway yet."
+msgstr "لا قاعدة بعد في «جدار الحماية: القواعد» ترسل تطبيقًا أو فئة عبر بوابة."
+
+#: os-appcontrol
+msgid "No rule yet: add one with the + button, then Apply."
+msgstr "لا قاعدة بعد: أضف واحدة بالزر +، ثم «تطبيق»."
+
+#: os-appcontrol
+msgid "Nothing listed yet: a connection nDPI does not name, guesses or names by protocol alone is listed as it is seen."
+msgstr "لا شيء مُدرج بعد: يُدرج الاتصال الذي لا يسمّيه nDPI، أو يخمّنه، أو يسمّيه ببروتوكوله وحده، حين يُرى."
+
+#: os-appcontrol
+msgid "Rules that block or alert on an application for the devices of a source."
+msgstr "قواعد تحظر تطبيقًا أو تنبّه إليه، لأجهزة مصدر ما."
+
+#: os-appcontrol
+msgid "The applications nDPI named, the tables of their servers, and the rules that send them by a gateway."
+msgstr "التطبيقات التي سمّاها nDPI، وجداول خوادمها، والقواعد التي ترسلها عبر بوابة."
+
+#: os-appcontrol
+msgid "The classifier is not running: Apply in Settings starts it again."
+msgstr "المصنِّف لا يعمل: يعيد «تطبيق» في «الإعدادات» تشغيله."
+
+#: os-appcontrol
+msgid "The connections nDPI did not name, guessed, or named by protocol alone."
+msgstr "الاتصالات التي لم يسمّها nDPI، أو خمّنها، أو سمّاها ببروتوكولها وحده."
+
+#: os-appcontrol
+#: os-useridentity
+msgid "an earlier rule passes these connections first, so they go its way and not by this gateway: move this rule above it"
+msgstr "قاعدةٌ قبلها تسمح بهذه الاتصالات أولًا، فتأخذ طريق تلك القاعدة لا هذه البوابة: انقل هذه القاعدة فوقها"
+
+#: os-useridentity
+msgid "A rule of Firewall: Rules sends the devices of a group or a user by a gateway when their table is its source and the gateway is its Gateway: a pass rule on the interface they come in on, above the rule that passes that network to any. A connection keeps the gateway it began with. With os-xgs-npu, the connections an address has open when it joins a table are cut within a minute and start again by the rule's gateway; without it they keep the main route until they end. Leaving a table cuts nothing: what the rule sent by its gateway keeps it until it ends, and new connections take the main route."
+msgstr "ترسل قاعدةٌ في «جدار الحماية: القواعد» أجهزةَ مجموعة أو مستخدم عبر بوابة حين يكون جدولهم مصدرها وتكون تلك البوابة «البوابة» فيها: قاعدة سماح على الواجهة التي يدخلون منها، فوق القاعدة التي تسمح لتلك الشبكة إلى أي وجهة. ويحتفظ الاتصال بالبوابة التي بدأ بها. ومع os-xgs-npu تُقطع خلال دقيقة الاتصالاتُ المفتوحة للعنوان حين ينضم إلى جدول، وتبدأ من جديد عبر بوابة القاعدة؛ وبدونه تبقى على المسار الرئيسي حتى تنتهي. والخروج من جدول لا يقطع شيئًا: ما أرسلته القاعدة عبر بوابتها يبقى عليها حتى ينتهي، والاتصالات الجديدة تأخذ المسار الرئيسي."
+
+#: os-useridentity
+msgid "the table holds devices and is the destination: there it matches connections to them, not from them"
+msgstr "الجدول يحوي أجهزة وهو الوجهة: هناك يطابق الاتصالات إليها، لا منها"
+
+#: os-useridentity
+msgid "A table for each group: the addresses of its users, for a rule's source or destination."
+msgstr "جدول لكل مجموعة: عناوين مستخدميها، يصلح مصدراً لقاعدة أو وجهة لها."
+
+#: os-useridentity
+msgid "Each address with the user a source last saw on it."
+msgstr "كل عنوان مع آخر مستخدم رآه عليه مصدرٌ."
+
+#: os-useridentity
+msgid "NXLog configuration"
+msgstr "إعداد NXLog"
+
+#: os-useridentity
+msgid "No address is mapped yet: an address is mapped when a source next sees its user log on."
+msgstr "لم يُربط أي عنوان بعد: يُربط العنوان حين يرى مصدرٌ دخول مستخدمه في المرة التالية."
+
+#: os-useridentity
+msgid "No rule of Firewall: Rules sends one of these tables by a gateway yet."
+msgstr "لا قاعدة بعد في «جدار الحماية: القواعد» ترسل أحد هذه الجداول عبر بوابة."
+
+#: os-useridentity
+msgid "No source is chosen: name the domain controllers, or turn on RADIUS accounting or the captive portal, in Settings."
+msgstr "لم يُختر مصدر: أدخل متحكمات النطاق، أو فعّل محاسبة RADIUS أو بوابة الدخول، في «الإعدادات»."
+
+#: os-useridentity
+msgid "No table for a group yet: add one with the + button, then Apply."
+msgstr "لا جدول لمجموعة بعد: أضف واحداً بالزر +، ثم «تطبيق»."
+
+#: os-useridentity
+msgid "No table for a user yet: add one with the + button, then Apply."
+msgstr "لا جدول لمستخدم بعد: أضف واحداً بالزر +، ثم «تطبيق»."
+
+#: os-useridentity
+msgid "Nothing heard yet: no source has sent anything since the collector started."
+msgstr "لم يُسمع شيء بعد: لم يرسل أي مصدر شيئاً منذ بدأ المُجمِّع."
+
+#: os-useridentity
+msgid "The IPv4 addresses of the domain controllers that send their logon events, with NXLog CE (NXLog configuration on Sources gives its configuration). Only these are let in: pf redirects their port to syslog-ng on 127.0.0.1, and a line from any other address is never read."
+msgstr "عناوين IPv4 لمتحكمات النطاق التي ترسل أحداث الدخول عبر NXLog CE (يعطي «إعداد NXLog» في المصادر إعداده). ولا يُسمح إلا لها: يعيد pf توجيه منفذها إلى syslog-ng على 127.0.0.1، ولا يُقرأ أبداً سطر من أي عنوان آخر."
+
+#: os-useridentity
+msgid "User Identity is off: turn it on in Settings."
+msgstr "هوية المستخدم مطفأة: فعّلها في «الإعدادات»."
+
+#: os-useridentity
+msgid "What each source sent since the collector started."
+msgstr "ما أرسله كل مصدر منذ بدأ المُجمِّع."
+
+#: os-quota
+msgid "A day of the month, from 1 to 31."
+msgstr "يوم من الشهر، من 1 إلى 31."
+
+#: os-quota
+msgid "A host, or a user or a group of User Identity (os-useridentity): a user's or a group's quota counts the addresses User Identity maps to it at each read, all of them together, and blocks them all when it is over. What an address moves is counted once a minute, for the user it is mapped to at the read after it moved it."
+msgstr "مضيف، أو مستخدم أو مجموعة من هوية المستخدم (os-useridentity): حصة المستخدم أو المجموعة تعدّ العناوين التي تربطها هوية المستخدم به في كل قراءة، كلها معًا، وتحظرها كلها حين تُتجاوز. ويُعدّ ما ينقله العنوان مرة كل دقيقة، للمستخدم المربوط به في القراءة التي تلي نقله."
+
+#: os-quota
+msgid "A quota is near its limit from this share of its volume or of its minutes, whichever is larger: the Quotas tab and the cards say so, and an alert goes once a cycle. 80 by default."
+msgstr "تكون الحصة قرب حدها ابتداءً من هذه النسبة من حجمها أو من دقائقها، أيهما أكبر: يذكر ذلك تبويب «الحصص» والبطاقات، ويُرسل تنبيه مرة في كل دورة. القيمة الافتراضية 80."
+
+#: os-quota
+msgid "A share from 1 to 99 %."
+msgstr "نسبة من 1 إلى 99 %."
+
+#: os-quota
+msgid "A user's or a group's quota counts the addresses User Identity maps to it at each read, all of them together: an address is counted for the user it was mapped to then, so the count is as right as that map."
+msgstr "حصة المستخدم أو المجموعة تعدّ العناوين التي تربطها هوية المستخدم به في كل قراءة، كلها معًا: يُعدّ العنوان للمستخدم الذي كان مربوطًا به حينئذ، فالعدّ صحيح بقدر صحة ذلك الربط."
+
+#: os-quota
+msgid "Alerts go through os-netreport, which is not installed: no alert is sent."
+msgstr "تمرّ التنبيهات عبر os-netreport، وهو غير مثبّت: لا يُرسل أي تنبيه."
+
+#: os-quota
+msgid "Applies to"
+msgstr "تنطبق على"
+
+#: os-quota
+msgid "Choose a group of User Identity."
+msgstr "اختر مجموعة من هوية المستخدم."
+
+#: os-quota
+msgid "Choose a user of User Identity."
+msgstr "اختر مستخدمًا من هوية المستخدم."
+
+#: os-quota
+msgid "Give the host: an IPv4 or IPv6 address, or a MAC address."
+msgstr "أدخل المضيف: عنوان IPv4 أو IPv6، أو عنوان MAC."
+
+#: os-quota
+msgid "Megabytes the quota allows in a cycle, both ways together and to the firewall itself too (1 MB = 1,000,000 bytes; 1000 is 1 GB). Empty: no volume limit."
+msgstr "الميغابايتات التي تسمح بها الحصة في الدورة، في الاتجاهين معًا، ويشمل ذلك ما يذهب إلى جدار الحماية نفسه (1 MB = 1,000,000 بايت؛ و1000 تعني 1 GB). فارغ: لا حد للحجم."
+
+#: os-quota
+msgid "Minutes of use the quota allows in a cycle: minutes in which its host or its user moved more than Settings' Minute of use above, all its addresses together - a group's, minutes in which one of its addresses did, so its idle members do not add up to one. Empty: no time limit."
+msgstr "دقائق الاستخدام التي تسمح بها الحصة في الدورة: الدقائق التي نقل فيها مضيفها أو مستخدمها أكثر من «عتبة دقيقة الاستخدام» في الإعدادات، بعناوينه كلها معًا - وللمجموعة، الدقائق التي فعل ذلك فيها أحد عناوينها، فلا يجتمع من أعضائها الخاملين دقيقة واحدة. فارغ: لا حد للوقت."
+
+#: os-quota
+msgid "Month starts on day"
+msgstr "يبدأ الشهر في اليوم"
+
+#: os-quota
+msgid "Monthly, from its start day 00:00"
+msgstr "شهرية، من يوم بدئها الساعة 00:00"
+
+#: os-quota
+msgid "Near the limit (%)"
+msgstr "قرب الحد (%)"
+
+#: os-quota
+msgid "No such group in User Identity."
+msgstr "لا توجد هذه المجموعة في هوية المستخدم."
+
+#: os-quota
+msgid "No such user in User Identity."
+msgstr "لا يوجد هذا المستخدم في هوية المستخدم."
+
+#: os-quota
+msgid "One of the groups on User Identity's Groups tab: the quota is the group's, shared by all its members' addresses. For a quota of each member's own, make a row for each user."
+msgstr "إحدى المجموعات في تبويب «المجموعات» في هوية المستخدم: الحصة للمجموعة، تتشاركها عناوين أعضائها كلهم. ولحصة خاصة بكل عضو، أنشئ صفًا لكل مستخدم."
+
+#: os-quota
+msgid "One of the users on User Identity's Users tab: its table holds the addresses of that user's logons."
+msgstr "أحد المستخدمين في تبويب «المستخدمون» في هوية المستخدم: يحوي جدوله عناوين جلسات دخول ذلك المستخدم."
+
+#: os-quota
+msgid "Send an alert through os-netreport when a quota comes near its limit and when it goes over and is blocked, once a cycle each - by the mail, webhook or ntfy set in its Settings, with its \"Alerts from other XGS plugins\" on. Without os-netreport no alert is sent."
+msgstr "أرسل تنبيهًا عبر os-netreport حين تقترب الحصة من حدها وحين تُتجاوز فيبدأ الحظر، مرة في كل دورة لكلٍّ منهما - بالبريد أو webhook أو ntfy المضبوط في إعداداته، مع تفعيل «تنبيهات إضافات XGS الأخرى» فيه. بدون os-netreport لا يُرسل أي تنبيه."
+
+#: os-quota
+msgid "The day a weekly cycle starts, at 00:00."
+msgstr "اليوم الذي تبدأ فيه الدورة الأسبوعية، الساعة 00:00."
+
+#: os-quota
+msgid "The day of the month a monthly cycle starts, at 00:00, from 1 to 31: a month with fewer days starts on its last day, so 31 is the last day of every month."
+msgstr "يوم الشهر الذي تبدأ فيه الدورة الشهرية، الساعة 00:00، من 1 إلى 31: في الشهر الأقل أيامًا تبدأ في يومه الأخير، فالقيمة 31 تعني آخر يوم من كل شهر."
+
+#: os-quota
+msgid "Week starts on"
+msgstr "يبدأ الأسبوع في"
+
+#: os-quota
+msgid "Weekly, from its start day 00:00"
+msgstr "أسبوعية، من يوم بدئها الساعة 00:00"
+
+#: os-quota
+msgid "When the count starts again from nothing, in the firewall's time zone: what this quota blocked passes again then. Changing the cycle or its start day starts the count again."
+msgstr "متى يبدأ العدّ من الصفر من جديد، بالمنطقة الزمنية لجدار الحماية: ما حظرته هذه الحصة يمرّ من جديد حينئذ. وتغيير الدورة أو يوم بدئها يبدأ العدّ من جديد."
+
+#: os-quota
+msgid "not found in User Identity"
+msgstr "غير موجود في هوية المستخدم"
+
+#: os-quota
+msgid "os-useridentity is not installed: a quota for a user or a group counts nothing and blocks nothing without it."
+msgstr "os-useridentity غير مثبّت: حصة المستخدم أو المجموعة لا تعدّ شيئًا ولا تحظر شيئًا بدونه."
+
+#: os-quota
+msgid "A quota of volume or time for each host, user or group, and what it has used this cycle."
+msgstr "حصة من الحجم أو الوقت لكل مضيف أو مستخدم أو مجموعة، وما استهلكه منها في هذه الدورة."
+
+#: os-quota
+msgid "No quota yet: add one with the + button, then Apply."
+msgstr "لا حصة بعد: أضف واحدة بالزر +، ثم «تطبيق»."
+
+#: os-configaudit
+msgid "%s hidden"
+msgstr "%s مخفية"
+
+#: os-configaudit
+msgid "15 points each"
+msgstr "15 نقطة لكل منها"
+
+#: os-configaudit
+msgid "A DSA key, or an RSA key of fewer than 2048 bits, can be broken. Replace it with an Ed25519 key, or an RSA key of 3072 bits or more."
+msgstr "مفتاح DSA، أو مفتاح RSA بأقل من 2048 بت، يمكن كسره. استبدل به مفتاح Ed25519، أو مفتاح RSA بطول 3072 بت أو أكثر."
+
+#: os-configaudit
+msgid "A check's number, such as R1."
+msgstr "رقم فحص، مثل R1."
+
+#: os-configaudit
+msgid "A connection the coprocessor forwards stops adding to its pf states and to the rule that passed it. Turn on Count hardware traffic in pf in XGS: Settings."
+msgstr "الاتصال الذي يمرّره المعالج المساعد يتوقف عن الإضافة إلى حالات pf الخاصة به وإلى القاعدة التي سمحت به. فعّل «عدّ حركة العتاد في pf» في XGS: الإعدادات."
+
+#: os-configaudit
+msgid "A finding accepted with Accept, for a choice made on purpose: it stays out of the score and the cards while its row is here. Deleting the row counts it again."
+msgstr "ملاحظة قُبلت بزر «قبول»، لخيار اتُّخذ عن قصد: تبقى خارج الدرجة والبطاقات ما دام صفّها هنا. وحذف الصف يعيد احتسابها."
+
+#: os-configaudit
+msgid "A key of root's has every right, and a key of an account no longer in use is easily forgotten. Remove these keys, and give the program that needs one a user of its own, with only the rights it needs."
+msgstr "مفتاح root يملك كل الصلاحيات، ومفتاح حساب لم يعد مستعملًا يُنسى بسهولة. أزل هذه المفاتيح، وأعطِ البرنامج الذي يحتاج إلى مفتاح مستخدمًا خاصًا به، لا يملك إلا الصلاحيات التي يحتاجها."
+
+#: os-configaudit
+msgid "A pass rule lets everything in from outside"
+msgstr "قاعدة سماح تُدخل كل شيء من الخارج"
+
+#: os-configaudit
+msgid "A password alone guards full access. Give the user a TOTP seed, and choose TOTP servers alone under Authentication, Server in System: Settings: Administration: OPNsense takes the first server that accepts a login, so the Local Database left beside a TOTP server still lets a password alone in."
+msgstr "كلمة المرور وحدها تحرس الوصول الكامل. أعطِ المستخدم بذرة TOTP، واختر خوادم TOTP وحدها في «الخادم» تحت «المصادقة» في النظام: الإعدادات: الإدارة: يأخذ OPNsense بأول خادم يقبل الدخول، فإن تُركت «قاعدة البيانات المحلية» بجانب خادم TOTP ظلّت تُدخل بكلمة المرور وحدها."
+
+#: os-configaudit
+msgid "A password can be guessed and a key cannot. Give each user who needs SSH a key, then turn password login over SSH off."
+msgstr "كلمة المرور يمكن تخمينها والمفتاح لا يمكن. أعطِ كل مستخدم يحتاج إلى SSH مفتاحًا، ثم عطّل الدخول بكلمة المرور عبر SSH."
+
+#: os-configaudit
+msgid "A password has not been changed for a long time"
+msgstr "كلمة مرور لم تُغيَّر منذ مدة طويلة"
+
+#: os-configaudit
+msgid "A password is kept in an old kind of hash"
+msgstr "كلمة مرور محفوظة بنوع قديم من التجزئة"
+
+#: os-configaudit
+msgid "A password set longer ago than this is shown, with no points. OPNsense records when a password is set through it; a password set before it recorded that is not judged."
+msgstr "تُعرض كلمة المرور التي عُيّنت قبل أكثر من هذه المدة، دون نقاط. يسجّل OPNsense متى عُيّنت كلمة المرور من خلاله؛ وكلمة المرور التي عُيّنت قبل أن يسجّل ذلك لا يُحكم عليها."
+
+#: os-configaudit
+msgid "A port forward opens remote administration of an inside host to anyone"
+msgstr "إعادة توجيه منفذ تفتح الإدارة عن بُعد لمضيف داخلي للجميع"
+
+#: os-configaudit
+msgid "A port forward passes traffic without any rule"
+msgstr "إعادة توجيه منفذ تمرّر الحركة دون أي قاعدة"
+
+#: os-configaudit
+msgid "A port forward sends traffic from outside to the web GUI or SSH"
+msgstr "إعادة توجيه منفذ ترسل الحركة من الخارج إلى واجهة الويب أو SSH"
+
+#: os-configaudit
+msgid "A protection of the web GUI is turned off"
+msgstr "إحدى حمايات واجهة الويب معطّلة"
+
+#: os-configaudit
+msgid "A rule lets anyone outside reach the web GUI or SSH"
+msgstr "قاعدة تتيح لأي أحد في الخارج الوصول إلى واجهة الويب أو SSH"
+
+#: os-configaudit
+msgid "A user has a weak SSH key"
+msgstr "لدى مستخدم مفتاح SSH ضعيف"
+
+#: os-configaudit
+msgid "A user of SSH has no key while SSH takes passwords"
+msgstr "مستخدم لـ SSH بلا مفتاح بينما يقبل SSH كلمات المرور"
+
+#: os-configaudit
+msgid "A user still has the factory password"
+msgstr "مستخدم ما زالت لديه كلمة مرور المصنع"
+
+#: os-configaudit
+msgid "A whole host is mapped one-to-one on an outside interface"
+msgstr "مضيف كامل مربوط بـ NAT واحد إلى واحد على واجهة خارجية"
+
+#: os-configaudit
+msgid "API keys belong to root or to a user who is disabled or expired"
+msgstr "مفاتيح API تعود إلى root أو إلى مستخدم معطّل أو منتهي الصلاحية"
+
+#: os-configaudit
+msgid "Accept this finding"
+msgstr "قبول هذه الملاحظة"
+
+#: os-configaudit
+msgid "Accepted"
+msgstr "المقبولة"
+
+#: os-configaudit
+msgid "Accepted finding"
+msgstr "ملاحظة مقبولة"
+
+#: os-configaudit
+msgid "Allow access to the configuration audit: its score, its findings - the object of each only where the user may open the page that fixes it - the findings accepted, and its settings"
+msgstr "السماح بالوصول إلى تدقيق الإعدادات: درجته، وملاحظاته - ولا يظهر عنصر كلٍّ منها إلا حيث يحق للمستخدم فتح الصفحة التي تصلحها - والملاحظات المقبولة، وإعداداته"
+
+#: os-configaudit
+msgid "Also facing outside"
+msgstr "مواجهة للخارج أيضًا"
+
+#: os-configaudit
+msgid "An accepted finding leaves the score and the cards, and is listed under Accepted, where a description can say why. Deleting it there counts it again."
+msgstr "تخرج الملاحظة المقبولة من الدرجة والبطاقات، وتُدرج تحت «المقبولة»، حيث يمكن أن يذكر الوصف السبب. وحذفها من هناك يعيد احتسابها."
+
+#: os-configaudit
+msgid "An administrator logs in without a second factor"
+msgstr "مسؤول يسجّل الدخول دون عامل مصادقة ثانٍ"
+
+#: os-configaudit
+msgid "An outside interface does not block private or bogon networks"
+msgstr "واجهة خارجية لا تحظر الشبكات الخاصة أو الوهمية (bogon)"
+
+#: os-configaudit
+msgid "Any password is taken, however short. Turn on the policy of the Local Database server and give it a minimum length."
+msgstr "تُقبل أي كلمة مرور مهما قصرت. فعّل السياسة في خادم «قاعدة البيانات المحلية» وحدّد لها حدًا أدنى للطول."
+
+#: os-configaudit
+msgid "Anyone at the console or its serial port gets the menu, and a shell and a factory reset with it. Turn on the password protection of the console menu."
+msgstr "كل من يصل إلى وحدة التحكم أو منفذها التسلسلي يحصل على القائمة، ومعها سطر الأوامر وإعادة التعيين إلى إعدادات المصنع. فعّل حماية قائمة وحدة التحكم بكلمة مرور."
+
+#: os-configaudit
+msgid "Block private networks or Block bogon networks is off on this interface, so traffic from addresses that cannot come from the internet reaches the rules. Turn both on, unless private addresses come in on it on purpose: from a provider whose own network is private, or through a VPN tunnel."
+msgstr "«حظر الشبكات الخاصة» أو «حظر الشبكات الوهمية (bogon)» مُطفأ على هذه الواجهة، فتصل إلى القواعد حركةٌ من عناوين لا يمكن أن تأتي من الإنترنت. فعّل كليهما، إلا إن كانت عناوين خاصة تدخل عليها عن قصد: من مزوّد شبكته نفسها خاصة، أو عبر نفق VPN."
+
+#: os-configaudit
+msgid "Configuration Audit"
+msgstr "تدقيق الإعدادات"
+
+#: os-configaudit
+msgid "Days, from 30 to 3650."
+msgstr "أيام، من 30 إلى 3650."
+
+#: os-configaudit
+msgid "Each finding names its check, the object it is about and the page of OPNsense that fixes it. The score is 100 less 15 points for each high finding, 5 for each medium and 1 for each low; information costs nothing, and an accepted finding is left out. The object is shown only where you may open that page. Passwords are judged by their hashes alone: whether one is still the factory password, the kind of hash, and when it was set; no other password is tried."
+msgstr "تسمّي كل ملاحظة فحصها، والعنصر الذي تخصّه، وصفحة OPNsense التي تصلحها. الدرجة هي 100 ناقص 15 نقطة لكل ملاحظة مرتفعة الخطورة، و5 لكل متوسطة، و1 لكل منخفضة؛ والمعلومات لا تُنقص شيئًا، والملاحظة المقبولة لا تُحتسب. ولا يُعرض العنصر إلا حيث يحق لك فتح تلك الصفحة. وتُقيَّم كلمات المرور من تجزئاتها وحدها: هل ما زالت إحداها كلمة مرور المصنع، ونوع التجزئة، ومتى عُيّنت؛ ولا تُجرَّب أي كلمة مرور أخرى."
+
+#: os-configaudit
+msgid "Every port of the host inside is reachable through its outside address, as far as the rules on that interface let it. Check that they pass only what the host serves."
+msgstr "كل منفذ في المضيف الداخلي يمكن الوصول إليه عبر عنوانه الخارجي، بقدر ما تسمح القواعد على تلك الواجهة. تحقّق من أنها لا تمرّر إلا ما يقدّمه المضيف من خدمات."
+
+#: os-configaudit
+msgid "Finding"
+msgstr "الملاحظة"
+
+#: os-configaudit
+msgid "Findings"
+msgstr "الملاحظات"
+
+#: os-configaudit
+msgid "Fix"
+msgstr "الإصلاح"
+
+#: os-configaudit
+msgid "In IDS mode, or in IPS mode without Inspect, then hardware, Suricata sees how each connection starts and nothing after the coprocessor takes it over. Inspect, then hardware in XGS: Settings, with the Intrusion Detection in IPS mode, has each connection inspected before it goes into hardware."
+msgstr "في وضع IDS، أو في وضع IPS دون «الفحص ثم العتاد»، يرى Suricata بداية كل اتصال، ولا يرى شيئًا بعد أن يتولاه المعالج المساعد. و«الفحص ثم العتاد» في XGS: الإعدادات، مع كشف التسلل في وضع IPS، يجعل كل اتصال يُفحص قبل أن يدخل العتاد."
+
+#: os-configaudit
+msgid "Interfaces facing outside:"
+msgstr "الواجهات المواجهة للخارج:"
+
+#: os-configaudit
+msgid "Interfaces to check as facing outside, besides those that face outside already: an interface that takes its address from a provider - DHCP, PPPoE, PPP, PPTP, L2TP, DHCPv6, SLAAC, PPPoEv6, 6rd or 6to4 - or has a gateway set. Add a VPN, or a network whose hosts are not to be trusted. Every check counts them but the one of Block private and bogon networks: a VPN's peers and such a network's hosts often have private addresses."
+msgstr "واجهات تُفحص على أنها مواجهة للخارج، إلى جانب الواجهات المواجهة للخارج أصلًا: وهي الواجهة التي تأخذ عنوانها من مزوّد - DHCP أو PPPoE أو PPP أو PPTP أو L2TP أو DHCPv6 أو SLAAC أو PPPoEv6 أو 6rd أو 6to4 - أو التي ضُبطت لها بوابة. أضف شبكة VPN، أو شبكة لا يُوثق بمضيفاتها. وكل الفحوص تحتسبها إلا فحص حظر الشبكات الخاصة والوهمية (bogon): فنظراء VPN ومضيفات مثل هذه الشبكة كثيرًا ما تكون لها عناوين خاصة."
+
+#: os-configaudit
+msgid "It answers on the interfaces that face outside too, as far as the rules let traffic through. Choose the inside interfaces it should listen on."
+msgstr "تجيب الخدمة على الواجهات المواجهة للخارج أيضًا، بقدر ما تسمح القواعد بمرور الحركة. اختر الواجهات الداخلية التي ينبغي أن تستمع عليها."
+
+#: os-configaudit
+msgid "It is neither bcrypt nor SHA-512 crypt, the two OPNsense makes today. Set the password again."
+msgstr "ليست التجزئة bcrypt ولا SHA-512 crypt، وهما النوعان اللذان ينشئهما OPNsense اليوم. عيّن كلمة المرور من جديد."
+
+#: os-configaudit
+msgid "It is older than the age Settings gives. Set a new one."
+msgstr "هي أقدم من العمر الذي تحدّده الإعدادات. عيّن كلمة مرور جديدة."
+
+#: os-configaudit
+msgid "It is the password OPNsense is installed with, known to everyone. Change it now."
+msgstr "هي كلمة المرور التي يُثبَّت بها OPNsense، ويعرفها الجميع. غيّرها الآن."
+
+#: os-configaudit
+msgid "Its filter rule is set to Pass: pf lets the forwarded traffic through without a rule, so no rule narrows it or logs it. Set it to Register rule, and narrow that rule."
+msgstr "قاعدة التصفية فيها مضبوطة على «سماح»: يمرّر pf الحركة المُعاد توجيهها دون قاعدة، فلا قاعدة تضيّقها ولا تسجّلها. اضبطها على «تسجيل القاعدة»، وضيّق تلك القاعدة."
+
+#: os-configaudit
+msgid "Its result could not be read."
+msgstr "تعذّرت قراءة نتيجته."
+
+#: os-configaudit
+msgid "Log in over SSH as an administrator of your own, and turn root's login off."
+msgstr "سجّل الدخول عبر SSH بحساب مسؤول خاص بك، وعطّل دخول root."
+
+#: os-configaudit
+msgid "No password policy is in force"
+msgstr "لا توجد سياسة سارية لكلمات المرور"
+
+#: os-configaudit
+msgid "OPNsense puts the anti-lockout rule on the first interface - LAN, then OPT1 and the next, then WAN - and here that interface faces outside: the web GUI and SSH are open to everyone there, before any rule of yours. Assign an inside interface, or turn the anti-lockout rule off and allow the managing addresses with a rule."
+msgstr "يضع OPNsense قاعدة منع الإقفال على الواجهة الأولى - LAN، ثم OPT1 وما يليها، ثم WAN - وهذه الواجهة هنا مواجهة للخارج: فواجهة الويب وSSH مفتوحتان للجميع هناك، قبل أي قاعدة من قواعدك. عيّن واجهة داخلية، أو عطّل قاعدة منع الإقفال واسمح لعناوين الإدارة بقاعدة."
+
+#: os-configaudit
+msgid "Object"
+msgstr "العنصر"
+
+#: os-configaudit
+msgid "Old password (days)"
+msgstr "كلمة مرور قديمة (بالأيام)"
+
+#: os-configaudit
+msgid "Passwords and sessions cross the network unencrypted. Choose HTTPS."
+msgstr "تعبر كلمات المرور والجلسات الشبكة دون تشفير. اختر HTTPS."
+
+#: os-configaudit
+msgid "Read only: the audit reads the configuration and changes nothing in it."
+msgstr "للقراءة فقط: يقرأ التدقيق الإعدادات ولا يغيّر فيها شيئًا."
+
+#: os-configaudit
+msgid "Rules of the old kind are still in the configuration"
+msgstr "ما زالت في الإعدادات قواعد من النوع القديم"
+
+#: os-configaudit
+msgid "Run each night"
+msgstr "التشغيل كل ليلة"
+
+#: os-configaudit
+msgid "Run now"
+msgstr "تشغيل الآن"
+
+#: os-configaudit
+msgid "Run the audit at 03:30 each night, by the firewall's clock, so this page opens on a fresh result and a new high finding is raised in OPNsense's notices. The audit only reads the configuration: it changes nothing, and no traffic."
+msgstr "تشغيل التدقيق في 03:30 كل ليلة، بحسب ساعة جدار الحماية، فتُفتح هذه الصفحة على نتيجة حديثة، وتظهر في إشعارات OPNsense كل ملاحظة جديدة مرتفعة الخطورة. ولا يفعل التدقيق إلا قراءة الإعدادات: فلا يغيّر شيئًا، ولا يؤثر في الحركة."
+
+#: os-configaudit
+msgid "SSH lets root log in"
+msgstr "يسمح SSH بدخول root"
+
+#: os-configaudit
+msgid "SSH listens on every interface"
+msgstr "يستمع SSH على كل واجهة"
+
+#: os-configaudit
+msgid "SSH takes passwords"
+msgstr "يقبل SSH كلمات المرور"
+
+#: os-configaudit
+msgid "SSH, Telnet, Windows file sharing, Remote Desktop or VNC on a host inside is reachable from any address. Limit the source of the forward to the addresses that need it, or use a VPN."
+msgstr "يمكن الوصول من أي عنوان إلى SSH أو Telnet أو مشاركة ملفات Windows أو سطح المكتب البعيد (Remote Desktop) أو VNC على مضيف داخلي. اقصر مصدر إعادة التوجيه على العناوين التي تحتاج إليه، أو استعمل VPN."
+
+#: os-configaudit
+msgid "System: Configuration Audit"
+msgstr "النظام: تدقيق الإعدادات"
+
+#: os-configaudit
+msgid "The DNS rebind check or the HTTP_REFERER enforcement is off, which lets a page of another site reach the web GUI through the browser of someone logged in to it. Turn both on."
+msgstr "فحص إعادة ربط DNS أو فرض HTTP_REFERER مُطفأ، وهذا يتيح لصفحة من موقع آخر الوصول إلى واجهة الويب عبر متصفح شخص مسجّل الدخول إليها. فعّل كليهما."
+
+#: os-configaudit
+msgid "The Intrusion Detection sees only how connections start"
+msgstr "لا يرى كشف التسلل من الاتصالات إلا بدايتها"
+
+#: os-configaudit
+msgid "The anti-lockout rule opens the web GUI and SSH on an outside interface"
+msgstr "تفتح قاعدة منع الإقفال واجهة الويب وSSH على واجهة خارجية"
+
+#: os-configaudit
+msgid "The audit has not run yet: Run now, or wait for the nightly run."
+msgstr "لم يعمل التدقيق بعد: «تشغيل الآن»، أو انتظر التشغيل الليلي."
+
+#: os-configaudit
+msgid "The check of the Intrusion Detection was not done: os-xgs-npu's status did not answer."
+msgstr "لم يُجرَ فحص كشف التسلل: لم تُجب حالة os-xgs-npu."
+
+#: os-configaudit
+msgid "The configuration audit found a new high-risk finding. Its page lists it, with the page that fixes it."
+msgstr "وجد تدقيق الإعدادات ملاحظة جديدة مرتفعة الخطورة. تعرضها صفحته، مع الصفحة التي تصلحها."
+
+#: os-configaudit
+msgid "The console menu has no password"
+msgstr "قائمة وحدة التحكم بلا كلمة مرور"
+
+#: os-configaudit
+msgid "The factory password was checked for the first %s users only."
+msgstr "لم تُفحص كلمة مرور المصنع إلا لأول %s مستخدم."
+
+#: os-configaudit
+msgid "The factory password was not checked: PHP did not answer."
+msgstr "لم تُفحص كلمة مرور المصنع: لم يُجب PHP."
+
+#: os-configaudit
+msgid "The forward takes traffic arriving on an interface that faces outside to an address of the firewall itself, on the port of the web GUI or of SSH. Remove it, and manage the firewall through a VPN."
+msgstr "تأخذ إعادة التوجيه الحركةَ الواصلة على واجهة مواجهة للخارج إلى عنوان لجدار الحماية نفسه، على منفذ واجهة الويب أو منفذ SSH. أزلها، وأدِر جدار الحماية عبر VPN."
+
+#: os-configaudit
+msgid "The object of the finding, on one line."
+msgstr "عنصر الملاحظة، في سطر واحد."
+
+#: os-configaudit
+msgid "The rule passes traffic from any address, on an interface that faces outside, to the firewall itself on the port of the web GUI or of SSH: its destination is This Firewall, or holds the firewall's own address there - any, or the interface's network - where that service listens. Narrow the destination to the hosts the rule is for, and let only the addresses that manage the firewall reach it, or manage it through a VPN."
+msgstr "تمرّر القاعدة الحركة من أي عنوان، على واجهة مواجهة للخارج، إلى جدار الحماية نفسه على منفذ واجهة الويب أو منفذ SSH: فوجهتها «جدار الحماية هذا»، أو تحوي عنوان جدار الحماية نفسه هناك - «أي»، أو شبكة الواجهة - حيث تستمع تلك الخدمة. ضيّق الوجهة إلى المضيفات التي وُضعت القاعدة من أجلها، ولا تسمح بالوصول إليه إلا للعناوين التي تدير جدار الحماية، أو أدِره عبر VPN."
+
+#: os-configaudit
+msgid "The rule passes traffic from any source to any destination, on every port, on an interface that faces outside. Narrow it to the hosts and ports it is for, or remove it."
+msgstr "تمرّر القاعدة الحركة من أي مصدر إلى أي وجهة، على كل منفذ، على واجهة مواجهة للخارج. ضيّقها إلى المضيفات والمنافذ التي وُضعت من أجلها، أو أزلها."
+
+#: os-configaudit
+msgid "The user logs in over SSH with a password alone. Give the user a key, then turn password login over SSH off."
+msgstr "يدخل المستخدم عبر SSH بكلمة المرور وحدها. أعطِ المستخدم مفتاحًا، ثم عطّل الدخول بكلمة المرور عبر SSH."
+
+#: os-configaudit
+msgid "The web GUI is served over plain HTTP"
+msgstr "تُقدَّم واجهة الويب عبر HTTP غير مشفّر"
+
+#: os-configaudit
+msgid "The web GUI listens on every interface"
+msgstr "تستمع واجهة الويب على كل واجهة"
+
+#: os-configaudit
+msgid "They are loaded as they are, but the rules page does not show them. The migration page moves them to the new rules."
+msgstr "تُحمَّل كما هي، لكن صفحة القواعد لا تعرضها. وصفحة الترحيل تنقلها إلى القواعد الجديدة."
+
+#: os-configaudit
+msgid "Traffic carried in hardware is not counted in pf"
+msgstr "الحركة المحمولة في العتاد لا تُعدّ في pf"
+
+#: os-configaudit
+msgid "Users and passwords"
+msgstr "المستخدمون وكلمات المرور"
+
+#: os-configaudit
+msgid "Why this finding is accepted. It stays out of the score while this row is here; deleting the row counts it again."
+msgstr "سبب قبول هذه الملاحظة. تبقى خارج الدرجة ما دام هذا الصف هنا؛ وحذف الصف يعيد احتسابها."
+
+#: os-configaudit
+msgid "Without os-xgs-npu its two checks are left out."
+msgstr "دون os-xgs-npu يُترك الفحصان الخاصان به."
+
+#: os-configaudit
+msgid "found by the last run"
+msgstr "وجدها التشغيل الأخير"
+
+#: os-configaudit
+msgid "hidden"
+msgstr "مخفي"
+
+#: os-configaudit
+msgid "nightly at 03:30"
+msgstr "كل ليلة في 03:30"
+
+#: os-configaudit
+msgid "nightly run off"
+msgstr "التشغيل الليلي مُطفأ"
+
+#: os-configaudit
+msgid "not found by the last run"
+msgstr "لم يجدها التشغيل الأخير"
+
+#: os-configaudit
+msgid "open"
+msgstr "مفتوح"
+
+#: os-configaudit
+msgid "os-xgs-npu is installed: two of its settings are checked too."
+msgstr "os-xgs-npu مثبّت: يُفحص اثنان من إعداداته أيضًا."
+
+#: os-configaudit
+msgid "No finding is accepted: Accept on a finding in Findings puts it here."
+msgstr "لا ملاحظة مقبولة: زر «قبول» على ملاحظة في «الملاحظات» يضعها هنا."
+
+#: os-configaudit
+msgid "No finding is open: every check passed, or what it found is accepted."
+msgstr "لا ملاحظة مفتوحة: نجح كل فحص، أو قُبل ما وجده."
+
+#: os-configaudit
+msgid "The findings accepted as choices made on purpose, left out of the score."
+msgstr "الملاحظات المقبولة بوصفها خيارات اتُّخذت عن قصد، وهي خارج الدرجة."
+
+#: os-configaudit
+msgid "What the last run of the audit found, each with the page of OPNsense that fixes it."
+msgstr "ما وجده آخر تشغيل للتدقيق، ومع كلٍّ منه صفحة OPNsense التي تصلحه."
+
+#: os-whoisonline
+msgid "An IPsec row is one session, so the users of a road warrior connection are a row each. A WireGuard peer is listed while its last handshake is at most five minutes old, and WireGuard keeps no start time."
+msgstr "صف IPsec جلسة واحدة، فلكل مستخدم من مستخدمي اتصال العملاء المتنقلين (road warrior) صفٌّ خاص به. ويُدرَج نظير WireGuard ما دام لم يمضِ على آخر مصافحة له أكثر من خمس دقائق، ولا يحتفظ WireGuard بوقت البدء."
+
+#: os-whoisonline
+msgid "Disconnect is there for a captive portal login and an OpenVPN client, through their own actions. A zone's allowed address or MAC address has none: it is the zone's setting, changed in Services: Captive Portal: Administration, and the portal would keep it out until it starts again. IPsec's own disconnect ends a whole connection, and WireGuard has none. Each service is shown only to a user who may open its own page."
+msgstr "يتاح «قطع الاتصال» لتسجيل دخول في بوابة الدخول ولعميل OpenVPN، عبر الإجراءات الخاصة بكلٍّ منهما. ولا قطع اتصال للعنوان المسموح به في منطقة ولا لعنوان MAC المسموح به فيها: فهو إعداد للمنطقة يُغيَّر في «الخدمات: بوابة الدخول (Captive Portal): الإدارة»، ولو قُطع اتصاله لأبقته البوابة خارجًا حتى تبدأ من جديد. وقطع الاتصال الخاص بـ IPsec ينهي اتصالًا كاملًا، ولا قطع اتصال في WireGuard. ولا تُعرض كل خدمة إلا لمستخدم يُسمح له بفتح صفحتها الخاصة."
+
+#: os-whoisonline
+msgid "Disconnect this session"
+msgstr "قطع اتصال هذه الجلسة"
+
+#: os-whoisonline
+msgid "Disconnected by its certificate's common name: OpenVPN ended %s clients of the instance that had it."
+msgstr "قُطع الاتصال بالاسم الشائع لشهادته: أنهى OpenVPN اتصال %s من عملاء المثيل الذي كان فيه."
+
+#: os-whoisonline
+msgid "Disconnected, but the zone still lets %s of its addresses through, until the captive portal's background process takes them out: at its next round, or when the portal starts again."
+msgstr "قُطع الاتصال، لكن المنطقة ما زالت تُمرّر %s من عناوين الجلسة، إلى أن تُخرجها العملية الخلفية لبوابة الدخول: في جولتها التالية، أو حين تبدأ البوابة من جديد."
+
+#: os-whoisonline
+msgid "In is what came from the user or peer, and Out what went to it, each as its service counts it: the captive portal the client's IP traffic, with what the coprocessor carried where os-xgs-npu's portal overlay runs; OpenVPN its encrypted link; IPsec the session's security associations; WireGuard the peer's transfer."
+msgstr "«وارد» ما جاء من المستخدم أو النظير، و«صادر» ما ذهب إليه، كلٌّ كما تعدّه خدمته: تعدّ بوابة الدخول حركة IP الخاصة بالعميل، ومعها ما حمله المعالج المساعد حيث تعمل طبقة البوابة التراكبية في os-xgs-npu؛ ويعدّ OpenVPN رابطه المشفّر؛ وIPsec ارتباطات الأمان الخاصة بالجلسة؛ وWireGuard ما نُقل مع النظير."
+
+#: os-whoisonline
+msgid "It could not be disconnected."
+msgstr "تعذّر قطع اتصال الجلسة."
+
+#: os-whoisonline
+msgid "It could not be read."
+msgstr "تعذّرت القراءة."
+
+#: os-whoisonline
+msgid "It did not answer in time."
+msgstr "لم تصل الإجابة في الوقت المحدد."
+
+#: os-whoisonline
+msgid "Its answer could not be read."
+msgstr "تعذّرت قراءة الإجابة."
+
+#: os-whoisonline
+msgid "No instance runs."
+msgstr "لا يعمل أي مثيل."
+
+#: os-whoisonline
+msgid "No server instance answered."
+msgstr "لم يُجب أي مثيل خادم."
+
+#: os-whoisonline
+msgid "No server instance runs."
+msgstr "لا يعمل أي مثيل خادم."
+
+#: os-whoisonline
+msgid "No zone is on."
+msgstr "لا توجد منطقة مفعّلة."
+
+#: os-whoisonline
+msgid "Not disconnected: OpenVPN finds this client only by its certificate's common name, which %s clients of the instance share, and its kill would end them all."
+msgstr "لم يُقطع الاتصال: لا يجد OpenVPN هذا العميل إلا بالاسم الشائع لشهادته، ويشترك فيه %s من عملاء المثيل، وأمر kill لديه سينهي اتصالهم جميعًا."
+
+#: os-whoisonline
+msgid "Not disconnected: OpenVPN finds this client only by its certificate's common name, which its kill cannot take - a name with a colon, or longer than 127 bytes."
+msgstr "لم يُقطع الاتصال: لا يجد OpenVPN هذا العميل إلا بالاسم الشائع لشهادته، وهو اسم لا يقبله أمر kill لديه - اسم فيه نقطتان (:)، أو أطول من 127 بايت."
+
+#: os-whoisonline
+msgid "Not shown: you may not open its page."
+msgstr "لا تُعرض: لا يُسمح لك بفتح صفحة هذه الخدمة."
+
+#: os-whoisonline
+msgid "Page"
+msgstr "الصفحة"
+
+#: os-whoisonline
+msgid "Read from each service as its own page reads it, when this page opens, at Refresh and after a Disconnect; a search, a sort or another page within 5 s of a reading uses it. No history is kept."
+msgstr "تُقرأ الجلسات من كل خدمة كما تقرؤها صفحتها الخاصة، عند فتح هذه الصفحة، وعند «تحديث»، وبعد «قطع الاتصال»؛ وكل بحث أو فرز أو انتقال إلى صفحة أخرى من الجدول خلال 5 ثوانٍ من قراءةٍ يستخدم تلك القراءة. ولا يُحفظ أي سجل تاريخي."
+
+#: os-whoisonline
+msgid "Stopped: the clients it let in still pass, nobody new can log in, and no timeout ends them."
+msgstr "متوقفة: العملاء الذين أدخلتهم ما زالوا يمرّون، ولا يستطيع أحد جديد تسجيل الدخول، ولا تُنهي أيُّ مهلة جلساتِهم."
+
+#: os-whoisonline
+msgid "The reading of the services failed."
+msgstr "فشلت قراءة الخدمات."
+
+#: os-whoisonline
+msgid "The service is stopped."
+msgstr "الخدمة متوقفة."
+
+#: os-whoisonline
+msgid "The session ends now, by its service's own action. The user can log in or connect again."
+msgstr "تنتهي الجلسة الآن، بإجراء خدمتها نفسها. ويستطيع المستخدم تسجيل الدخول أو الاتصال من جديد."
+
+#: os-whoisonline
+msgid "The session ends now, by the captive portal's own action. The captive portal is stopped: nobody can log in again until it starts."
+msgstr "تنتهي الجلسة الآن، بإجراء بوابة الدخول نفسها. بوابة الدخول متوقفة: لا يستطيع أحد تسجيل الدخول من جديد حتى تبدأ."
+
+#: os-whoisonline
+msgid "Through"
+msgstr "عبر"
+
+#: os-whoisonline
+msgid "WireGuard could not list its instances."
+msgstr "تعذّر على WireGuard سرد مثيلاته."
+
+#: os-whoisonline
+msgid "Without os-xgs-npu, Disconnect is the portal's and OpenVPN's own."
+msgstr "دون os-xgs-npu، «قطع الاتصال» هو إجراء البوابة نفسها وإجراء OpenVPN نفسه."
+
+#: os-whoisonline
+msgid "You may not open the page of any of these services, so none of their sessions is shown."
+msgstr "لا يُسمح لك بفتح صفحة أيٍّ من هذه الخدمات، فلا تُعرض أي جلسة من جلساتها."
+
+#: os-whoisonline
+msgid "Zones on: %s"
+msgstr "المناطق المفعّلة: %s"
+
+#: os-whoisonline
+msgid "allowed MAC address"
+msgstr "عنوان MAC مسموح به"
+
+#: os-whoisonline
+msgid "allowed address"
+msgstr "عنوان مسموح به"
+
+#: os-whoisonline
+msgid "configd could not be asked."
+msgstr "تعذّر سؤال configd."
+
+#: os-whoisonline
+msgid "last handshake %s"
+msgstr "آخر مصافحة %s"
+
+#: os-whoisonline
+msgid "not answering: %s"
+msgstr "لا تُجيب: %s"
+
+#: os-whoisonline
+msgid "os-xgs-npu is installed: Disconnect drops a portal session's connections on the coprocessor first where XGS: Settings has Cut in hardware on; once the portal has let the session go, every connection of its addresses is handed back to the host, where pf turns it away."
+msgstr "os-xgs-npu مثبّت: يُسقط «قطع الاتصال» اتصالات جلسة البوابة على المعالج المساعد أولًا حيث يكون «القطع في العتاد» مفعّلًا في «XGS: الإعدادات»؛ وما إن تُطلق البوابة الجلسة حتى يُعاد كل اتصال من عناوينها إلى المضيف، حيث يرفضه pf."
+
+#: os-whoisonline
+msgid "strongSwan is not running."
+msgstr "strongSwan لا يعمل."
+
+#: os-whoisonline
+msgid "Allow access to the table of who is connected now - the sessions of each service only where the user may open that service's own page, and its Disconnect only where the user may disconnect there"
+msgstr "السماح بالوصول إلى جدول المتصلين الآن - جلسات كل خدمة فقط حيث يُسمح للمستخدم بفتح صفحة تلك الخدمة نفسها، و«قطع الاتصال» فيها فقط حيث يُسمح للمستخدم بقطع الاتصال هناك"
+
+#: os-whoisonline
+msgid "Reporting: Who Is Online"
+msgstr "التقارير: المتصلون الآن"
+
+#: os-whoisonline
+msgid "Who Is Online"
+msgstr "المتصلون الآن"
+
+#: os-whoisonline
+msgid "Nobody is connected now through these services."
+msgstr "لا أحد متصل الآن عبر هذه الخدمات."
+
+#: os-whoisonline
+msgid "None of these services runs now, so nobody is connected through them: each card says why."
+msgstr "لا تعمل أي خدمة من هذه الخدمات الآن، فلا أحد متصل عبرها: تذكر كل بطاقة السبب."
+
+#: os-whoisonline
+msgid "Who is connected now, through each service."
+msgstr "من المتصل الآن، عبر كل خدمة."
+
+#: os-filetypes
+msgid "%s blocked"
+msgstr "حُظر منها %s"
+
+#: os-filetypes
+msgid "%s not written: their ids taken by %s"
+msgstr "لم يُكتب منها %s: معرّفاتها مأخوذة في %s"
+
+#: os-filetypes
+msgid "%s refused by Suricata"
+msgstr "رفض Suricata منها %s"
+
+#: os-filetypes
+msgid "A blocked download stops before its file arrives, and the client waits until it gives up: it is not told."
+msgstr "يتوقف التنزيل المحظور قبل وصول ملفه، ويبقى العميل ينتظر إلى أن يستسلم: فلا يُبلَّغ بشيء."
+
+#: os-filetypes
+msgid "Android packages"
+msgstr "حزم Android"
+
+#: os-filetypes
+msgid "By content"
+msgstr "حسب المحتوى"
+
+#: os-filetypes
+msgid "By content and by extension."
+msgstr "حسب المحتوى وحسب الامتداد."
+
+#: os-filetypes
+msgid "By content: PE32, the header of a Windows program or library. An installer package (msi) by its extension only, and com takes a page whose address ends in .com too."
+msgstr "حسب المحتوى: PE32، وهي ترويسة البرنامج أو المكتبة في Windows. وحزمة المثبّت (msi) حسب امتدادها فقط، ويشمل com أيضًا كل صفحة ينتهي عنوانها بـ ‎.com."
+
+#: os-filetypes
+msgid "By content: Word, Excel and PowerPoint 2007+. libmagic names a document with macros the same, so this type takes those too."
+msgstr "حسب المحتوى: Word وExcel وPowerPoint 2007+. ويسمّي libmagic المستند ذا وحدات الماكرو بالاسم نفسه، فيشمل هذا النوع تلك المستندات أيضًا."
+
+#: os-filetypes
+msgid "By content: RAR, 7-zip, gzip and cabinet. A zip and a disk image (iso) by their extensions only: libmagic names a zip as data in the part of it Suricata holds."
+msgstr "حسب المحتوى: RAR و7-zip وgzip وcabinet. وملف zip وصورة القرص (iso) حسب امتداديهما فقط: يسمّي libmagic ملف zip «بيانات» في الجزء الذي يحتفظ به Suricata منه."
+
+#: os-filetypes
+msgid "By extension"
+msgstr "حسب الامتداد"
+
+#: os-filetypes
+msgid "By extension only: libmagic names a document with macros as its plain form, so one renamed passes unless Office 2007+ documents are set too."
+msgstr "حسب الامتداد فقط: يسمّي libmagic المستند ذا وحدات الماكرو باسم صيغته العادية، فالمستند الذي غُيّر اسمه يمرّ ما لم يُضبط نوع «مستندات Office 2007+» أيضًا."
+
+#: os-filetypes
+msgid "By extension only: libmagic names a script as plain text. js takes the scripts of every page served over HTTP too."
+msgstr "حسب الامتداد فقط: يسمّي libmagic السكربت نصًا عاديًا. ويشمل js أيضًا سكربتات كل صفحة تُقدَّم عبر HTTP."
+
+#: os-filetypes
+msgid "Each type set to Log or Block is written as Suricata rules - one for each text libmagic names it by, one for each extension - into the Intrusion Detection's rules, as the file os-filetypes.rules: Services: Intrusion Detection lists them under Rules, and its policies and its changes to a rule act on them as on any other. In force says what its installed rules do. A change here is written at Apply."
+msgstr "كل نوع مضبوط على «السجل» أو «حظر» يُكتب قواعدَ Suricata - قاعدة لكل نص يسمّيه libmagic به، وقاعدة لكل امتداد - ضمن قواعد كشف التسلل، في الملف os-filetypes.rules: تسردها «الخدمات: كشف التسلل» تحت «القواعد»، وتعمل عليها سياساته وتغييراته على القاعدة كما تعمل على أي قاعدة أخرى. ويبيّن «الساري» ما تفعله قواعد النوع المثبّتة. والتغيير هنا يُكتب عند «تطبيق»."
+
+#: os-filetypes
+msgid "Edit file type"
+msgstr "تعديل نوع الملف"
+
+#: os-filetypes
+msgid "File Types"
+msgstr "أنواع الملفات"
+
+#: os-filetypes
+msgid "File Types is off: no rule is written, and no file is logged or blocked by its type."
+msgstr "أنواع الملفات مُطفأة: لا تُكتب أي قاعدة، ولا يُسجَّل أي ملف ولا يُحظر بحسب نوعه."
+
+#: os-filetypes
+msgid "IDS mode"
+msgstr "وضع IDS"
+
+#: os-filetypes
+msgid "IPS mode (Netmap) does not start on %s: its MTU, %s, is above what netmap carries there, %s. Suricata does not run, and traffic passes uninspected."
+msgstr "لا يبدأ وضع IPS (Netmap) على %s: فقيمة MTU لها، %s، أعلى مما يحمله netmap هناك، %s. ولا يعمل Suricata، وتمر الحركة دون فحص."
+
+#: os-filetypes
+msgid "IPS mode (Netmap) starts on %s, but frames longer than %s bytes are cut there: its MTU, %s, is above the %s netmap carries."
+msgstr "يبدأ وضع IPS (Netmap) على %s، لكن الإطارات الأطول من %s بايت تُقصّ هناك: فقيمة MTU لها، %s، أعلى من %s التي يحملها netmap."
+
+#: os-filetypes
+msgid "In force"
+msgstr "الساري"
+
+#: os-filetypes
+#: os-hotspotpolicy
+msgid "Inspection"
+msgstr "الفحص"
+
+#: os-filetypes
+msgid "Its last error: %s"
+msgstr "آخر خطأ له: %s"
+
+#: os-filetypes
+msgid "Logged"
+msgstr "مُسجَّل"
+
+#: os-filetypes
+msgid "Matches today"
+msgstr "مطابقات اليوم"
+
+#: os-filetypes
+msgid "No rule written."
+msgstr "لم تُكتب أي قاعدة."
+
+#: os-filetypes
+msgid "Not seen: a file in HTTPS or QUIC, which carry it encrypted, and one that starts after the first 1 MiB of a connection kept open. The rules are written for HTTP."
+msgstr "لا يُرى: الملف في HTTPS أو QUIC، إذ يحملانه مشفّرًا، والملف الذي يبدأ بعد أول 1 MiB من اتصال يبقى مفتوحًا. فالقواعد مكتوبة لـ HTTP."
+
+#: os-filetypes
+msgid "Not written, their signature ids taken by another rules file: %s."
+msgstr "لم تُكتب، إذ أخذ معرّفاتِ توقيعها ملفُ قواعد آخر: %s."
+
+#: os-filetypes
+msgid "Nothing changed in them."
+msgstr "لم يتغير فيها شيء."
+
+#: os-filetypes
+msgid "Office 2007+ documents"
+msgstr "مستندات Office 2007+"
+
+#: os-filetypes
+msgid "Office documents with macros"
+msgstr "مستندات Office ذات وحدات الماكرو"
+
+#: os-filetypes
+msgid "On this appliance the coprocessor takes a connection after its first packets, and Suricata sees no file after them: Block is not offered. With IPS mode through Netmap, Inspect, then hardware (XGS: Settings) puts the start of each connection through Suricata first."
+msgstr "على هذا الجهاز يتولى المعالج المساعد الاتصال بعد حزمه الأولى، فلا يرى Suricata أي ملف بعدها: لذلك لا يُعرض «حظر». ومع وضع IPS عبر Netmap، يمرّر «الفحص ثم العتاد» (في «XGS: الإعدادات») بداية كل اتصال عبر Suricata أولًا."
+
+#: os-filetypes
+msgid "PDF documents"
+msgstr "مستندات PDF"
+
+#: os-filetypes
+msgid "Rules of the file not in the Intrusion Detection's installed rules yet: %s. Apply installs them."
+msgstr "قواعد من الملف ليست بعدُ في القواعد المثبّتة لكشف التسلل: %s. ويثبّتها «تطبيق»."
+
+#: os-filetypes
+msgid "Rules that do other than their type says, by the Intrusion Detection's policies or its changes in Rules: %s - the Types tab shows which."
+msgstr "قواعد تفعل غير ما يقوله نوعها، بسبب سياسات كشف التسلل أو تغييراته في «القواعد»: %s - ويبيّن تبويب «الأنواع» أيّها."
+
+#: os-filetypes
+msgid "Rules written: %s."
+msgstr "القواعد المكتوبة: %s."
+
+#: os-filetypes
+msgid "Saved and not applied yet: %s. Apply writes them."
+msgstr "محفوظة ولم تُطبَّق بعد: %s. ويكتبها «تطبيق»."
+
+#: os-filetypes
+msgid "Scripts"
+msgstr "السكربتات"
+
+#: os-filetypes
+msgid "Suricata could not reload its rules at the last Apply; its log says why: Services: Intrusion Detection: Log File."
+msgstr "تعذّر على Suricata إعادة تحميل قواعده عند آخر «تطبيق»؛ ويذكر سجله السبب: «الخدمات: كشف التسلل: ملف السجل»."
+
+#: os-filetypes
+msgid "Suricata could not reload its rules: its log says why."
+msgstr "تعذّر على Suricata إعادة تحميل قواعده: ويذكر سجله السبب."
+
+#: os-filetypes
+msgid "Suricata had not taken the reload after 30 s: it is asked again once Suricata has started."
+msgstr "لم يكن Suricata قد أخذ بإعادة التحميل بعد 30 ثانية: فتُطلب من جديد حالما يكتمل بدء Suricata."
+
+#: os-filetypes
+msgid "Suricata has not taken the last Apply's reload yet: it is asked again once Suricata has started, or at the next Apply."
+msgstr "لم يأخذ Suricata بعدُ بإعادة التحميل التي طلبها آخر «تطبيق»: فتُطلب من جديد حالما يكتمل بدء Suricata، أو عند «تطبيق» التالي."
+
+#: os-filetypes
+#: os-hotspotpolicy
+msgid "Suricata is not running"
+msgstr "Suricata لا يعمل"
+
+#: os-filetypes
+msgid "Suricata is not running: its installed rules carry them, and they act once it runs."
+msgstr "Suricata لا يعمل: قواعده المثبّتة تحملها، وتعمل حالما يعمل."
+
+#: os-filetypes
+msgid "Suricata is not running: its installed rules no longer carry them."
+msgstr "Suricata لا يعمل: قواعده المثبّتة لم تعد تحملها."
+
+#: os-filetypes
+msgid "Suricata is starting: it loads the rules as it starts."
+msgstr "Suricata قيد البدء: يحمّل القواعد أثناء بدئه."
+
+#: os-filetypes
+msgid "Suricata is still loading the rules of the last Apply."
+msgstr "ما زال Suricata يحمّل قواعد آخر «تطبيق»."
+
+#: os-filetypes
+msgid "Suricata loaded them in %s s."
+msgstr "حمّلها Suricata في %s ثانية."
+
+#: os-filetypes
+msgid "Suricata on %s"
+msgstr "Suricata على %s"
+
+#: os-filetypes
+msgid "Suricata refused %s of them."
+msgstr "رفض Suricata %s منها."
+
+#: os-filetypes
+msgid "Suricata refused %s of these rules when it last loaded them; its log says why: Services: Intrusion Detection: Log File."
+msgstr "رفض Suricata %s من هذه القواعد عند آخر تحميل لها؛ ويذكر سجله السبب: «الخدمات: كشف التسلل: ملف السجل»."
+
+#: os-filetypes
+msgid "Suricata reloaded its rules without them in %s s."
+msgstr "أعاد Suricata تحميل قواعده دونها في %s ثانية."
+
+#: os-filetypes
+msgid "Suricata started while the reload was asked for, so it is asked again."
+msgstr "بدأ Suricata في أثناء طلب إعادة التحميل، فتُطلب من جديد."
+
+#: os-filetypes
+msgid "Suricata was starting: it loads the rules as it starts."
+msgstr "كان Suricata قيد البدء: يحمّل القواعد أثناء بدئه."
+
+#: os-filetypes
+msgid "Suricata was still loading them after 30 s."
+msgstr "كان Suricata ما زال يحمّلها بعد 30 ثانية."
+
+#: os-filetypes
+msgid "Suricata's log is not kept on this firewall (System: Settings: Logging): the reload is not followed."
+msgstr "سجل Suricata لا يُحفظ على جدار الحماية هذا (النظام: الإعدادات: التسجيل): فلا تُتابَع إعادة التحميل."
+
+#: os-filetypes
+msgid "Suricata's log is not kept on this firewall (System: Settings: Logging): whether it loaded these rules, or refused any, is not known."
+msgstr "سجل Suricata لا يُحفظ على جدار الحماية هذا (النظام: الإعدادات: التسجيل): فلا يُعرف هل حمّل هذه القواعد، أو رفض أيًّا منها."
+
+#: os-filetypes
+msgid "Suricata's stream depth"
+msgstr "عمق التدفق في Suricata"
+
+#: os-filetypes
+msgid "The Intrusion Detection is in IDS mode, which only listens: a type set to Block is logged, not blocked."
+msgstr "كشف التسلل في وضع IDS، الذي يستمع فقط: فالنوع المضبوط على «حظر» يُسجَّل ولا يُحظر."
+
+#: os-filetypes
+msgid "The Intrusion Detection is off: the rules act once it is turned on in Services: Intrusion Detection: Administration."
+msgstr "كشف التسلل مُطفأ: تعمل القواعد حالما يُفعَّل في «الخدمات: كشف التسلل: الإدارة»."
+
+#: os-filetypes
+msgid "The Intrusion Detection is off: they act once it is on."
+msgstr "كشف التسلل مُطفأ: تعمل حالما يُفعَّل."
+
+#: os-filetypes
+msgid "The Intrusion Detection is on, but Suricata is not running: no file is seen, logged or blocked."
+msgstr "كشف التسلل مُفعَّل، لكن Suricata لا يعمل: لا يُرى أي ملف، ولا يُسجَّل ولا يُحظر."
+
+#: os-filetypes
+msgid "The Intrusion Detection's alerts could not be read."
+msgstr "تعذّرت قراءة تنبيهات كشف التسلل."
+
+#: os-filetypes
+msgid "The Intrusion Detection's alerts of these rules, the newest 500, one row a file: a file matched by its content and by its extension is one row. Each is in Services: Intrusion Detection: Alerts too."
+msgstr "تنبيهات كشف التسلل الخاصة بهذه القواعد، أحدث 500 منها، صفٌّ لكل ملف: فالملف المطابَق بمحتواه وبامتداده صفٌّ واحد. وكلٌّ منها في «الخدمات: كشف التسلل: التنبيهات» أيضًا."
+
+#: os-filetypes
+msgid "The rules could not be written: %s"
+msgstr "تعذّرت كتابة القواعد: %s"
+
+#: os-filetypes
+msgid "This file type has a row already."
+msgstr "لنوع الملف هذا صفٌّ بالفعل."
+
+#: os-filetypes
+msgid "Types"
+msgstr "الأنواع"
+
+#: os-filetypes
+msgid "Types logged %s, blocked %s"
+msgstr "الأنواع المسجَّلة %s، والمحظورة %s"
+
+#: os-filetypes
+msgid "Windows programs and libraries"
+msgstr "برامج Windows ومكتباته"
+
+#: os-filetypes
+msgid "Without os-xgs-npu: Suricata alone, on the interfaces Services: Intrusion Detection gives it."
+msgstr "دون os-xgs-npu: Suricata وحده، على الواجهات التي تعطيه إياها «الخدمات: كشف التسلل»."
+
+#: os-filetypes
+msgid "as set"
+msgstr "كما ضُبط"
+
+#: os-filetypes
+msgid "blocked only when seen in a connection's first packets"
+msgstr "لا يُحظر إلا إذا رُئي في الحزم الأولى للاتصال"
+
+#: os-filetypes
+msgid "first 1 MiB"
+msgstr "أول 1 MiB"
+
+#: os-filetypes
+msgid "logged only, in IDS mode"
+msgstr "يُسجَّل فقط، في وضع IDS"
+
+#: os-filetypes
+msgid "not installed yet"
+msgstr "لم يُثبَّت بعد"
+
+#: os-filetypes
+msgid "not loaded yet"
+msgstr "لم يُحمَّل بعد"
+
+#: os-filetypes
+msgid "nothing is inspected"
+msgstr "لا يُفحص شيء"
+
+#: os-filetypes
+msgid "off: none written"
+msgstr "مُطفأ: لم يُكتب شيء"
+
+#: os-filetypes
+msgid "os-xgs-npu's status could not be read"
+msgstr "تعذّرت قراءة حالة os-xgs-npu"
+
+#: os-filetypes
+msgid "os-xgs-npu's status could not be read: whether Suricata sees each connection past its first packets is not known."
+msgstr "تعذّرت قراءة حالة os-xgs-npu: فلا يُعرف هل يرى Suricata كل اتصال بعد حزمه الأولى."
+
+#: os-filetypes
+msgid "start only"
+msgstr "البداية فقط"
+
+#: os-filetypes
+msgid "the Intrusion Detection is off"
+msgstr "كشف التسلل مُطفأ"
+
+#: os-filetypes
+msgid "the alerts could not be read"
+msgstr "تعذّرت قراءة التنبيهات"
+
+#: os-filetypes
+msgid "the coprocessor takes each connection after its first packets"
+msgstr "يتولى المعالج المساعد كل اتصال بعد حزمه الأولى"
+
+#: os-filetypes
+msgid "Allow access to the file types policy: which types are logged or blocked, the rules it writes for the Intrusion Detection, and what they matched"
+msgstr "السماح بالوصول إلى سياسة أنواع الملفات: أيّ الأنواع تُسجَّل أو تُحظر، والقواعد التي تكتبها لكشف التسلل، وما طابقته"
+
+#: os-filetypes
+msgid "Allow writes no rule. Log raises an alert for each file of this type sent over HTTP - a download, and an upload too - shown on this page and in the Intrusion Detection's alerts. Block drops it, in IPS mode only: the transfer stops before the file arrives, and the client waits until it gives up. Block is not offered in IDS mode, nor on an appliance whose coprocessor takes a connection after its first packets."
+msgstr "«سماح» لا يكتب أي قاعدة. و«السجل» يرفع تنبيهًا لكل ملف من هذا النوع يُرسَل عبر HTTP - في التنزيل، وفي الرفع أيضًا - يظهر في هذه الصفحة وفي تنبيهات كشف التسلل. و«حظر» يُسقطه، في وضع IPS فقط: يتوقف النقل قبل وصول الملف، ويبقى العميل ينتظر إلى أن يستسلم. ولا يُعرض «حظر» في وضع IDS، ولا على جهاز يتولى معالجه المساعد الاتصال بعد حزمه الأولى."
+
+#: os-filetypes
+msgid "Match a file by the extension of its name, which the sender chooses."
+msgstr "مطابقة الملف بامتداد اسمه، الذي يختاره المرسل."
+
+#: os-filetypes
+msgid "Match a file by what libmagic names it from its first bytes, whatever its name. Scripts and documents with macros have no content of their own to match: libmagic names them as text and as their plain form."
+msgstr "مطابقة الملف بما يسمّيه به libmagic من بايتاته الأولى، أيًّا كان اسمه. وليس للسكربتات ولا للمستندات ذات وحدات الماكرو محتوى خاص بها يُطابَق: إذ يسمّي libmagic الأولى نصًا، والثانية باسم صيغتها العادية."
+
+#: os-filetypes
+msgid "Services: Intrusion Detection: File Types"
+msgstr "الخدمات: كشف التسلل: أنواع الملفات"
+
+#: os-filetypes
+msgid "Write the rules of the types set to Log or Block for the Intrusion Detection, and reload its rules at Apply. Off by default. Off, the rules file is taken out and no file is logged or blocked by its type; the types keep what they are set to."
+msgstr "كتابة قواعد الأنواع المضبوطة على «السجل» أو «حظر» لكشف التسلل، وإعادة تحميل قواعده عند «تطبيق». مُطفأ افتراضيًا. وعند إطفائه يُزال ملف القواعد، ولا يُسجَّل أي ملف ولا يُحظر بحسب نوعه؛ وتحتفظ الأنواع بما ضُبطت عليه."
+
+#: os-filetypes
+msgid "File Types is off: turn it on in Settings."
+msgstr "أنواع الملفات مُطفأة: فعّلها في «الإعدادات»."
+
+#: os-filetypes
+msgid "No file has matched these rules yet: a type set to Log or Block is matched when such a file is downloaded over HTTP."
+msgstr "لم يطابق أي ملف هذه القواعد بعد: يُطابَق النوع المضبوط على «السجل» أو «حظر» حين يُنزَّل ملف منه عبر HTTP."
+
+#: os-filetypes
+msgid "The files these rules matched, the newest first."
+msgstr "الملفات التي طابقتها هذه القواعد، الأحدث أولًا."
+
+#: os-filetypes
+msgid "What each file type does: allowed, logged or blocked."
+msgstr "ما يُفعل بكل نوع من الملفات: سماح أو تسجيل أو حظر."
+
+#: os-hotspotpolicy
+msgid "%s is an address of this firewall: what a zone's clients reach on the firewall itself stays as your own rules make it."
+msgstr "%s عنوان لجدار الحماية هذا: ما يصل إليه عملاء المنطقة على جدار الحماية نفسه يبقى كما تجعله قواعدك أنت."
+
+#: os-hotspotpolicy
+msgid "%s is an alias of ports, not of addresses."
+msgstr "%s اسم مستعار لمنافذ، لا لعناوين."
+
+#: os-hotspotpolicy
+msgid "%s is every address: any is everywhere past this firewall."
+msgstr "%s هو كل عنوان: any هو كل مكان وراء جدار الحماية هذا."
+
+#: os-hotspotpolicy
+msgid "%s is not an address, a network, an interface's network or an alias."
+msgstr "%s ليس عنوانًا ولا شبكة ولا شبكة واجهة ولا اسمًا مستعارًا."
+
+#: os-hotspotpolicy
+msgid "A destination is listed twice."
+msgstr "وجهة مذكورة مرتين."
+
+#: os-hotspotpolicy
+msgid "A pf tag, set by a zone's rules that carry a limit. Named in XGS: Settings, Never offloaded by a rule's tag, it makes os-xgs-npu keep those connections with the host, where their pipes apply: a connection the coprocessor takes over leaves its pipe behind. This plugin never changes XGS: Settings itself. Without os-xgs-npu it changes nothing. A letter first, then letters, digits, \"_\", \"-\" and \".\"; empty: none."
+msgstr "وسم pf تضعه قواعد المنطقة التي تحمل حدًّا. وإذا ذُكر في «XGS: الإعدادات»، في «لا تُفرَّغ أبدًا بوسم قاعدة»، جعل os-xgs-npu يُبقي تلك الاتصالات مع المضيف، حيث تسري قنواتها: فالاتصال الذي يتولاه المعالج المساعد يترك قناته خلفه. ولا يغيّر هذا المكوّن الإضافي «XGS: الإعدادات» بنفسه أبدًا. ودون os-xgs-npu لا يغيّر الوسم شيئًا. حرف أولًا، ثم حروف وأرقام و\"_\" و\"-\" و\".\"؛ فارغ: لا وسم."
+
+#: os-hotspotpolicy
+msgid "A policy decides where its zone's logged-in clients may go past this firewall before your own firewall rules do, and blocks the rest past it; what they reach on the firewall itself, and what they send to their own segment's multicast and broadcast addresses, stay as your rules make them. pf decides a connection when it opens: Apply cuts each connection a policy's rules made that it no longer allows - a destination taken off, a limit set, changed or taken off - and, in a zone whose policy changed, its clients' connections past this firewall that its rules did not make; with os-xgs-npu, on the coprocessor first."
+msgstr "تقرّر السياسة إلى أين يمكن أن يذهب عملاء منطقتها المسجَّل دخولهم وراء جدار الحماية هذا قبل أن تقرّر ذلك قواعد جدار الحماية الخاصة بك، وتحظر ما سوى ذلك وراءه؛ أما ما يصلون إليه على جدار الحماية نفسه، وما يرسلونه إلى عناوين البث المتعدد والبث العام في مقطعهم الخاص، فيبقى كما تجعله قواعدك. ويقرّر pf الاتصال حين يُفتح: فيقطع «تطبيق» كل اتصال أنشأته قواعد سياسة لم تعد تسمح به - وجهة أُزيلت، أو حدّ ضُبط أو غُيّر أو أُزيل - وفي المنطقة التي تغيّرت سياستها، يقطع اتصالات عملائها وراء جدار الحماية هذا التي لم تنشئها قواعدها؛ ومع os-xgs-npu، على المعالج المساعد أولًا."
+
+#: os-hotspotpolicy
+msgid "A tag name: a letter, then letters, digits, \"_\", \"-\" and \".\", up to 63 in all; or empty for none."
+msgstr "اسم وسم: حرف، ثم حروف وأرقام و\"_\" و\"-\" و\".\"، حتى 63 في المجموع؛ أو فارغ لعدم وجود وسم."
+
+#: os-hotspotpolicy
+msgid "Addresses, networks, interfaces' networks, aliases, or any."
+msgstr "عناوين، أو شبكات، أو شبكات واجهات، أو أسماء مستعارة، أو any."
+
+#: os-hotspotpolicy
+msgid "Allow access to each captive portal zone's policy: the destinations its clients may reach past this firewall, their limits per client, and Apply"
+msgstr "السماح بالوصول إلى سياسة كل منطقة في بوابة الدخول: الوجهات التي يمكن أن يصل إليها عملاؤها وراء جدار الحماية هذا، وحدودها لكل عميل، و«تطبيق»"
+
+#: os-hotspotpolicy
+msgid "Allowed destinations"
+msgstr "الوجهات المسموح بها"
+
+#: os-hotspotpolicy
+msgid "At most %d destinations."
+msgstr "%d وجهة على الأكثر."
+
+#: os-hotspotpolicy
+msgid "Changes are saved that are not applied yet: Apply puts them in force."
+msgstr "توجد تغييرات محفوظة لم تُطبَّق بعد: «تطبيق» يجعلها سارية."
+
+#: os-hotspotpolicy
+msgid "Choose a zone of Services: Captive Portal."
+msgstr "اختر منطقة من «الخدمات: بوابة الدخول (Captive Portal)»."
+
+#: os-hotspotpolicy
+#: os-openwisp
+msgid "Clients now"
+msgstr "العملاء الآن"
+
+#: os-hotspotpolicy
+msgid "Download per client"
+msgstr "التنزيل لكل عميل"
+
+#: os-hotspotpolicy
+msgid "Download per client (Mbit/s)"
+msgstr "التنزيل لكل عميل (Mbit/s)"
+
+#: os-hotspotpolicy
+msgid "Each limit is per client: pipes in Firewall: Shaper with this plugin's origin, a download and an upload pipe for IPv4 and for IPv6, each client's address a queue of its own. Each Apply reloads the filter, and os-xgs-npu then takes every connection out of the coprocessor; each goes back to it as it carries traffic."
+msgstr "كل حدّ هو لكل عميل: قنوات في «جدار الحماية: مُشكّل حركة المرور» مصدرها هذا المكوّن الإضافي، قناة للتنزيل وقناة للرفع لـ IPv4 ولـ IPv6، ولعنوان كل عميل طابور خاص به. ويعيد كل «تطبيق» تحميل قواعد جدار الحماية، فيُخرج os-xgs-npu حينئذ كل اتصال من المعالج المساعد؛ ويعود كل اتصال إليه حين يحمل حركة."
+
+#: os-hotspotpolicy
+msgid "Edit policy"
+msgstr "تعديل السياسة"
+
+#: os-hotspotpolicy
+msgid "Hotspot Policy"
+msgstr "سياسة نقطة الاتصال"
+
+#: os-hotspotpolicy
+msgid "Hotspot Policy is off: no rule and no pipe of it is in force."
+msgstr "سياسة نقطة الاتصال مُطفأة: لا تسري أي قاعدة ولا أي قناة منها."
+
+#: os-hotspotpolicy
+msgid "How much each logged-in client may download at most, in Mbit/s with up to three decimals (0.5 is 500 kbit/s), from 0.1 to 4000; empty: no limit. Apply makes its pipes in Firewall: Shaper, IPv4 and IPv6, each client's address a queue of its own. Not measured on an appliance with this plugin yet."
+msgstr "أقصى ما يمكن لكل عميل مسجَّل دخوله تنزيله، بوحدة Mbit/s وبما يصل إلى ثلاث خانات عشرية (0.5 تعني 500 kbit/s)، من 0.1 إلى 4000؛ فارغ: بلا حدّ. ويُنشئ «تطبيق» قنواته في «جدار الحماية: مُشكّل حركة المرور»، لـ IPv4 وIPv6، ولعنوان كل عميل طابور خاص به. ولم يُقس بعد على جهاز مع هذا المكوّن الإضافي."
+
+#: os-hotspotpolicy
+msgid "How much each logged-in client may upload at most, as Download. Upload limits are not measured yet through an XGS appliance's ports: an upload through such a limit stopped after its first second while the limit acted where the upload comes in; it now acts on the upload's way out of this firewall."
+msgstr "أقصى ما يمكن لكل عميل مسجَّل دخوله رفعه، كما في التنزيل. لم تُقس حدود الرفع بعد عبر منافذ جهاز XGS: توقّف رفعٌ عبر حدّ كهذا بعد ثانيته الأولى حين كان الحدّ يعمل حيث يدخل الرفع؛ والحدّ يعمل الآن حيث يخرج الرفع من جدار الحماية هذا."
+
+#: os-hotspotpolicy
+msgid "Last Apply"
+msgstr "آخر «تطبيق»"
+
+#: os-hotspotpolicy
+msgid "Limits in hardware"
+msgstr "الحدود في العتاد"
+
+#: os-hotspotpolicy
+msgid "Mbit/s per client, from 0.1 to 4000, or empty for no limit."
+msgstr "Mbit/s لكل عميل، من 0.1 إلى 4000، أو فارغ لعدم وضع حدّ."
+
+#: os-hotspotpolicy
+msgid "No such policy."
+msgstr "لا توجد سياسة كهذه."
+
+#: os-hotspotpolicy
+msgid "No tag is set in Settings: on the coprocessor a limited connection leaves its limit behind."
+msgstr "لم يُضبط وسم في «الإعدادات»: على المعالج المساعد يترك الاتصال المحدود حدَّه خلفه."
+
+#: os-hotspotpolicy
+msgid "One of Services: Captive Portal's zones; a zone has one policy. It applies to the zone's logged-in clients, on each of its interfaces. A zone with Disable firewall rules set gets nothing: the portal registers none of its own rules then, and a policy's would stand alone."
+msgstr "إحدى مناطق «الخدمات: بوابة الدخول (Captive Portal)»؛ وللمنطقة سياسة واحدة. وتسري على عملاء المنطقة المسجَّل دخولهم، على كل واجهة من واجهاتها. والمنطقة التي ضُبط فيها «تعطيل قواعد جدار الحماية» لا تنال شيئًا: إذ لا تسجّل البوابة حينئذ أيًّا من قواعدها الخاصة، فتبقى قواعد السياسة وحدها."
+
+#: os-hotspotpolicy
+msgid "Pipes changed by hand"
+msgstr "قنوات غُيّرت يدويًا"
+
+#: os-hotspotpolicy
+msgid "Pipes changed by hand in Firewall: Shaper are kept as they are and named in their policy's row, until its command takes them back."
+msgstr "تُترك القنوات التي غُيّرت يدويًا في «جدار الحماية: مُشكّل حركة المرور» كما هي، وتُذكر في صف سياستها، حتى يستعيدها أمر تلك السياسة."
+
+#: os-hotspotpolicy
+msgid "Pipes of this plugin's that no policy needs any more are in Firewall: Shaper: Apply takes them out."
+msgstr "في «جدار الحماية: مُشكّل حركة المرور» قنوات لهذا المكوّن الإضافي لم تعد تحتاجها أي سياسة: «تطبيق» يزيلها."
+
+#: os-hotspotpolicy
+msgid "Pipes of this policy changed by hand in Firewall: Shaper are made again as the policy says, under new numbers, and the policy is applied; its other pipes are not touched."
+msgstr "تُنشأ من جديد قنوات هذه السياسة التي غُيّرت يدويًا في «جدار الحماية: مُشكّل حركة المرور» كما تقول السياسة، بأرقام جديدة، وتُطبَّق السياسة؛ ولا تُمسّ قنواتها الأخرى."
+
+#: os-hotspotpolicy
+msgid "Policies in force"
+msgstr "السياسات السارية"
+
+#: os-hotspotpolicy
+msgid "Register each zone's policy in the firewall, and keep the pipes of its limits in Firewall: Shaper. Off by default. Off, no rule and no pipe of it is in force, and the connections its rules made are cut at Apply; the policies stay as saved."
+msgstr "تسجيل سياسة كل منطقة في جدار الحماية، وإبقاء قنوات حدودها في «جدار الحماية: مُشكّل حركة المرور». مُطفأ افتراضيًا. وعند إطفائه لا تسري أي قاعدة ولا أي قناة منه، وتُقطع عند «تطبيق» الاتصالات التي أنشأتها قواعده؛ وتبقى السياسات كما حُفظت."
+
+#: os-hotspotpolicy
+msgid "Services: Captive Portal: Zone Policy"
+msgstr "الخدمات: بوابة الدخول (Captive Portal): سياسة المنطقة"
+
+#: os-hotspotpolicy
+msgid "Tag of limited connections"
+msgstr "وسم الاتصالات المحدودة"
+
+#: os-hotspotpolicy
+msgid "Take back"
+msgstr "استعادة"
+
+#: os-hotspotpolicy
+msgid "Take back its pipes"
+msgstr "استعادة قنواتها"
+
+#: os-hotspotpolicy
+msgid "This zone has a policy already."
+msgstr "لهذه المنطقة سياسة بالفعل."
+
+#: os-hotspotpolicy
+msgid "Upload limits are not measured yet through an XGS appliance's ports: an upload through such a limit stopped after its first second while the limit acted where the upload comes in; it now acts on the upload's way out of this firewall."
+msgstr "لم تُقس حدود الرفع بعد عبر منافذ جهاز XGS: توقّف رفعٌ عبر حدّ كهذا بعد ثانيته الأولى حين كان الحدّ يعمل حيث يدخل الرفع؛ والحدّ يعمل الآن حيث يخرج الرفع من جدار الحماية هذا."
+
+#: os-hotspotpolicy
+msgid "Upload per client"
+msgstr "الرفع لكل عميل"
+
+#: os-hotspotpolicy
+msgid "Upload per client (Mbit/s)"
+msgstr "الرفع لكل عميل (Mbit/s)"
+
+#: os-hotspotpolicy
+msgid "Where the zone's logged-in clients may go past this firewall, decided before your own firewall rules: addresses, networks, interfaces' networks (lan, opt1), aliases, or any - everywhere past this firewall, your other networks too. Every other destination past it is blocked. What they reach on the firewall itself - its web GUI, its DNS, the portal's pages - and what they send to their own segment's multicast, broadcast and link-local addresses (mDNS, SSDP and the like) stay as your own rules and the portal's make them: a policy never decides them, whatever a network or an alias listed here holds. An alias listed here that can no longer be found - renamed or deleted in Firewall: Aliases - is left out, and the policy's row says so; a policy left with no destination closes its zone."
+msgstr "إلى أين يمكن أن يذهب عملاء المنطقة المسجَّل دخولهم وراء جدار الحماية هذا، ويُقرَّر ذلك قبل قواعد جدار الحماية الخاصة بك: عناوين، أو شبكات، أو شبكات واجهات (lan، opt1)، أو أسماء مستعارة، أو any - أي كل مكان وراء جدار الحماية هذا، وشبكاتك الأخرى أيضًا. وتُحظر كل وجهة أخرى وراءه. أما ما يصلون إليه على جدار الحماية نفسه - واجهة الويب فيه، وDNS فيه، وصفحات البوابة - وما يرسلونه إلى عناوين البث المتعدد والبث العام وlink-local في مقطعهم الخاص (mDNS وSSDP وما شابههما)، فيبقى كما تجعله قواعدك وقواعد البوابة: لا تقرّره سياسة أبدًا، مهما احتوت شبكة أو اسم مستعار مذكور هنا. والاسم المستعار المذكور هنا الذي لم يعد يُعثر عليه - لأنه أُعيدت تسميته أو حُذف في «جدار الحماية: الأسماء المستعارة» - يُستبعد، ويذكر ذلك صفُّ السياسة؛ والسياسة التي لا تبقى لها أي وجهة تُغلق منطقتها."
+
+#: os-hotspotpolicy
+msgid "Without os-xgs-npu pf alone carries the traffic: every connection its zone's rules let through goes through its pipes; not measured with this plugin yet."
+msgstr "دون os-xgs-npu يحمل pf الحركة وحده: كل اتصال تمرّره قواعد منطقة السياسة يمرّ عبر قنواتها؛ ولم يُقس ذلك مع هذا المكوّن الإضافي بعد."
+
+#: os-hotspotpolicy
+msgid "XGS: Settings names the tag"
+msgstr "«XGS: الإعدادات» تذكر الوسم"
+
+#: os-hotspotpolicy
+msgid "Zone Policy"
+msgstr "سياسة المنطقة"
+
+#: os-hotspotpolicy
+msgid "an address of this firewall"
+msgstr "عنوان لجدار الحماية هذا"
+
+#: os-hotspotpolicy
+msgid "an alias of ports"
+msgstr "اسم مستعار لمنافذ"
+
+#: os-hotspotpolicy
+msgid "another policy has its zone"
+msgstr "منطقتها لسياسة أخرى"
+
+#: os-hotspotpolicy
+msgid "any stands alone: it holds every other destination past this firewall."
+msgstr "any يُذكر وحده: فهو يشمل كل وجهة أخرى وراء جدار الحماية هذا."
+
+#: os-hotspotpolicy
+msgid "clients"
+msgstr "عملاء"
+
+#: os-hotspotpolicy
+msgid "its zone is no longer there"
+msgstr "منطقتها لم تعد موجودة"
+
+#: os-hotspotpolicy
+msgid "its zone is off"
+msgstr "منطقتها مُطفأة"
+
+#: os-hotspotpolicy
+msgid "kept as they are until taken back"
+msgstr "تُترك كما هي حتى تُستعاد"
+
+#: os-hotspotpolicy
+msgid "kept with the host"
+msgstr "تبقى مع المضيف"
+
+#: os-hotspotpolicy
+msgid "left out:"
+msgstr "مستبعدة:"
+
+#: os-hotspotpolicy
+msgid "logged in, in the zones with a policy"
+msgstr "مسجَّل دخولهم، في المناطق التي لها سياسة"
+
+#: os-hotspotpolicy
+msgid "measured: 3.6 Gbit/s up and 4.0 Gbit/s down through 10 and 20 Mbit/s limits, on an XGS 3300"
+msgstr "المقيس: 3.6 Gbit/s رفعًا و4.0 Gbit/s تنزيلًا عبر حدّي 10 و20 Mbit/s، على XGS 3300"
+
+#: os-hotspotpolicy
+msgid "none of its destinations can be named: its clients reach nothing past this firewall"
+msgstr "لا يمكن تسمية أي وجهة من وجهاتها: لا يصل عملاؤها إلى شيء وراء جدار الحماية هذا"
+
+#: os-hotspotpolicy
+msgid "not held"
+msgstr "لا تُحترم"
+
+#: os-hotspotpolicy
+msgid "not yet"
+msgstr "ليس بعد"
+
+#: os-hotspotpolicy
+msgid "nothing in force"
+msgstr "لا شيء سارٍ"
+
+#: os-hotspotpolicy
+msgid "nothing registered: its zone has Disable firewall rules set"
+msgstr "لم يُسجَّل شيء: ضُبط في منطقتها «تعطيل قواعد جدار الحماية»"
+
+#: os-hotspotpolicy
+msgid "os-xgs-npu is installed and XGS: Settings does not name the tag %s in Never offloaded by a rule's tag: a connection the coprocessor takes over leaves its limit behind. Name it there; this plugin never changes XGS: Settings."
+msgstr "os-xgs-npu مثبت، و«XGS: الإعدادات» لا تذكر الوسم %s في «لا تُفرَّغ أبدًا بوسم قاعدة»: فالاتصال الذي يتولاه المعالج المساعد يترك حدَّه خلفه. اذكره هناك؛ فهذا المكوّن الإضافي لا يغيّر «XGS: الإعدادات» أبدًا."
+
+#: os-hotspotpolicy
+msgid "os-xgs-npu is installed: the connections of a zone with a limit carry the tag %s, which XGS: Settings names in Never offloaded by a rule's tag, so they stay with the host, where pf's pipes see them. In the lab on an XGS 3300 a download through a 20 Mbit/s limit kept to 19.4 Mbit/s; uploads are not measured yet."
+msgstr "os-xgs-npu مثبت: تحمل اتصالات المنطقة التي لها حدّ الوسم %s، الذي تذكره «XGS: الإعدادات» في «لا تُفرَّغ أبدًا بوسم قاعدة»، فتبقى مع المضيف، حيث تراها قنوات pf. في المختبر على XGS 3300 التزم تنزيلٌ عبر حدّ 20 Mbit/s بـ 19.4 Mbit/s؛ ولم يُقس الرفع بعد."
+
+#: os-hotspotpolicy
+msgid "pf's rules could not be read: whether each policy is in force is not known."
+msgstr "تعذّرت قراءة قواعد pf: فلا يُعرف هل كل سياسة سارية."
+
+#: os-hotspotpolicy
+msgid "pipes changed by hand:"
+msgstr "قنوات غُيّرت يدويًا:"
+
+#: os-hotspotpolicy
+msgid "zones on in Captive Portal"
+msgstr "مناطق مفعّلة في بوابة الدخول (Captive Portal)"
+
+#: os-hotspotpolicy
+msgid "A pf tag, set by a zone's rules that carry a limit or are inspected. Named in XGS: Settings, Never offloaded by a rule's tag, it makes os-xgs-npu keep those connections with the host, where their pipes apply and Suricata sees them whole: a connection the coprocessor takes over leaves its pipe behind, and Suricata sees only how it starts. This plugin never changes XGS: Settings itself. Without os-xgs-npu it changes nothing. A letter first, then letters, digits, \"_\", \"-\" and \".\"; empty: none."
+msgstr "وسم pf تضعه قواعد المنطقة التي تحمل حدًّا أو التي تُفحص. وإذا ذُكر في «XGS: الإعدادات»، في «لا تُفرَّغ أبدًا بوسم قاعدة»، جعل os-xgs-npu يُبقي تلك الاتصالات مع المضيف، حيث تسري قنواتها ويراها Suricata كاملة: فالاتصال الذي يتولاه المعالج المساعد يترك قناته خلفه، ولا يرى Suricata منه إلا بدايته. ولا يغيّر هذا المكوّن الإضافي «XGS: الإعدادات» بنفسه أبدًا. ودون os-xgs-npu لا يغيّر الوسم شيئًا. حرف أولًا، ثم حروف وأرقام و\"_\" و\"-\" و\".\"؛ فارغ: لا وسم."
+
+#: os-hotspotpolicy
+msgid "A policy asks for inspection and Intrusion Detection is not on in Divert mode: pf's rules for its zone hand nothing to Suricata, so the zone is not inspected. Turn Intrusion Detection on in Services: Intrusion Detection: Administration with Divert (IPS) as its mode, then Apply here; this plugin never changes it."
+msgstr "سياسةٌ تطلب الفحص وكشف التسلل غير مُفعَّل في وضع Divert: فقواعد pf لمنطقتها لا تسلّم شيئًا إلى Suricata، فلا تُفحص المنطقة. فعّل كشف التسلل في «الخدمات: كشف التسلل: الإدارة» واجعل وضعه Divert ‏(IPS)، ثم نفّذ «تطبيق» هنا؛ فهذا المكوّن الإضافي لا يغيّره أبدًا."
+
+#: os-hotspotpolicy
+msgid "A zone's rules still hand its traffic to Suricata, and Intrusion Detection is not on in Divert mode now: the zone's clients reach nothing past this firewall over IPv4 until you Apply here. Intrusion Detection's own Apply does not load the firewall's rules again."
+msgstr "ما زالت قواعد منطقةٍ تسلّم حركتها إلى Suricata، وكشف التسلل غير مُفعَّل في وضع Divert الآن: لا يصل عملاء المنطقة إلى شيء وراء جدار الحماية هذا عبر IPv4 حتى تنفّذ «تطبيق» هنا. و«تطبيق» الخاص بكشف التسلل لا يعيد تحميل قواعد جدار الحماية."
+
+#: os-hotspotpolicy
+msgid "Hand what the zone's logged-in clients send past this firewall, and the replies, to Suricata (Services: Intrusion Detection) in its Divert (IPS) mode: through this zone's rules alone, so Intrusion Detection's list of interfaces is not changed and Suricata is not restarted. It needs Intrusion Detection on, with Divert (IPS) as its mode, which this plugin never changes; until then the policy is in force without inspection, and its row says so. Intrusion Detection's own Apply does not load this plugin's rules again: after you turn it on or off or change its mode, Apply here, or a zone stays as it was - one still handed to Suricata reaches nothing past this firewall. While Suricata is not running, what is handed to it is dropped: the zone's clients reach nothing past this firewall over IPv4. IPv6 is not inspected: pf's divert of it is not measured yet, so it passes as without inspection. What they send to the firewall itself is not inspected by it. Not run on an appliance with this plugin yet."
+msgstr "تسليم ما يرسله عملاء المنطقة المسجَّل دخولهم وراء جدار الحماية هذا، والردود عليه، إلى Suricata («الخدمات: كشف التسلل») في وضعه Divert ‏(IPS): عبر قواعد هذه المنطقة وحدها، فلا تتغيّر قائمة واجهات كشف التسلل ولا يُعاد تشغيل Suricata. ويحتاج ذلك كشفَ التسلل مُفعَّلًا ووضعُه Divert ‏(IPS)، وهو ما لا يغيّره هذا المكوّن الإضافي أبدًا؛ وحتى ذلك الحين تسري السياسة دون فحص، ويذكر ذلك صفُّها. و«تطبيق» الخاص بكشف التسلل لا يعيد تحميل قواعد هذا المكوّن الإضافي: بعد أن تفعّله أو تطفئه أو تغيّر وضعه، نفّذ «تطبيق» هنا، وإلا بقيت المنطقة على حالها - فالمنطقة التي ما زالت تُسلَّم إلى Suricata لا يصل عملاؤها إلى شيء وراء جدار الحماية هذا. وما دام Suricata لا يعمل، يُسقَط ما يُسلَّم إليه: فلا يصل عملاء المنطقة إلى شيء وراء جدار الحماية هذا عبر IPv4. ولا يُفحص IPv6: لم يُقس بعد تحويل pf له، فيمرّ كما يمرّ دون فحص. وما يرسلونه إلى جدار الحماية نفسه لا يفحصه هذا الخيار. ولم يُجرَّب بعد على جهاز مع هذا المكوّن الإضافي."
+
+#: os-hotspotpolicy
+msgid "IPv4 handed to Suricata"
+msgstr "IPv4 مُسلَّم إلى Suricata"
+
+#: os-hotspotpolicy
+msgid "Inspect with Suricata"
+msgstr "الفحص بـ Suricata"
+
+#: os-hotspotpolicy
+msgid "Inspected zones' connections carry the tag %s too, which XGS: Settings names, so they stay with the host, where Suricata sees them whole; not measured with this plugin yet."
+msgstr "تحمل اتصالات المناطق المفحوصة الوسم %s أيضًا، الذي تذكره «XGS: الإعدادات»، فتبقى مع المضيف، حيث يراها Suricata كاملة؛ ولم يُقس ذلك مع هذا المكوّن الإضافي بعد."
+
+#: os-hotspotpolicy
+msgid "Inspection hands a zone's IPv4 traffic past this firewall to Suricata through its own rules, in Intrusion Detection's Divert (IPS) mode: each zone on its own, and Intrusion Detection's settings as you set them. IPv6 is not inspected: pf's divert of it is not measured yet, so it passes as without inspection. Intrusion Detection's own Apply does not load these rules again: after you turn it on or off or change its mode, Apply here. Suricata's alerts and blocks are on its own pages, Services: Intrusion Detection. Turning inspection on or off cuts the zone's connections at Apply, so each opens again under the new rules."
+msgstr "يسلّم الفحص حركة IPv4 للمنطقة وراء جدار الحماية هذا إلى Suricata عبر قواعد المنطقة نفسها، في وضع Divert ‏(IPS) لكشف التسلل: كل منطقة على حدة، وإعدادات كشف التسلل كما ضبطتها أنت. ولا يُفحص IPv6: لم يُقس بعد تحويل pf له، فيمرّ كما يمرّ دون فحص. و«تطبيق» الخاص بكشف التسلل لا يعيد تحميل هذه القواعد: بعد أن تفعّله أو تطفئه أو تغيّر وضعه، نفّذ «تطبيق» هنا. وتنبيهات Suricata وما يحظره في صفحاته الخاصة، «الخدمات: كشف التسلل». ويقطع تفعيل الفحص أو إطفاؤه اتصالات المنطقة عند «تطبيق»، فيُفتح كل منها من جديد بالقواعد الجديدة."
+
+#: os-hotspotpolicy
+msgid "Intrusion Detection is not on in Divert mode"
+msgstr "كشف التسلل غير مُفعَّل في وضع Divert"
+
+#: os-hotspotpolicy
+msgid "Suricata is not running: what the inspected zones' clients send past this firewall over IPv4 is dropped until it runs, as an intrusion prevention system that is down drops what is handed to it."
+msgstr "Suricata لا يعمل: يُسقَط ما يرسله عملاء المناطق المفحوصة وراء جدار الحماية هذا عبر IPv4 حتى يعمل، كما يُسقط نظامُ منع التسلل المتوقف ما يُسلَّم إليه."
+
+#: os-hotspotpolicy
+msgid "Suricata is running"
+msgstr "Suricata يعمل"
+
+#: os-hotspotpolicy
+msgid "Tag of limited and inspected connections"
+msgstr "وسم الاتصالات المحدودة والمفحوصة"
+
+#: os-hotspotpolicy
+msgid "Zones inspected"
+msgstr "المناطق المفحوصة"
+
+#: os-hotspotpolicy
+msgid "asked"
+msgstr "مطلوب"
+
+#: os-hotspotpolicy
+msgid "handed to Suricata at the next Apply"
+msgstr "يُسلَّم إلى Suricata عند «تطبيق» التالي"
+
+#: os-hotspotpolicy
+msgid "its rules still hand it to Suricata, which is not in Divert mode: Apply"
+msgstr "ما زالت قواعدها تسلّمها إلى Suricata، وهو ليس في وضع Divert: نفّذ «تطبيق»"
+
+#: os-hotspotpolicy
+msgid "not known: pf's rules could not be read"
+msgstr "غير معروف: تعذّرت قراءة قواعد pf"
+
+#: os-hotspotpolicy
+msgid "os-xgs-npu is installed: Suricata sees only how a connection the coprocessor takes over starts - in the lab on an XGS 3300 its last alert came in a connection's first 10 seconds, on less than a tenth of its bytes. To inspect a zone whole, set a tag in Settings and name it in XGS: Settings, Never offloaded by a rule's tag; this plugin never changes XGS: Settings."
+msgstr "os-xgs-npu مثبت: لا يرى Suricata من الاتصال الذي يتولاه المعالج المساعد إلا بدايته - في المختبر على XGS 3300 جاء آخر تنبيه له في أول 10 ثوانٍ من الاتصال، على أقل من عُشر بايتاته. ولفحص منطقة كاملة، اضبط وسمًا في «الإعدادات» واذكره في «XGS: الإعدادات»، في «لا تُفرَّغ أبدًا بوسم قاعدة»؛ فهذا المكوّن الإضافي لا يغيّر «XGS: الإعدادات» أبدًا."
+
+#: os-hotspotpolicy
+msgid "waits: Intrusion Detection is not in Divert mode"
+msgstr "ينتظر: كشف التسلل ليس في وضع Divert"
+
+#: os-hotspotpolicy
+msgid "waits: Intrusion Detection is off"
+msgstr "ينتظر: كشف التسلل مُطفأ"
+
+#: os-hotspotpolicy
+msgid "whether Suricata runs is not known"
+msgstr "لا يُعرف هل يعمل Suricata"
+
+#: os-hotspotpolicy
+msgid "No policy yet: add one for a captive portal zone with the + button, then Apply."
+msgstr "لا سياسة بعد: أضف واحدة لمنطقة في بوابة الدخول بالزر +، ثم «تطبيق»."
+
+#: os-hotspotpolicy
+msgid "Where the logged-in clients of each captive portal zone may go past this firewall, and how fast."
+msgstr "إلى أين يمكن أن يذهب العملاء المسجَّل دخولهم في كل منطقة من بوابة الدخول وراء جدار الحماية هذا، وبأي سرعة."
+
+#: os-modsecurity
+msgid "12.5"
+msgstr "12.5"
+
+#: os-modsecurity
+msgid "A name, such as password or session_id - letters, digits and _ . [ ] - only."
+msgstr "اسم، مثل password أو session_id - من الحروف والأرقام و_ . [ ] فقط."
+
+#: os-modsecurity
+msgid "A parameter, cookie or header is taken off one rule at a time: give the rule ids without ranges, or no name here."
+msgstr "يُستثنى المعامل أو Cookie أو الترويسة من قاعدة واحدة في كل مرة: حدّد معرّفات القواعد دون نطاقات، أو لا تحدّد اسمًا هنا."
+
+#: os-modsecurity
+msgid "A path from /, such as /api/ - letters, digits and . _ ~ % - / only."
+msgstr "مسار يبدأ بـ /، مثل /api/ - من الحروف والأرقام و. _ ~ % - / فقط."
+
+#: os-modsecurity
+msgid "A site has %d further content types at most."
+msgstr "للموقع %d من أنواع المحتوى الإضافية على الأكثر."
+
+#: os-modsecurity
+msgid "A size in KiB, from 1 to 1048576, or empty for 128 KiB."
+msgstr "حجم بوحدة KiB، من 1 إلى 1048576، أو فارغ لـ 128 KiB."
+
+#: os-modsecurity
+msgid "A size in MiB, from 1 to 1024, or empty for 12.5 MiB."
+msgstr "حجم بوحدة MiB، من 1 إلى 1024، أو فارغ لـ 12.5 MiB."
+
+#: os-modsecurity
+msgid "An exclusion takes rules of the Core Rule Set away from one site's requests where they refuse what the site needs: the narrowest is best - under a path, for one parameter. The Incidents tab makes one from what the rules found. Changes here are put into use with Apply."
+msgstr "يرفع الاستثناء قواعد من Core Rule Set عن طلبات موقع واحد حيث ترفض ما يحتاجه الموقع: وأضيقه أفضله - تحت مسار، لمعامل واحد. ويُنشئ تبويب «الحوادث» استثناءً مما وجدته القواعد. وتُوضع التغييرات هنا قيد الاستخدام بـ«تطبيق»."
+
+#: os-modsecurity
+msgid "An exclusion was added, not enabled yet: read it in Exclusions, enable it, then Apply."
+msgstr "أُضيف استثناء، ولم يُفعَّل بعد: راجعه في «الاستثناءات»، وفعّله، ثم «تطبيق»."
+
+#: os-modsecurity
+msgid "Choose the site whose requests this exclusion is for."
+msgstr "اختر الموقع الذي يخص هذا الاستثناء طلباته."
+
+#: os-modsecurity
+msgid "Content types, such as text/plain or application/octet-stream."
+msgstr "أنواع محتوى، مثل text/plain أو application/octet-stream."
+
+#: os-modsecurity
+msgid "Core Rule Set line"
+msgstr "سلسلة Core Rule Set"
+
+#: os-modsecurity
+msgid "Detection only: every request is inspected and what the rules find is logged, and the request passes - the first mode of a new site, to see what the rules would refuse before they refuse it. Blocking: a request the rules judge an attack is refused with 403. So is, at every level, a method the site does not allow, or a content type neither the Core Rule Set nor the site lists - see Methods and Further content types. And a request body larger than the site's limits is refused with 413 - in Detection only too, as ModSecurity 2.9 does it, where a file above the limit is answered 500. A rule that refuses what the site needs is taken away for it in Exclusions."
+msgstr "الكشف فقط: يُفحص كل طلب ويُسجَّل ما تجده القواعد، ويمرّ الطلب - وهو أول وضع للموقع الجديد، لترى ما سترفضه القواعد قبل أن ترفضه. الحظر: يُرفض بالرمز 403 الطلب الذي تحكم القواعد بأنه هجوم. وكذلك، في كل مستوى، الطريقة التي لا يسمح بها الموقع، أو نوع المحتوى الذي لا تذكره Core Rule Set ولا الموقع - انظر «الطرق» و«أنواع محتوى إضافية». ويُرفض بالرمز 413 متن الطلب الأكبر من حدود الموقع - وفي «الكشف فقط» أيضًا، كما يفعل ModSecurity 2.9، حيث يُردّ على الملف الأكبر من الحد بالرمز 500. والقاعدة التي ترفض ما يحتاجه الموقع تُرفع عنه في «الاستثناءات»."
+
+#: os-modsecurity
+msgid "Each day, the newest signed release of the line is installed and applied while the Web Application Firewall is on."
+msgstr "كل يوم، يُثبَّت أحدث إصدار موقَّع من السلسلة ويُطبَّق ما دام جدار حماية تطبيقات الويب (WAF) مُفعَّلًا."
+
+#: os-modsecurity
+msgid "Each day, while the Web Application Firewall is on, the newest signed release of the line is installed and applied, as Install does: never an older one, and nothing unsigned. A configuration Apache refuses with it is not used, and the release before stays. Off: only Install takes a new one."
+msgstr "كل يوم، ما دام جدار حماية تطبيقات الويب (WAF) مُفعَّلًا، يُثبَّت أحدث إصدار موقَّع من السلسلة ويُطبَّق، كما يفعل «تثبيت»: لا إصدار أقدم أبدًا، ولا شيء غير موقَّع. والإعدادات التي يرفضها Apache معه لا تُستخدم، ويبقى الإصدار السابق. عند إطفائه: لا يأخذ إصدارًا جديدًا إلا «تثبيت»."
+
+#: os-modsecurity
+msgid "Edit exclusion"
+msgstr "تعديل الاستثناء"
+
+#: os-modsecurity
+msgid "Exclude"
+msgstr "استثناء"
+
+#: os-modsecurity
+msgid "Exclude these rules for this site"
+msgstr "استثنِ هذه القواعد لهذا الموقع"
+
+#: os-modsecurity
+msgid "Exclusions"
+msgstr "الاستثناءات"
+
+#: os-modsecurity
+msgid "Exclusions in force: %s."
+msgstr "الاستثناءات النافذة: %s."
+
+#: os-modsecurity
+msgid "Exclusions not given to Apache:"
+msgstr "الاستثناءات التي لم تُعطَ لـ Apache:"
+
+#: os-modsecurity
+msgid "Follow the line by itself"
+msgstr "متابعة السلسلة تلقائيًا"
+
+#: os-modsecurity
+msgid "From an incident of %s"
+msgstr "من حادثة بتاريخ %s"
+
+#: os-modsecurity
+msgid "Further content types"
+msgstr "أنواع محتوى إضافية"
+
+#: os-modsecurity
+msgid "Incidents"
+msgstr "الحوادث"
+
+#: os-modsecurity
+msgid "Last checked %s:"
+msgstr "آخر تحقق %s:"
+
+#: os-modsecurity
+msgid "Methods"
+msgstr "الطرق"
+
+#: os-modsecurity
+msgid "Not installed. Install takes the newest release of the line chosen above, as this project republished it signed once its own signature was checked."
+msgstr "غير مثبّتة. يأخذ «تثبيت» أحدث إصدار من السلسلة المختارة أعلاه، كما أعاد هذا المشروع نشره موقَّعًا بعد التحقق من توقيعه الأصلي."
+
+#: os-modsecurity
+msgid "Only for"
+msgstr "يقتصر على"
+
+#: os-modsecurity
+msgid "Only for a"
+msgstr "يقتصر على نوع"
+
+#: os-modsecurity
+msgid "Only for requests to this path or under it, such as /api/ or /admin/upload.php - /admin takes /admin and /admin/..., never /administrator. The path without its query, as the browser sent it, letters and digits as they are written. Empty: every request of the site."
+msgstr "للطلبات إلى هذا المسار أو ما تحته فقط، مثل /api/ أو /admin/upload.php - فالمسار /admin يشمل /admin و/admin/... ولا يشمل /administrator أبدًا. المسار دون الاستعلام، كما أرسله المتصفح، والحروف والأرقام كما كُتبت. فارغ: كل طلب للموقع."
+
+#: os-modsecurity
+msgid "Only under the path"
+msgstr "تحت المسار فقط"
+
+#: os-modsecurity
+msgid "REPORT"
+msgstr "REPORT"
+
+#: os-modsecurity
+msgid "Request body limit (MiB)"
+msgstr "حد متن الطلب (MiB)"
+
+#: os-modsecurity
+msgid "Request body limit without files (KiB)"
+msgstr "حد متن الطلب دون ملفات (KiB)"
+
+#: os-modsecurity
+msgid "Request content types this site takes beside those the Core Rule Set allows already - forms, multipart, XML, JSON and SOAP among them: text/plain, application/octet-stream or an API's own. They are added to its list, never put in its place. In Blocking, a request of a type neither lists is refused with 403."
+msgstr "أنواع محتوى الطلبات التي يقبلها هذا الموقع إلى جانب ما تسمح به Core Rule Set أصلًا - ومنها النماذج وmultipart وXML وJSON وSOAP: مثل text/plain أو application/octet-stream أو نوع خاص بواجهة API. تُضاف إلى قائمتها، ولا تحلّ محلّها أبدًا. وفي «الحظر» يُرفض بالرمز 403 الطلب من نوع لا تذكره أيٌّ من القائمتين."
+
+#: os-modsecurity
+msgid "Request header"
+msgstr "ترويسة الطلب"
+
+#: os-modsecurity
+msgid "Rule ids"
+msgstr "معرّفات القواعد"
+
+#: os-modsecurity
+msgid "Rule ids from 1, a range from its lower id, %d at most - and none of the Core Rule Set's start (901000-901999), its anomaly scores' evaluation (949000-949999, 959000-959999), its reports (980000-980999) or this plugin's own (18000-19999): taking one of those away would turn Blocking off."
+msgstr "معرّفات قواعد تبدأ من 1، ونطاق يبدأ من معرّفه الأدنى، %d على الأكثر - وليس منها بدء Core Rule Set (901000-901999)، ولا تقييم درجات الشذوذ فيها (949000-949999، 959000-959999)، ولا تقاريرها (980000-980999)، ولا قواعد هذا المكوّن الإضافي نفسه (18000-19999): فرفع أيٍّ منها يُطفئ «الحظر»."
+
+#: os-modsecurity
+msgid "Rule ids, such as 942100, or ranges of them, such as 942100-942999."
+msgstr "معرّفات قواعد، مثل 942100، أو نطاقات منها، مثل 942100-942999."
+
+#: os-modsecurity
+msgid "Site"
+msgstr "الموقع"
+
+#: os-modsecurity
+msgid "The 4.25 line: its security fixes, the fewest new false positives"
+msgstr "سلسلة 4.25: إصلاحاتها الأمنية، وأقل الإنذارات الكاذبة الجديدة"
+
+#: os-modsecurity
+msgid "The exclusion could not be added:"
+msgstr "تعذّرت إضافة الاستثناء:"
+
+#: os-modsecurity
+msgid "The largest request body this site takes, uploaded files with it. Empty: 12.5 MiB. In Blocking, a larger one is refused with 413 before the rules read it."
+msgstr "أكبر متن طلب يقبله هذا الموقع، ومعه الملفات المرفوعة. فارغ: 12.5 MiB. وفي «الحظر» يُرفض الأكبر منه بالرمز 413 قبل أن تقرأه القواعد."
+
+#: os-modsecurity
+msgid "The largest request body without files - a form, a JSON or an XML document - this site takes, no larger than the limit above. Empty: 128 KiB. In Blocking, a larger one is refused with 413."
+msgstr "أكبر متن طلب دون ملفات - نموذج، أو مستند JSON أو XML - يقبله هذا الموقع، على ألا يزيد على الحد أعلاه. فارغ: 128 KiB. وفي «الحظر» يُرفض الأكبر منه بالرمز 413."
+
+#: os-modsecurity
+msgid "The limit without files is larger than the one with files, which every request body is held to: raise that one too."
+msgstr "الحد دون ملفات أكبر من الحد مع الملفات، الذي يخضع له كل متن طلب: ارفع ذاك أيضًا."
+
+#: os-modsecurity
+msgid "The line is not followed by itself: only Install takes a new release."
+msgstr "لا تُتابَع السلسلة تلقائيًا: لا يأخذ إصدارًا جديدًا إلا «تثبيت»."
+
+#: os-modsecurity
+msgid "The methods the rules let through for this site, at every paranoia level: GET, HEAD, POST and OPTIONS by default, the Core Rule Set's own. A REST backend may need PUT, PATCH and DELETE; a WebDAV one PROPFIND, MKCOL, COPY, MOVE, LOCK and the rest. In Blocking, any other method is refused with 403."
+msgstr "الطرق التي تسمح بها القواعد لهذا الموقع، في كل مستوى حذر: GET وHEAD وPOST وOPTIONS افتراضيًا، وهي طرق Core Rule Set نفسها. وقد تحتاج خلفية REST إلى PUT وPATCH وDELETE؛ وخلفية WebDAV إلى PROPFIND وMKCOL وCOPY وMOVE وLOCK وغيرها. وفي «الحظر» تُرفض أي طريقة أخرى بالرمز 403."
+
+#: os-modsecurity
+msgid "The name of the parameter, cookie or header the rules leave alone, such as password or session_id. Empty: the rules are taken away whole. With a name, give single rule ids, not ranges."
+msgstr "اسم المعامل أو Cookie أو الترويسة الذي تتركه القواعد، مثل password أو session_id. فارغ: تُرفع القواعد كاملة. ومع اسم، حدّد معرّفات قواعد مفردة، لا نطاقات."
+
+#: os-modsecurity
+msgid "The newest release of 4"
+msgstr "أحدث إصدار من 4"
+
+#: os-modsecurity
+msgid "The releases of the OWASP Core Rule Set that Install takes, and that are followed each day. The 4.25 line receives the Core Rule Set's security fixes with fewer changes to its rules than its newest releases, so fewer new false positives: the default. The newest release of 4 has every new rule as soon as it is released. Back to the 4.25 line from a newer one: Install takes it."
+msgstr "إصدارات OWASP Core Rule Set التي يأخذها «تثبيت»، والتي تُتابَع كل يوم. تتلقى سلسلة 4.25 الإصلاحات الأمنية لـ Core Rule Set بتغييرات في قواعدها أقل مما في أحدث إصداراتها، ومن ثَمّ إنذارات كاذبة جديدة أقل: وهي الافتراضية. وأحدث إصدار من 4 فيه كل قاعدة جديدة حال صدورها. وللعودة إلى سلسلة 4.25 من أحدث منها: يأخذها «تثبيت»."
+
+#: os-modsecurity
+msgid "The rules of the Core Rule Set taken away, by their ids as the Incidents tab names them - 942100 - or a range of them, 942100-942999. Never the Core Rule Set's own start, its anomaly scores' evaluation or its reports: taking one of those away would turn Blocking off."
+msgstr "قواعد Core Rule Set المرفوعة، بمعرّفاتها كما يسمّيها تبويب «الحوادث» - 942100 - أو نطاق منها، 942100-942999. ولا يكون منها أبدًا بدء Core Rule Set نفسها، ولا تقييم درجات الشذوذ فيها، ولا تقاريرها: فرفع أيٍّ منها يُطفئ «الحظر»."
+
+#: os-modsecurity
+msgid "The site whose requests this exclusion is for. Its other sites keep every rule."
+msgstr "الموقع الذي يخص هذا الاستثناء طلباته. وتحتفظ المواقع الأخرى بكل القواعد."
+
+#: os-modsecurity
+msgid "This exclusion cannot be enabled"
+msgstr "لا يمكن تفعيل هذا الاستثناء"
+
+#: os-modsecurity
+msgid "What the rules found, newest first: the requests ModSecurity refused, those a rule matched and that passed - in Detection only, or below the anomaly score that blocks - and those a site answered with an error. The newest 1,000, from the audit log's days. Only the path of a request is shown, never its query, its headers or what a rule matched in it."
+msgstr "ما وجدته القواعد، الأحدث أولًا: الطلبات التي رفضها ModSecurity، والتي طابقتها قاعدة ومرّت - في «الكشف فقط»، أو دون درجة الشذوذ التي تحظر - والتي ردّ عليها الموقع بخطأ. أحدث 1,000، من أيام سجل التدقيق. لا يظهر من الطلب إلا مساره، لا الاستعلام ولا الترويسات ولا ما طابقته القاعدة فيه."
+
+#: os-modsecurity
+msgid "With a name below: the rules go on inspecting everything else of the request, and leave this parameter, cookie or header alone - the narrowest exclusion there is, the one to choose where the Incidents tab names where the rule found what it found."
+msgstr "مع اسم أدناه: تواصل القواعد فحص كل ما سواه في الطلب، وتترك هذا المعامل أو Cookie أو الترويسة - وهو أضيق استثناء ممكن، والذي يُختار حيث يسمّي تبويب «الحوادث» الموضع الذي وجدت فيه القاعدة ما وجدته."
+
+#: os-modsecurity
+msgid "a further content type that is none, or too many"
+msgstr "نوع محتوى إضافي ليس نوعًا صحيحًا، أو أنواع أكثر من اللازم"
+
+#: os-modsecurity
+msgid "a name that is not one"
+msgstr "اسم ليس اسمًا صحيحًا"
+
+#: os-modsecurity
+msgid "a path that is not one"
+msgstr "مسار ليس مسارًا صحيحًا"
+
+#: os-modsecurity
+msgid "a range of rules with a name"
+msgstr "نطاق قواعد مع اسم"
+
+#: os-modsecurity
+msgid "a request body limit without files above the one with them"
+msgstr "حد لمتن الطلب دون ملفات أعلى من الحد مع الملفات"
+
+#: os-modsecurity
+msgid "cookie"
+msgstr "Cookie"
+
+#: os-modsecurity
+msgid "detected"
+msgstr "مُكتشَف"
+
+#: os-modsecurity
+msgid "every request"
+msgstr "كل طلب"
+
+#: os-modsecurity
+msgid "installed the Core Rule Set %s"
+msgstr "ثُبِّتت Core Rule Set %s"
+
+#: os-modsecurity
+msgid "its site disabled or not published"
+msgstr "موقعه معطَّل أو غير منشور"
+
+#: os-modsecurity
+msgid "logged for its status"
+msgstr "مُسجَّل لرمز حالته"
+
+#: os-modsecurity
+msgid "more exclusions than one Apache is given"
+msgstr "استثناءات أكثر مما يُعطى لـ Apache الواحد"
+
+#: os-modsecurity
+msgid "nothing changed: the Core Rule Set installed is of another line - Install takes the line chosen"
+msgstr "لم يتغير شيء: Core Rule Set المثبّتة من سلسلة أخرى - يأخذ «تثبيت» السلسلة المختارة"
+
+#: os-modsecurity
+msgid "nothing checked: no Core Rule Set is installed yet"
+msgstr "لم يُتحقق من شيء: لم تُثبَّت أي Core Rule Set بعد"
+
+#: os-modsecurity
+msgid "nothing checked: the Web Application Firewall is off"
+msgstr "لم يُتحقق من شيء: جدار حماية تطبيقات الويب (WAF) مُطفأ"
+
+#: os-modsecurity
+msgid "nothing checked: the line is not followed by itself"
+msgstr "لم يُتحقق من شيء: لا تُتابَع السلسلة تلقائيًا"
+
+#: os-modsecurity
+msgid "parameter"
+msgstr "معامل"
+
+#: os-modsecurity
+msgid "request header"
+msgstr "ترويسة طلب"
+
+#: os-modsecurity
+msgid "rule ids Apache is not given"
+msgstr "معرّفات قواعد لا تُعطى لـ Apache"
+
+#: os-modsecurity
+msgid "score %s"
+msgstr "الدرجة %s"
+
+#: os-modsecurity
+msgid "the newest release, %s, is installed"
+msgstr "أحدث إصدار، %s، مثبّت"
+
+#: os-modsecurity
+msgid "the whole request"
+msgstr "الطلب كله"
+
+#: os-modsecurity
+msgid "No exclusion yet: add one with the + button, or with Exclude on the Incidents tab, then Apply."
+msgstr "لا استثناء بعد: أضف واحدًا بالزر +، أو بزر «استثناء» في تبويب «الحوادث»، ثم «تطبيق»."
+
+#: os-modsecurity
+msgid "No site yet: add one with the + button, then Apply."
+msgstr "لا موقع بعد: أضف واحدًا بالزر +، ثم «تطبيق»."
+
+#: os-modsecurity
+msgid "Nothing found yet: a request a rule matches or refuses, and one a site answers with an error, shows here."
+msgstr "لم يُعثر على شيء بعد: يظهر هنا الطلب الذي تطابقه قاعدة أو ترفضه، والطلب الذي يردّ عليه الموقع بخطأ."
+
+#: os-modsecurity
+msgid "Rules of the Core Rule Set taken away from a site where they refuse what it needs."
+msgstr "قواعد من Core Rule Set مرفوعة عن موقع حيث ترفض ما يحتاجه."
+
+#: os-modsecurity
+msgid "The Web Application Firewall is off: turn it on in Settings."
+msgstr "جدار حماية تطبيقات الويب (WAF) مُطفأ: فعّله في «الإعدادات»."
+
+#: os-modsecurity
+msgid "The sites published here, each request inspected before it reaches the backend."
+msgstr "المواقع المنشورة هنا، ويُفحص كل طلب قبل أن يصل إلى الخلفية."
+
+#: os-modsecurity
+msgid "What the rules found, the newest first."
+msgstr "ما وجدته القواعد، الأحدث أولًا."
+
+#: os-pimd
+msgid "A TTL from 1 to 255."
+msgstr "قيمة TTL من 1 إلى 255."
+
+#: os-pimd
+msgid "A fixed address"
+msgstr "عنوان ثابت"
+
+#: os-pimd
+msgid "A group range inside 224.0.0.0/4, such as 239.0.0.0/8."
+msgstr "نطاق مجموعات داخل 224.0.0.0/4، مثل 239.0.0.0/8."
+
+#: os-pimd
+msgid "A group range with its length, such as 239.0.0.0/8."
+msgstr "نطاق مجموعات مع طوله، مثل 239.0.0.0/8."
+
+#: os-pimd
+msgid "A multicast packet leaves by this interface only when its TTL is above this value. 1, pimd's own: every packet that may still be routed. A higher value keeps a stream sent with a small TTL inside the networks it was meant for."
+msgstr "لا تخرج حزمة البث المتعدد من هذه الواجهة إلا إذا كانت قيمة TTL فيها أعلى من هذه القيمة. والقيمة 1، وهي قيمة pimd نفسه: كل حزمة لا يزال توجيهها ممكنًا. والقيمة الأعلى تُبقي التدفق المرسل بقيمة TTL صغيرة داخل الشبكات التي أُرسل إليها."
+
+#: os-pimd
+msgid "A unicast IPv4 address, not a group, 0.0.0.0 or 255.255.255.255."
+msgstr "عنوان IPv4 أحادي البث، لا مجموعة، ولا 0.0.0.0 أو 255.255.255.255."
+
+#: os-pimd
+msgid "Allow access to PIM multicast routing: pimd's interfaces, rendezvous point and service, its neighbours and routes"
+msgstr "السماح بالوصول إلى توجيه البث المتعدد عبر PIM: واجهات pimd ونقطة الالتقاء والخدمة، وجيرانه ومساراته"
+
+#: os-pimd
+msgid "An IPv4 address."
+msgstr "عنوان IPv4."
+
+#: os-pimd
+msgid "An interface pimd runs on: it speaks PIM to the routers there, asks its hosts by IGMP which groups they want, and forwards those groups' streams to them. It needs an IPv4 address."
+msgstr "واجهة يعمل عليها pimd: يتخاطب عبر PIM مع الموجّهات المتصلة بها، ويسأل مضيفيها عبر IGMP عن المجموعات التي يريدونها، ويعيد توجيه تدفقات تلك المجموعات إليهم. وتحتاج إلى عنوان IPv4."
+
+#: os-pimd
+msgid "Applied."
+msgstr "طُبِّق."
+
+#: os-pimd
+msgid "Apply did not finish: the system log says why."
+msgstr "لم يكتمل «تطبيق»: يذكر سجل النظام السبب."
+
+#: os-pimd
+msgid "As a candidate: the interface whose address this firewall announces, one of those switched on in the Interfaces tab."
+msgstr "بصفته مرشحًا: الواجهة التي يعلن جدار الحماية هذا عنوانها، وهي إحدى الواجهات المفعّلة في تبويب «الواجهات»."
+
+#: os-pimd
+msgid "Candidate interface"
+msgstr "واجهة الترشح"
+
+#: os-pimd
+msgid "Candidate interface is not one of those switched on in the Interfaces tab."
+msgstr "واجهة الترشح ليست من الواجهات المفعّلة في تبويب «الواجهات»."
+
+#: os-pimd
+msgid "Choose the interface whose address this firewall announces."
+msgstr "اختر الواجهة التي يعلن جدار الحماية هذا عنوانها."
+
+#: os-pimd
+msgid "DR priority"
+msgstr "أولوية DR"
+
+#: os-pimd
+msgid "Designated router"
+msgstr "الموجّه المعيَّن"
+
+#: os-pimd
+msgid "Edit interface"
+msgstr "تعديل الواجهة"
+
+#: os-pimd
+msgid "Give the rendezvous point's address, or make this firewall a candidate."
+msgstr "أدخل عنوان نقطة الالتقاء، أو اجعل جدار الحماية هذا مرشحًا."
+
+#: os-pimd
+msgid "Groups joined"
+msgstr "المجموعات المنضمّ إليها"
+
+#: os-pimd
+msgid "Groups the rendezvous point serves, such as 239.0.0.0/8. Empty: every group, 224.0.0.0/4. The source-specific range 232.0.0.0/8 needs no rendezvous point."
+msgstr "المجموعات التي تخدمها نقطة الالتقاء، مثل 239.0.0.0/8. فارغ: كل المجموعات، 224.0.0.0/4. ونطاق المصدر المحدد 232.0.0.0/8 لا يحتاج إلى نقطة التقاء."
+
+#: os-pimd
+msgid "Hello"
+msgstr "Hello"
+
+#: os-pimd
+msgid "Hold time"
+msgstr "مدة الاحتفاظ"
+
+#: os-pimd
+msgid "IGMP version"
+msgstr "إصدار IGMP"
+
+#: os-pimd
+msgid "Last reported by"
+msgstr "آخر من أبلغ عنها"
+
+#: os-pimd
+msgid "Neighbours"
+msgstr "الجيران"
+
+#: os-pimd
+msgid "None."
+msgstr "لا شيء."
+
+#: os-pimd
+msgid "PIM Multicast"
+msgstr "البث المتعدد عبر PIM"
+
+#: os-pimd
+msgid "PIM Multicast is off: pimd does not run and no multicast is routed."
+msgstr "البث المتعدد عبر PIM مُطفأ: لا يعمل pimd ولا يُوجَّه أي بث متعدد."
+
+#: os-pimd
+msgid "PIM multicast routing (pimd)"
+msgstr "توجيه البث المتعدد عبر PIM (pimd)"
+
+#: os-pimd
+msgid "PIM routers next to this one"
+msgstr "موجّهات PIM المجاورة لهذا الموجّه"
+
+#: os-pimd
+msgid "Rendezvous point"
+msgstr "نقطة الالتقاء"
+
+#: os-pimd
+msgid "Rendezvous point address"
+msgstr "عنوان نقطة الالتقاء"
+
+#: os-pimd
+msgid "Rendezvous point for a fixed address: one of this firewall's own addresses, or another router's."
+msgstr "نقطة الالتقاء عند اختيار عنوان ثابت: أحد عناوين جدار الحماية هذا، أو عنوان موجّه آخر."
+
+#: os-pimd
+msgid "Rendezvous points"
+msgstr "نقاط الالتقاء"
+
+#: os-pimd
+msgid "Run pimd, which routes IPv4 multicast between the interfaces of the Interfaces tab by PIM-SM. Off by default. On, it needs two interfaces at least, and a pass rule of yours for the stream on its source's interface; PIM and IGMP on the chosen interfaces are passed by the plugin's own rules."
+msgstr "تشغيل pimd، الذي يوجّه البث المتعدد لـ IPv4 بين واجهات تبويب «الواجهات» عبر PIM-SM. مُطفأ افتراضيًا. وحين يُفعَّل يحتاج إلى واجهتين على الأقل، وإلى قاعدة سماح منك للتدفق على واجهة مصدره؛ أما PIM وIGMP على الواجهات المختارة فتمرّرهما قواعد المكوّن الإضافي نفسه."
+
+#: os-pimd
+msgid "Services: PIM Multicast"
+msgstr "الخدمات: البث المتعدد عبر PIM"
+
+#: os-pimd
+msgid "Switch on two interfaces at least in the Interfaces tab: pimd does not start with fewer."
+msgstr "فعّل واجهتين على الأقل في تبويب «الواجهات»: لا يبدأ pimd بأقل من ذلك."
+
+#: os-pimd
+msgid "TTL threshold"
+msgstr "عتبة TTL"
+
+#: os-pimd
+msgid "This firewall, as a candidate"
+msgstr "جدار الحماية هذا، بصفته مرشحًا"
+
+#: os-pimd
+msgid "This interface is in the list already."
+msgstr "هذه الواجهة موجودة في القائمة بالفعل."
+
+#: os-pimd
+msgid "Up / expires"
+msgstr "مدة التشغيل / تنتهي بعد"
+
+#: os-pimd
+msgid "Where the routers of the networks meet the sources of a group. A fixed address: every PIM router of the networks is given the same one. This firewall, as a candidate: it offers itself through the bootstrap router election, and the routers learn the winner by PIM."
+msgstr "حيث تلتقي موجّهات الشبكات بمصادر المجموعة. عنوان ثابت: يُعطى كل موجّه PIM في الشبكات العنوان نفسه. جدار الحماية هذا، بصفته مرشحًا: يرشّح نفسه عبر انتخاب موجّه التمهيد (BSR)، وتعرف الموجّهات الفائز عبر PIM."
+
+#: os-pimd
+msgid "Without os-xgs-npu pf alone carries the traffic."
+msgstr "دون os-xgs-npu يحمل pf وحده الحركة."
+
+#: os-pimd
+msgid "as pimd has it"
+msgstr "كما لدى pimd"
+
+#: os-pimd
+msgid "from the settings"
+msgstr "من الإعدادات"
+
+#: os-pimd
+msgid "groups joined on the interfaces"
+msgstr "مجموعات منضمّ إليها على الواجهات"
+
+#: os-pimd
+msgid "nothing is routed"
+msgstr "لا يُوجَّه شيء"
+
+#: os-pimd
+msgid "os-xgs-npu is installed: its fast path leaves a routed multicast stream to the host."
+msgstr "os-xgs-npu مثبّت: مساره السريع يترك تدفق البث المتعدد الموجَّه للمضيف."
+
+#: os-pimd
+msgid "pimctl could not be run, or the status script failed."
+msgstr "تعذّر تشغيل pimctl، أو فشل سكربت الحالة."
+
+#: os-pimd
+msgid "pimctl did not answer in time."
+msgstr "لم يُجب pimctl في الوقت المحدد."
+
+#: os-pimd
+msgid "pimctl gave an answer that could not be read."
+msgstr "أعطى pimctl إجابة تعذّرت قراءتها."
+
+#: os-pimd
+msgid "pimctl is not installed: the package pimd is missing."
+msgstr "pimctl غير مثبّت: الحزمة pimd غير موجودة."
+
+#: os-pimd
+msgid "pimctl refused a question."
+msgstr "رفض pimctl سؤالًا."
+
+#: os-pimd
+msgid "pimd"
+msgstr "pimd"
+
+#: os-pimd
+msgid "pimd is not running: its socket is not there."
+msgstr "pimd لا يعمل: مقبسه غير موجود."
+
+#: os-pimd
+msgid "pimd knows none yet"
+msgstr "لا يعرف pimd أيًّا منها بعد"
+
+#: os-pimd
+msgid "pimd runs on these interfaces only, two at least. The plugin passes PIM and IGMP in on them with rules of its own; the stream itself needs a pass rule of yours on its source's interface, as any traffic through the firewall."
+msgstr "يعمل pimd على هذه الواجهات فقط، اثنتين على الأقل. ويمرّر المكوّن الإضافي PIM وIGMP الواردين عليها بقواعد خاصة به؛ أما التدفق نفسه فيحتاج إلى قاعدة سماح منك على واجهة مصدره، كأي حركة عبر جدار الحماية."
+
+#: os-pimd
+msgid "No PIM router has answered on these interfaces yet."
+msgstr "لم يُجب أي موجّه PIM على هذه الواجهات بعد."
+
+#: os-pimd
+msgid "No host has joined a group on these interfaces yet."
+msgstr "لم ينضمّ أي مضيف إلى مجموعة على هذه الواجهات بعد."
+
+#: os-pimd
+msgid "No interface yet: add two with the + button, then Apply."
+msgstr "لا واجهة بعد: أضف اثنتين بالزر +، ثم «تطبيق»."
+
+#: os-pimd
+msgid "No multicast route yet: one is made when a source sends to a group joined here."
+msgstr "لا مسار للبث المتعدد بعد: يُنشأ المسار حين يرسل مصدرٌ إلى مجموعة منضمّ إليها هنا."
+
+#: os-pimd
+msgid "No rendezvous point is known yet."
+msgstr "لا تُعرف أي نقطة التقاء بعد."
+
+#: os-pimd
+msgid "PIM Multicast is off: turn it on in Settings."
+msgstr "البث المتعدد عبر PIM مُطفأ: فعّله في «الإعدادات»."
+
+#: os-pimd
+msgid "The interfaces pimd runs on."
+msgstr "الواجهات التي يعمل عليها pimd."
+
+#: os-pimd
+msgid "What pimd has now, as pimctl reads it."
+msgstr "ما لدى pimd الآن، كما يقرؤه pimctl."
+
+#: os-pimd
+msgid "pimd is not running: its card says why."
+msgstr "لا يعمل pimd: تذكر بطاقته السبب."
+
+#: os-pimd
+msgid "pimd runs on no interface yet."
+msgstr "لا يعمل pimd على أي واجهة بعد."
+
+#: os-sflow
+msgid "%s datagrams sent"
+msgstr "مخططات البيانات المرسلة: %s"
+
+#: os-sflow
+msgid "%s left out"
+msgstr "المستبعدة: %s"
+
+#: os-sflow
+msgid "%s not sent"
+msgstr "غير المرسلة: %s"
+
+#: os-sflow
+msgid "A collector is an address the agent can send to: not 0.0.0.0 or ::, not a multicast address, not 255.255.255.255, not an IPv6 link-local or IPv4-mapped address."
+msgstr "المُجمِّع عنوان يستطيع الوكيل الإرسال إليه: ليس 0.0.0.0 ولا ::، ولا عنوان بث متعدد، ولا 255.255.255.255، ولا عنوان IPv6 من نوع link-local أو IPv4-mapped."
+
+#: os-sflow
+msgid "A port as a number after one colon: 192.0.2.10:6343 or [2001:db8::10]:6343."
+msgstr "المنفذ رقم بعد علامة «:» واحدة: 192.0.2.10:6343 أو [2001:db8::10]:6343."
+
+#: os-sflow
+msgid "A round failed:"
+msgstr "فشلت جولة:"
+
+#: os-sflow
+msgid "An IPv4 or IPv6 address, with a port after it where it is not 6343: 192.0.2.10, 192.0.2.10:6343, 2001:db8::10 or [2001:db8::10]:6343."
+msgstr "عنوان IPv4 أو IPv6، يليه المنفذ حيث لا يكون 6343: 192.0.2.10 أو 192.0.2.10:6343 أو 2001:db8::10 أو [2001:db8::10]:6343."
+
+#: os-sflow
+msgid "Apply in Settings starts it"
+msgstr "يشغّله «تطبيق» في «الإعدادات»"
+
+#: os-sflow
+msgid "Bridge members whose traffic in hardware is not in their bridge's samples, as each carries a VLAN the coprocessor counts with it:"
+msgstr "أعضاء جسور لا تدخل حركتها في العتاد في عيّنات جسرها، إذ يحمل كلٌّ منها شبكة VLAN يعدّها المعالج المساعد معه:"
+
+#: os-sflow
+msgid "Collectors"
+msgstr "المُجمِّعات"
+
+#: os-sflow
+msgid "Counter samples only: each interface's counters, no packet sampled - a collector gets the volume of each interface, not its flows."
+msgstr "عيّنات العدّادات فقط: عدّادات كل واجهة، دون أخذ عيّنة من أي حزمة - فيحصل المُجمِّع على حجم حركة كل واجهة، لا على تدفقاتها."
+
+#: os-sflow
+msgid "Counters could not be read:"
+msgstr "تعذّرت قراءة العدّادات:"
+
+#: os-sflow
+msgid "Give a collector to send to, or turn sFlow off."
+msgstr "حدّد مُجمِّعًا يُرسَل إليه، أو أطفئ sFlow."
+
+#: os-sflow
+msgid "Last round"
+msgstr "آخر جولة"
+
+#: os-sflow
+msgid "Left out of Collectors, as the agent cannot send to them:"
+msgstr "مستبعدة من «المُجمِّعات»، إذ لا يستطيع الوكيل الإرسال إليها:"
+
+#: os-sflow
+msgid "Not sent to:"
+msgstr "لم يُرسَل إليها:"
+
+#: os-sflow
+msgid "Not sent:"
+msgstr "لا تُرسَل:"
+
+#: os-sflow
+msgid "Seconds, from 5 to 120."
+msgstr "ثوانٍ، من 5 إلى 120."
+
+#: os-sflow
+msgid "Sent, each under the index a collector shows it by:"
+msgstr "أُرسلت، كلٌّ منها تحت الفهرس الذي يعرضها به المُجمِّع:"
+
+#: os-sflow
+msgid "The same collector is there twice."
+msgstr "المُجمِّع نفسه مذكور مرتين."
+
+#: os-sflow
+msgid "To send:"
+msgstr "للإرسال:"
+
+#: os-sflow
+msgid "Two collectors at most."
+msgstr "مُجمِّعان على الأكثر."
+
+#: os-sflow
+msgid "With os-xgs-npu, what the coprocessor forwards itself is counted too (XGS: Settings, Count hardware traffic on the interfaces): os-xgs-npu adds it to the port it crossed and to its VLAN, a lagg has its ports' share, and the agent adds a bridge's members' share to the bridge - so samples count traffic in hardware as well as what crosses this firewall."
+msgstr "مع os-xgs-npu يُعدّ أيضًا ما يمرّره المعالج المساعد بنفسه («عدّ حركة العتاد على الواجهات» في «XGS: الإعدادات»): يضيفه os-xgs-npu إلى المنفذ الذي عبره وإلى شبكة VLAN الخاصة به، ولواجهة lagg حصة منافذها، ويضيف الوكيل حصة أعضاء الجسر إلى الجسر - فتعدّ العيّنات حركة العتاد إلى جانب ما يعبر جدار الحماية هذا."
+
+#: os-sflow
+msgid "Without os-xgs-npu all traffic crosses this firewall, and the interfaces' own counters count it."
+msgstr "دون os-xgs-npu تعبر كل الحركة جدار الحماية هذا، وتعدّها عدّادات الواجهات نفسها."
+
+#: os-sflow
+msgid "XGS: Settings, Count hardware traffic on the interfaces, is off: counters see only what crosses this firewall - in the lab, of a transfer in hardware, 32 frames of 137,014 on an XGS 3300, and 2,823 of 137,494, its first second, on an XGS 136."
+msgstr "«عدّ حركة العتاد على الواجهات» في «XGS: الإعدادات» مُطفأ: لا ترى العدّادات إلا ما يعبر جدار الحماية هذا - في المختبر، من نقلٍ في العتاد، 32 إطارًا من 137,014 على XGS 3300، و2,823 من 137,494، في ثانيته الأولى، على XGS 136."
+
+#: os-sflow
+msgid "agent %s"
+msgstr "الوكيل %s"
+
+#: os-sflow
+msgid "as chosen"
+msgstr "كما اختيرت"
+
+#: os-sflow
+msgid "config.xml could not be read."
+msgstr "تعذّرت قراءة config.xml."
+
+#: os-sflow
+msgid "every %s s"
+msgstr "كل %s ثانية"
+
+#: os-sflow
+msgid "every assigned one"
+msgstr "كل واجهة معيّنة"
+
+#: os-sflow
+#: os-openwisp
+msgid "late"
+msgstr "متأخر"
+
+#: os-sflow
+msgid "netstat's answer could not be read."
+msgstr "تعذّرت قراءة إجابة netstat."
+
+#: os-sflow
+msgid "no collector"
+msgstr "لا مُجمِّع"
+
+#: os-sflow
+msgid "no collector took the last round"
+msgstr "لم يتلقَّ أي مُجمِّع الجولة الأخيرة"
+
+#: os-sflow
+msgid "no error"
+msgstr "لا خطأ"
+
+#: os-sflow
+msgid "no round for three intervals"
+msgstr "لا جولة منذ ثلاثة فواصل زمنية"
+
+#: os-sflow
+msgid "none yet"
+msgstr "لا شيء بعد"
+
+#: os-sflow
+msgid "not on this firewall"
+msgstr "ليست على جدار الحماية هذا"
+
+#: os-sflow
+msgid "nothing is sent"
+msgstr "لا يُرسَل شيء"
+
+#: os-sflow
+msgid "os-xgs-npu's own link, never sent"
+msgstr "رابط os-xgs-npu الخاص، لا يُرسَل أبدًا"
+
+#: os-sflow
+msgid "sFlow"
+msgstr "sFlow"
+
+#: os-sflow
+msgid "sFlow agent"
+msgstr "وكيل sFlow"
+
+#: os-sflow
+msgid "sending"
+msgstr "يُرسل"
+
+#: os-sflow
+msgid "Address each datagram names as its agent's - a collector files this firewall's interfaces under it, so best one that does not change. Automatic: the address this firewall sends from to the first collector it has a route to, which suits a collector reached over an interface whose address stays; where that is a WAN address given by DHCP or PPPoE, choose an interface whose address stays, or each new lease is a new agent to the collector. An interface: its first IPv4 address, else its first IPv6 one, never a CARP virtual address, so each firewall of a pair is its own agent. Where the datagrams go is not changed by it: they leave the way the firewall routes them."
+msgstr "العنوان الذي يذكره كل مخطط بيانات عنوانًا لوكيله - ويصنّف المُجمِّع واجهات جدار الحماية هذا تحته، فالأفضل عنوان لا يتغير. «تلقائي»: العنوان الذي يُرسل منه جدار الحماية هذا إلى أول مُجمِّع لديه مسار إليه، وهو يناسب مُجمِّعًا يُوصَل إليه عبر واجهة يبقى عنوانها ثابتًا؛ وحيث يكون ذلك عنوان WAN يمنحه DHCP أو PPPoE، اختر واجهة يبقى عنوانها ثابتًا، وإلا كان كل عقد إيجار جديد وكيلًا جديدًا لدى المُجمِّع. واجهة: أول عنوان IPv4 لها، وإلا فأول عنوان IPv6، وليس أبدًا عنوان CARP افتراضيًا، فيكون كل جدار حماية في الزوج وكيلًا مستقلًا. ولا يغيّر هذا الإعداد وجهة مخططات البيانات: فهي تخرج كما يوجّهها جدار الحماية."
+
+#: os-sflow
+msgid "Agent address"
+msgstr "عنوان الوكيل"
+
+#: os-sflow
+msgid "Allow access to sFlow: where the interfaces' counters are sent, what was sent, and its settings"
+msgstr "السماح بالوصول إلى sFlow: أين تُرسَل عدّادات الواجهات، وما أُرسل، وإعداداته"
+
+#: os-sflow
+msgid "Reporting: sFlow"
+msgstr "التقارير: sFlow"
+
+#: os-sflow
+msgid "Seconds between two samples of each interface's counters: 20 by default, 5 to 120. The counters are read when each sample is made. At most 120, because the packet counts sFlow carries are 32 bits, and at 10 Gbit/s of the smallest frames such a count goes round in under five minutes: a collector that gets fewer samples would miss a turn."
+msgstr "الثواني بين عيّنتين من عدّادات كل واجهة: 20 افتراضيًا، من 5 إلى 120. تُقرأ العدّادات عند أخذ كل عيّنة. والحد الأقصى 120، لأن أعداد الحزم التي يحملها sFlow بطول 32 بت، وبسرعة 10 Gbit/s من أصغر الإطارات يلتف مثل هذا العدد في أقل من خمس دقائق: فالمُجمِّع الذي يتلقى عيّنات أقل سيفوته التفاف."
+
+#: os-sflow
+msgid "Send the counters of the interfaces chosen below to the collectors as sFlow version 5 counter samples, once each interval. Off by default. Counters only: no packet is sampled, and no port is put in promiscuous mode."
+msgstr "إرسال عدّادات الواجهات المختارة أدناه إلى المُجمِّعات في صورة عيّنات عدّادات بالإصدار 5 من sFlow، مرة في كل فاصل زمني. مُطفأ افتراضيًا. عدّادات فقط: لا تؤخذ عيّنة من أي حزمة، ولا يوضع أي منفذ في الوضع المختلط."
+
+#: os-sflow
+msgid "The interfaces whose counters are sent, each under its index, which the collector shows it by and this page lists. None chosen: every assigned interface, VLANs among them. os-xgs-npu's own links - the management link to the coprocessor and its inspector's port - are never sent."
+msgstr "الواجهات التي تُرسَل عدّاداتها، كلٌّ منها تحت فهرسها، الذي يعرضها به المُجمِّع وتسرده هذه الصفحة. إن لم تُختر واجهة: كل واجهة معيّنة، ومنها شبكات VLAN. ولا تُرسَل أبدًا روابط os-xgs-npu الخاصة - رابط الإدارة إلى المعالج المساعد ومنفذ الفاحص فيه."
+
+#: os-sflow
+msgid "Where the samples go, over UDP: up to two collectors, each given the same datagrams. An IPv4 or IPv6 address, with its port after a colon where it is not sFlow's own, 6343 - an IPv6 address with a port in brackets: 192.0.2.10, 192.0.2.10:6343, 2001:db8::10 or [2001:db8::10]:6343."
+msgstr "وجهة العيّنات، عبر UDP: حتى مُجمِّعين اثنين، يتلقى كلٌّ منهما مخططات البيانات نفسها. عنوان IPv4 أو IPv6، يليه منفذه بعد نقطتين حيث لا يكون منفذ sFlow نفسه، 6343 - ويوضع عنوان IPv6 مع منفذ بين قوسين معقوفين: 192.0.2.10 أو 192.0.2.10:6343 أو 2001:db8::10 أو [2001:db8::10]:6343."
+
+#: os-clientless
+msgid "A browser sends its credentials with every request, and a one-time password in them is good for less than a minute, so a sign-in is remembered: for 60 minutes without a request by default, 5 to 1440. Then the browser asks again."
+msgstr "يرسل المتصفح بيانات اعتماده مع كل طلب، وكلمة المرور لمرة واحدة فيها صالحة لأقل من دقيقة، لذا يُتذكَّر تسجيل الدخول: 60 دقيقة دون طلب افتراضيًا، من 5 إلى 1440. ثم يسأل المتصفح من جديد."
+
+#: os-clientless
+msgid "A certificate from System: Trust"
+msgstr "شهادة من «النظام: الثقة»"
+
+#: os-clientless
+msgid "A name, such as remote.example.com, or an IP address."
+msgstr "اسم، مثل remote.example.com، أو عنوان IP."
+
+#: os-clientless
+msgid "A number from 3 to 20."
+msgstr "رقم من 3 إلى 20."
+
+#: os-clientless
+msgid "A password alone signs in: no one-time password is asked."
+msgstr "كلمة المرور وحدها تكفي لتسجيل الدخول: لا تُطلب كلمة مرور لمرة واحدة."
+
+#: os-clientless
+msgid "ACME with os-caddy's DNS provider"
+msgstr "ACME بمزوّد DNS الخاص بـ os-caddy"
+
+#: os-clientless
+msgid "ACME, as os-caddy gets its certificates"
+msgstr "ACME، كما يحصل os-caddy على شهاداته"
+
+#: os-clientless
+msgid "Allow access to Clientless Access: who may sign in to Guacamole through this firewall, the site os-caddy serves for it, and the sign-ins"
+msgstr "السماح بالوصول إلى «الوصول دون عميل»: من يمكنه تسجيل الدخول إلى Guacamole عبر جدار الحماية هذا، والموقع الذي يقدّمه os-caddy له، وتسجيلات الدخول"
+
+#: os-clientless
+msgid "Allowed networks"
+msgstr "الشبكات المسموح بها"
+
+#: os-clientless
+msgid "An ACME authority sends its challenges to ports 80 and 443 of the name, and os-caddy listens on %s and %s: forward those ports to it on WAN, or choose os-caddy's DNS provider or a certificate from System: Trust."
+msgstr "ترسل جهة ACME تحدياتها إلى المنفذين 80 و443 للاسم، وos-caddy يستمع على %s و%s: أعد توجيه هذين المنفذين إليه على WAN، أو اختر مزوّد DNS الخاص بـ os-caddy أو شهادة من «النظام: الثقة»."
+
+#: os-clientless
+msgid "An address has no ACME certificate: choose one from System: Trust."
+msgstr "لا شهادة ACME للعنوان: اختر شهادة من «النظام: الثقة»."
+
+#: os-clientless
+msgid "An address has no ACME certificate: give a name, or choose a certificate from System: Trust."
+msgstr "لا شهادة ACME للعنوان: حدّد اسمًا، أو اختر شهادة من «النظام: الثقة»."
+
+#: os-clientless
+msgid "Apply failed:"
+msgstr "فشل «تطبيق»:"
+
+#: os-clientless
+msgid "Authentication servers"
+msgstr "خوادم المصادقة"
+
+#: os-clientless
+msgid "Caddy refused the site:"
+msgstr "رفض Caddy الموقع:"
+
+#: os-clientless
+msgid "Caddy refuses its own configuration, without this site too:"
+msgstr "يرفض Caddy إعداداته نفسها، حتى دون هذا الموقع:"
+
+#: os-clientless
+msgid "Choose a server to check sign-ins with, or turn it off."
+msgstr "اختر خادمًا يُتحقق به من تسجيلات الدخول، أو أطفئه."
+
+#: os-clientless
+msgid "Choose the certificate to serve the name with."
+msgstr "اختر الشهادة التي يُقدَّم بها الاسم."
+
+#: os-clientless
+msgid "Choose the group whose members may sign in, or turn it off."
+msgstr "اختر المجموعة التي يمكن لأعضائها تسجيل الدخول، أو أطفئه."
+
+#: os-clientless
+msgid "Clientless Access"
+msgstr "الوصول دون عميل"
+
+#: os-clientless
+msgid "Clientless Access sign-in bridge"
+msgstr "جسر تسجيل الدخول في «الوصول دون عميل»"
+
+#: os-clientless
+msgid "Failed sign-ins allowed"
+msgstr "تسجيلات الدخول الفاشلة المسموح بها"
+
+#: os-clientless
+msgid "Failed sign-ins from one address before it is refused: 5 by default, 3 to 20 - an IPv6 address counted by its /64. The same wrong credentials sent again within a minute count once."
+msgstr "تسجيلات الدخول الفاشلة من عنوان واحد قبل أن يُرفض: 5 افتراضيًا، من 3 إلى 20 - ويُعدّ عنوان IPv6 بحسب /64 الخاص به. وبيانات الاعتماد الخاطئة نفسها إذا أُرسلت مرة أخرى خلال دقيقة تُعدّ مرة واحدة."
+
+#: os-clientless
+msgid "Give Guacamole's address, or turn it off."
+msgstr "حدّد عنوان Guacamole، أو أطفئه."
+
+#: os-clientless
+msgid "Give the name users open, or turn it off."
+msgstr "حدّد الاسم الذي يفتحه المستخدمون، أو أطفئه."
+
+#: os-clientless
+msgid "Guacamole"
+msgstr "Guacamole"
+
+#: os-clientless
+msgid "Guacamole on its own host, behind os-caddy: each request is let through only once this firewall's own servers have signed its user in - a member of the group, with a one-time password where one is required."
+msgstr "Guacamole على مضيفه الخاص، خلف os-caddy: لا يُمرَّر أي طلب إلا بعد أن تسجّل خوادم جدار الحماية هذا نفسها دخول مستخدمه - عضوًا في المجموعة، مع كلمة مرور لمرة واحدة حيث تُطلب."
+
+#: os-clientless
+msgid "Guacamole trusts the user name this firewall sends it (REMOTE_USER): it is to take connections from this firewall only."
+msgstr "يثق Guacamole باسم المستخدم الذي يرسله إليه جدار الحماية هذا (REMOTE_USER): فيجب ألا يقبل الاتصالات إلا من جدار الحماية هذا."
+
+#: os-clientless
+msgid "Guacamole's address on its own host, as this firewall reaches it: http://192.0.2.10:8080/guacamole/ for its own images. Its header authentication is to be on, reading REMOTE_USER - its default - and it is to take connections from this firewall only: whoever reaches it another way can give any user name. Over https, its certificate is to be one this firewall trusts - an authority of your own added to its trust store in System: Trust; Caddy reads that store when it starts, so turn os-caddy off and on again, each with Apply, once one is added."
+msgstr "عنوان Guacamole على مضيفه الخاص، كما يصل إليه جدار الحماية هذا: http://192.0.2.10:8080/guacamole/ لصور Guacamole الرسمية. ويجب أن تكون المصادقة بالترويسة فيه مفعّلة، تقرأ REMOTE_USER - وهو الافتراضي فيه - وألا يقبل الاتصالات إلا من جدار الحماية هذا: فمن يصل إليه بطريق آخر يستطيع أن يعطي أي اسم مستخدم. وعبر https، يجب أن تكون شهادته مما يثق به جدار الحماية هذا - مرجع مصدق خاص بك يُضاف إلى مخزن الثقة فيه في «النظام: الثقة»؛ ويقرأ Caddy ذلك المخزن عند بدئه، فأطفئ os-caddy ثم فعّله من جديد، كلٌّ منهما بـ«تطبيق»، بعد إضافة المرجع."
+
+#: os-clientless
+msgid "Guacamole's address, as http://192.0.2.10:8080/guacamole/: http or https, a name or an address, a port where it is not the usual one, and its path - no user, query or fragment."
+msgstr "عنوان Guacamole، مثل http://192.0.2.10:8080/guacamole/: http أو https، واسم أو عنوان، ومنفذ حيث لا يكون المنفذ المعتاد، ومساره - دون مستخدم أو استعلام أو جزء (fragment)."
+
+#: os-clientless
+msgid "HTTP %s"
+msgstr "HTTP %s"
+
+#: os-clientless
+msgid "Hours, from 1 to 24."
+msgstr "ساعات، من 1 إلى 24."
+
+#: os-clientless
+msgid "How long such an address is refused, and the time its failures are counted over: 15 minutes by default, 1 to 1440."
+msgstr "مدة رفض عنوان كهذا، والمدة التي تُعدّ فيها إخفاقاته: 15 دقيقة افتراضيًا، من 1 إلى 1440."
+
+#: os-clientless
+msgid "How the name is served over HTTPS. ACME as os-caddy gets its certificates: Caddy's own challenges, which an ACME authority sends to ports 80 and 443 of the name - os-caddy's own ports, or forwarded to them on WAN where os-caddy listens on others. ACME with os-caddy's DNS provider: nothing opened for the challenge (Services: Caddy: General Settings, DNS Provider). A certificate from System: Trust: the one chosen below, with its private key."
+msgstr "كيف يُقدَّم الاسم عبر HTTPS. ACME كما يحصل os-caddy على شهاداته: تحديات Caddy نفسه، التي ترسلها جهة ACME إلى المنفذين 80 و443 للاسم - وهما منفذا os-caddy نفسه، أو يُعاد توجيههما إليه على WAN حيث يستمع os-caddy على غيرهما. ACME بمزوّد DNS الخاص بـ os-caddy: لا يُفتح شيء للتحدي («الخدمات: Caddy: الإعدادات العامة»، «مزوّد DNS»). شهادة من «النظام: الثقة»: الشهادة المختارة أدناه، مع مفتاحها الخاص."
+
+#: os-clientless
+msgid "However much it is used, a sign-in is asked for again after this: 12 hours by default, 1 to 24. A user changed in config.xml - disabled, expired, out of the group, a new password - is asked again at her next request, and so is everyone when the servers, the group or the one-time password of these settings change. A session already open in Guacamole goes on until it ends: Guacamole's own Active Sessions ends one at once."
+msgstr "مهما استُخدم تسجيل الدخول، يُطلب من جديد بعد هذه المدة: 12 ساعة افتراضيًا، من 1 إلى 24. والمستخدم الذي تغيّر في config.xml - عُطّل، أو انتهت صلاحيته، أو خرج من المجموعة، أو له كلمة مرور جديدة - يُسأل من جديد عند طلبه التالي، وكذلك الجميع حين تتغيّر في هذه الإعدادات الخوادم أو المجموعة أو كلمة المرور لمرة واحدة. والجلسة المفتوحة فعلًا في Guacamole تستمر حتى تنتهي: وصفحة Active Sessions في Guacamole نفسه تنهيها فورًا."
+
+#: os-clientless
+msgid "Let the members of one group sign in to Guacamole, on its own host, from a browser with nothing to install: os-caddy serves the name below and asks this firewall's own authentication servers before each request goes on. Off by default. Nothing is reached from outside until a rule of your own on WAN lets it in."
+msgstr "السماح لأعضاء مجموعة واحدة بتسجيل الدخول إلى Guacamole، على مضيفه الخاص، من متصفح دون تثبيت شيء: يقدّم os-caddy الاسم أدناه ويسأل خوادم المصادقة في جدار الحماية هذا نفسه قبل أن يمضي كل طلب. مُطفأ افتراضيًا. ولا يُوصل إلى شيء من الخارج حتى تسمح بذلك قاعدة خاصة بك على WAN."
+
+#: os-clientless
+msgid "Minutes, from 5 to 1440."
+msgstr "دقائق، من 5 إلى 1440."
+
+#: os-clientless
+msgid "Networks or addresses, such as 198.51.100.0/24 or 2001:db8::/48."
+msgstr "شبكات أو عناوين، مثل 198.51.100.0/24 أو 2001:db8::/48."
+
+#: os-clientless
+msgid "No sign-in since the bridge started: the last 20 are kept, the audit log has them all (System: Log Files: Audit)."
+msgstr "لا تسجيل دخول منذ بدء الجسر: يُحتفظ بآخر 20، وسجل التدقيق فيه جميعها («النظام: ملفات السجل: التدقيق»)."
+
+#: os-clientless
+msgid "On by default: only servers that ask for a one-time password are used - Local + Timebased One Time Password, LDAP + Timebased One Time Password - as a remote desktop gateway reached from the internet draws password guessing. Off: a password alone signs in, with any server; a RADIUS server that asks for its own code among them."
+msgstr "مفعّل افتراضيًا: لا تُستخدم إلا الخوادم التي تطلب كلمة مرور لمرة واحدة - «محلي + كلمة مرور لمرة واحدة مرتبطة بالوقت»، و«LDAP + كلمة مرور لمرة واحدة مرتبطة بالوقت» - لأن بوابة سطح المكتب البعيد التي يُوصل إليها من الإنترنت تجتذب تخمين كلمات المرور. عند إطفائه: تكفي كلمة المرور وحدها لتسجيل الدخول، مع أي خادم؛ ومنها خادم RADIUS الذي يطلب رمزه الخاص."
+
+#: os-clientless
+msgid "One-time password required"
+msgstr "كلمة مرور لمرة واحدة مطلوبة"
+
+#: os-clientless
+msgid "Only the members of this group sign in, as System: Access: Groups keeps them - so a user of an LDAP or RADIUS server needs an account on this firewall too, which LDAP's automatic user creation makes."
+msgstr "لا يسجّل الدخول إلا أعضاء هذه المجموعة، كما تحفظهم «النظام: الوصول: المجموعات» - لذا يحتاج مستخدم خادم LDAP أو RADIUS حسابًا على جدار الحماية هذا أيضًا، وهو ما يُنشئه «إنشاء المستخدمين تلقائيًا» في LDAP."
+
+#: os-clientless
+msgid "Reached from outside only through a rule of your own on WAN to os-caddy's HTTPS port, %s: this plugin adds none."
+msgstr "لا يُوصل إليه من الخارج إلا عبر قاعدة خاصة بك على WAN إلى منفذ HTTPS الخاص بـ os-caddy، %s: ولا يضيف هذا المكوّن الإضافي أي قاعدة."
+
+#: os-clientless
+msgid "Refused for (minutes)"
+msgstr "مدة الرفض (بالدقائق)"
+
+#: os-clientless
+msgid "Refused now:"
+msgstr "المرفوضة الآن:"
+
+#: os-clientless
+msgid "Refused today"
+msgstr "المرفوضة اليوم"
+
+#: os-clientless
+msgid "Services: Caddy: General Settings"
+msgstr "الخدمات: Caddy: الإعدادات العامة"
+
+#: os-clientless
+msgid "Settings are not complete: a name, Guacamole, a server and a group."
+msgstr "الإعدادات غير مكتملة: اسم، وGuacamole، وخادم، ومجموعة."
+
+#: os-clientless
+msgid "Sign-in kept at most (hours)"
+msgstr "أقصى مدة لبقاء تسجيل الدخول (بالساعات)"
+
+#: os-clientless
+msgid "Sign-in kept unused (minutes)"
+msgstr "مدة بقاء تسجيل الدخول دون استخدام (بالدقائق)"
+
+#: os-clientless
+msgid "Sign-ins"
+msgstr "تسجيلات الدخول"
+
+#: os-clientless
+msgid "Sign-ins today"
+msgstr "تسجيلات الدخول اليوم"
+
+#: os-clientless
+msgid "System: Firmware: Plugins, os-caddy"
+msgstr "النظام: البرنامج الثابت: المكونات الإضافية، os-caddy"
+
+#: os-clientless
+msgid "System: Services"
+msgstr "النظام: الخدمات"
+
+#: os-clientless
+msgid "System: Trust certificate"
+msgstr "شهادة «النظام: الثقة»"
+
+#: os-clientless
+msgid "The certificate chosen has no private key."
+msgstr "ليس للشهادة المختارة مفتاح خاص."
+
+#: os-clientless
+msgid "The certificate chosen is not in System: Trust."
+msgstr "الشهادة المختارة ليست في «النظام: الثقة»."
+
+#: os-clientless
+msgid "The certificate served with A certificate from System: Trust, and the authorities above it."
+msgstr "الشهادة التي تُقدَّم مع خيار «شهادة من النظام: الثقة»، والمراجع المصدقة التي فوقها."
+
+#: os-clientless
+msgid "The last sign-in could not be checked:"
+msgstr "تعذّر التحقق من آخر تسجيل دخول:"
+
+#: os-clientless
+msgid "The name users open, such as remote.example.com, served on os-caddy's HTTPS port (Services: Caddy: General Settings). A name the world can resolve gets a certificate by ACME; an IP address only works with a certificate from System: Trust."
+msgstr "الاسم الذي يفتحه المستخدمون، مثل remote.example.com، ويُقدَّم على منفذ HTTPS الخاص بـ os-caddy («الخدمات: Caddy: الإعدادات العامة»). والاسم الذي يستطيع العالم تحليله يحصل على شهادة عبر ACME؛ أما عنوان IP فلا يعمل إلا مع شهادة من «النظام: الثقة»."
+
+#: os-clientless
+msgid "The servers a sign-in is checked by, as System: Access: Servers keeps them, tried in the order this list shows them. With a one-time password required, only those that ask for one: users type the code and their password in the password box, as OPNsense's own login takes them."
+msgstr "الخوادم التي يُتحقق بها من تسجيل الدخول، كما تحفظها «النظام: الوصول: الخوادم»، وتُجرَّب بالترتيب الذي تعرضها به هذه القائمة. ومع طلب كلمة مرور لمرة واحدة، لا يُستخدم إلا ما يطلبها منها: يكتب المستخدمون الرمز وكلمة مرورهم في خانة كلمة المرور، كما يأخذها تسجيل الدخول في OPNsense نفسه."
+
+#: os-clientless
+msgid "The site could not be written:"
+msgstr "تعذّرت كتابة الموقع:"
+
+#: os-clientless
+msgid "The web GUI holds port %s, os-caddy's HTTP port - itself or its redirect to HTTPS: turn HTTP Redirect off or move the GUI in System: Settings: Administration, or give os-caddy another HTTP port."
+msgstr "تحتل واجهة الويب المنفذ %s، منفذ HTTP الخاص بـ os-caddy - بنفسها أو بإعادة توجيهها إلى HTTPS: أطفئ «إعادة توجيه HTTP» أو انقل واجهة الويب في «النظام: الإعدادات: الإدارة»، أو أعطِ os-caddy منفذ HTTP آخر."
+
+#: os-clientless
+msgid "The web GUI listens on port %s, os-caddy's HTTPS port: move the GUI to another port in System: Settings: Administration (TCP port), or give os-caddy another HTTPS port - this plugin never moves either."
+msgstr "تستمع واجهة الويب على المنفذ %s، منفذ HTTPS الخاص بـ os-caddy: انقل واجهة الويب إلى منفذ آخر في «النظام: الإعدادات: الإدارة» («منفذ TCP»)، أو أعطِ os-caddy منفذ HTTPS آخر - ولا ينقل هذا المكوّن الإضافي أيًّا منهما أبدًا."
+
+#: os-clientless
+msgid "This certificate is kept without its private key, which Caddy needs to serve it."
+msgstr "هذه الشهادة محفوظة دون مفتاحها الخاص، الذي يحتاجه Caddy لتقديمها."
+
+#: os-clientless
+msgid "Users open %s"
+msgstr "يفتح المستخدمون %s"
+
+#: os-clientless
+msgid "VPN: Clientless Access"
+msgstr "VPN: الوصول دون عميل"
+
+#: os-clientless
+msgid "Where users come from, where that is known: requests from anywhere else are dropped before any sign-in, as an os-caddy access list drops them. None: from anywhere."
+msgstr "من أين يأتي المستخدمون، حيث يكون ذلك معروفًا: تُسقط الطلبات الآتية من أي مكان آخر قبل أي تسجيل دخول، كما تُسقطها قائمة وصول في os-caddy. لا شيء: من أي مكان."
+
+#: os-clientless
+msgid "With a one-time password required, only servers of the types Local + Timebased One Time Password and LDAP + Timebased One Time Password."
+msgstr "مع طلب كلمة مرور لمرة واحدة، لا تُقبل إلا خوادم من النوعين «محلي + كلمة مرور لمرة واحدة مرتبطة بالوقت» و«LDAP + كلمة مرور لمرة واحدة مرتبطة بالوقت»."
+
+#: os-clientless
+msgid "address refused for %s min"
+msgstr "عنوان مرفوض لمدة %s دقيقة"
+
+#: os-clientless
+msgid "addresses refused now: %s"
+msgstr "العناوين المرفوضة الآن: %s"
+
+#: os-clientless
+msgid "asked while on"
+msgstr "يُسأل حين يكون مفعّلًا"
+
+#: os-clientless
+msgid "bridge not running: Apply starts it"
+msgstr "الجسر لا يعمل: يشغّله «تطبيق»"
+
+#: os-clientless
+msgid "bridge running · %s signed in now"
+msgstr "الجسر يعمل · المسجّلون الآن: %s"
+
+#: os-clientless
+msgid "no address refused now"
+msgstr "لا عنوان مرفوض الآن"
+
+#: os-clientless
+msgid "no site yet: Apply writes it"
+msgstr "لا موقع بعد: يكتبه «تطبيق»"
+
+#: os-clientless
+msgid "not checked"
+msgstr "لم يُتحقق منه"
+
+#: os-clientless
+msgid "not reached"
+msgstr "لم يُوصل إليه"
+
+#: os-clientless
+msgid "os-caddy has no DNS provider."
+msgstr "ليس لـ os-caddy مزوّد DNS."
+
+#: os-clientless
+msgid "os-caddy has no DNS provider: set one in Services: Caddy: General Settings, or choose another certificate."
+msgstr "ليس لـ os-caddy مزوّد DNS: اضبط مزوّدًا في «الخدمات: Caddy: الإعدادات العامة»، أو اختر شهادة أخرى."
+
+#: os-clientless
+msgid "os-caddy's Auto HTTPS is off: Caddy gets no certificate for this name."
+msgstr "«HTTPS تلقائي» في os-caddy مُطفأ: لا يحصل Caddy على شهادة لهذا الاسم."
+
+#: os-clientless
+msgid "os-caddy's Auto HTTPS is set to Disable Certs: Caddy gets no certificate for this name."
+msgstr "«HTTPS تلقائي» في os-caddy مضبوط على «تعطيل الشهادات»: لا يحصل Caddy على شهادة لهذا الاسم."
+
+#: os-clientless
+msgid "os-caddy's DNS provider or key cannot be written into the site."
+msgstr "لا يمكن كتابة مزوّد DNS الخاص بـ os-caddy أو مفتاحه في الموقع."
+
+#: os-clientless
+msgid "reached"
+msgstr "يُوصل إليه"
+
+#: os-clientless
+msgid "refused: credentials that cannot be read"
+msgstr "مرفوض: بيانات اعتماد لا يمكن قراءتها"
+
+#: os-clientless
+msgid "refused: not in the group"
+msgstr "مرفوض: ليس في المجموعة"
+
+#: os-clientless
+msgid "refused: wrong password or code"
+msgstr "مرفوض: كلمة مرور أو رمز خاطئ"
+
+#: os-clientless
+msgid "signed in"
+msgstr "سجّل الدخول"
+
+#: os-clientless
+msgid "site in place"
+msgstr "الموقع قائم"
+
+#: os-clientless
+msgid "site in place, not as the settings give it now: Apply writes it again"
+msgstr "الموقع قائم، لكن ليس كما تحدّده الإعدادات الآن: يعيد «تطبيق» كتابته"
+
+#: os-clientless
+msgid "site in place, not read by Caddy yet"
+msgstr "الموقع قائم، ولم يقرأه Caddy بعد"
+
+#: os-clientless
+msgid "until %s"
+msgstr "حتى %s"
+
+#: os-clientless
+msgid "Clientless Access is off: turn it on in Settings."
+msgstr "الوصول دون عميل مُطفأ: فعّله في «الإعدادات»."
+
+#: os-clientless
+msgid "The last sign-ins through this firewall, newest first."
+msgstr "آخر تسجيلات الدخول عبر جدار الحماية هذا، الأحدث أولًا."
+
+#: os-openwisp
+msgid "%s critical"
+msgstr "%s حرجة"
+
+#: os-openwisp
+msgid "%s healthy"
+msgstr "%s سليمة"
+
+#: os-openwisp
+msgid "%s of them are kept while their access points are missing from the server's answer: for an hour of reads that work, or until Apply."
+msgstr "يُبقى %s منها ما دامت نقاط الوصول الخاصة بها غائبة عن إجابة الخادم: لمدة ساعة من القراءات الناجحة، أو حتى «تطبيق»."
+
+#: os-openwisp
+msgid "%s unknown"
+msgstr "%s غير معروفة"
+
+#: os-openwisp
+msgid "%s with a problem"
+msgstr "%s فيها مشكلة"
+
+#: os-openwisp
+msgid "A read was under way: what Apply saved takes effect with the next minute's read."
+msgstr "كانت قراءة جارية: ما حفظه «تطبيق» يسري مع قراءة الدقيقة التالية."
+
+#: os-openwisp
+msgid "A secret of 8 to 128 characters: letters, digits and signs, without a space, a double quote, a dollar sign or a backslash."
+msgstr "سرّ من 8 إلى 128 محرفًا: حروف وأرقام ورموز، دون مسافة أو علامة اقتباس مزدوجة أو علامة دولار أو شرطة مائلة عكسية."
+
+#: os-openwisp
+msgid "API token of an account on the server that manages the organizations to show, with permission to view them and nothing more: the plugin only reads. The server gives an account its token at /api/v1/users/token/. Kept in this firewall's configuration, never shown: left empty at a save, the one saved stays."
+msgstr "رمز API لحساب على الخادم يدير المؤسسات المراد عرضها، بصلاحية عرضها لا أكثر: فالمكوّن الإضافي يقرأ فقط. ويعطي الخادمُ الحسابَ رمزه في /api/v1/users/token/. يُحفظ في إعدادات جدار الحماية هذا، ولا يُعرض أبدًا: إن تُرك فارغًا عند الحفظ، يبقى المحفوظ."
+
+#: os-openwisp
+msgid "Access point"
+msgstr "نقطة الوصول"
+
+#: os-openwisp
+msgid "Access points"
+msgstr "نقاط الوصول"
+
+#: os-openwisp
+msgid "Account may not see this - it is to manage the organizations, with permission to view them:"
+msgstr "لا يُسمح للحساب برؤية هذا - يجب أن يدير المؤسسات، بصلاحية عرضها:"
+
+#: os-openwisp
+msgid "Allow access to OpenWISP: the access points of the OpenWISP server and their clients, and its settings"
+msgstr "السماح بالوصول إلى OpenWISP: نقاط الوصول في خادم OpenWISP وعملائها، وإعداداته"
+
+#: os-openwisp
+msgid "An https address: https://openwisp.example.com, https://192.0.2.10:8443 or https://[2001:db8::10]/openwisp."
+msgstr "عنوان https: https://openwisp.example.com أو https://192.0.2.10:8443 أو https://[2001:db8::10]/openwisp."
+
+#: os-openwisp
+msgid "Client address"
+msgstr "عنوان العميل"
+
+#: os-openwisp
+msgid "Clients now: %s."
+msgstr "العملاء الآن: %s."
+
+#: os-openwisp
+msgid "Connected: %s access points."
+msgstr "متصل: %s من نقاط الوصول."
+
+#: os-openwisp
+msgid "FreeRADIUS is not running after the plugin's last change: its log is in Services: FreeRADIUS."
+msgstr "FreeRADIUS لا يعمل بعد آخر تغيير أجراه المكوّن الإضافي: سجله في «الخدمات: FreeRADIUS»."
+
+#: os-openwisp
+msgid "FreeRADIUS itself is off in Services: FreeRADIUS."
+msgstr "FreeRADIUS نفسه مُطفأ في «الخدمات: FreeRADIUS»."
+
+#: os-openwisp
+msgid "Give the secret the access points use with FreeRADIUS, or turn RADIUS clients off."
+msgstr "حدّد السرّ الذي تستعمله نقاط الوصول مع FreeRADIUS، أو أطفئ «عملاء RADIUS»."
+
+#: os-openwisp
+msgid "Give the server's API token, or leave Enable off."
+msgstr "حدّد رمز API للخادم، أو اترك «تفعيل» مُطفأً."
+
+#: os-openwisp
+msgid "Give the server's address, or leave Enable off."
+msgstr "حدّد عنوان الخادم، أو اترك «تفعيل» مُطفأً."
+
+#: os-openwisp
+msgid "Last address"
+msgstr "آخر عنوان"
+
+#: os-openwisp
+msgid "Make each access point of the server a client (NAS) of Services: FreeRADIUS with the secret below, so the access points the server sets up for WPA-Enterprise can authenticate against this firewall. Needs os-freeradius. The plugin's clients are those it made, named openwisp- and the access point's name, and it adds, changes and removes those alone: a client of yours is never touched, whatever its name; an address one of yours already covers is left to it, and so is an address of this firewall. New clients ask for Message-Authenticator, which every EAP request carries. They follow the server's answer at most once in ten minutes, a change of yours in Services: FreeRADIUS within a minute, and once an hour; a client whose access point the answer no longer has is kept for an hour, and none is taken out when more than half would be - Apply follows the answer as it is. With this off, the plugin off or the plugin removed, its clients are taken out. Each change is a configuration save, and FreeRADIUS is restarted with it."
+msgstr "جعل كل نقطة وصول في الخادم عميلًا (NAS) في «الخدمات: FreeRADIUS» بالسرّ أدناه، لتتمكن نقاط الوصول التي يُعدّها الخادم لـ WPA-Enterprise من المصادقة مقابل جدار الحماية هذا. يحتاج os-freeradius. وعملاء المكوّن الإضافي هم الذين أنشأهم، باسمٍ هو openwisp- يليه اسم نقطة الوصول، وهو يضيفهم ويغيّرهم ويزيلهم وحدهم: فلا يُمسّ عميل من عملائك أبدًا، مهما كان اسمه؛ والعنوان الذي يغطيه أحد عملائك يُترك له، وكذلك عنوان جدار الحماية هذا. ويطلب العملاء الجدد Message-Authenticator، الذي يحمله كل طلب EAP. ويتبعون إجابة الخادم مرة كل عشر دقائق على الأكثر، وتغييرك في «الخدمات: FreeRADIUS» خلال دقيقة، ومرة كل ساعة؛ والعميل الذي لم تعد نقطة وصوله في الإجابة يُبقى ساعة، ولا يُزال أيٌّ منهم إذا كانت الإزالة ستشمل أكثر من النصف - و«تطبيق» يتبع الإجابة كما هي. وعند إطفاء هذا، أو إطفاء المكوّن الإضافي أو إزالته، يُزال عملاؤه. وكل تغيير هو حفظ للإعدادات، ويُعاد تشغيل FreeRADIUS معه."
+
+#: os-openwisp
+msgid "Management address"
+msgstr "عنوان الإدارة"
+
+#: os-openwisp
+msgid "More than this page keeps: the first 5,000 access points and 20,000 clients are shown."
+msgstr "أكثر مما تحتفظ به هذه الصفحة: تُعرض أول 5,000 نقطة وصول و20,000 عميل."
+
+#: os-openwisp
+msgid "No OpenWISP API at this address - check its path:"
+msgstr "لا توجد واجهة OpenWISP API على هذا العنوان - تحقّق من مساره:"
+
+#: os-openwisp
+msgid "OpenWISP"
+msgstr "OpenWISP"
+
+#: os-openwisp
+msgid "OpenWISP server's address, https only, with the path where OpenWISP is served under one: https://openwisp.example.com. Its certificate is checked against the authorities of System: Trust - the root authority of its chain must be there, imported or made in OPNsense, and the server is to send any intermediate one with its certificate - and against the name in this address, so give the name the certificate carries. OpenWISP 24.11 or later: its lists of devices with their health and of Wi-Fi sessions came with it."
+msgstr "عنوان خادم OpenWISP، بـ https فقط، مع المسار حيث يُقدَّم OpenWISP تحت مسار: https://openwisp.example.com. وتُفحص شهادته مقابل المراجع المصدقة في «النظام: الثقة» - فيجب أن يكون المرجع الجذري لسلسلتها هناك، مستوردًا أو منشأً في OPNsense، وعلى الخادم أن يرسل أي مرجع وسيط مع شهادته - ومقابل الاسم في هذا العنوان، فحدّد الاسم الذي تحمله الشهادة. OpenWISP 24.11 أو أحدث: فقوائم الأجهزة مع صحتها وقوائم جلسات Wi-Fi جاءت معه."
+
+#: os-openwisp
+msgid "Organization names could not be read, as the account may not see the organizations:"
+msgstr "تعذّرت قراءة أسماء المؤسسات، إذ لا يُسمح للحساب برؤية المؤسسات:"
+
+#: os-openwisp
+msgid "Organizations: %s."
+msgstr "المؤسسات: %s."
+
+#: os-openwisp
+msgid "Problem or critical"
+msgstr "مشكلة أو حرجة"
+
+#: os-openwisp
+msgid "RADIUS clients could not be put in order:"
+msgstr "تعذّر ترتيب عملاء RADIUS:"
+
+#: os-openwisp
+msgid "RADIUS clients is on without a secret: Settings, RADIUS secret."
+msgstr "«عملاء RADIUS» مفعّل دون سرّ: «الإعدادات»، «سرّ RADIUS»."
+
+#: os-openwisp
+msgid "RADIUS clients is on, but os-freeradius is not installed, so no access point is made a client: it is in System: Firmware: Plugins."
+msgstr "«عملاء RADIUS» مفعّل، لكن os-freeradius غير مثبّت، فلا تُجعل أي نقطة وصول عميلًا: تجده في «النظام: البرنامج الثابت: المكونات الإضافية»."
+
+#: os-openwisp
+msgid "RADIUS secret"
+msgstr "سرّ RADIUS"
+
+#: os-openwisp
+msgid "RADIUS: %s access points are clients of Services: FreeRADIUS."
+msgstr "RADIUS: %s من نقاط الوصول عملاء في «الخدمات: FreeRADIUS»."
+
+#: os-openwisp
+msgid "RADIUS: the access points are made clients of Services: FreeRADIUS after the first read."
+msgstr "RADIUS: تُجعل نقاط الوصول عملاء في «الخدمات: FreeRADIUS» بعد القراءة الأولى."
+
+#: os-openwisp
+msgid "RADIUS: the access points can be made clients of Services: FreeRADIUS (Settings, RADIUS clients); OPNsense can take the server's own RADIUS for its logins in System: Access: Servers."
+msgstr "RADIUS: يمكن جعل نقاط الوصول عملاء في «الخدمات: FreeRADIUS» («الإعدادات»، «عملاء RADIUS»)؛ ويمكن لـ OPNsense أن يعتمد RADIUS الخاص بالخادم لتسجيلات الدخول إليه في «النظام: الوصول: الخوادم»."
+
+#: os-openwisp
+msgid "Read from %s every minute."
+msgstr "يُقرأ من %s كل دقيقة."
+
+#: os-openwisp
+msgid "Read only: the server's REST API is asked, and nothing on the server is changed. Health and clients are as the server last learned them from its checks and from its agent on each access point."
+msgstr "للقراءة فقط: تُسأل واجهة REST API في الخادم، ولا يُغيَّر شيء على الخادم. والصحة والعملاء كما عرفها الخادم آخر مرة من فحوصه ومن وكيله على كل نقطة وصول."
+
+#: os-openwisp
+msgid "Read the access points of the OpenWISP server below, their health and their Wi-Fi clients, once a minute, and show them on this page. Off by default; try the settings with Test connection first. The plugin only reads: nothing on the server is changed, and nothing is asked of it while this is off."
+msgstr "قراءة نقاط الوصول في خادم OpenWISP أدناه، وصحتها وعملاء Wi-Fi فيها، مرة كل دقيقة، وعرضها في هذه الصفحة. مُطفأ افتراضيًا؛ جرّب الإعدادات بـ«اختبار الاتصال» أولًا. والمكوّن الإضافي يقرأ فقط: لا يُغيَّر شيء على الخادم، ولا يُطلب منه شيء ما دام هذا مُطفأً."
+
+#: os-openwisp
+msgid "Read took longer than 40 seconds."
+msgstr "استغرقت القراءة أكثر من 40 ثانية."
+
+#: os-openwisp
+msgid "Seconds each step of a request to the server may take: 5 by default, 2 to 30. A read gives up after 40 seconds in all, so a server that does not answer never holds the page."
+msgstr "الثواني التي قد تستغرقها كل خطوة من طلب إلى الخادم: 5 افتراضيًا، من 2 إلى 30. وتتوقف القراءة بعد 40 ثانية في المجموع، فلا يحبس الصفحةَ أبدًا خادمٌ لا يجيب."
+
+#: os-openwisp
+msgid "Seconds, from 2 to 30."
+msgstr "ثوانٍ، من 2 إلى 30."
+
+#: os-openwisp
+msgid "Secret the access points share with FreeRADIUS - the one the server's template gives them for this firewall: 8 to 128 characters, without a space, a double quote, a dollar sign or a backslash, which FreeRADIUS's configuration cannot hold as they are. Never shown: left empty at a save, the one saved stays."
+msgstr "السرّ الذي تتشاركه نقاط الوصول مع FreeRADIUS - وهو الذي يعطيها إياه قالب الخادم لجدار الحماية هذا: من 8 إلى 128 محرفًا، دون مسافة أو علامة اقتباس مزدوجة أو علامة دولار أو شرطة مائلة عكسية، فإعدادات FreeRADIUS لا تستطيع حملها كما هي. لا يُعرض أبدًا: إن تُرك فارغًا عند الحفظ، يبقى المحفوظ."
+
+#: os-openwisp
+msgid "Server answered with a redirect, which is not followed - give the address it answers at:"
+msgstr "أجاب الخادم بإعادة توجيه، ولا تُتبع - حدّد العنوان الذي يجيب عليه:"
+
+#: os-openwisp
+msgid "Server answered with an error:"
+msgstr "أجاب الخادم بخطأ:"
+
+#: os-openwisp
+msgid "Server could not be reached:"
+msgstr "تعذّر الوصول إلى الخادم:"
+
+#: os-openwisp
+msgid "Server did not answer in time."
+msgstr "لم يُجب الخادم في الوقت المحدد."
+
+#: os-openwisp
+msgid "Server has no monitoring module: it reports no health and no clients."
+msgstr "ليس في الخادم وحدة المراقبة: فلا يُبلغ عن صحة ولا عن عملاء."
+
+#: os-openwisp
+msgid "Server refused the connection:"
+msgstr "رفض الخادم الاتصال:"
+
+#: os-openwisp
+msgid "Server refused the token:"
+msgstr "رفض الخادم الرمز:"
+
+#: os-openwisp
+msgid "Server's answer could not be read:"
+msgstr "تعذّرت قراءة إجابة الخادم:"
+
+#: os-openwisp
+msgid "Server's answer is larger than a read takes:"
+msgstr "إجابة الخادم أكبر مما تقبله القراءة:"
+
+#: os-openwisp
+msgid "Server's certificate is not trusted - System: Trust: Authorities is to hold the root authority of its chain, and the address is to carry the name in it:"
+msgstr "شهادة الخادم غير موثوقة - يجب أن تحوي «النظام: الثقة: المراجع المصدقة» المرجع الجذري لسلسلتها، وأن يحمل العنوانُ الاسمَ الذي فيها:"
+
+#: os-openwisp
+msgid "Server's name could not be resolved:"
+msgstr "تعذّر تحليل اسم الخادم:"
+
+#: os-openwisp
+msgid "Services: OpenWISP"
+msgstr "الخدمات: OpenWISP"
+
+#: os-openwisp
+msgid "Settings has no server or no token."
+msgstr "لا خادم أو لا رمز في «الإعدادات»."
+
+#: os-openwisp
+msgid "Shown: the read of %s - the server has not answered since."
+msgstr "المعروض: قراءة %s - ولم يُجب الخادم منذ ذلك الحين."
+
+#: os-openwisp
+msgid "System's certificate bundle could not be read:"
+msgstr "تعذّرت قراءة حزمة شهادات النظام:"
+
+#: os-openwisp
+msgid "TLS connection failed:"
+msgstr "فشل اتصال TLS:"
+
+#: os-openwisp
+msgid "Test connection"
+msgstr "اختبار الاتصال"
+
+#: os-openwisp
+msgid "Test saves Server, API token and Timeout, then tries them; while OpenWISP is on, they are read from the next minute. Enable and RADIUS clients are put in force by Apply."
+msgstr "يحفظ «اختبار» «الخادم» و«رمز API» و«المهلة»، ثم يجرّبها؛ وما دام OpenWISP مفعّلًا، تُقرأ من الدقيقة التالية. أما «تفعيل» و«عملاء RADIUS» فيجعلهما «تطبيق» ساريين."
+
+#: os-openwisp
+msgid "The server's last answer would take out %s of them, more than half: none is taken out until Apply."
+msgstr "ستُزيل آخر إجابة للخادم %s منهم، أي أكثر من النصف: فلا يُزال أي منهم حتى «تطبيق»."
+
+#: os-openwisp
+msgid "This firewall's configuration could not be read; try again."
+msgstr "تعذّرت قراءة إعدادات جدار الحماية هذا؛ حاول مرة أخرى."
+
+#: os-openwisp
+msgid "Token as the server gives it: 8 to 512 letters, digits or signs, no space."
+msgstr "الرمز كما يعطيه الخادم: من 8 إلى 512 حرفًا أو رقمًا أو رمزًا، دون مسافة."
+
+#: os-openwisp
+msgid "What was read could not be kept:"
+msgstr "تعذّر الاحتفاظ بما قُرئ:"
+
+#: os-openwisp
+msgid "Which address of each access point its client is given. FreeRADIUS knows a client by the address its requests come from, so choose the one the access points send from to this firewall. Last address: where the server last saw each one - its own address where the server reaches the access points without NAT. Management address: the one the server reaches each one by. Where the access points reach the server through this firewall's NAT, the last address the server sees is this firewall's own, which the plugin leaves out."
+msgstr "أي عنوان لكل نقطة وصول يُعطى لعميلها. يعرف FreeRADIUS العميل بالعنوان الذي تأتي منه طلباته، فاختر العنوان الذي ترسل منه نقاط الوصول إلى جدار الحماية هذا. آخر عنوان: حيث رأى الخادم كلًّا منها آخر مرة - وهو عنوانها نفسه حيث يصل الخادم إلى نقاط الوصول دون NAT. عنوان الإدارة: العنوان الذي يصل به الخادم إلى كلٍّ منها. وحيث تصل نقاط الوصول إلى الخادم عبر NAT في جدار الحماية هذا، يكون آخر عنوان يراه الخادم هو عنوان جدار الحماية هذا نفسه، الذي يستبعده المكوّن الإضافي."
+
+#: os-openwisp
+msgid "Your own clients with a name beginning openwisp-, left as they are: %s."
+msgstr "عملاؤك أنت الذين يبدأ اسمهم بـ openwisp-، وقد تُركوا كما هم: %s."
+
+#: os-openwisp
+msgid "a server and a token are needed"
+msgstr "يلزم خادم ورمز"
+
+#: os-openwisp
+msgid "client %s"
+msgstr "العميل %s"
+
+#: os-openwisp
+msgid "connected"
+msgstr "متصل"
+
+#: os-openwisp
+msgid "covered by your client %s"
+msgstr "يغطيه عميلك %s"
+
+#: os-openwisp
+msgid "deactivating"
+msgstr "قيد التعطيل"
+
+#: os-openwisp
+msgid "first read within a minute"
+msgstr "أول قراءة خلال دقيقة"
+
+#: os-openwisp
+msgid "health not reported"
+msgstr "لم يُبلَّغ عن الصحة"
+
+#: os-openwisp
+msgid "modified"
+msgstr "معدّلة"
+
+#: os-openwisp
+msgid "no monitoring on the server"
+msgstr "لا مراقبة على الخادم"
+
+#: os-openwisp
+msgid "no read since %s"
+msgstr "لا قراءة منذ %s"
+
+#: os-openwisp
+msgid "nothing is read"
+msgstr "لا يُقرأ شيء"
+
+#: os-openwisp
+msgid "ok"
+msgstr "سليم"
+
+#: os-openwisp
+msgid "on %s access points"
+msgstr "على %s من نقاط الوصول"
+
+#: os-openwisp
+msgid "problem"
+msgstr "مشكلة"
+
+#: os-openwisp
+msgid "read at %s"
+msgstr "قُرئ في %s"
+
+#: os-openwisp
+msgid "shares the address of %s"
+msgstr "يشارك عنوان %s"
+
+#: os-openwisp
+msgid "this firewall's address %s, left out"
+msgstr "عنوان جدار الحماية هذا %s، مستبعد"
+
+#: os-openwisp
+msgid "Each access point the OpenWISP server manages, as it was last read."
+msgstr "كل نقطة وصول يديرها خادم OpenWISP، كما قُرئت آخر مرة."
+
+#: os-openwisp
+msgid "Each client on the access points, as the server last learned it."
+msgstr "كل عميل على نقاط الوصول، كما عرفه الخادم آخر مرة."
+
+#: os-openwisp
+msgid "No access point yet: the server lists none that this account can see."
+msgstr "لا نقطة وصول بعد: لا يذكر الخادم أي نقطة يمكن أن يراها هذا الحساب."
+
+#: os-openwisp
+msgid "No client is on the access points now."
+msgstr "لا عميل على نقاط الوصول الآن."
+
+#: os-openwisp
+msgid "No server or no token is set: fill in Server and API token in Settings, then Apply."
+msgstr "لم يُضبط خادم أو رمز: املأ «الخادم» و«رمز API» في «الإعدادات»، ثم «تطبيق»."
+
+#: os-openwisp
+msgid "Nothing read yet: the first read comes within a minute."
+msgstr "لم يُقرأ شيء بعد: تأتي أول قراءة خلال دقيقة."
+
+#: os-openwisp
+msgid "Nothing read yet: the server does not answer, as the Server card says."
+msgstr "لم يُقرأ شيء بعد: الخادم لا يجيب، كما تقول بطاقة «الخادم»."
+
+#: os-openwisp
+msgid "OpenWISP is off: turn it on in Settings."
+msgstr "OpenWISP مُطفأ: فعّله في «الإعدادات»."
+
+#: os-xgs-npu
+msgid "%s association"
+msgid_plural "%s associations"
+msgstr[0] "لا ارتباطات"
+msgstr[1] "ارتباط واحد"
+msgstr[2] "ارتباطان"
+msgstr[3] "%s ارتباطات"
+msgstr[4] "%s ارتباطًا"
+msgstr[5] "%s ارتباط"
+
+#: os-xgs-npu
+msgid "Suricata at its own limits"
+msgstr "Suricata عند حدوده"
+
+#: os-xgs-npu
+msgid "What Suricata does while it runs and reaches one of its own limits - the memory it keeps for connections, streams or reassembly is full, a connection is taken up midway, an application-layer parser fails: its exception policy, read from the files it starts with (suricata.yaml and conf.d). Drop when the inspection stops is for a Suricata that is not reading at all; this is for one that is. drop-flow drops the frame and the rest of its connection, so new connections fail while a memory limit holds; drop-packet drops the frame; ignore, pass-packet, pass-flow and bypass let traffic through with less inspection or none; auto drops in IPS mode. One setting covers every limit unless a line below it sets one limit apart. This plugin sets none of them, and in IDS mode Suricata drops nothing whatever they say."
+msgstr "ما يفعله Suricata وهو يعمل حين يبلغ أحد حدوده - امتلاء الذاكرة التي يحفظها للاتصالات أو للتدفقات أو لإعادة التجميع، أو التقاط اتصال من منتصفه، أو إخفاق محلّل لطبقة التطبيقات: سياسة الاستثناء عنده، مقروءة من الملفات التي يبدأ بها (suricata.yaml وconf.d). «الإسقاط عند توقف الفحص» لـ Suricata لا يقرأ أصلًا؛ وهذا لـ Suricata يقرأ. drop-flow يُسقط الإطار وبقية اتصاله، فتفشل الاتصالات الجديدة ما دام حدّ الذاكرة قائمًا؛ وdrop-packet يُسقط الإطار؛ وignore وpass-packet وpass-flow وbypass تمرّر حركة المرور بفحص أقل أو بلا فحص؛ وauto يُسقط في وضع IPS. إعداد واحد يشمل كل الحدود ما لم يضبط سطر تحته حدًّا واحدًا على حدة. لا تضبط هذه الإضافة شيئًا منها، وفي وضع IDS لا يُسقط Suricata شيئًا مهما قالت."
+
+#: os-xgs-npu
+msgid "The files Suricata starts with could not be read."
+msgstr "تعذّرت قراءة الملفات التي يبدأ بها Suricata."
+
+#: os-xgs-npu
+msgid "drops the frame and the rest of its connection"
+msgstr "يُسقط الإطار وبقية اتصاله"
+
+#: os-xgs-npu
+msgid "drops the frame"
+msgstr "يُسقط الإطار"
+
+#: os-xgs-npu
+msgid "drops the frame and rejects its connection"
+msgstr "يُسقط الإطار ويرفض اتصاله"
+
+#: os-xgs-npu
+msgid "lets the connection through without inspecting the rest of it"
+msgstr "يمرّر الاتصال دون فحص بقيته"
+
+#: os-xgs-npu
+msgid "lets the frame through uninspected"
+msgstr "يمرّر الإطار دون فحص"
+
+#: os-xgs-npu
+msgid "goes on, and what it could not inspect passes"
+msgstr "يستمر، ويمرّ ما لم يتمكن من فحصه"
+
+#: os-xgs-npu
+msgid "in IPS mode drops the connection, or the frame where it cannot"
+msgstr "في وضع IPS يُسقط الاتصال، أو الإطار حيث لا يستطيع ذلك"
+
+#: os-xgs-npu
+msgid "For every limit:"
+msgstr "لكل الحدود:"
+
+#: os-xgs-npu
+msgid "not set in its files, so its own default applies"
+msgstr "غير مضبوط في ملفاته، فيسري افتراضيّه"
+
+#: os-xgs-npu
+msgid "Set apart for one limit:"
+msgstr "مضبوط على حدة لحدّ واحد:"
