@@ -71744,3 +71744,275 @@ msgstr "المواقع المنشورة هنا، ويُفحص كل طلب قبل
 #: os-modsecurity
 msgid "What the rules found, the newest first."
 msgstr "ما وجدته القواعد، الأحدث أولًا."
+
+#: os-pimd
+msgid "A TTL from 1 to 255."
+msgstr "قيمة TTL من 1 إلى 255."
+
+#: os-pimd
+msgid "A fixed address"
+msgstr "عنوان ثابت"
+
+#: os-pimd
+msgid "A group range inside 224.0.0.0/4, such as 239.0.0.0/8."
+msgstr "نطاق مجموعات داخل 224.0.0.0/4، مثل 239.0.0.0/8."
+
+#: os-pimd
+msgid "A group range with its length, such as 239.0.0.0/8."
+msgstr "نطاق مجموعات مع طوله، مثل 239.0.0.0/8."
+
+#: os-pimd
+msgid "A multicast packet leaves by this interface only when its TTL is above this value. 1, pimd's own: every packet that may still be routed. A higher value keeps a stream sent with a small TTL inside the networks it was meant for."
+msgstr "لا تخرج حزمة البث المتعدد من هذه الواجهة إلا إذا كانت قيمة TTL فيها أعلى من هذه القيمة. والقيمة 1، وهي قيمة pimd نفسه: كل حزمة لا يزال توجيهها ممكنًا. والقيمة الأعلى تُبقي التدفق المرسل بقيمة TTL صغيرة داخل الشبكات التي أُرسل إليها."
+
+#: os-pimd
+msgid "A unicast IPv4 address, not a group, 0.0.0.0 or 255.255.255.255."
+msgstr "عنوان IPv4 أحادي البث، لا مجموعة، ولا 0.0.0.0 أو 255.255.255.255."
+
+#: os-pimd
+msgid "Allow access to PIM multicast routing: pimd's interfaces, rendezvous point and service, its neighbours and routes"
+msgstr "السماح بالوصول إلى توجيه البث المتعدد عبر PIM: واجهات pimd ونقطة الالتقاء والخدمة، وجيرانه ومساراته"
+
+#: os-pimd
+msgid "An IPv4 address."
+msgstr "عنوان IPv4."
+
+#: os-pimd
+msgid "An interface pimd runs on: it speaks PIM to the routers there, asks its hosts by IGMP which groups they want, and forwards those groups' streams to them. It needs an IPv4 address."
+msgstr "واجهة يعمل عليها pimd: يتخاطب عبر PIM مع الموجّهات المتصلة بها، ويسأل مضيفيها عبر IGMP عن المجموعات التي يريدونها، ويعيد توجيه تدفقات تلك المجموعات إليهم. وتحتاج إلى عنوان IPv4."
+
+#: os-pimd
+msgid "Applied."
+msgstr "طُبِّق."
+
+#: os-pimd
+msgid "Apply did not finish: the system log says why."
+msgstr "لم يكتمل «تطبيق»: يذكر سجل النظام السبب."
+
+#: os-pimd
+msgid "As a candidate: the interface whose address this firewall announces, one of those switched on in the Interfaces tab."
+msgstr "بصفته مرشحًا: الواجهة التي يعلن جدار الحماية هذا عنوانها، وهي إحدى الواجهات المفعّلة في تبويب «الواجهات»."
+
+#: os-pimd
+msgid "Candidate interface"
+msgstr "واجهة الترشح"
+
+#: os-pimd
+msgid "Candidate interface is not one of those switched on in the Interfaces tab."
+msgstr "واجهة الترشح ليست من الواجهات المفعّلة في تبويب «الواجهات»."
+
+#: os-pimd
+msgid "Choose the interface whose address this firewall announces."
+msgstr "اختر الواجهة التي يعلن جدار الحماية هذا عنوانها."
+
+#: os-pimd
+msgid "DR priority"
+msgstr "أولوية DR"
+
+#: os-pimd
+msgid "Designated router"
+msgstr "الموجّه المعيَّن"
+
+#: os-pimd
+msgid "Edit interface"
+msgstr "تعديل الواجهة"
+
+#: os-pimd
+msgid "Give the rendezvous point's address, or make this firewall a candidate."
+msgstr "أدخل عنوان نقطة الالتقاء، أو اجعل جدار الحماية هذا مرشحًا."
+
+#: os-pimd
+msgid "Groups joined"
+msgstr "المجموعات المنضمّ إليها"
+
+#: os-pimd
+msgid "Groups the rendezvous point serves, such as 239.0.0.0/8. Empty: every group, 224.0.0.0/4. The source-specific range 232.0.0.0/8 needs no rendezvous point."
+msgstr "المجموعات التي تخدمها نقطة الالتقاء، مثل 239.0.0.0/8. فارغ: كل المجموعات، 224.0.0.0/4. ونطاق المصدر المحدد 232.0.0.0/8 لا يحتاج إلى نقطة التقاء."
+
+#: os-pimd
+msgid "Hello"
+msgstr "Hello"
+
+#: os-pimd
+msgid "Hold time"
+msgstr "مدة الاحتفاظ"
+
+#: os-pimd
+msgid "IGMP version"
+msgstr "إصدار IGMP"
+
+#: os-pimd
+msgid "Last reported by"
+msgstr "آخر من أبلغ عنها"
+
+#: os-pimd
+msgid "Neighbours"
+msgstr "الجيران"
+
+#: os-pimd
+msgid "None."
+msgstr "لا شيء."
+
+#: os-pimd
+msgid "PIM Multicast"
+msgstr "البث المتعدد عبر PIM"
+
+#: os-pimd
+msgid "PIM Multicast is off: pimd does not run and no multicast is routed."
+msgstr "البث المتعدد عبر PIM مُطفأ: لا يعمل pimd ولا يُوجَّه أي بث متعدد."
+
+#: os-pimd
+msgid "PIM multicast routing (pimd)"
+msgstr "توجيه البث المتعدد عبر PIM (pimd)"
+
+#: os-pimd
+msgid "PIM routers next to this one"
+msgstr "موجّهات PIM المجاورة لهذا الموجّه"
+
+#: os-pimd
+msgid "Rendezvous point"
+msgstr "نقطة الالتقاء"
+
+#: os-pimd
+msgid "Rendezvous point address"
+msgstr "عنوان نقطة الالتقاء"
+
+#: os-pimd
+msgid "Rendezvous point for a fixed address: one of this firewall's own addresses, or another router's."
+msgstr "نقطة الالتقاء عند اختيار عنوان ثابت: أحد عناوين جدار الحماية هذا، أو عنوان موجّه آخر."
+
+#: os-pimd
+msgid "Rendezvous points"
+msgstr "نقاط الالتقاء"
+
+#: os-pimd
+msgid "Run pimd, which routes IPv4 multicast between the interfaces of the Interfaces tab by PIM-SM. Off by default. On, it needs two interfaces at least, and a pass rule of yours for the stream on its source's interface; PIM and IGMP on the chosen interfaces are passed by the plugin's own rules."
+msgstr "تشغيل pimd، الذي يوجّه البث المتعدد لـ IPv4 بين واجهات تبويب «الواجهات» عبر PIM-SM. مُطفأ افتراضيًا. وحين يُفعَّل يحتاج إلى واجهتين على الأقل، وإلى قاعدة سماح منك للتدفق على واجهة مصدره؛ أما PIM وIGMP على الواجهات المختارة فتمرّرهما قواعد المكوّن الإضافي نفسه."
+
+#: os-pimd
+msgid "Services: PIM Multicast"
+msgstr "الخدمات: البث المتعدد عبر PIM"
+
+#: os-pimd
+msgid "Switch on two interfaces at least in the Interfaces tab: pimd does not start with fewer."
+msgstr "فعّل واجهتين على الأقل في تبويب «الواجهات»: لا يبدأ pimd بأقل من ذلك."
+
+#: os-pimd
+msgid "TTL threshold"
+msgstr "عتبة TTL"
+
+#: os-pimd
+msgid "This firewall, as a candidate"
+msgstr "جدار الحماية هذا، بصفته مرشحًا"
+
+#: os-pimd
+msgid "This interface is in the list already."
+msgstr "هذه الواجهة موجودة في القائمة بالفعل."
+
+#: os-pimd
+msgid "Up / expires"
+msgstr "مدة التشغيل / تنتهي بعد"
+
+#: os-pimd
+msgid "Where the routers of the networks meet the sources of a group. A fixed address: every PIM router of the networks is given the same one. This firewall, as a candidate: it offers itself through the bootstrap router election, and the routers learn the winner by PIM."
+msgstr "حيث تلتقي موجّهات الشبكات بمصادر المجموعة. عنوان ثابت: يُعطى كل موجّه PIM في الشبكات العنوان نفسه. جدار الحماية هذا، بصفته مرشحًا: يرشّح نفسه عبر انتخاب موجّه التمهيد (BSR)، وتعرف الموجّهات الفائز عبر PIM."
+
+#: os-pimd
+msgid "Without os-xgs-npu pf alone carries the traffic."
+msgstr "دون os-xgs-npu يحمل pf وحده الحركة."
+
+#: os-pimd
+msgid "as pimd has it"
+msgstr "كما لدى pimd"
+
+#: os-pimd
+msgid "from the settings"
+msgstr "من الإعدادات"
+
+#: os-pimd
+msgid "groups joined on the interfaces"
+msgstr "مجموعات منضمّ إليها على الواجهات"
+
+#: os-pimd
+msgid "nothing is routed"
+msgstr "لا يُوجَّه شيء"
+
+#: os-pimd
+msgid "os-xgs-npu is installed: its fast path leaves a routed multicast stream to the host."
+msgstr "os-xgs-npu مثبّت: مساره السريع يترك تدفق البث المتعدد الموجَّه للمضيف."
+
+#: os-pimd
+msgid "pimctl could not be run, or the status script failed."
+msgstr "تعذّر تشغيل pimctl، أو فشل سكربت الحالة."
+
+#: os-pimd
+msgid "pimctl did not answer in time."
+msgstr "لم يُجب pimctl في الوقت المحدد."
+
+#: os-pimd
+msgid "pimctl gave an answer that could not be read."
+msgstr "أعطى pimctl إجابة تعذّرت قراءتها."
+
+#: os-pimd
+msgid "pimctl is not installed: the package pimd is missing."
+msgstr "pimctl غير مثبّت: الحزمة pimd غير موجودة."
+
+#: os-pimd
+msgid "pimctl refused a question."
+msgstr "رفض pimctl سؤالًا."
+
+#: os-pimd
+msgid "pimd"
+msgstr "pimd"
+
+#: os-pimd
+msgid "pimd is not running: its socket is not there."
+msgstr "pimd لا يعمل: مقبسه غير موجود."
+
+#: os-pimd
+msgid "pimd knows none yet"
+msgstr "لا يعرف pimd أيًّا منها بعد"
+
+#: os-pimd
+msgid "pimd runs on these interfaces only, two at least. The plugin passes PIM and IGMP in on them with rules of its own; the stream itself needs a pass rule of yours on its source's interface, as any traffic through the firewall."
+msgstr "يعمل pimd على هذه الواجهات فقط، اثنتين على الأقل. ويمرّر المكوّن الإضافي PIM وIGMP الواردين عليها بقواعد خاصة به؛ أما التدفق نفسه فيحتاج إلى قاعدة سماح منك على واجهة مصدره، كأي حركة عبر جدار الحماية."
+
+#: os-pimd
+msgid "No PIM router has answered on these interfaces yet."
+msgstr "لم يُجب أي موجّه PIM على هذه الواجهات بعد."
+
+#: os-pimd
+msgid "No host has joined a group on these interfaces yet."
+msgstr "لم ينضمّ أي مضيف إلى مجموعة على هذه الواجهات بعد."
+
+#: os-pimd
+msgid "No interface yet: add two with the + button, then Apply."
+msgstr "لا واجهة بعد: أضف اثنتين بالزر +، ثم «تطبيق»."
+
+#: os-pimd
+msgid "No multicast route yet: one is made when a source sends to a group joined here."
+msgstr "لا مسار للبث المتعدد بعد: يُنشأ المسار حين يرسل مصدرٌ إلى مجموعة منضمّ إليها هنا."
+
+#: os-pimd
+msgid "No rendezvous point is known yet."
+msgstr "لا تُعرف أي نقطة التقاء بعد."
+
+#: os-pimd
+msgid "PIM Multicast is off: turn it on in Settings."
+msgstr "البث المتعدد عبر PIM مُطفأ: فعّله في «الإعدادات»."
+
+#: os-pimd
+msgid "The interfaces pimd runs on."
+msgstr "الواجهات التي يعمل عليها pimd."
+
+#: os-pimd
+msgid "What pimd has now, as pimctl reads it."
+msgstr "ما لدى pimd الآن، كما يقرؤه pimctl."
+
+#: os-pimd
+msgid "pimd is not running: its card says why."
+msgstr "لا يعمل pimd: تذكر بطاقته السبب."
+
+#: os-pimd
+msgid "pimd runs on no interface yet."
+msgstr "لا يعمل pimd على أي واجهة بعد."
