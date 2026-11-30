@@ -69491,3 +69491,239 @@ msgstr "HTTP العادي"
 #: os-modsecurity
 msgid "signed release, %s"
 msgstr "إصدار موقَّع، %s"
+
+#: os-blocklists
+msgid "%s addresses held by the policies now"
+msgstr "%s عنوان تشمله السياسات الآن"
+
+#: os-blocklists
+msgid "%s addresses not given to Unbound DNS, %s for a category and a family at most: by server name alone"
+msgstr "%s عنوان لم يُعطَ لـ Unbound DNS، إذ الحد الأقصى %s لكل فئة وعائلة عناوين: لا يُحظر إلا حسب اسم الخادم"
+
+#: os-blocklists
+msgid "%s categories kept for the web policies by user"
+msgstr "%s فئة محفوظة لسياسات الويب حسب المستخدم"
+
+#: os-blocklists
+msgid "%s connections cut now, %s in all"
+msgstr "%s اتصال قُطع الآن، و%s إجمالًا"
+
+#: os-blocklists
+msgid "%s dropped in hardware now"
+msgstr "%s أُسقط في العتاد الآن"
+
+#: os-blocklists
+msgid "Addresses now"
+msgstr "العناوين الآن"
+
+#: os-blocklists
+msgid "Addresses now: those User Identity maps to the users of the policy now - for a policy of one user, whether that user is logged on, shown to whoever may see this page. Cut by name: the connections cut for it by their server name. By DNS, a mapping reaches Unbound DNS within about six minutes. By server name, the Intrusion Detection must log TLS with the server name - Services: Intrusion Detection: Administration, advanced mode: Enable eve TLS logging, and sni in Eve TLS custom logging (with ja4 there too where JA4 fingerprints are cut), or Eve TLS extended logging, which writes the certificates of every connection too. Either way its log keeps the server names of every client, in a policy or not, for as long as the Intrusion Detection keeps its logs. It must listen on the interfaces the users are on; QUIC and a hidden server name (Encrypted Client Hello) are not read."
+msgstr "«العناوين الآن»: العناوين التي تربطها هوية المستخدم الآن بمستخدمي السياسة - وفي سياسة لمستخدم واحد، يُظهر ذلك هل هو مسجَّل الدخول، لكل من يحق له رؤية هذه الصفحة. «المقطوع حسب الاسم»: الاتصالات التي قُطعت لها حسب اسم الخادم. وعبر DNS، يصل الربط إلى Unbound DNS خلال نحو ست دقائق. وحسب اسم الخادم، يجب أن يسجّل كشف التسلل TLS مع اسم الخادم - الخدمات: كشف التسلل: الإدارة، الوضع المتقدم: «تفعيل تسجيل eve TLS»، وsni في «Eve TLS: التسجيل المخصص» (ومعه ja4 هناك أيضًا حيث تُقطع الاتصالات ببصمات JA4)، أو «Eve TLS: التسجيل الموسّع»، الذي يكتب أيضًا شهادات كل اتصال. وفي الحالتين يحفظ سجله أسماء الخوادم لكل عميل، أكان في سياسة أم لا، طوال المدة التي يحفظ فيها كشف التسلل سجلاته. ويجب أن يستمع على الواجهات التي عليها المستخدمون؛ ولا يُقرأ QUIC ولا اسم الخادم المخفي (Encrypted Client Hello)."
+
+#: os-blocklists
+msgid "By DNS"
+msgstr "عبر DNS"
+
+#: os-blocklists
+msgid "By server name"
+msgstr "حسب اسم الخادم"
+
+#: os-blocklists
+msgid "Cut by name"
+msgstr "المقطوع حسب الاسم"
+
+#: os-blocklists
+msgid "Each policy blocks its groups and users of User Identity from its web categories: by DNS, at the addresses User Identity maps to them now, and by cutting their TLS connections to a name of those categories, read from the TLS log of the Intrusion Detection. An address User Identity maps to one user is held as that user, with all that reaches the firewall from it - the devices behind a router or NAT inside the network, the clients of a proxy or of a DNS forwarder: put such machines in Never map of User Identity. Never held: an address it marks shared, an address of the firewall itself, and its gateways, DNS servers and VPN peers. The exceptions of the Web categories tab apply here too."
+msgstr "تحظر كل سياسة فئاتِ الويب الخاصة بها على مجموعاتها ومستخدميها من هوية المستخدم: عبر DNS، على العناوين التي تربطها بهم هوية المستخدم الآن، وبقطع اتصالات TLS التي يفتحونها إلى اسم من تلك الفئات، يُقرأ من سجل TLS في كشف التسلل. والعنوان الذي تربطه هوية المستخدم بمستخدم واحد يُعامَل على أنه ذلك المستخدم، مع كل ما يصل منه إلى جدار الحماية - الأجهزة خلف موجّه أو NAT داخل الشبكة، وعملاء الوكيل أو معيد توجيه DNS: ضع هذه الأجهزة في «لا تُربط أبداً» في هوية المستخدم. ولا تشمل السياسات أبدًا: عنوانًا تَسِمه هوية المستخدم بأنه مشترك، ولا عنوانًا لجدار الحماية نفسه، ولا بواباته وخوادم DNS ونظراء VPN لديه. واستثناءات تبويب «فئات الويب» تسري هنا أيضًا."
+
+#: os-blocklists
+msgid "Edit a web policy"
+msgstr "تعديل سياسة ويب"
+
+#: os-blocklists
+msgid "Held now"
+msgstr "المشمول الآن"
+
+#: os-blocklists
+msgid "Open User Identity"
+msgstr "فتح هوية المستخدم"
+
+#: os-blocklists
+msgid "Saved. The policies reach Unbound DNS in the background, within a minute or two; the cut by server name takes them within seconds."
+msgstr "تم الحفظ. تصل السياسات إلى Unbound DNS في الخلفية، خلال دقيقة أو دقيقتين؛ ويأخذ بها القطع حسب اسم الخادم خلال ثوانٍ."
+
+#: os-blocklists
+msgid "Unbound DNS knows a client by the address its query comes from, so by DNS a policy holds only a client that asks Unbound itself. A domain member that asks its domain controllers, as an Active Directory network usually has it, reaches Unbound through them and is not filtered by DNS: point the DNS of the members at the firewall and, in Unbound DNS: Query Forwarding, forward the domain, the _msdcs zone of its forest and its reverse zones to the domain controllers - or rely on the cut by server name. A client that asks another resolver, or uses DNS over HTTPS, is not filtered by DNS either."
+msgstr "يعرف Unbound DNS العميل بالعنوان الذي يأتي منه استعلامه، فلا تشمل السياسة عبر DNS إلا عميلًا يسأل Unbound نفسه. والجهاز العضو في النطاق الذي يسأل متحكمات نطاقه، كما هو المعتاد في شبكة Active Directory، يصل إلى Unbound من خلالها فلا تشمله التصفية عبر DNS: وجِّه DNS لدى الأجهزة الأعضاء إلى جدار الحماية، وفي Unbound DNS: تحويل الاستعلامات، حوِّل النطاق ومنطقة _msdcs لغابته (forest) ومناطقه العكسية إلى متحكمات النطاق - أو اعتمد على القطع حسب اسم الخادم. والعميل الذي يسأل محلّلًا آخر، أو يستعمل DNS عبر HTTPS، لا تشمله التصفية عبر DNS كذلك."
+
+#: os-blocklists
+msgid "User Identity (os-useridentity) is not installed: a policy is for its groups and users, so none can be chosen, and no policy holds anyone."
+msgstr "هوية المستخدم (os-useridentity) غير مثبّتة: السياسة تخص مجموعاتها ومستخدميها، فلا يمكن اختيار أيٍّ منهم، ولا تشمل أي سياسة أحدًا."
+
+#: os-blocklists
+msgid "User Identity (os-useridentity) is not installed: no policy holds anyone"
+msgstr "هوية المستخدم (os-useridentity) غير مثبّتة: لا تشمل أي سياسة أحدًا"
+
+#: os-blocklists
+msgid "User Identity is off: no policy holds anyone"
+msgstr "هوية المستخدم مُطفأة: لا تشمل أي سياسة أحدًا"
+
+#: os-blocklists
+msgid "Web policies"
+msgstr "سياسات الويب"
+
+#: os-blocklists
+msgid "addresses given to Unbound DNS"
+msgstr "عنوان أُعطي لـ Unbound DNS"
+
+#: os-blocklists
+msgid "addresses of their users, as User Identity maps them now"
+msgstr "عنوان لمستخدمي السياسات، كما تربطها هوية المستخدم الآن"
+
+#: os-blocklists
+msgid "entries"
+msgstr "إدخال"
+
+#: os-blocklists
+msgid "for the web policies by user"
+msgstr "لسياسات الويب حسب المستخدم"
+
+#: os-blocklists
+msgid "how many were dropped in hardware now is not known (the system log says why)"
+msgstr "لا يُعرف كم أُسقط في العتاد الآن (يذكر سجل النظام السبب)"
+
+#: os-blocklists
+msgid "last changed %s"
+msgstr "آخر تغيير في %s"
+
+#: os-blocklists
+msgid "no Query Forwarding of Unbound DNS goes to the domain controllers of User Identity: domain members that ask their domain controllers for DNS - the usual setting of an Active Directory network - reach Unbound from those, and by DNS no policy holds them. Point their DNS at the firewall and forward the domain's zones to the domain controllers there, or rely on the cut by server name"
+msgstr "لا يذهب شيء من «تحويل الاستعلامات» في Unbound DNS إلى متحكمات النطاق في هوية المستخدم: الأجهزة الأعضاء في النطاق التي تسأل متحكمات نطاقها عن DNS - وهو الإعداد المعتاد في شبكة Active Directory - تصل إلى Unbound من تلك المتحكمات، فلا تشملها أي سياسة عبر DNS. وجِّه DNS لديها إلى جدار الحماية وحوِّل هناك مناطق النطاق إلى متحكمات النطاق، أو اعتمد على القطع حسب اسم الخادم"
+
+#: os-blocklists
+msgid "off: nothing is cut by server name"
+msgstr "مُطفأ: لا يُقطع شيء حسب اسم الخادم"
+
+#: os-blocklists
+msgid "the IPv4 TLS lines read come only from the firewall's own address: the Intrusion Detection sees the users after NAT, so none of their IPv4 connections is cut by server name - add the interfaces they are on to its Interfaces"
+msgstr "أسطر TLS المقروءة في IPv4 لا تأتي إلا من عنوان جدار الحماية نفسه: إذ يرى كشف التسلل المستخدمين بعد NAT، فلا يُقطع أي من اتصالاتهم في IPv4 حسب اسم الخادم - أضف الواجهات التي هم عليها إلى «الواجهات» فيه"
+
+#: os-blocklists
+msgid "the Intrusion Detection does not log TLS (Enable eve TLS logging): no server name is read"
+msgstr "كشف التسلل لا يسجّل TLS («تفعيل تسجيل eve TLS»): لا يُقرأ أي اسم خادم"
+
+#: os-blocklists
+msgid "the Intrusion Detection is off: no server name is read, so nothing is cut by it"
+msgstr "كشف التسلل مُطفأ: لا يُقرأ أي اسم خادم، فلا يُقطع به شيء"
+
+#: os-blocklists
+msgid "the Intrusion Detection listens only on interfaces that lead to a gateway (its Interfaces, WAN by default): it sees the users' IPv4 connections after NAT, from the firewall's own address, so none of them is cut by server name - add the interfaces the users are on"
+msgstr "كشف التسلل لا يستمع إلا على واجهات تؤدي إلى بوابة («الواجهات» فيه، وهي WAN افتراضيًا): فهو يرى اتصالات المستخدمين في IPv4 بعد NAT، آتيةً من عنوان جدار الحماية نفسه، ولذلك لا يُقطع أي منها حسب اسم الخادم - أضف الواجهات التي عليها المستخدمون"
+
+#: os-blocklists
+msgid "the TLS log of the Intrusion Detection has no server name: add sni to Eve TLS custom logging, or turn on Eve TLS extended logging, which writes the certificates too"
+msgstr "سجل TLS في كشف التسلل لا يحوي اسم الخادم: أضف sni إلى «Eve TLS: التسجيل المخصص»، أو فعِّل «Eve TLS: التسجيل الموسّع»، الذي يكتب الشهادات أيضًا"
+
+#: os-blocklists
+msgid "the firewall addresses could not be read: no policy holds anyone"
+msgstr "تعذّرت قراءة عناوين جدار الحماية: لا تشمل أي سياسة أحدًا"
+
+#: os-blocklists
+msgid "the firewall addresses could not be read: nothing is cut"
+msgstr "تعذّرت قراءة عناوين جدار الحماية: لا يُقطع شيء"
+
+#: os-blocklists
+msgid "the groups of User Identity could not be read: no group row holds anyone"
+msgstr "تعذّرت قراءة مجموعات هوية المستخدم: لا يشمل أي صف مجموعة أحدًا"
+
+#: os-blocklists
+msgid "the map of User Identity could not be read"
+msgstr "تعذّرت قراءة خريطة هوية المستخدم"
+
+#: os-blocklists
+msgid "the map of User Identity is of a form not known here"
+msgstr "خريطة هوية المستخدم بصيغة غير معروفة هنا"
+
+#: os-blocklists
+msgid "the rebuild of the Unbound blocklist is owed to the next run"
+msgstr "إعادة بناء قائمة حظر Unbound مؤجلة إلى التشغيل التالي"
+
+#: os-blocklists
+msgid "the web policies by user"
+msgstr "سياسات الويب حسب المستخدم"
+
+#: os-blocklists
+msgid "Web policies by user"
+msgstr "سياسات الويب حسب المستخدم"
+
+#: os-blocklists
+msgid "Block the users of each policy below from its web categories, by who they are rather than by their address: their addresses are those User Identity (os-useridentity) maps to them now, from the logons its domain controllers saw. By DNS, through the Unbound blocklist of OPNsense itself - a policy of this plugin's for their addresses, ahead of the policy for every client, which holds only a client that asks Unbound itself: a domain member that asks its domain controllers for DNS is not filtered by it (the line under By DNS says what to do) - and by the server name their TLS clients ask for, read from the TLS log of the Intrusion Detection: a connection to a name of a category blocked for its user is cut within seconds. An address User Identity maps to a single user now, through a group or a user switched on there, is held as that user's, with all that reaches the firewall from it - the devices behind a router or NAT inside the network, the clients of a proxy or of a DNS forwarder: put such machines in Never map of User Identity. Never one it marks shared, nor the firewall's own or one it depends on: its gateways, DNS servers and VPN peers. The exceptions of the Web categories tab apply here too. Off by default; off, or Block Lists off, nothing of it applies."
+msgstr "حظر فئات الويب الخاصة بكل سياسة أدناه على مستخدميها، بحسب هويتهم لا بحسب عناوينهم: فعناوينهم هي التي تربطها بهم هوية المستخدم (os-useridentity) الآن، من حالات الدخول التي رأتها متحكمات النطاق لديها. عبر DNS، من خلال قائمة حظر Unbound في OPNsense نفسه - سياسة خاصة بهذا المكوّن الإضافي لعناوينهم، تسبق السياسة الخاصة بكل العملاء، ولا تشمل إلا عميلًا يسأل Unbound نفسه: فالجهاز العضو في النطاق الذي يسأل متحكمات نطاقه عن DNS لا تشمله تصفيتها (ويبيّن السطر تحت «عبر DNS» ما العمل) - وحسب اسم الخادم الذي يطلبه عملاء TLS لديهم، يُقرأ من سجل TLS في كشف التسلل: يُقطع خلال ثوانٍ كل اتصال إلى اسم من فئة محظورة على مستخدمه. والعنوان الذي تربطه هوية المستخدم الآن بمستخدم واحد، عبر مجموعة أو مستخدم مفعّل فيها، يُعدّ عنوانَ ذلك المستخدم، مع كل ما يصل منه إلى جدار الحماية - الأجهزة خلف موجّه أو NAT داخل الشبكة، وعملاء الوكيل أو معيد توجيه DNS: ضع هذه الأجهزة في «لا تُربط أبداً» في هوية المستخدم. ولا يُعدّ كذلك أبدًا عنوانٌ تَسِمه هوية المستخدم بأنه مشترك، ولا عنوان لجدار الحماية نفسه أو عنوان يعتمد عليه: بواباته وخوادم DNS ونظراء VPN لديه. واستثناءات تبويب «فئات الويب» تسري هنا أيضًا. مُطفأ افتراضيًا؛ وحين يكون مُطفأً، أو تكون قوائم الحظر مُطفأة، لا يسري منه شيء."
+
+#: os-blocklists
+msgid "Apply this policy while Web policies by user is on. Off, it holds no one, and its categories are fetched only where another policy or the Web categories tab chooses them."
+msgstr "تطبيق هذه السياسة ما دامت «سياسات الويب حسب المستخدم» مفعّلة. وعند إطفائها لا تشمل أحدًا، ولا تُجلب فئاتها إلا حيث تختارها سياسة أخرى أو تبويب «فئات الويب»."
+
+#: os-blocklists
+msgid "A name for this policy, such as Staff: no gambling. It names the policy in the system log, beside each connection cut by it."
+msgstr "اسم لهذه السياسة، مثل «الموظفون: بلا قمار». ويسمّي السياسة في سجل النظام، بجانب كل اتصال تقطعه."
+
+#: os-blocklists
+msgid "The groups and users of User Identity (Firewall: User Identity, or XGS: User Identity) this policy is for: a group holds the users its directory puts in it, a user that user. Their addresses are those User Identity maps to them now. A user in several policies is blocked from the categories of all of them."
+msgstr "مجموعات هوية المستخدم ومستخدموها (جدار الحماية: هوية المستخدم، أو XGS: هوية المستخدم) الذين تخصهم هذه السياسة: تشمل المجموعةُ المستخدمين الذين يضعهم دليلها فيها، ويشمل المستخدمُ ذلك المستخدمَ وحده. وعناوينهم هي التي تربطها بهم هوية المستخدم الآن. والمستخدم الذي في عدة سياسات تُحظر عليه فئاتها كلها."
+
+#: os-blocklists
+msgid "The categories of UT1 these users are blocked from, as the Web categories tab offers them - each with its size. A category chosen here and not on the Web categories tab is fetched for the policies alone; one chosen there too is blocked for every client already, by DNS, and here it adds the cut by server name for these users."
+msgstr "فئات UT1 التي تُحظر على هؤلاء المستخدمين، كما يعرضها تبويب «فئات الويب» - كلٌّ منها بحجمها. والفئة المختارة هنا وغير المختارة في تبويب «فئات الويب» تُجلب للسياسات وحدها؛ أما المختارة هناك أيضًا فمحظورة على كل عميل أصلًا، عبر DNS، وتضيف هنا القطع حسب اسم الخادم لهؤلاء المستخدمين."
+
+#: os-blocklists
+msgid "Choose the groups and users of User Identity this policy is for."
+msgstr "اختر مجموعات هوية المستخدم ومستخدميها الذين تخصهم هذه السياسة."
+
+#: os-blocklists
+msgid "Choose the web categories this policy blocks."
+msgstr "اختر فئات الويب التي تحظرها هذه السياسة."
+
+#: os-blocklists
+msgid "Allow access to the block lists: choosing lists, countries, web categories and web policies by user - which name the groups and users of User Identity and show how many addresses each policy holds now, so whether its users are logged on - the firewall aliases and rules they make, and cutting connections"
+msgstr "السماح بالوصول إلى قوائم الحظر: اختيار القوائم والدول وفئات الويب وسياسات الويب حسب المستخدم - التي تسمّي مجموعات هوية المستخدم ومستخدميها وتُظهر كم عنوانًا تشمله كل سياسة الآن، ومن ثَمّ هل مستخدموها مسجَّلو الدخول - والأسماء المستعارة والقواعد التي تنشئها في جدار الحماية، وقطع الاتصالات"
+
+#: os-blocklists
+msgid "An exception is a name such as example.com: letters, digits, hyphens and dots."
+msgstr "الاستثناء اسم مثل example.com: حروف وأرقام وشرطات ونقاط."
+
+#: os-blocklists
+msgid "ThreatFox: command-and-control addresses"
+msgstr "ThreatFox: عناوين القيادة والتحكم"
+
+#: os-blocklists
+msgid "Names blocked by DNS, by category: the categories of UT1, Universite Toulouse 1 Capitole, under the licence CC BY-SA 4.0."
+msgstr "أسماء تُحظر عبر DNS حسب الفئة: فئات UT1، Universite Toulouse 1 Capitole، بموجب الرخصة CC BY-SA 4.0."
+
+#: os-blocklists
+msgid "Block what the IPS drops is off: turn it on in Settings."
+msgstr "«حظر ما يُسقطه IPS» متوقف: فعّله في «الإعدادات»."
+
+#: os-blocklists
+msgid "No address held yet: one is held when the IPS policy drops what it sends."
+msgstr "لا عنوان محتجز بعد: يُحتجز العنوان حين تُسقط سياسة IPS ما يرسله."
+
+#: os-blocklists
+msgid "No fingerprint seen: the end of the TLS log of the Intrusion Detection holds none."
+msgstr "لم تُرَ أي بصمة: لا تحوي نهاية سجل TLS في كشف التسلل أيًّا منها."
+
+#: os-blocklists
+msgid "No web policy yet: add one with the + button, then Apply."
+msgstr "لا سياسة ويب بعد: أضف واحدة بالزر +، ثم «تطبيق»."
+
+#: os-blocklists
+msgid "The address lists blocked, each an alias of its own, with what its rules blocked."
+msgstr "قوائم العناوين المحظورة، لكل منها اسم مستعار خاص بها، مع ما حظرته قواعدها."
+
+#: os-blocklists
+msgid "The addresses held for what the IPS policy of the Intrusion Detection dropped."
+msgstr "العناوين المحتجزة لما أسقطته سياسة IPS في كشف التسلل."
+
+#: os-blocklists
+msgid "Web categories blocked for groups and users of User Identity, by DNS and by server name."
+msgstr "فئات ويب محظورة على مجموعات «هوية المستخدم» ومستخدميها، عبر DNS وحسب اسم الخادم."
