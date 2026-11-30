@@ -70490,3 +70490,171 @@ msgstr "الملاحظات المقبولة بوصفها خيارات اتُّخ
 #: os-configaudit
 msgid "What the last run of the audit found, each with the page of OPNsense that fixes it."
 msgstr "ما وجده آخر تشغيل للتدقيق، ومع كلٍّ منه صفحة OPNsense التي تصلحه."
+
+#: os-whoisonline
+msgid "An IPsec row is one session, so the users of a road warrior connection are a row each. A WireGuard peer is listed while its last handshake is at most five minutes old, and WireGuard keeps no start time."
+msgstr "صف IPsec جلسة واحدة، فلكل مستخدم من مستخدمي اتصال العملاء المتنقلين (road warrior) صفٌّ خاص به. ويُدرَج نظير WireGuard ما دام لم يمضِ على آخر مصافحة له أكثر من خمس دقائق، ولا يحتفظ WireGuard بوقت البدء."
+
+#: os-whoisonline
+msgid "Disconnect is there for a captive portal login and an OpenVPN client, through their own actions. A zone's allowed address or MAC address has none: it is the zone's setting, changed in Services: Captive Portal: Administration, and the portal would keep it out until it starts again. IPsec's own disconnect ends a whole connection, and WireGuard has none. Each service is shown only to a user who may open its own page."
+msgstr "يتاح «قطع الاتصال» لتسجيل دخول في بوابة الدخول ولعميل OpenVPN، عبر الإجراءات الخاصة بكلٍّ منهما. ولا قطع اتصال للعنوان المسموح به في منطقة ولا لعنوان MAC المسموح به فيها: فهو إعداد للمنطقة يُغيَّر في «الخدمات: بوابة الدخول (Captive Portal): الإدارة»، ولو قُطع اتصاله لأبقته البوابة خارجًا حتى تبدأ من جديد. وقطع الاتصال الخاص بـ IPsec ينهي اتصالًا كاملًا، ولا قطع اتصال في WireGuard. ولا تُعرض كل خدمة إلا لمستخدم يُسمح له بفتح صفحتها الخاصة."
+
+#: os-whoisonline
+msgid "Disconnect this session"
+msgstr "قطع اتصال هذه الجلسة"
+
+#: os-whoisonline
+msgid "Disconnected by its certificate's common name: OpenVPN ended %s clients of the instance that had it."
+msgstr "قُطع الاتصال بالاسم الشائع لشهادته: أنهى OpenVPN اتصال %s من عملاء المثيل الذي كان فيه."
+
+#: os-whoisonline
+msgid "Disconnected, but the zone still lets %s of its addresses through, until the captive portal's background process takes them out: at its next round, or when the portal starts again."
+msgstr "قُطع الاتصال، لكن المنطقة ما زالت تُمرّر %s من عناوين الجلسة، إلى أن تُخرجها العملية الخلفية لبوابة الدخول: في جولتها التالية، أو حين تبدأ البوابة من جديد."
+
+#: os-whoisonline
+msgid "In is what came from the user or peer, and Out what went to it, each as its service counts it: the captive portal the client's IP traffic, with what the coprocessor carried where os-xgs-npu's portal overlay runs; OpenVPN its encrypted link; IPsec the session's security associations; WireGuard the peer's transfer."
+msgstr "«وارد» ما جاء من المستخدم أو النظير، و«صادر» ما ذهب إليه، كلٌّ كما تعدّه خدمته: تعدّ بوابة الدخول حركة IP الخاصة بالعميل، ومعها ما حمله المعالج المساعد حيث تعمل طبقة البوابة التراكبية في os-xgs-npu؛ ويعدّ OpenVPN رابطه المشفّر؛ وIPsec ارتباطات الأمان الخاصة بالجلسة؛ وWireGuard ما نُقل مع النظير."
+
+#: os-whoisonline
+msgid "It could not be disconnected."
+msgstr "تعذّر قطع اتصال الجلسة."
+
+#: os-whoisonline
+msgid "It could not be read."
+msgstr "تعذّرت القراءة."
+
+#: os-whoisonline
+msgid "It did not answer in time."
+msgstr "لم تصل الإجابة في الوقت المحدد."
+
+#: os-whoisonline
+msgid "Its answer could not be read."
+msgstr "تعذّرت قراءة الإجابة."
+
+#: os-whoisonline
+msgid "No instance runs."
+msgstr "لا يعمل أي مثيل."
+
+#: os-whoisonline
+msgid "No server instance answered."
+msgstr "لم يُجب أي مثيل خادم."
+
+#: os-whoisonline
+msgid "No server instance runs."
+msgstr "لا يعمل أي مثيل خادم."
+
+#: os-whoisonline
+msgid "No zone is on."
+msgstr "لا توجد منطقة مفعّلة."
+
+#: os-whoisonline
+msgid "Not disconnected: OpenVPN finds this client only by its certificate's common name, which %s clients of the instance share, and its kill would end them all."
+msgstr "لم يُقطع الاتصال: لا يجد OpenVPN هذا العميل إلا بالاسم الشائع لشهادته، ويشترك فيه %s من عملاء المثيل، وأمر kill لديه سينهي اتصالهم جميعًا."
+
+#: os-whoisonline
+msgid "Not disconnected: OpenVPN finds this client only by its certificate's common name, which its kill cannot take - a name with a colon, or longer than 127 bytes."
+msgstr "لم يُقطع الاتصال: لا يجد OpenVPN هذا العميل إلا بالاسم الشائع لشهادته، وهو اسم لا يقبله أمر kill لديه - اسم فيه نقطتان (:)، أو أطول من 127 بايت."
+
+#: os-whoisonline
+msgid "Not shown: you may not open its page."
+msgstr "لا تُعرض: لا يُسمح لك بفتح صفحة هذه الخدمة."
+
+#: os-whoisonline
+msgid "Page"
+msgstr "الصفحة"
+
+#: os-whoisonline
+msgid "Read from each service as its own page reads it, when this page opens, at Refresh and after a Disconnect; a search, a sort or another page within 5 s of a reading uses it. No history is kept."
+msgstr "تُقرأ الجلسات من كل خدمة كما تقرؤها صفحتها الخاصة، عند فتح هذه الصفحة، وعند «تحديث»، وبعد «قطع الاتصال»؛ وكل بحث أو فرز أو انتقال إلى صفحة أخرى من الجدول خلال 5 ثوانٍ من قراءةٍ يستخدم تلك القراءة. ولا يُحفظ أي سجل تاريخي."
+
+#: os-whoisonline
+msgid "Stopped: the clients it let in still pass, nobody new can log in, and no timeout ends them."
+msgstr "متوقفة: العملاء الذين أدخلتهم ما زالوا يمرّون، ولا يستطيع أحد جديد تسجيل الدخول، ولا تُنهي أيُّ مهلة جلساتِهم."
+
+#: os-whoisonline
+msgid "The reading of the services failed."
+msgstr "فشلت قراءة الخدمات."
+
+#: os-whoisonline
+msgid "The service is stopped."
+msgstr "الخدمة متوقفة."
+
+#: os-whoisonline
+msgid "The session ends now, by its service's own action. The user can log in or connect again."
+msgstr "تنتهي الجلسة الآن، بإجراء خدمتها نفسها. ويستطيع المستخدم تسجيل الدخول أو الاتصال من جديد."
+
+#: os-whoisonline
+msgid "The session ends now, by the captive portal's own action. The captive portal is stopped: nobody can log in again until it starts."
+msgstr "تنتهي الجلسة الآن، بإجراء بوابة الدخول نفسها. بوابة الدخول متوقفة: لا يستطيع أحد تسجيل الدخول من جديد حتى تبدأ."
+
+#: os-whoisonline
+msgid "Through"
+msgstr "عبر"
+
+#: os-whoisonline
+msgid "WireGuard could not list its instances."
+msgstr "تعذّر على WireGuard سرد مثيلاته."
+
+#: os-whoisonline
+msgid "Without os-xgs-npu, Disconnect is the portal's and OpenVPN's own."
+msgstr "دون os-xgs-npu، «قطع الاتصال» هو إجراء البوابة نفسها وإجراء OpenVPN نفسه."
+
+#: os-whoisonline
+msgid "You may not open the page of any of these services, so none of their sessions is shown."
+msgstr "لا يُسمح لك بفتح صفحة أيٍّ من هذه الخدمات، فلا تُعرض أي جلسة من جلساتها."
+
+#: os-whoisonline
+msgid "Zones on: %s"
+msgstr "المناطق المفعّلة: %s"
+
+#: os-whoisonline
+msgid "allowed MAC address"
+msgstr "عنوان MAC مسموح به"
+
+#: os-whoisonline
+msgid "allowed address"
+msgstr "عنوان مسموح به"
+
+#: os-whoisonline
+msgid "configd could not be asked."
+msgstr "تعذّر سؤال configd."
+
+#: os-whoisonline
+msgid "last handshake %s"
+msgstr "آخر مصافحة %s"
+
+#: os-whoisonline
+msgid "not answering: %s"
+msgstr "لا تُجيب: %s"
+
+#: os-whoisonline
+msgid "os-xgs-npu is installed: Disconnect drops a portal session's connections on the coprocessor first where XGS: Settings has Cut in hardware on; once the portal has let the session go, every connection of its addresses is handed back to the host, where pf turns it away."
+msgstr "os-xgs-npu مثبّت: يُسقط «قطع الاتصال» اتصالات جلسة البوابة على المعالج المساعد أولًا حيث يكون «القطع في العتاد» مفعّلًا في «XGS: الإعدادات»؛ وما إن تُطلق البوابة الجلسة حتى يُعاد كل اتصال من عناوينها إلى المضيف، حيث يرفضه pf."
+
+#: os-whoisonline
+msgid "strongSwan is not running."
+msgstr "strongSwan لا يعمل."
+
+#: os-whoisonline
+msgid "Allow access to the table of who is connected now - the sessions of each service only where the user may open that service's own page, and its Disconnect only where the user may disconnect there"
+msgstr "السماح بالوصول إلى جدول المتصلين الآن - جلسات كل خدمة فقط حيث يُسمح للمستخدم بفتح صفحة تلك الخدمة نفسها، و«قطع الاتصال» فيها فقط حيث يُسمح للمستخدم بقطع الاتصال هناك"
+
+#: os-whoisonline
+msgid "Reporting: Who Is Online"
+msgstr "التقارير: المتصلون الآن"
+
+#: os-whoisonline
+msgid "Who Is Online"
+msgstr "المتصلون الآن"
+
+#: os-whoisonline
+msgid "Nobody is connected now through these services."
+msgstr "لا أحد متصل الآن عبر هذه الخدمات."
+
+#: os-whoisonline
+msgid "None of these services runs now, so nobody is connected through them: each card says why."
+msgstr "لا تعمل أي خدمة من هذه الخدمات الآن، فلا أحد متصل عبرها: تذكر كل بطاقة السبب."
+
+#: os-whoisonline
+msgid "Who is connected now, through each service."
+msgstr "من المتصل الآن، عبر كل خدمة."
