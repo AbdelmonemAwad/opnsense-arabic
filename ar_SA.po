@@ -72982,3 +72982,65 @@ msgstr "لم يُقرأ شيء بعد: الخادم لا يجيب، كما تق�
 #: os-openwisp
 msgid "OpenWISP is off: turn it on in Settings."
 msgstr "OpenWISP مُطفأ: فعّله في «الإعدادات»."
+
+#: os-xgs-npu
+msgid "%s association"
+msgid_plural "%s associations"
+msgstr[0] "لا ارتباطات"
+msgstr[1] "ارتباط واحد"
+msgstr[2] "ارتباطان"
+msgstr[3] "%s ارتباطات"
+msgstr[4] "%s ارتباطًا"
+msgstr[5] "%s ارتباط"
+
+#: os-xgs-npu
+msgid "Suricata at its own limits"
+msgstr "Suricata عند حدوده"
+
+#: os-xgs-npu
+msgid "What Suricata does while it runs and reaches one of its own limits - the memory it keeps for connections, streams or reassembly is full, a connection is taken up midway, an application-layer parser fails: its exception policy, read from the files it starts with (suricata.yaml and conf.d). Drop when the inspection stops is for a Suricata that is not reading at all; this is for one that is. drop-flow drops the frame and the rest of its connection, so new connections fail while a memory limit holds; drop-packet drops the frame; ignore, pass-packet, pass-flow and bypass let traffic through with less inspection or none; auto drops in IPS mode. One setting covers every limit unless a line below it sets one limit apart. This plugin sets none of them, and in IDS mode Suricata drops nothing whatever they say."
+msgstr "ما يفعله Suricata وهو يعمل حين يبلغ أحد حدوده - امتلاء الذاكرة التي يحفظها للاتصالات أو للتدفقات أو لإعادة التجميع، أو التقاط اتصال من منتصفه، أو إخفاق محلّل لطبقة التطبيقات: سياسة الاستثناء عنده، مقروءة من الملفات التي يبدأ بها (suricata.yaml وconf.d). «الإسقاط عند توقف الفحص» لـ Suricata لا يقرأ أصلًا؛ وهذا لـ Suricata يقرأ. drop-flow يُسقط الإطار وبقية اتصاله، فتفشل الاتصالات الجديدة ما دام حدّ الذاكرة قائمًا؛ وdrop-packet يُسقط الإطار؛ وignore وpass-packet وpass-flow وbypass تمرّر حركة المرور بفحص أقل أو بلا فحص؛ وauto يُسقط في وضع IPS. إعداد واحد يشمل كل الحدود ما لم يضبط سطر تحته حدًّا واحدًا على حدة. لا تضبط هذه الإضافة شيئًا منها، وفي وضع IDS لا يُسقط Suricata شيئًا مهما قالت."
+
+#: os-xgs-npu
+msgid "The files Suricata starts with could not be read."
+msgstr "تعذّرت قراءة الملفات التي يبدأ بها Suricata."
+
+#: os-xgs-npu
+msgid "drops the frame and the rest of its connection"
+msgstr "يُسقط الإطار وبقية اتصاله"
+
+#: os-xgs-npu
+msgid "drops the frame"
+msgstr "يُسقط الإطار"
+
+#: os-xgs-npu
+msgid "drops the frame and rejects its connection"
+msgstr "يُسقط الإطار ويرفض اتصاله"
+
+#: os-xgs-npu
+msgid "lets the connection through without inspecting the rest of it"
+msgstr "يمرّر الاتصال دون فحص بقيته"
+
+#: os-xgs-npu
+msgid "lets the frame through uninspected"
+msgstr "يمرّر الإطار دون فحص"
+
+#: os-xgs-npu
+msgid "goes on, and what it could not inspect passes"
+msgstr "يستمر، ويمرّ ما لم يتمكن من فحصه"
+
+#: os-xgs-npu
+msgid "in IPS mode drops the connection, or the frame where it cannot"
+msgstr "في وضع IPS يُسقط الاتصال، أو الإطار حيث لا يستطيع ذلك"
+
+#: os-xgs-npu
+msgid "For every limit:"
+msgstr "لكل الحدود:"
+
+#: os-xgs-npu
+msgid "not set in its files, so its own default applies"
+msgstr "غير مضبوط في ملفاته، فيسري افتراضيّه"
+
+#: os-xgs-npu
+msgid "Set apart for one limit:"
+msgstr "مضبوط على حدة لحدّ واحد:"
