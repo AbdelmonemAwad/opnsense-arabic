@@ -71404,3 +71404,343 @@ msgstr "لا سياسة بعد: أضف واحدة لمنطقة في بوابة �
 #: os-hotspotpolicy
 msgid "Where the logged-in clients of each captive portal zone may go past this firewall, and how fast."
 msgstr "إلى أين يمكن أن يذهب العملاء المسجَّل دخولهم في كل منطقة من بوابة الدخول وراء جدار الحماية هذا، وبأي سرعة."
+
+#: os-modsecurity
+msgid "12.5"
+msgstr "12.5"
+
+#: os-modsecurity
+msgid "A name, such as password or session_id - letters, digits and _ . [ ] - only."
+msgstr "اسم، مثل password أو session_id - من الحروف والأرقام و_ . [ ] فقط."
+
+#: os-modsecurity
+msgid "A parameter, cookie or header is taken off one rule at a time: give the rule ids without ranges, or no name here."
+msgstr "يُستثنى المعامل أو Cookie أو الترويسة من قاعدة واحدة في كل مرة: حدّد معرّفات القواعد دون نطاقات، أو لا تحدّد اسمًا هنا."
+
+#: os-modsecurity
+msgid "A path from /, such as /api/ - letters, digits and . _ ~ % - / only."
+msgstr "مسار يبدأ بـ /، مثل /api/ - من الحروف والأرقام و. _ ~ % - / فقط."
+
+#: os-modsecurity
+msgid "A site has %d further content types at most."
+msgstr "للموقع %d من أنواع المحتوى الإضافية على الأكثر."
+
+#: os-modsecurity
+msgid "A size in KiB, from 1 to 1048576, or empty for 128 KiB."
+msgstr "حجم بوحدة KiB، من 1 إلى 1048576، أو فارغ لـ 128 KiB."
+
+#: os-modsecurity
+msgid "A size in MiB, from 1 to 1024, or empty for 12.5 MiB."
+msgstr "حجم بوحدة MiB، من 1 إلى 1024، أو فارغ لـ 12.5 MiB."
+
+#: os-modsecurity
+msgid "An exclusion takes rules of the Core Rule Set away from one site's requests where they refuse what the site needs: the narrowest is best - under a path, for one parameter. The Incidents tab makes one from what the rules found. Changes here are put into use with Apply."
+msgstr "يرفع الاستثناء قواعد من Core Rule Set عن طلبات موقع واحد حيث ترفض ما يحتاجه الموقع: وأضيقه أفضله - تحت مسار، لمعامل واحد. ويُنشئ تبويب «الحوادث» استثناءً مما وجدته القواعد. وتُوضع التغييرات هنا قيد الاستخدام بـ«تطبيق»."
+
+#: os-modsecurity
+msgid "An exclusion was added, not enabled yet: read it in Exclusions, enable it, then Apply."
+msgstr "أُضيف استثناء، ولم يُفعَّل بعد: راجعه في «الاستثناءات»، وفعّله، ثم «تطبيق»."
+
+#: os-modsecurity
+msgid "Choose the site whose requests this exclusion is for."
+msgstr "اختر الموقع الذي يخص هذا الاستثناء طلباته."
+
+#: os-modsecurity
+msgid "Content types, such as text/plain or application/octet-stream."
+msgstr "أنواع محتوى، مثل text/plain أو application/octet-stream."
+
+#: os-modsecurity
+msgid "Core Rule Set line"
+msgstr "سلسلة Core Rule Set"
+
+#: os-modsecurity
+msgid "Detection only: every request is inspected and what the rules find is logged, and the request passes - the first mode of a new site, to see what the rules would refuse before they refuse it. Blocking: a request the rules judge an attack is refused with 403. So is, at every level, a method the site does not allow, or a content type neither the Core Rule Set nor the site lists - see Methods and Further content types. And a request body larger than the site's limits is refused with 413 - in Detection only too, as ModSecurity 2.9 does it, where a file above the limit is answered 500. A rule that refuses what the site needs is taken away for it in Exclusions."
+msgstr "الكشف فقط: يُفحص كل طلب ويُسجَّل ما تجده القواعد، ويمرّ الطلب - وهو أول وضع للموقع الجديد، لترى ما سترفضه القواعد قبل أن ترفضه. الحظر: يُرفض بالرمز 403 الطلب الذي تحكم القواعد بأنه هجوم. وكذلك، في كل مستوى، الطريقة التي لا يسمح بها الموقع، أو نوع المحتوى الذي لا تذكره Core Rule Set ولا الموقع - انظر «الطرق» و«أنواع محتوى إضافية». ويُرفض بالرمز 413 متن الطلب الأكبر من حدود الموقع - وفي «الكشف فقط» أيضًا، كما يفعل ModSecurity 2.9، حيث يُردّ على الملف الأكبر من الحد بالرمز 500. والقاعدة التي ترفض ما يحتاجه الموقع تُرفع عنه في «الاستثناءات»."
+
+#: os-modsecurity
+msgid "Each day, the newest signed release of the line is installed and applied while the Web Application Firewall is on."
+msgstr "كل يوم، يُثبَّت أحدث إصدار موقَّع من السلسلة ويُطبَّق ما دام جدار حماية تطبيقات الويب (WAF) مُفعَّلًا."
+
+#: os-modsecurity
+msgid "Each day, while the Web Application Firewall is on, the newest signed release of the line is installed and applied, as Install does: never an older one, and nothing unsigned. A configuration Apache refuses with it is not used, and the release before stays. Off: only Install takes a new one."
+msgstr "كل يوم، ما دام جدار حماية تطبيقات الويب (WAF) مُفعَّلًا، يُثبَّت أحدث إصدار موقَّع من السلسلة ويُطبَّق، كما يفعل «تثبيت»: لا إصدار أقدم أبدًا، ولا شيء غير موقَّع. والإعدادات التي يرفضها Apache معه لا تُستخدم، ويبقى الإصدار السابق. عند إطفائه: لا يأخذ إصدارًا جديدًا إلا «تثبيت»."
+
+#: os-modsecurity
+msgid "Edit exclusion"
+msgstr "تعديل الاستثناء"
+
+#: os-modsecurity
+msgid "Exclude"
+msgstr "استثناء"
+
+#: os-modsecurity
+msgid "Exclude these rules for this site"
+msgstr "استثنِ هذه القواعد لهذا الموقع"
+
+#: os-modsecurity
+msgid "Exclusions"
+msgstr "الاستثناءات"
+
+#: os-modsecurity
+msgid "Exclusions in force: %s."
+msgstr "الاستثناءات النافذة: %s."
+
+#: os-modsecurity
+msgid "Exclusions not given to Apache:"
+msgstr "الاستثناءات التي لم تُعطَ لـ Apache:"
+
+#: os-modsecurity
+msgid "Follow the line by itself"
+msgstr "متابعة السلسلة تلقائيًا"
+
+#: os-modsecurity
+msgid "From an incident of %s"
+msgstr "من حادثة بتاريخ %s"
+
+#: os-modsecurity
+msgid "Further content types"
+msgstr "أنواع محتوى إضافية"
+
+#: os-modsecurity
+msgid "Incidents"
+msgstr "الحوادث"
+
+#: os-modsecurity
+msgid "Last checked %s:"
+msgstr "آخر تحقق %s:"
+
+#: os-modsecurity
+msgid "Methods"
+msgstr "الطرق"
+
+#: os-modsecurity
+msgid "Not installed. Install takes the newest release of the line chosen above, as this project republished it signed once its own signature was checked."
+msgstr "غير مثبّتة. يأخذ «تثبيت» أحدث إصدار من السلسلة المختارة أعلاه، كما أعاد هذا المشروع نشره موقَّعًا بعد التحقق من توقيعه الأصلي."
+
+#: os-modsecurity
+msgid "Only for"
+msgstr "يقتصر على"
+
+#: os-modsecurity
+msgid "Only for a"
+msgstr "يقتصر على نوع"
+
+#: os-modsecurity
+msgid "Only for requests to this path or under it, such as /api/ or /admin/upload.php - /admin takes /admin and /admin/..., never /administrator. The path without its query, as the browser sent it, letters and digits as they are written. Empty: every request of the site."
+msgstr "للطلبات إلى هذا المسار أو ما تحته فقط، مثل /api/ أو /admin/upload.php - فالمسار /admin يشمل /admin و/admin/... ولا يشمل /administrator أبدًا. المسار دون الاستعلام، كما أرسله المتصفح، والحروف والأرقام كما كُتبت. فارغ: كل طلب للموقع."
+
+#: os-modsecurity
+msgid "Only under the path"
+msgstr "تحت المسار فقط"
+
+#: os-modsecurity
+msgid "REPORT"
+msgstr "REPORT"
+
+#: os-modsecurity
+msgid "Request body limit (MiB)"
+msgstr "حد متن الطلب (MiB)"
+
+#: os-modsecurity
+msgid "Request body limit without files (KiB)"
+msgstr "حد متن الطلب دون ملفات (KiB)"
+
+#: os-modsecurity
+msgid "Request content types this site takes beside those the Core Rule Set allows already - forms, multipart, XML, JSON and SOAP among them: text/plain, application/octet-stream or an API's own. They are added to its list, never put in its place. In Blocking, a request of a type neither lists is refused with 403."
+msgstr "أنواع محتوى الطلبات التي يقبلها هذا الموقع إلى جانب ما تسمح به Core Rule Set أصلًا - ومنها النماذج وmultipart وXML وJSON وSOAP: مثل text/plain أو application/octet-stream أو نوع خاص بواجهة API. تُضاف إلى قائمتها، ولا تحلّ محلّها أبدًا. وفي «الحظر» يُرفض بالرمز 403 الطلب من نوع لا تذكره أيٌّ من القائمتين."
+
+#: os-modsecurity
+msgid "Request header"
+msgstr "ترويسة الطلب"
+
+#: os-modsecurity
+msgid "Rule ids"
+msgstr "معرّفات القواعد"
+
+#: os-modsecurity
+msgid "Rule ids from 1, a range from its lower id, %d at most - and none of the Core Rule Set's start (901000-901999), its anomaly scores' evaluation (949000-949999, 959000-959999), its reports (980000-980999) or this plugin's own (18000-19999): taking one of those away would turn Blocking off."
+msgstr "معرّفات قواعد تبدأ من 1، ونطاق يبدأ من معرّفه الأدنى، %d على الأكثر - وليس منها بدء Core Rule Set (901000-901999)، ولا تقييم درجات الشذوذ فيها (949000-949999، 959000-959999)، ولا تقاريرها (980000-980999)، ولا قواعد هذا المكوّن الإضافي نفسه (18000-19999): فرفع أيٍّ منها يُطفئ «الحظر»."
+
+#: os-modsecurity
+msgid "Rule ids, such as 942100, or ranges of them, such as 942100-942999."
+msgstr "معرّفات قواعد، مثل 942100، أو نطاقات منها، مثل 942100-942999."
+
+#: os-modsecurity
+msgid "Site"
+msgstr "الموقع"
+
+#: os-modsecurity
+msgid "The 4.25 line: its security fixes, the fewest new false positives"
+msgstr "سلسلة 4.25: إصلاحاتها الأمنية، وأقل الإنذارات الكاذبة الجديدة"
+
+#: os-modsecurity
+msgid "The exclusion could not be added:"
+msgstr "تعذّرت إضافة الاستثناء:"
+
+#: os-modsecurity
+msgid "The largest request body this site takes, uploaded files with it. Empty: 12.5 MiB. In Blocking, a larger one is refused with 413 before the rules read it."
+msgstr "أكبر متن طلب يقبله هذا الموقع، ومعه الملفات المرفوعة. فارغ: 12.5 MiB. وفي «الحظر» يُرفض الأكبر منه بالرمز 413 قبل أن تقرأه القواعد."
+
+#: os-modsecurity
+msgid "The largest request body without files - a form, a JSON or an XML document - this site takes, no larger than the limit above. Empty: 128 KiB. In Blocking, a larger one is refused with 413."
+msgstr "أكبر متن طلب دون ملفات - نموذج، أو مستند JSON أو XML - يقبله هذا الموقع، على ألا يزيد على الحد أعلاه. فارغ: 128 KiB. وفي «الحظر» يُرفض الأكبر منه بالرمز 413."
+
+#: os-modsecurity
+msgid "The limit without files is larger than the one with files, which every request body is held to: raise that one too."
+msgstr "الحد دون ملفات أكبر من الحد مع الملفات، الذي يخضع له كل متن طلب: ارفع ذاك أيضًا."
+
+#: os-modsecurity
+msgid "The line is not followed by itself: only Install takes a new release."
+msgstr "لا تُتابَع السلسلة تلقائيًا: لا يأخذ إصدارًا جديدًا إلا «تثبيت»."
+
+#: os-modsecurity
+msgid "The methods the rules let through for this site, at every paranoia level: GET, HEAD, POST and OPTIONS by default, the Core Rule Set's own. A REST backend may need PUT, PATCH and DELETE; a WebDAV one PROPFIND, MKCOL, COPY, MOVE, LOCK and the rest. In Blocking, any other method is refused with 403."
+msgstr "الطرق التي تسمح بها القواعد لهذا الموقع، في كل مستوى حذر: GET وHEAD وPOST وOPTIONS افتراضيًا، وهي طرق Core Rule Set نفسها. وقد تحتاج خلفية REST إلى PUT وPATCH وDELETE؛ وخلفية WebDAV إلى PROPFIND وMKCOL وCOPY وMOVE وLOCK وغيرها. وفي «الحظر» تُرفض أي طريقة أخرى بالرمز 403."
+
+#: os-modsecurity
+msgid "The name of the parameter, cookie or header the rules leave alone, such as password or session_id. Empty: the rules are taken away whole. With a name, give single rule ids, not ranges."
+msgstr "اسم المعامل أو Cookie أو الترويسة الذي تتركه القواعد، مثل password أو session_id. فارغ: تُرفع القواعد كاملة. ومع اسم، حدّد معرّفات قواعد مفردة، لا نطاقات."
+
+#: os-modsecurity
+msgid "The newest release of 4"
+msgstr "أحدث إصدار من 4"
+
+#: os-modsecurity
+msgid "The releases of the OWASP Core Rule Set that Install takes, and that are followed each day. The 4.25 line receives the Core Rule Set's security fixes with fewer changes to its rules than its newest releases, so fewer new false positives: the default. The newest release of 4 has every new rule as soon as it is released. Back to the 4.25 line from a newer one: Install takes it."
+msgstr "إصدارات OWASP Core Rule Set التي يأخذها «تثبيت»، والتي تُتابَع كل يوم. تتلقى سلسلة 4.25 الإصلاحات الأمنية لـ Core Rule Set بتغييرات في قواعدها أقل مما في أحدث إصداراتها، ومن ثَمّ إنذارات كاذبة جديدة أقل: وهي الافتراضية. وأحدث إصدار من 4 فيه كل قاعدة جديدة حال صدورها. وللعودة إلى سلسلة 4.25 من أحدث منها: يأخذها «تثبيت»."
+
+#: os-modsecurity
+msgid "The rules of the Core Rule Set taken away, by their ids as the Incidents tab names them - 942100 - or a range of them, 942100-942999. Never the Core Rule Set's own start, its anomaly scores' evaluation or its reports: taking one of those away would turn Blocking off."
+msgstr "قواعد Core Rule Set المرفوعة، بمعرّفاتها كما يسمّيها تبويب «الحوادث» - 942100 - أو نطاق منها، 942100-942999. ولا يكون منها أبدًا بدء Core Rule Set نفسها، ولا تقييم درجات الشذوذ فيها، ولا تقاريرها: فرفع أيٍّ منها يُطفئ «الحظر»."
+
+#: os-modsecurity
+msgid "The site whose requests this exclusion is for. Its other sites keep every rule."
+msgstr "الموقع الذي يخص هذا الاستثناء طلباته. وتحتفظ المواقع الأخرى بكل القواعد."
+
+#: os-modsecurity
+msgid "This exclusion cannot be enabled"
+msgstr "لا يمكن تفعيل هذا الاستثناء"
+
+#: os-modsecurity
+msgid "What the rules found, newest first: the requests ModSecurity refused, those a rule matched and that passed - in Detection only, or below the anomaly score that blocks - and those a site answered with an error. The newest 1,000, from the audit log's days. Only the path of a request is shown, never its query, its headers or what a rule matched in it."
+msgstr "ما وجدته القواعد، الأحدث أولًا: الطلبات التي رفضها ModSecurity، والتي طابقتها قاعدة ومرّت - في «الكشف فقط»، أو دون درجة الشذوذ التي تحظر - والتي ردّ عليها الموقع بخطأ. أحدث 1,000، من أيام سجل التدقيق. لا يظهر من الطلب إلا مساره، لا الاستعلام ولا الترويسات ولا ما طابقته القاعدة فيه."
+
+#: os-modsecurity
+msgid "With a name below: the rules go on inspecting everything else of the request, and leave this parameter, cookie or header alone - the narrowest exclusion there is, the one to choose where the Incidents tab names where the rule found what it found."
+msgstr "مع اسم أدناه: تواصل القواعد فحص كل ما سواه في الطلب، وتترك هذا المعامل أو Cookie أو الترويسة - وهو أضيق استثناء ممكن، والذي يُختار حيث يسمّي تبويب «الحوادث» الموضع الذي وجدت فيه القاعدة ما وجدته."
+
+#: os-modsecurity
+msgid "a further content type that is none, or too many"
+msgstr "نوع محتوى إضافي ليس نوعًا صحيحًا، أو أنواع أكثر من اللازم"
+
+#: os-modsecurity
+msgid "a name that is not one"
+msgstr "اسم ليس اسمًا صحيحًا"
+
+#: os-modsecurity
+msgid "a path that is not one"
+msgstr "مسار ليس مسارًا صحيحًا"
+
+#: os-modsecurity
+msgid "a range of rules with a name"
+msgstr "نطاق قواعد مع اسم"
+
+#: os-modsecurity
+msgid "a request body limit without files above the one with them"
+msgstr "حد لمتن الطلب دون ملفات أعلى من الحد مع الملفات"
+
+#: os-modsecurity
+msgid "cookie"
+msgstr "Cookie"
+
+#: os-modsecurity
+msgid "detected"
+msgstr "مُكتشَف"
+
+#: os-modsecurity
+msgid "every request"
+msgstr "كل طلب"
+
+#: os-modsecurity
+msgid "installed the Core Rule Set %s"
+msgstr "ثُبِّتت Core Rule Set %s"
+
+#: os-modsecurity
+msgid "its site disabled or not published"
+msgstr "موقعه معطَّل أو غير منشور"
+
+#: os-modsecurity
+msgid "logged for its status"
+msgstr "مُسجَّل لرمز حالته"
+
+#: os-modsecurity
+msgid "more exclusions than one Apache is given"
+msgstr "استثناءات أكثر مما يُعطى لـ Apache الواحد"
+
+#: os-modsecurity
+msgid "nothing changed: the Core Rule Set installed is of another line - Install takes the line chosen"
+msgstr "لم يتغير شيء: Core Rule Set المثبّتة من سلسلة أخرى - يأخذ «تثبيت» السلسلة المختارة"
+
+#: os-modsecurity
+msgid "nothing checked: no Core Rule Set is installed yet"
+msgstr "لم يُتحقق من شيء: لم تُثبَّت أي Core Rule Set بعد"
+
+#: os-modsecurity
+msgid "nothing checked: the Web Application Firewall is off"
+msgstr "لم يُتحقق من شيء: جدار حماية تطبيقات الويب (WAF) مُطفأ"
+
+#: os-modsecurity
+msgid "nothing checked: the line is not followed by itself"
+msgstr "لم يُتحقق من شيء: لا تُتابَع السلسلة تلقائيًا"
+
+#: os-modsecurity
+msgid "parameter"
+msgstr "معامل"
+
+#: os-modsecurity
+msgid "request header"
+msgstr "ترويسة طلب"
+
+#: os-modsecurity
+msgid "rule ids Apache is not given"
+msgstr "معرّفات قواعد لا تُعطى لـ Apache"
+
+#: os-modsecurity
+msgid "score %s"
+msgstr "الدرجة %s"
+
+#: os-modsecurity
+msgid "the newest release, %s, is installed"
+msgstr "أحدث إصدار، %s، مثبّت"
+
+#: os-modsecurity
+msgid "the whole request"
+msgstr "الطلب كله"
+
+#: os-modsecurity
+msgid "No exclusion yet: add one with the + button, or with Exclude on the Incidents tab, then Apply."
+msgstr "لا استثناء بعد: أضف واحدًا بالزر +، أو بزر «استثناء» في تبويب «الحوادث»، ثم «تطبيق»."
+
+#: os-modsecurity
+msgid "No site yet: add one with the + button, then Apply."
+msgstr "لا موقع بعد: أضف واحدًا بالزر +، ثم «تطبيق»."
+
+#: os-modsecurity
+msgid "Nothing found yet: a request a rule matches or refuses, and one a site answers with an error, shows here."
+msgstr "لم يُعثر على شيء بعد: يظهر هنا الطلب الذي تطابقه قاعدة أو ترفضه، والطلب الذي يردّ عليه الموقع بخطأ."
+
+#: os-modsecurity
+msgid "Rules of the Core Rule Set taken away from a site where they refuse what it needs."
+msgstr "قواعد من Core Rule Set مرفوعة عن موقع حيث ترفض ما يحتاجه."
+
+#: os-modsecurity
+msgid "The Web Application Firewall is off: turn it on in Settings."
+msgstr "جدار حماية تطبيقات الويب (WAF) مُطفأ: فعّله في «الإعدادات»."
+
+#: os-modsecurity
+msgid "The sites published here, each request inspected before it reaches the backend."
+msgstr "المواقع المنشورة هنا، ويُفحص كل طلب قبل أن يصل إلى الخلفية."
+
+#: os-modsecurity
+msgid "What the rules found, the newest first."
+msgstr "ما وجدته القواعد، الأحدث أولًا."
