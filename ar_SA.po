@@ -70098,3 +70098,395 @@ msgstr "حصة من الحجم أو الوقت لكل مضيف أو مستخدم
 #: os-quota
 msgid "No quota yet: add one with the + button, then Apply."
 msgstr "لا حصة بعد: أضف واحدة بالزر +، ثم «تطبيق»."
+
+#: os-configaudit
+msgid "%s hidden"
+msgstr "%s مخفية"
+
+#: os-configaudit
+msgid "15 points each"
+msgstr "15 نقطة لكل منها"
+
+#: os-configaudit
+msgid "A DSA key, or an RSA key of fewer than 2048 bits, can be broken. Replace it with an Ed25519 key, or an RSA key of 3072 bits or more."
+msgstr "مفتاح DSA، أو مفتاح RSA بأقل من 2048 بت، يمكن كسره. استبدل به مفتاح Ed25519، أو مفتاح RSA بطول 3072 بت أو أكثر."
+
+#: os-configaudit
+msgid "A check's number, such as R1."
+msgstr "رقم فحص، مثل R1."
+
+#: os-configaudit
+msgid "A connection the coprocessor forwards stops adding to its pf states and to the rule that passed it. Turn on Count hardware traffic in pf in XGS: Settings."
+msgstr "الاتصال الذي يمرّره المعالج المساعد يتوقف عن الإضافة إلى حالات pf الخاصة به وإلى القاعدة التي سمحت به. فعّل «عدّ حركة العتاد في pf» في XGS: الإعدادات."
+
+#: os-configaudit
+msgid "A finding accepted with Accept, for a choice made on purpose: it stays out of the score and the cards while its row is here. Deleting the row counts it again."
+msgstr "ملاحظة قُبلت بزر «قبول»، لخيار اتُّخذ عن قصد: تبقى خارج الدرجة والبطاقات ما دام صفّها هنا. وحذف الصف يعيد احتسابها."
+
+#: os-configaudit
+msgid "A key of root's has every right, and a key of an account no longer in use is easily forgotten. Remove these keys, and give the program that needs one a user of its own, with only the rights it needs."
+msgstr "مفتاح root يملك كل الصلاحيات، ومفتاح حساب لم يعد مستعملًا يُنسى بسهولة. أزل هذه المفاتيح، وأعطِ البرنامج الذي يحتاج إلى مفتاح مستخدمًا خاصًا به، لا يملك إلا الصلاحيات التي يحتاجها."
+
+#: os-configaudit
+msgid "A pass rule lets everything in from outside"
+msgstr "قاعدة سماح تُدخل كل شيء من الخارج"
+
+#: os-configaudit
+msgid "A password alone guards full access. Give the user a TOTP seed, and choose TOTP servers alone under Authentication, Server in System: Settings: Administration: OPNsense takes the first server that accepts a login, so the Local Database left beside a TOTP server still lets a password alone in."
+msgstr "كلمة المرور وحدها تحرس الوصول الكامل. أعطِ المستخدم بذرة TOTP، واختر خوادم TOTP وحدها في «الخادم» تحت «المصادقة» في النظام: الإعدادات: الإدارة: يأخذ OPNsense بأول خادم يقبل الدخول، فإن تُركت «قاعدة البيانات المحلية» بجانب خادم TOTP ظلّت تُدخل بكلمة المرور وحدها."
+
+#: os-configaudit
+msgid "A password can be guessed and a key cannot. Give each user who needs SSH a key, then turn password login over SSH off."
+msgstr "كلمة المرور يمكن تخمينها والمفتاح لا يمكن. أعطِ كل مستخدم يحتاج إلى SSH مفتاحًا، ثم عطّل الدخول بكلمة المرور عبر SSH."
+
+#: os-configaudit
+msgid "A password has not been changed for a long time"
+msgstr "كلمة مرور لم تُغيَّر منذ مدة طويلة"
+
+#: os-configaudit
+msgid "A password is kept in an old kind of hash"
+msgstr "كلمة مرور محفوظة بنوع قديم من التجزئة"
+
+#: os-configaudit
+msgid "A password set longer ago than this is shown, with no points. OPNsense records when a password is set through it; a password set before it recorded that is not judged."
+msgstr "تُعرض كلمة المرور التي عُيّنت قبل أكثر من هذه المدة، دون نقاط. يسجّل OPNsense متى عُيّنت كلمة المرور من خلاله؛ وكلمة المرور التي عُيّنت قبل أن يسجّل ذلك لا يُحكم عليها."
+
+#: os-configaudit
+msgid "A port forward opens remote administration of an inside host to anyone"
+msgstr "إعادة توجيه منفذ تفتح الإدارة عن بُعد لمضيف داخلي للجميع"
+
+#: os-configaudit
+msgid "A port forward passes traffic without any rule"
+msgstr "إعادة توجيه منفذ تمرّر الحركة دون أي قاعدة"
+
+#: os-configaudit
+msgid "A port forward sends traffic from outside to the web GUI or SSH"
+msgstr "إعادة توجيه منفذ ترسل الحركة من الخارج إلى واجهة الويب أو SSH"
+
+#: os-configaudit
+msgid "A protection of the web GUI is turned off"
+msgstr "إحدى حمايات واجهة الويب معطّلة"
+
+#: os-configaudit
+msgid "A rule lets anyone outside reach the web GUI or SSH"
+msgstr "قاعدة تتيح لأي أحد في الخارج الوصول إلى واجهة الويب أو SSH"
+
+#: os-configaudit
+msgid "A user has a weak SSH key"
+msgstr "لدى مستخدم مفتاح SSH ضعيف"
+
+#: os-configaudit
+msgid "A user of SSH has no key while SSH takes passwords"
+msgstr "مستخدم لـ SSH بلا مفتاح بينما يقبل SSH كلمات المرور"
+
+#: os-configaudit
+msgid "A user still has the factory password"
+msgstr "مستخدم ما زالت لديه كلمة مرور المصنع"
+
+#: os-configaudit
+msgid "A whole host is mapped one-to-one on an outside interface"
+msgstr "مضيف كامل مربوط بـ NAT واحد إلى واحد على واجهة خارجية"
+
+#: os-configaudit
+msgid "API keys belong to root or to a user who is disabled or expired"
+msgstr "مفاتيح API تعود إلى root أو إلى مستخدم معطّل أو منتهي الصلاحية"
+
+#: os-configaudit
+msgid "Accept this finding"
+msgstr "قبول هذه الملاحظة"
+
+#: os-configaudit
+msgid "Accepted"
+msgstr "المقبولة"
+
+#: os-configaudit
+msgid "Accepted finding"
+msgstr "ملاحظة مقبولة"
+
+#: os-configaudit
+msgid "Allow access to the configuration audit: its score, its findings - the object of each only where the user may open the page that fixes it - the findings accepted, and its settings"
+msgstr "السماح بالوصول إلى تدقيق الإعدادات: درجته، وملاحظاته - ولا يظهر عنصر كلٍّ منها إلا حيث يحق للمستخدم فتح الصفحة التي تصلحها - والملاحظات المقبولة، وإعداداته"
+
+#: os-configaudit
+msgid "Also facing outside"
+msgstr "مواجهة للخارج أيضًا"
+
+#: os-configaudit
+msgid "An accepted finding leaves the score and the cards, and is listed under Accepted, where a description can say why. Deleting it there counts it again."
+msgstr "تخرج الملاحظة المقبولة من الدرجة والبطاقات، وتُدرج تحت «المقبولة»، حيث يمكن أن يذكر الوصف السبب. وحذفها من هناك يعيد احتسابها."
+
+#: os-configaudit
+msgid "An administrator logs in without a second factor"
+msgstr "مسؤول يسجّل الدخول دون عامل مصادقة ثانٍ"
+
+#: os-configaudit
+msgid "An outside interface does not block private or bogon networks"
+msgstr "واجهة خارجية لا تحظر الشبكات الخاصة أو الوهمية (bogon)"
+
+#: os-configaudit
+msgid "Any password is taken, however short. Turn on the policy of the Local Database server and give it a minimum length."
+msgstr "تُقبل أي كلمة مرور مهما قصرت. فعّل السياسة في خادم «قاعدة البيانات المحلية» وحدّد لها حدًا أدنى للطول."
+
+#: os-configaudit
+msgid "Anyone at the console or its serial port gets the menu, and a shell and a factory reset with it. Turn on the password protection of the console menu."
+msgstr "كل من يصل إلى وحدة التحكم أو منفذها التسلسلي يحصل على القائمة، ومعها سطر الأوامر وإعادة التعيين إلى إعدادات المصنع. فعّل حماية قائمة وحدة التحكم بكلمة مرور."
+
+#: os-configaudit
+msgid "Block private networks or Block bogon networks is off on this interface, so traffic from addresses that cannot come from the internet reaches the rules. Turn both on, unless private addresses come in on it on purpose: from a provider whose own network is private, or through a VPN tunnel."
+msgstr "«حظر الشبكات الخاصة» أو «حظر الشبكات الوهمية (bogon)» مُطفأ على هذه الواجهة، فتصل إلى القواعد حركةٌ من عناوين لا يمكن أن تأتي من الإنترنت. فعّل كليهما، إلا إن كانت عناوين خاصة تدخل عليها عن قصد: من مزوّد شبكته نفسها خاصة، أو عبر نفق VPN."
+
+#: os-configaudit
+msgid "Configuration Audit"
+msgstr "تدقيق الإعدادات"
+
+#: os-configaudit
+msgid "Days, from 30 to 3650."
+msgstr "أيام، من 30 إلى 3650."
+
+#: os-configaudit
+msgid "Each finding names its check, the object it is about and the page of OPNsense that fixes it. The score is 100 less 15 points for each high finding, 5 for each medium and 1 for each low; information costs nothing, and an accepted finding is left out. The object is shown only where you may open that page. Passwords are judged by their hashes alone: whether one is still the factory password, the kind of hash, and when it was set; no other password is tried."
+msgstr "تسمّي كل ملاحظة فحصها، والعنصر الذي تخصّه، وصفحة OPNsense التي تصلحها. الدرجة هي 100 ناقص 15 نقطة لكل ملاحظة مرتفعة الخطورة، و5 لكل متوسطة، و1 لكل منخفضة؛ والمعلومات لا تُنقص شيئًا، والملاحظة المقبولة لا تُحتسب. ولا يُعرض العنصر إلا حيث يحق لك فتح تلك الصفحة. وتُقيَّم كلمات المرور من تجزئاتها وحدها: هل ما زالت إحداها كلمة مرور المصنع، ونوع التجزئة، ومتى عُيّنت؛ ولا تُجرَّب أي كلمة مرور أخرى."
+
+#: os-configaudit
+msgid "Every port of the host inside is reachable through its outside address, as far as the rules on that interface let it. Check that they pass only what the host serves."
+msgstr "كل منفذ في المضيف الداخلي يمكن الوصول إليه عبر عنوانه الخارجي، بقدر ما تسمح القواعد على تلك الواجهة. تحقّق من أنها لا تمرّر إلا ما يقدّمه المضيف من خدمات."
+
+#: os-configaudit
+msgid "Finding"
+msgstr "الملاحظة"
+
+#: os-configaudit
+msgid "Findings"
+msgstr "الملاحظات"
+
+#: os-configaudit
+msgid "Fix"
+msgstr "الإصلاح"
+
+#: os-configaudit
+msgid "In IDS mode, or in IPS mode without Inspect, then hardware, Suricata sees how each connection starts and nothing after the coprocessor takes it over. Inspect, then hardware in XGS: Settings, with the Intrusion Detection in IPS mode, has each connection inspected before it goes into hardware."
+msgstr "في وضع IDS، أو في وضع IPS دون «الفحص ثم العتاد»، يرى Suricata بداية كل اتصال، ولا يرى شيئًا بعد أن يتولاه المعالج المساعد. و«الفحص ثم العتاد» في XGS: الإعدادات، مع كشف التسلل في وضع IPS، يجعل كل اتصال يُفحص قبل أن يدخل العتاد."
+
+#: os-configaudit
+msgid "Interfaces facing outside:"
+msgstr "الواجهات المواجهة للخارج:"
+
+#: os-configaudit
+msgid "Interfaces to check as facing outside, besides those that face outside already: an interface that takes its address from a provider - DHCP, PPPoE, PPP, PPTP, L2TP, DHCPv6, SLAAC, PPPoEv6, 6rd or 6to4 - or has a gateway set. Add a VPN, or a network whose hosts are not to be trusted. Every check counts them but the one of Block private and bogon networks: a VPN's peers and such a network's hosts often have private addresses."
+msgstr "واجهات تُفحص على أنها مواجهة للخارج، إلى جانب الواجهات المواجهة للخارج أصلًا: وهي الواجهة التي تأخذ عنوانها من مزوّد - DHCP أو PPPoE أو PPP أو PPTP أو L2TP أو DHCPv6 أو SLAAC أو PPPoEv6 أو 6rd أو 6to4 - أو التي ضُبطت لها بوابة. أضف شبكة VPN، أو شبكة لا يُوثق بمضيفاتها. وكل الفحوص تحتسبها إلا فحص حظر الشبكات الخاصة والوهمية (bogon): فنظراء VPN ومضيفات مثل هذه الشبكة كثيرًا ما تكون لها عناوين خاصة."
+
+#: os-configaudit
+msgid "It answers on the interfaces that face outside too, as far as the rules let traffic through. Choose the inside interfaces it should listen on."
+msgstr "تجيب الخدمة على الواجهات المواجهة للخارج أيضًا، بقدر ما تسمح القواعد بمرور الحركة. اختر الواجهات الداخلية التي ينبغي أن تستمع عليها."
+
+#: os-configaudit
+msgid "It is neither bcrypt nor SHA-512 crypt, the two OPNsense makes today. Set the password again."
+msgstr "ليست التجزئة bcrypt ولا SHA-512 crypt، وهما النوعان اللذان ينشئهما OPNsense اليوم. عيّن كلمة المرور من جديد."
+
+#: os-configaudit
+msgid "It is older than the age Settings gives. Set a new one."
+msgstr "هي أقدم من العمر الذي تحدّده الإعدادات. عيّن كلمة مرور جديدة."
+
+#: os-configaudit
+msgid "It is the password OPNsense is installed with, known to everyone. Change it now."
+msgstr "هي كلمة المرور التي يُثبَّت بها OPNsense، ويعرفها الجميع. غيّرها الآن."
+
+#: os-configaudit
+msgid "Its filter rule is set to Pass: pf lets the forwarded traffic through without a rule, so no rule narrows it or logs it. Set it to Register rule, and narrow that rule."
+msgstr "قاعدة التصفية فيها مضبوطة على «سماح»: يمرّر pf الحركة المُعاد توجيهها دون قاعدة، فلا قاعدة تضيّقها ولا تسجّلها. اضبطها على «تسجيل القاعدة»، وضيّق تلك القاعدة."
+
+#: os-configaudit
+msgid "Its result could not be read."
+msgstr "تعذّرت قراءة نتيجته."
+
+#: os-configaudit
+msgid "Log in over SSH as an administrator of your own, and turn root's login off."
+msgstr "سجّل الدخول عبر SSH بحساب مسؤول خاص بك، وعطّل دخول root."
+
+#: os-configaudit
+msgid "No password policy is in force"
+msgstr "لا توجد سياسة سارية لكلمات المرور"
+
+#: os-configaudit
+msgid "OPNsense puts the anti-lockout rule on the first interface - LAN, then OPT1 and the next, then WAN - and here that interface faces outside: the web GUI and SSH are open to everyone there, before any rule of yours. Assign an inside interface, or turn the anti-lockout rule off and allow the managing addresses with a rule."
+msgstr "يضع OPNsense قاعدة منع الإقفال على الواجهة الأولى - LAN، ثم OPT1 وما يليها، ثم WAN - وهذه الواجهة هنا مواجهة للخارج: فواجهة الويب وSSH مفتوحتان للجميع هناك، قبل أي قاعدة من قواعدك. عيّن واجهة داخلية، أو عطّل قاعدة منع الإقفال واسمح لعناوين الإدارة بقاعدة."
+
+#: os-configaudit
+msgid "Object"
+msgstr "العنصر"
+
+#: os-configaudit
+msgid "Old password (days)"
+msgstr "كلمة مرور قديمة (بالأيام)"
+
+#: os-configaudit
+msgid "Passwords and sessions cross the network unencrypted. Choose HTTPS."
+msgstr "تعبر كلمات المرور والجلسات الشبكة دون تشفير. اختر HTTPS."
+
+#: os-configaudit
+msgid "Read only: the audit reads the configuration and changes nothing in it."
+msgstr "للقراءة فقط: يقرأ التدقيق الإعدادات ولا يغيّر فيها شيئًا."
+
+#: os-configaudit
+msgid "Rules of the old kind are still in the configuration"
+msgstr "ما زالت في الإعدادات قواعد من النوع القديم"
+
+#: os-configaudit
+msgid "Run each night"
+msgstr "التشغيل كل ليلة"
+
+#: os-configaudit
+msgid "Run now"
+msgstr "تشغيل الآن"
+
+#: os-configaudit
+msgid "Run the audit at 03:30 each night, by the firewall's clock, so this page opens on a fresh result and a new high finding is raised in OPNsense's notices. The audit only reads the configuration: it changes nothing, and no traffic."
+msgstr "تشغيل التدقيق في 03:30 كل ليلة، بحسب ساعة جدار الحماية، فتُفتح هذه الصفحة على نتيجة حديثة، وتظهر في إشعارات OPNsense كل ملاحظة جديدة مرتفعة الخطورة. ولا يفعل التدقيق إلا قراءة الإعدادات: فلا يغيّر شيئًا، ولا يؤثر في الحركة."
+
+#: os-configaudit
+msgid "SSH lets root log in"
+msgstr "يسمح SSH بدخول root"
+
+#: os-configaudit
+msgid "SSH listens on every interface"
+msgstr "يستمع SSH على كل واجهة"
+
+#: os-configaudit
+msgid "SSH takes passwords"
+msgstr "يقبل SSH كلمات المرور"
+
+#: os-configaudit
+msgid "SSH, Telnet, Windows file sharing, Remote Desktop or VNC on a host inside is reachable from any address. Limit the source of the forward to the addresses that need it, or use a VPN."
+msgstr "يمكن الوصول من أي عنوان إلى SSH أو Telnet أو مشاركة ملفات Windows أو سطح المكتب البعيد (Remote Desktop) أو VNC على مضيف داخلي. اقصر مصدر إعادة التوجيه على العناوين التي تحتاج إليه، أو استعمل VPN."
+
+#: os-configaudit
+msgid "System: Configuration Audit"
+msgstr "النظام: تدقيق الإعدادات"
+
+#: os-configaudit
+msgid "The DNS rebind check or the HTTP_REFERER enforcement is off, which lets a page of another site reach the web GUI through the browser of someone logged in to it. Turn both on."
+msgstr "فحص إعادة ربط DNS أو فرض HTTP_REFERER مُطفأ، وهذا يتيح لصفحة من موقع آخر الوصول إلى واجهة الويب عبر متصفح شخص مسجّل الدخول إليها. فعّل كليهما."
+
+#: os-configaudit
+msgid "The Intrusion Detection sees only how connections start"
+msgstr "لا يرى كشف التسلل من الاتصالات إلا بدايتها"
+
+#: os-configaudit
+msgid "The anti-lockout rule opens the web GUI and SSH on an outside interface"
+msgstr "تفتح قاعدة منع الإقفال واجهة الويب وSSH على واجهة خارجية"
+
+#: os-configaudit
+msgid "The audit has not run yet: Run now, or wait for the nightly run."
+msgstr "لم يعمل التدقيق بعد: «تشغيل الآن»، أو انتظر التشغيل الليلي."
+
+#: os-configaudit
+msgid "The check of the Intrusion Detection was not done: os-xgs-npu's status did not answer."
+msgstr "لم يُجرَ فحص كشف التسلل: لم تُجب حالة os-xgs-npu."
+
+#: os-configaudit
+msgid "The configuration audit found a new high-risk finding. Its page lists it, with the page that fixes it."
+msgstr "وجد تدقيق الإعدادات ملاحظة جديدة مرتفعة الخطورة. تعرضها صفحته، مع الصفحة التي تصلحها."
+
+#: os-configaudit
+msgid "The console menu has no password"
+msgstr "قائمة وحدة التحكم بلا كلمة مرور"
+
+#: os-configaudit
+msgid "The factory password was checked for the first %s users only."
+msgstr "لم تُفحص كلمة مرور المصنع إلا لأول %s مستخدم."
+
+#: os-configaudit
+msgid "The factory password was not checked: PHP did not answer."
+msgstr "لم تُفحص كلمة مرور المصنع: لم يُجب PHP."
+
+#: os-configaudit
+msgid "The forward takes traffic arriving on an interface that faces outside to an address of the firewall itself, on the port of the web GUI or of SSH. Remove it, and manage the firewall through a VPN."
+msgstr "تأخذ إعادة التوجيه الحركةَ الواصلة على واجهة مواجهة للخارج إلى عنوان لجدار الحماية نفسه، على منفذ واجهة الويب أو منفذ SSH. أزلها، وأدِر جدار الحماية عبر VPN."
+
+#: os-configaudit
+msgid "The object of the finding, on one line."
+msgstr "عنصر الملاحظة، في سطر واحد."
+
+#: os-configaudit
+msgid "The rule passes traffic from any address, on an interface that faces outside, to the firewall itself on the port of the web GUI or of SSH: its destination is This Firewall, or holds the firewall's own address there - any, or the interface's network - where that service listens. Narrow the destination to the hosts the rule is for, and let only the addresses that manage the firewall reach it, or manage it through a VPN."
+msgstr "تمرّر القاعدة الحركة من أي عنوان، على واجهة مواجهة للخارج، إلى جدار الحماية نفسه على منفذ واجهة الويب أو منفذ SSH: فوجهتها «جدار الحماية هذا»، أو تحوي عنوان جدار الحماية نفسه هناك - «أي»، أو شبكة الواجهة - حيث تستمع تلك الخدمة. ضيّق الوجهة إلى المضيفات التي وُضعت القاعدة من أجلها، ولا تسمح بالوصول إليه إلا للعناوين التي تدير جدار الحماية، أو أدِره عبر VPN."
+
+#: os-configaudit
+msgid "The rule passes traffic from any source to any destination, on every port, on an interface that faces outside. Narrow it to the hosts and ports it is for, or remove it."
+msgstr "تمرّر القاعدة الحركة من أي مصدر إلى أي وجهة، على كل منفذ، على واجهة مواجهة للخارج. ضيّقها إلى المضيفات والمنافذ التي وُضعت من أجلها، أو أزلها."
+
+#: os-configaudit
+msgid "The user logs in over SSH with a password alone. Give the user a key, then turn password login over SSH off."
+msgstr "يدخل المستخدم عبر SSH بكلمة المرور وحدها. أعطِ المستخدم مفتاحًا، ثم عطّل الدخول بكلمة المرور عبر SSH."
+
+#: os-configaudit
+msgid "The web GUI is served over plain HTTP"
+msgstr "تُقدَّم واجهة الويب عبر HTTP غير مشفّر"
+
+#: os-configaudit
+msgid "The web GUI listens on every interface"
+msgstr "تستمع واجهة الويب على كل واجهة"
+
+#: os-configaudit
+msgid "They are loaded as they are, but the rules page does not show them. The migration page moves them to the new rules."
+msgstr "تُحمَّل كما هي، لكن صفحة القواعد لا تعرضها. وصفحة الترحيل تنقلها إلى القواعد الجديدة."
+
+#: os-configaudit
+msgid "Traffic carried in hardware is not counted in pf"
+msgstr "الحركة المحمولة في العتاد لا تُعدّ في pf"
+
+#: os-configaudit
+msgid "Users and passwords"
+msgstr "المستخدمون وكلمات المرور"
+
+#: os-configaudit
+msgid "Why this finding is accepted. It stays out of the score while this row is here; deleting the row counts it again."
+msgstr "سبب قبول هذه الملاحظة. تبقى خارج الدرجة ما دام هذا الصف هنا؛ وحذف الصف يعيد احتسابها."
+
+#: os-configaudit
+msgid "Without os-xgs-npu its two checks are left out."
+msgstr "دون os-xgs-npu يُترك الفحصان الخاصان به."
+
+#: os-configaudit
+msgid "found by the last run"
+msgstr "وجدها التشغيل الأخير"
+
+#: os-configaudit
+msgid "hidden"
+msgstr "مخفي"
+
+#: os-configaudit
+msgid "nightly at 03:30"
+msgstr "كل ليلة في 03:30"
+
+#: os-configaudit
+msgid "nightly run off"
+msgstr "التشغيل الليلي مُطفأ"
+
+#: os-configaudit
+msgid "not found by the last run"
+msgstr "لم يجدها التشغيل الأخير"
+
+#: os-configaudit
+msgid "open"
+msgstr "مفتوح"
+
+#: os-configaudit
+msgid "os-xgs-npu is installed: two of its settings are checked too."
+msgstr "os-xgs-npu مثبّت: يُفحص اثنان من إعداداته أيضًا."
+
+#: os-configaudit
+msgid "No finding is accepted: Accept on a finding in Findings puts it here."
+msgstr "لا ملاحظة مقبولة: زر «قبول» على ملاحظة في «الملاحظات» يضعها هنا."
+
+#: os-configaudit
+msgid "No finding is open: every check passed, or what it found is accepted."
+msgstr "لا ملاحظة مفتوحة: نجح كل فحص، أو قُبل ما وجده."
+
+#: os-configaudit
+msgid "The findings accepted as choices made on purpose, left out of the score."
+msgstr "الملاحظات المقبولة بوصفها خيارات اتُّخذت عن قصد، وهي خارج الدرجة."
+
+#: os-configaudit
+msgid "What the last run of the audit found, each with the page of OPNsense that fixes it."
+msgstr "ما وجده آخر تشغيل للتدقيق، ومع كلٍّ منه صفحة OPNsense التي تصلحه."
