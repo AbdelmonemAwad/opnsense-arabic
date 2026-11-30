@@ -72220,3 +72220,379 @@ msgstr "الواجهات التي تُرسَل عدّاداتها، كلٌّ م�
 #: os-sflow
 msgid "Where the samples go, over UDP: up to two collectors, each given the same datagrams. An IPv4 or IPv6 address, with its port after a colon where it is not sFlow's own, 6343 - an IPv6 address with a port in brackets: 192.0.2.10, 192.0.2.10:6343, 2001:db8::10 or [2001:db8::10]:6343."
 msgstr "وجهة العيّنات، عبر UDP: حتى مُجمِّعين اثنين، يتلقى كلٌّ منهما مخططات البيانات نفسها. عنوان IPv4 أو IPv6، يليه منفذه بعد نقطتين حيث لا يكون منفذ sFlow نفسه، 6343 - ويوضع عنوان IPv6 مع منفذ بين قوسين معقوفين: 192.0.2.10 أو 192.0.2.10:6343 أو 2001:db8::10 أو [2001:db8::10]:6343."
+
+#: os-clientless
+msgid "A browser sends its credentials with every request, and a one-time password in them is good for less than a minute, so a sign-in is remembered: for 60 minutes without a request by default, 5 to 1440. Then the browser asks again."
+msgstr "يرسل المتصفح بيانات اعتماده مع كل طلب، وكلمة المرور لمرة واحدة فيها صالحة لأقل من دقيقة، لذا يُتذكَّر تسجيل الدخول: 60 دقيقة دون طلب افتراضيًا، من 5 إلى 1440. ثم يسأل المتصفح من جديد."
+
+#: os-clientless
+msgid "A certificate from System: Trust"
+msgstr "شهادة من «النظام: الثقة»"
+
+#: os-clientless
+msgid "A name, such as remote.example.com, or an IP address."
+msgstr "اسم، مثل remote.example.com، أو عنوان IP."
+
+#: os-clientless
+msgid "A number from 3 to 20."
+msgstr "رقم من 3 إلى 20."
+
+#: os-clientless
+msgid "A password alone signs in: no one-time password is asked."
+msgstr "كلمة المرور وحدها تكفي لتسجيل الدخول: لا تُطلب كلمة مرور لمرة واحدة."
+
+#: os-clientless
+msgid "ACME with os-caddy's DNS provider"
+msgstr "ACME بمزوّد DNS الخاص بـ os-caddy"
+
+#: os-clientless
+msgid "ACME, as os-caddy gets its certificates"
+msgstr "ACME، كما يحصل os-caddy على شهاداته"
+
+#: os-clientless
+msgid "Allow access to Clientless Access: who may sign in to Guacamole through this firewall, the site os-caddy serves for it, and the sign-ins"
+msgstr "السماح بالوصول إلى «الوصول دون عميل»: من يمكنه تسجيل الدخول إلى Guacamole عبر جدار الحماية هذا، والموقع الذي يقدّمه os-caddy له، وتسجيلات الدخول"
+
+#: os-clientless
+msgid "Allowed networks"
+msgstr "الشبكات المسموح بها"
+
+#: os-clientless
+msgid "An ACME authority sends its challenges to ports 80 and 443 of the name, and os-caddy listens on %s and %s: forward those ports to it on WAN, or choose os-caddy's DNS provider or a certificate from System: Trust."
+msgstr "ترسل جهة ACME تحدياتها إلى المنفذين 80 و443 للاسم، وos-caddy يستمع على %s و%s: أعد توجيه هذين المنفذين إليه على WAN، أو اختر مزوّد DNS الخاص بـ os-caddy أو شهادة من «النظام: الثقة»."
+
+#: os-clientless
+msgid "An address has no ACME certificate: choose one from System: Trust."
+msgstr "لا شهادة ACME للعنوان: اختر شهادة من «النظام: الثقة»."
+
+#: os-clientless
+msgid "An address has no ACME certificate: give a name, or choose a certificate from System: Trust."
+msgstr "لا شهادة ACME للعنوان: حدّد اسمًا، أو اختر شهادة من «النظام: الثقة»."
+
+#: os-clientless
+msgid "Apply failed:"
+msgstr "فشل «تطبيق»:"
+
+#: os-clientless
+msgid "Authentication servers"
+msgstr "خوادم المصادقة"
+
+#: os-clientless
+msgid "Caddy refused the site:"
+msgstr "رفض Caddy الموقع:"
+
+#: os-clientless
+msgid "Caddy refuses its own configuration, without this site too:"
+msgstr "يرفض Caddy إعداداته نفسها، حتى دون هذا الموقع:"
+
+#: os-clientless
+msgid "Choose a server to check sign-ins with, or turn it off."
+msgstr "اختر خادمًا يُتحقق به من تسجيلات الدخول، أو أطفئه."
+
+#: os-clientless
+msgid "Choose the certificate to serve the name with."
+msgstr "اختر الشهادة التي يُقدَّم بها الاسم."
+
+#: os-clientless
+msgid "Choose the group whose members may sign in, or turn it off."
+msgstr "اختر المجموعة التي يمكن لأعضائها تسجيل الدخول، أو أطفئه."
+
+#: os-clientless
+msgid "Clientless Access"
+msgstr "الوصول دون عميل"
+
+#: os-clientless
+msgid "Clientless Access sign-in bridge"
+msgstr "جسر تسجيل الدخول في «الوصول دون عميل»"
+
+#: os-clientless
+msgid "Failed sign-ins allowed"
+msgstr "تسجيلات الدخول الفاشلة المسموح بها"
+
+#: os-clientless
+msgid "Failed sign-ins from one address before it is refused: 5 by default, 3 to 20 - an IPv6 address counted by its /64. The same wrong credentials sent again within a minute count once."
+msgstr "تسجيلات الدخول الفاشلة من عنوان واحد قبل أن يُرفض: 5 افتراضيًا، من 3 إلى 20 - ويُعدّ عنوان IPv6 بحسب /64 الخاص به. وبيانات الاعتماد الخاطئة نفسها إذا أُرسلت مرة أخرى خلال دقيقة تُعدّ مرة واحدة."
+
+#: os-clientless
+msgid "Give Guacamole's address, or turn it off."
+msgstr "حدّد عنوان Guacamole، أو أطفئه."
+
+#: os-clientless
+msgid "Give the name users open, or turn it off."
+msgstr "حدّد الاسم الذي يفتحه المستخدمون، أو أطفئه."
+
+#: os-clientless
+msgid "Guacamole"
+msgstr "Guacamole"
+
+#: os-clientless
+msgid "Guacamole on its own host, behind os-caddy: each request is let through only once this firewall's own servers have signed its user in - a member of the group, with a one-time password where one is required."
+msgstr "Guacamole على مضيفه الخاص، خلف os-caddy: لا يُمرَّر أي طلب إلا بعد أن تسجّل خوادم جدار الحماية هذا نفسها دخول مستخدمه - عضوًا في المجموعة، مع كلمة مرور لمرة واحدة حيث تُطلب."
+
+#: os-clientless
+msgid "Guacamole trusts the user name this firewall sends it (REMOTE_USER): it is to take connections from this firewall only."
+msgstr "يثق Guacamole باسم المستخدم الذي يرسله إليه جدار الحماية هذا (REMOTE_USER): فيجب ألا يقبل الاتصالات إلا من جدار الحماية هذا."
+
+#: os-clientless
+msgid "Guacamole's address on its own host, as this firewall reaches it: http://192.0.2.10:8080/guacamole/ for its own images. Its header authentication is to be on, reading REMOTE_USER - its default - and it is to take connections from this firewall only: whoever reaches it another way can give any user name. Over https, its certificate is to be one this firewall trusts - an authority of your own added to its trust store in System: Trust; Caddy reads that store when it starts, so turn os-caddy off and on again, each with Apply, once one is added."
+msgstr "عنوان Guacamole على مضيفه الخاص، كما يصل إليه جدار الحماية هذا: http://192.0.2.10:8080/guacamole/ لصور Guacamole الرسمية. ويجب أن تكون المصادقة بالترويسة فيه مفعّلة، تقرأ REMOTE_USER - وهو الافتراضي فيه - وألا يقبل الاتصالات إلا من جدار الحماية هذا: فمن يصل إليه بطريق آخر يستطيع أن يعطي أي اسم مستخدم. وعبر https، يجب أن تكون شهادته مما يثق به جدار الحماية هذا - مرجع مصدق خاص بك يُضاف إلى مخزن الثقة فيه في «النظام: الثقة»؛ ويقرأ Caddy ذلك المخزن عند بدئه، فأطفئ os-caddy ثم فعّله من جديد، كلٌّ منهما بـ«تطبيق»، بعد إضافة المرجع."
+
+#: os-clientless
+msgid "Guacamole's address, as http://192.0.2.10:8080/guacamole/: http or https, a name or an address, a port where it is not the usual one, and its path - no user, query or fragment."
+msgstr "عنوان Guacamole، مثل http://192.0.2.10:8080/guacamole/: http أو https، واسم أو عنوان، ومنفذ حيث لا يكون المنفذ المعتاد، ومساره - دون مستخدم أو استعلام أو جزء (fragment)."
+
+#: os-clientless
+msgid "HTTP %s"
+msgstr "HTTP %s"
+
+#: os-clientless
+msgid "Hours, from 1 to 24."
+msgstr "ساعات، من 1 إلى 24."
+
+#: os-clientless
+msgid "How long such an address is refused, and the time its failures are counted over: 15 minutes by default, 1 to 1440."
+msgstr "مدة رفض عنوان كهذا، والمدة التي تُعدّ فيها إخفاقاته: 15 دقيقة افتراضيًا، من 1 إلى 1440."
+
+#: os-clientless
+msgid "How the name is served over HTTPS. ACME as os-caddy gets its certificates: Caddy's own challenges, which an ACME authority sends to ports 80 and 443 of the name - os-caddy's own ports, or forwarded to them on WAN where os-caddy listens on others. ACME with os-caddy's DNS provider: nothing opened for the challenge (Services: Caddy: General Settings, DNS Provider). A certificate from System: Trust: the one chosen below, with its private key."
+msgstr "كيف يُقدَّم الاسم عبر HTTPS. ACME كما يحصل os-caddy على شهاداته: تحديات Caddy نفسه، التي ترسلها جهة ACME إلى المنفذين 80 و443 للاسم - وهما منفذا os-caddy نفسه، أو يُعاد توجيههما إليه على WAN حيث يستمع os-caddy على غيرهما. ACME بمزوّد DNS الخاص بـ os-caddy: لا يُفتح شيء للتحدي («الخدمات: Caddy: الإعدادات العامة»، «مزوّد DNS»). شهادة من «النظام: الثقة»: الشهادة المختارة أدناه، مع مفتاحها الخاص."
+
+#: os-clientless
+msgid "However much it is used, a sign-in is asked for again after this: 12 hours by default, 1 to 24. A user changed in config.xml - disabled, expired, out of the group, a new password - is asked again at her next request, and so is everyone when the servers, the group or the one-time password of these settings change. A session already open in Guacamole goes on until it ends: Guacamole's own Active Sessions ends one at once."
+msgstr "مهما استُخدم تسجيل الدخول، يُطلب من جديد بعد هذه المدة: 12 ساعة افتراضيًا، من 1 إلى 24. والمستخدم الذي تغيّر في config.xml - عُطّل، أو انتهت صلاحيته، أو خرج من المجموعة، أو له كلمة مرور جديدة - يُسأل من جديد عند طلبه التالي، وكذلك الجميع حين تتغيّر في هذه الإعدادات الخوادم أو المجموعة أو كلمة المرور لمرة واحدة. والجلسة المفتوحة فعلًا في Guacamole تستمر حتى تنتهي: وصفحة Active Sessions في Guacamole نفسه تنهيها فورًا."
+
+#: os-clientless
+msgid "Let the members of one group sign in to Guacamole, on its own host, from a browser with nothing to install: os-caddy serves the name below and asks this firewall's own authentication servers before each request goes on. Off by default. Nothing is reached from outside until a rule of your own on WAN lets it in."
+msgstr "السماح لأعضاء مجموعة واحدة بتسجيل الدخول إلى Guacamole، على مضيفه الخاص، من متصفح دون تثبيت شيء: يقدّم os-caddy الاسم أدناه ويسأل خوادم المصادقة في جدار الحماية هذا نفسه قبل أن يمضي كل طلب. مُطفأ افتراضيًا. ولا يُوصل إلى شيء من الخارج حتى تسمح بذلك قاعدة خاصة بك على WAN."
+
+#: os-clientless
+msgid "Minutes, from 5 to 1440."
+msgstr "دقائق، من 5 إلى 1440."
+
+#: os-clientless
+msgid "Networks or addresses, such as 198.51.100.0/24 or 2001:db8::/48."
+msgstr "شبكات أو عناوين، مثل 198.51.100.0/24 أو 2001:db8::/48."
+
+#: os-clientless
+msgid "No sign-in since the bridge started: the last 20 are kept, the audit log has them all (System: Log Files: Audit)."
+msgstr "لا تسجيل دخول منذ بدء الجسر: يُحتفظ بآخر 20، وسجل التدقيق فيه جميعها («النظام: ملفات السجل: التدقيق»)."
+
+#: os-clientless
+msgid "On by default: only servers that ask for a one-time password are used - Local + Timebased One Time Password, LDAP + Timebased One Time Password - as a remote desktop gateway reached from the internet draws password guessing. Off: a password alone signs in, with any server; a RADIUS server that asks for its own code among them."
+msgstr "مفعّل افتراضيًا: لا تُستخدم إلا الخوادم التي تطلب كلمة مرور لمرة واحدة - «محلي + كلمة مرور لمرة واحدة مرتبطة بالوقت»، و«LDAP + كلمة مرور لمرة واحدة مرتبطة بالوقت» - لأن بوابة سطح المكتب البعيد التي يُوصل إليها من الإنترنت تجتذب تخمين كلمات المرور. عند إطفائه: تكفي كلمة المرور وحدها لتسجيل الدخول، مع أي خادم؛ ومنها خادم RADIUS الذي يطلب رمزه الخاص."
+
+#: os-clientless
+msgid "One-time password required"
+msgstr "كلمة مرور لمرة واحدة مطلوبة"
+
+#: os-clientless
+msgid "Only the members of this group sign in, as System: Access: Groups keeps them - so a user of an LDAP or RADIUS server needs an account on this firewall too, which LDAP's automatic user creation makes."
+msgstr "لا يسجّل الدخول إلا أعضاء هذه المجموعة، كما تحفظهم «النظام: الوصول: المجموعات» - لذا يحتاج مستخدم خادم LDAP أو RADIUS حسابًا على جدار الحماية هذا أيضًا، وهو ما يُنشئه «إنشاء المستخدمين تلقائيًا» في LDAP."
+
+#: os-clientless
+msgid "Reached from outside only through a rule of your own on WAN to os-caddy's HTTPS port, %s: this plugin adds none."
+msgstr "لا يُوصل إليه من الخارج إلا عبر قاعدة خاصة بك على WAN إلى منفذ HTTPS الخاص بـ os-caddy، %s: ولا يضيف هذا المكوّن الإضافي أي قاعدة."
+
+#: os-clientless
+msgid "Refused for (minutes)"
+msgstr "مدة الرفض (بالدقائق)"
+
+#: os-clientless
+msgid "Refused now:"
+msgstr "المرفوضة الآن:"
+
+#: os-clientless
+msgid "Refused today"
+msgstr "المرفوضة اليوم"
+
+#: os-clientless
+msgid "Services: Caddy: General Settings"
+msgstr "الخدمات: Caddy: الإعدادات العامة"
+
+#: os-clientless
+msgid "Settings are not complete: a name, Guacamole, a server and a group."
+msgstr "الإعدادات غير مكتملة: اسم، وGuacamole، وخادم، ومجموعة."
+
+#: os-clientless
+msgid "Sign-in kept at most (hours)"
+msgstr "أقصى مدة لبقاء تسجيل الدخول (بالساعات)"
+
+#: os-clientless
+msgid "Sign-in kept unused (minutes)"
+msgstr "مدة بقاء تسجيل الدخول دون استخدام (بالدقائق)"
+
+#: os-clientless
+msgid "Sign-ins"
+msgstr "تسجيلات الدخول"
+
+#: os-clientless
+msgid "Sign-ins today"
+msgstr "تسجيلات الدخول اليوم"
+
+#: os-clientless
+msgid "System: Firmware: Plugins, os-caddy"
+msgstr "النظام: البرنامج الثابت: المكونات الإضافية، os-caddy"
+
+#: os-clientless
+msgid "System: Services"
+msgstr "النظام: الخدمات"
+
+#: os-clientless
+msgid "System: Trust certificate"
+msgstr "شهادة «النظام: الثقة»"
+
+#: os-clientless
+msgid "The certificate chosen has no private key."
+msgstr "ليس للشهادة المختارة مفتاح خاص."
+
+#: os-clientless
+msgid "The certificate chosen is not in System: Trust."
+msgstr "الشهادة المختارة ليست في «النظام: الثقة»."
+
+#: os-clientless
+msgid "The certificate served with A certificate from System: Trust, and the authorities above it."
+msgstr "الشهادة التي تُقدَّم مع خيار «شهادة من النظام: الثقة»، والمراجع المصدقة التي فوقها."
+
+#: os-clientless
+msgid "The last sign-in could not be checked:"
+msgstr "تعذّر التحقق من آخر تسجيل دخول:"
+
+#: os-clientless
+msgid "The name users open, such as remote.example.com, served on os-caddy's HTTPS port (Services: Caddy: General Settings). A name the world can resolve gets a certificate by ACME; an IP address only works with a certificate from System: Trust."
+msgstr "الاسم الذي يفتحه المستخدمون، مثل remote.example.com، ويُقدَّم على منفذ HTTPS الخاص بـ os-caddy («الخدمات: Caddy: الإعدادات العامة»). والاسم الذي يستطيع العالم تحليله يحصل على شهادة عبر ACME؛ أما عنوان IP فلا يعمل إلا مع شهادة من «النظام: الثقة»."
+
+#: os-clientless
+msgid "The servers a sign-in is checked by, as System: Access: Servers keeps them, tried in the order this list shows them. With a one-time password required, only those that ask for one: users type the code and their password in the password box, as OPNsense's own login takes them."
+msgstr "الخوادم التي يُتحقق بها من تسجيل الدخول، كما تحفظها «النظام: الوصول: الخوادم»، وتُجرَّب بالترتيب الذي تعرضها به هذه القائمة. ومع طلب كلمة مرور لمرة واحدة، لا يُستخدم إلا ما يطلبها منها: يكتب المستخدمون الرمز وكلمة مرورهم في خانة كلمة المرور، كما يأخذها تسجيل الدخول في OPNsense نفسه."
+
+#: os-clientless
+msgid "The site could not be written:"
+msgstr "تعذّرت كتابة الموقع:"
+
+#: os-clientless
+msgid "The web GUI holds port %s, os-caddy's HTTP port - itself or its redirect to HTTPS: turn HTTP Redirect off or move the GUI in System: Settings: Administration, or give os-caddy another HTTP port."
+msgstr "تحتل واجهة الويب المنفذ %s، منفذ HTTP الخاص بـ os-caddy - بنفسها أو بإعادة توجيهها إلى HTTPS: أطفئ «إعادة توجيه HTTP» أو انقل واجهة الويب في «النظام: الإعدادات: الإدارة»، أو أعطِ os-caddy منفذ HTTP آخر."
+
+#: os-clientless
+msgid "The web GUI listens on port %s, os-caddy's HTTPS port: move the GUI to another port in System: Settings: Administration (TCP port), or give os-caddy another HTTPS port - this plugin never moves either."
+msgstr "تستمع واجهة الويب على المنفذ %s، منفذ HTTPS الخاص بـ os-caddy: انقل واجهة الويب إلى منفذ آخر في «النظام: الإعدادات: الإدارة» («منفذ TCP»)، أو أعطِ os-caddy منفذ HTTPS آخر - ولا ينقل هذا المكوّن الإضافي أيًّا منهما أبدًا."
+
+#: os-clientless
+msgid "This certificate is kept without its private key, which Caddy needs to serve it."
+msgstr "هذه الشهادة محفوظة دون مفتاحها الخاص، الذي يحتاجه Caddy لتقديمها."
+
+#: os-clientless
+msgid "Users open %s"
+msgstr "يفتح المستخدمون %s"
+
+#: os-clientless
+msgid "VPN: Clientless Access"
+msgstr "VPN: الوصول دون عميل"
+
+#: os-clientless
+msgid "Where users come from, where that is known: requests from anywhere else are dropped before any sign-in, as an os-caddy access list drops them. None: from anywhere."
+msgstr "من أين يأتي المستخدمون، حيث يكون ذلك معروفًا: تُسقط الطلبات الآتية من أي مكان آخر قبل أي تسجيل دخول، كما تُسقطها قائمة وصول في os-caddy. لا شيء: من أي مكان."
+
+#: os-clientless
+msgid "With a one-time password required, only servers of the types Local + Timebased One Time Password and LDAP + Timebased One Time Password."
+msgstr "مع طلب كلمة مرور لمرة واحدة، لا تُقبل إلا خوادم من النوعين «محلي + كلمة مرور لمرة واحدة مرتبطة بالوقت» و«LDAP + كلمة مرور لمرة واحدة مرتبطة بالوقت»."
+
+#: os-clientless
+msgid "address refused for %s min"
+msgstr "عنوان مرفوض لمدة %s دقيقة"
+
+#: os-clientless
+msgid "addresses refused now: %s"
+msgstr "العناوين المرفوضة الآن: %s"
+
+#: os-clientless
+msgid "asked while on"
+msgstr "يُسأل حين يكون مفعّلًا"
+
+#: os-clientless
+msgid "bridge not running: Apply starts it"
+msgstr "الجسر لا يعمل: يشغّله «تطبيق»"
+
+#: os-clientless
+msgid "bridge running · %s signed in now"
+msgstr "الجسر يعمل · المسجّلون الآن: %s"
+
+#: os-clientless
+msgid "no address refused now"
+msgstr "لا عنوان مرفوض الآن"
+
+#: os-clientless
+msgid "no site yet: Apply writes it"
+msgstr "لا موقع بعد: يكتبه «تطبيق»"
+
+#: os-clientless
+msgid "not checked"
+msgstr "لم يُتحقق منه"
+
+#: os-clientless
+msgid "not reached"
+msgstr "لم يُوصل إليه"
+
+#: os-clientless
+msgid "os-caddy has no DNS provider."
+msgstr "ليس لـ os-caddy مزوّد DNS."
+
+#: os-clientless
+msgid "os-caddy has no DNS provider: set one in Services: Caddy: General Settings, or choose another certificate."
+msgstr "ليس لـ os-caddy مزوّد DNS: اضبط مزوّدًا في «الخدمات: Caddy: الإعدادات العامة»، أو اختر شهادة أخرى."
+
+#: os-clientless
+msgid "os-caddy's Auto HTTPS is off: Caddy gets no certificate for this name."
+msgstr "«HTTPS تلقائي» في os-caddy مُطفأ: لا يحصل Caddy على شهادة لهذا الاسم."
+
+#: os-clientless
+msgid "os-caddy's Auto HTTPS is set to Disable Certs: Caddy gets no certificate for this name."
+msgstr "«HTTPS تلقائي» في os-caddy مضبوط على «تعطيل الشهادات»: لا يحصل Caddy على شهادة لهذا الاسم."
+
+#: os-clientless
+msgid "os-caddy's DNS provider or key cannot be written into the site."
+msgstr "لا يمكن كتابة مزوّد DNS الخاص بـ os-caddy أو مفتاحه في الموقع."
+
+#: os-clientless
+msgid "reached"
+msgstr "يُوصل إليه"
+
+#: os-clientless
+msgid "refused: credentials that cannot be read"
+msgstr "مرفوض: بيانات اعتماد لا يمكن قراءتها"
+
+#: os-clientless
+msgid "refused: not in the group"
+msgstr "مرفوض: ليس في المجموعة"
+
+#: os-clientless
+msgid "refused: wrong password or code"
+msgstr "مرفوض: كلمة مرور أو رمز خاطئ"
+
+#: os-clientless
+msgid "signed in"
+msgstr "سجّل الدخول"
+
+#: os-clientless
+msgid "site in place"
+msgstr "الموقع قائم"
+
+#: os-clientless
+msgid "site in place, not as the settings give it now: Apply writes it again"
+msgstr "الموقع قائم، لكن ليس كما تحدّده الإعدادات الآن: يعيد «تطبيق» كتابته"
+
+#: os-clientless
+msgid "site in place, not read by Caddy yet"
+msgstr "الموقع قائم، ولم يقرأه Caddy بعد"
+
+#: os-clientless
+msgid "until %s"
+msgstr "حتى %s"
+
+#: os-clientless
+msgid "Clientless Access is off: turn it on in Settings."
+msgstr "الوصول دون عميل مُطفأ: فعّله في «الإعدادات»."
+
+#: os-clientless
+msgid "The last sign-ins through this firewall, newest first."
+msgstr "آخر تسجيلات الدخول عبر جدار الحماية هذا، الأحدث أولًا."
