@@ -69795,3 +69795,111 @@ msgstr "الأجهزة التي يراها جدار الحماية الآن أو
 #: os-portguard
 msgid "Isolate a device and let it go through the API alone, as Wazuh's active response does: api/portguard/service/isolate and api/portguard/service/release"
 msgstr "عزل جهاز وفك عزله عبر API وحدها، كما تفعل الاستجابة النشطة في Wazuh: api/portguard/service/isolate وapi/portguard/service/release"
+
+#: os-appcontrol
+msgid "A rule of Firewall: Rules sends an application or a category by a gateway when its table is the destination and the gateway is its Gateway: a pass rule on the interface the devices come in on, above the rule that passes that network to any. A connection keeps the gateway it began with: a server joins an application's table once nDPI names a connection to it, so that first connection takes the main route, and those after it, while the server is in the table, the rule's gateway. Nothing is cut for a rule with a gateway. A server that several applications share is sent by the gateway for all of them. The name that puts a server in the table is the one a connection to it carried, which the device writes; unlike a blocked application, it is not checked against the resolver of the firewall: a device can so put an address of its choosing in the table, and the connections of every device to that address then take the gateway of the rule while it is there."
+msgstr "ترسل قاعدةٌ في «جدار الحماية: القواعد» تطبيقًا أو فئة عبر بوابة حين يكون جدوله الوجهة وتكون تلك البوابة «البوابة» فيها: قاعدة سماح على الواجهة التي تدخل منها الأجهزة، فوق القاعدة التي تسمح لتلك الشبكة إلى أي وجهة. ويحتفظ الاتصال بالبوابة التي بدأ بها: ينضم الخادم إلى جدول التطبيق حين يسمّي nDPI اتصالًا إليه، فيأخذ ذلك الاتصال الأول المسار الرئيسي، وتأخذ الاتصالات التي تليه، ما دام الخادم في الجدول، بوابة القاعدة. ولا يُقطع شيء لقاعدة ذات بوابة. والخادم الذي تتشاركه عدة تطبيقات يُرسل عبر البوابة لها كلها. والاسم الذي يضع الخادم في الجدول هو الذي حمله اتصال إليه، ويكتبه الجهاز؛ وخلافًا للتطبيق المحظور، لا يُقارن بمحلّل جدار الحماية: فيستطيع جهاز بذلك أن يضع في الجدول عنوانًا من اختياره، فتأخذ اتصالات كل جهاز إلى ذلك العنوان بوابة القاعدة ما دام فيه."
+
+#: os-appcontrol
+msgid "IPv4 and IPv6 in one rule: only the family of its gateway goes by the gateway; OPNsense loads the other half switched off, and that family goes on to the rules below"
+msgstr "IPv4 وIPv6 في قاعدة واحدة: عائلة بوابتها وحدها تمرّ عبر البوابة؛ ويحمّل OPNsense النصف الآخر مطفأً، فتمضي تلك العائلة إلى القواعد التي تحتها"
+
+#: os-appcontrol
+msgid "In hardware a connection keeps the gateway of its rule"
+msgstr "في العتاد يحتفظ الاتصال ببوابة قاعدته"
+
+#: os-appcontrol
+msgid "Rules with a gateway"
+msgstr "القواعد ذات البوابة"
+
+#: os-appcontrol
+msgid "The driver loaded takes a connection in hardware by the main route, whatever the gateway of its rule: these rules need an os-xgs-npu whose driver keeps the gateway of a rule in hardware (#1184)."
+msgstr "التعريف المحمَّل يمرّر الاتصال في العتاد عبر المسار الرئيسي، أيًّا كانت بوابة قاعدته: تحتاج هذه القواعد إلى os-xgs-npu يحفظ تعريفه بوابة القاعدة في العتاد (#1184)."
+
+#: os-appcontrol
+msgid "a block or reject rule: OPNsense sends nothing by a gateway on it"
+msgstr "قاعدة حظر أو رفض: لا يرسل OPNsense عليها شيئًا عبر بوابة"
+
+#: os-appcontrol
+msgid "a gateway of the other family: OPNsense loads the rule switched off"
+msgstr "بوابة من العائلة الأخرى: يحمّل OPNsense القاعدة مطفأة"
+
+#: os-appcontrol
+msgid "an older rule, not checked against pf: the migration page moves it to Firewall: Rules"
+msgstr "قاعدة أقدم، لم تُقارن بـpf: صفحة الترحيل تنقلها إلى «جدار الحماية: القواعد»"
+
+#: os-appcontrol
+msgid "connections made with the next hop of a rule (route-to or reply-to, any rule) since the driver was loaded"
+msgstr "اتصالات أُنشئت بالقفزة التالية لقاعدة (route-to أو reply-to، أي قاعدة) منذ تحميل التعريف"
+
+#: os-appcontrol
+msgid "its gateway is switched off in System: Gateways"
+msgstr "بوابتها مطفأة في «النظام: البوابات»"
+
+#: os-appcontrol
+msgid "loaded without its gateway: its connections take the main route"
+msgstr "حُمّلت بلا بوابتها: اتصالاتها تأخذ المسار الرئيسي"
+
+#: os-appcontrol
+msgid "not in pf: not applied yet, or its gateway is down and Firewall: Settings: Advanced skips the rules of a gateway down"
+msgstr "ليست في pf: لم تُطبَّق بعد، أو أن بوابتها معطّلة و«جدار الحماية: الإعدادات: متقدم» يتخطى قواعد البوابة المعطّلة"
+
+#: os-appcontrol
+msgid "pf's rules could not be read"
+msgstr "تعذّرت قراءة قواعد pf"
+
+#: os-appcontrol
+msgid "the table holds servers and is the source: there it matches connections from them, not to them"
+msgstr "الجدول يحوي خوادم وهو المصدر: هناك يطابق الاتصالات منها، لا إليها"
+
+#: os-appcontrol
+msgid "the table it names is switched off"
+msgstr "الجدول الذي تسمّيه مطفأ"
+
+#: os-appcontrol
+msgid "times one was left to the host"
+msgstr "مرة تُرك فيها اتصال للمضيف"
+
+#: os-appcontrol
+msgid "Classifying is off: turn on Classify connections in Settings."
+msgstr "التصنيف متوقف: فعّل «تصنيف الاتصالات» في «الإعدادات»."
+
+#: os-appcontrol
+msgid "No application named yet: one is listed once nDPI names a connection to it."
+msgstr "لم يُسمَّ أي تطبيق بعد: يُدرج التطبيق حين يسمّي nDPI اتصالًا إليه."
+
+#: os-appcontrol
+msgid "No category table yet: Apply in Settings makes one for each nDPI category."
+msgstr "لا جدول لفئة بعد: يُنشئ «تطبيق» في «الإعدادات» جدولًا لكل فئة من فئات nDPI."
+
+#: os-appcontrol
+msgid "No rule of Firewall: Rules sends an application or a category by a gateway yet."
+msgstr "لا قاعدة بعد في «جدار الحماية: القواعد» ترسل تطبيقًا أو فئة عبر بوابة."
+
+#: os-appcontrol
+msgid "No rule yet: add one with the + button, then Apply."
+msgstr "لا قاعدة بعد: أضف واحدة بالزر +، ثم «تطبيق»."
+
+#: os-appcontrol
+msgid "Nothing listed yet: a connection nDPI does not name, guesses or names by protocol alone is listed as it is seen."
+msgstr "لا شيء مُدرج بعد: يُدرج الاتصال الذي لا يسمّيه nDPI، أو يخمّنه، أو يسمّيه ببروتوكوله وحده، حين يُرى."
+
+#: os-appcontrol
+msgid "Rules that block or alert on an application for the devices of a source."
+msgstr "قواعد تحظر تطبيقًا أو تنبّه إليه، لأجهزة مصدر ما."
+
+#: os-appcontrol
+msgid "The applications nDPI named, the tables of their servers, and the rules that send them by a gateway."
+msgstr "التطبيقات التي سمّاها nDPI، وجداول خوادمها، والقواعد التي ترسلها عبر بوابة."
+
+#: os-appcontrol
+msgid "The classifier is not running: Apply in Settings starts it again."
+msgstr "المصنِّف لا يعمل: يعيد «تطبيق» في «الإعدادات» تشغيله."
+
+#: os-appcontrol
+msgid "The connections nDPI did not name, guessed, or named by protocol alone."
+msgstr "الاتصالات التي لم يسمّها nDPI، أو خمّنها، أو سمّاها ببروتوكولها وحده."
+
+#: os-appcontrol
+msgid "an earlier rule passes these connections first, so they go its way and not by this gateway: move this rule above it"
+msgstr "قاعدةٌ قبلها تسمح بهذه الاتصالات أولًا، فتأخذ طريق تلك القاعدة لا هذه البوابة: انقل هذه القاعدة فوقها"
