@@ -72016,3 +72016,207 @@ msgstr "لا يعمل pimd: تذكر بطاقته السبب."
 #: os-pimd
 msgid "pimd runs on no interface yet."
 msgstr "لا يعمل pimd على أي واجهة بعد."
+
+#: os-sflow
+msgid "%s datagrams sent"
+msgstr "مخططات البيانات المرسلة: %s"
+
+#: os-sflow
+msgid "%s left out"
+msgstr "المستبعدة: %s"
+
+#: os-sflow
+msgid "%s not sent"
+msgstr "غير المرسلة: %s"
+
+#: os-sflow
+msgid "A collector is an address the agent can send to: not 0.0.0.0 or ::, not a multicast address, not 255.255.255.255, not an IPv6 link-local or IPv4-mapped address."
+msgstr "المُجمِّع عنوان يستطيع الوكيل الإرسال إليه: ليس 0.0.0.0 ولا ::، ولا عنوان بث متعدد، ولا 255.255.255.255، ولا عنوان IPv6 من نوع link-local أو IPv4-mapped."
+
+#: os-sflow
+msgid "A port as a number after one colon: 192.0.2.10:6343 or [2001:db8::10]:6343."
+msgstr "المنفذ رقم بعد علامة «:» واحدة: 192.0.2.10:6343 أو [2001:db8::10]:6343."
+
+#: os-sflow
+msgid "A round failed:"
+msgstr "فشلت جولة:"
+
+#: os-sflow
+msgid "An IPv4 or IPv6 address, with a port after it where it is not 6343: 192.0.2.10, 192.0.2.10:6343, 2001:db8::10 or [2001:db8::10]:6343."
+msgstr "عنوان IPv4 أو IPv6، يليه المنفذ حيث لا يكون 6343: 192.0.2.10 أو 192.0.2.10:6343 أو 2001:db8::10 أو [2001:db8::10]:6343."
+
+#: os-sflow
+msgid "Apply in Settings starts it"
+msgstr "يشغّله «تطبيق» في «الإعدادات»"
+
+#: os-sflow
+msgid "Bridge members whose traffic in hardware is not in their bridge's samples, as each carries a VLAN the coprocessor counts with it:"
+msgstr "أعضاء جسور لا تدخل حركتها في العتاد في عيّنات جسرها، إذ يحمل كلٌّ منها شبكة VLAN يعدّها المعالج المساعد معه:"
+
+#: os-sflow
+msgid "Collectors"
+msgstr "المُجمِّعات"
+
+#: os-sflow
+msgid "Counter samples only: each interface's counters, no packet sampled - a collector gets the volume of each interface, not its flows."
+msgstr "عيّنات العدّادات فقط: عدّادات كل واجهة، دون أخذ عيّنة من أي حزمة - فيحصل المُجمِّع على حجم حركة كل واجهة، لا على تدفقاتها."
+
+#: os-sflow
+msgid "Counters could not be read:"
+msgstr "تعذّرت قراءة العدّادات:"
+
+#: os-sflow
+msgid "Give a collector to send to, or turn sFlow off."
+msgstr "حدّد مُجمِّعًا يُرسَل إليه، أو أطفئ sFlow."
+
+#: os-sflow
+msgid "Last round"
+msgstr "آخر جولة"
+
+#: os-sflow
+msgid "Left out of Collectors, as the agent cannot send to them:"
+msgstr "مستبعدة من «المُجمِّعات»، إذ لا يستطيع الوكيل الإرسال إليها:"
+
+#: os-sflow
+msgid "Not sent to:"
+msgstr "لم يُرسَل إليها:"
+
+#: os-sflow
+msgid "Not sent:"
+msgstr "لا تُرسَل:"
+
+#: os-sflow
+msgid "Seconds, from 5 to 120."
+msgstr "ثوانٍ، من 5 إلى 120."
+
+#: os-sflow
+msgid "Sent, each under the index a collector shows it by:"
+msgstr "أُرسلت، كلٌّ منها تحت الفهرس الذي يعرضها به المُجمِّع:"
+
+#: os-sflow
+msgid "The same collector is there twice."
+msgstr "المُجمِّع نفسه مذكور مرتين."
+
+#: os-sflow
+msgid "To send:"
+msgstr "للإرسال:"
+
+#: os-sflow
+msgid "Two collectors at most."
+msgstr "مُجمِّعان على الأكثر."
+
+#: os-sflow
+msgid "With os-xgs-npu, what the coprocessor forwards itself is counted too (XGS: Settings, Count hardware traffic on the interfaces): os-xgs-npu adds it to the port it crossed and to its VLAN, a lagg has its ports' share, and the agent adds a bridge's members' share to the bridge - so samples count traffic in hardware as well as what crosses this firewall."
+msgstr "مع os-xgs-npu يُعدّ أيضًا ما يمرّره المعالج المساعد بنفسه («عدّ حركة العتاد على الواجهات» في «XGS: الإعدادات»): يضيفه os-xgs-npu إلى المنفذ الذي عبره وإلى شبكة VLAN الخاصة به، ولواجهة lagg حصة منافذها، ويضيف الوكيل حصة أعضاء الجسر إلى الجسر - فتعدّ العيّنات حركة العتاد إلى جانب ما يعبر جدار الحماية هذا."
+
+#: os-sflow
+msgid "Without os-xgs-npu all traffic crosses this firewall, and the interfaces' own counters count it."
+msgstr "دون os-xgs-npu تعبر كل الحركة جدار الحماية هذا، وتعدّها عدّادات الواجهات نفسها."
+
+#: os-sflow
+msgid "XGS: Settings, Count hardware traffic on the interfaces, is off: counters see only what crosses this firewall - in the lab, of a transfer in hardware, 32 frames of 137,014 on an XGS 3300, and 2,823 of 137,494, its first second, on an XGS 136."
+msgstr "«عدّ حركة العتاد على الواجهات» في «XGS: الإعدادات» مُطفأ: لا ترى العدّادات إلا ما يعبر جدار الحماية هذا - في المختبر، من نقلٍ في العتاد، 32 إطارًا من 137,014 على XGS 3300، و2,823 من 137,494، في ثانيته الأولى، على XGS 136."
+
+#: os-sflow
+msgid "agent %s"
+msgstr "الوكيل %s"
+
+#: os-sflow
+msgid "as chosen"
+msgstr "كما اختيرت"
+
+#: os-sflow
+msgid "config.xml could not be read."
+msgstr "تعذّرت قراءة config.xml."
+
+#: os-sflow
+msgid "every %s s"
+msgstr "كل %s ثانية"
+
+#: os-sflow
+msgid "every assigned one"
+msgstr "كل واجهة معيّنة"
+
+#: os-sflow
+msgid "late"
+msgstr "متأخر"
+
+#: os-sflow
+msgid "netstat's answer could not be read."
+msgstr "تعذّرت قراءة إجابة netstat."
+
+#: os-sflow
+msgid "no collector"
+msgstr "لا مُجمِّع"
+
+#: os-sflow
+msgid "no collector took the last round"
+msgstr "لم يتلقَّ أي مُجمِّع الجولة الأخيرة"
+
+#: os-sflow
+msgid "no error"
+msgstr "لا خطأ"
+
+#: os-sflow
+msgid "no round for three intervals"
+msgstr "لا جولة منذ ثلاثة فواصل زمنية"
+
+#: os-sflow
+msgid "none yet"
+msgstr "لا شيء بعد"
+
+#: os-sflow
+msgid "not on this firewall"
+msgstr "ليست على جدار الحماية هذا"
+
+#: os-sflow
+msgid "nothing is sent"
+msgstr "لا يُرسَل شيء"
+
+#: os-sflow
+msgid "os-xgs-npu's own link, never sent"
+msgstr "رابط os-xgs-npu الخاص، لا يُرسَل أبدًا"
+
+#: os-sflow
+msgid "sFlow"
+msgstr "sFlow"
+
+#: os-sflow
+msgid "sFlow agent"
+msgstr "وكيل sFlow"
+
+#: os-sflow
+msgid "sending"
+msgstr "يُرسل"
+
+#: os-sflow
+msgid "Address each datagram names as its agent's - a collector files this firewall's interfaces under it, so best one that does not change. Automatic: the address this firewall sends from to the first collector it has a route to, which suits a collector reached over an interface whose address stays; where that is a WAN address given by DHCP or PPPoE, choose an interface whose address stays, or each new lease is a new agent to the collector. An interface: its first IPv4 address, else its first IPv6 one, never a CARP virtual address, so each firewall of a pair is its own agent. Where the datagrams go is not changed by it: they leave the way the firewall routes them."
+msgstr "العنوان الذي يذكره كل مخطط بيانات عنوانًا لوكيله - ويصنّف المُجمِّع واجهات جدار الحماية هذا تحته، فالأفضل عنوان لا يتغير. «تلقائي»: العنوان الذي يُرسل منه جدار الحماية هذا إلى أول مُجمِّع لديه مسار إليه، وهو يناسب مُجمِّعًا يُوصَل إليه عبر واجهة يبقى عنوانها ثابتًا؛ وحيث يكون ذلك عنوان WAN يمنحه DHCP أو PPPoE، اختر واجهة يبقى عنوانها ثابتًا، وإلا كان كل عقد إيجار جديد وكيلًا جديدًا لدى المُجمِّع. واجهة: أول عنوان IPv4 لها، وإلا فأول عنوان IPv6، وليس أبدًا عنوان CARP افتراضيًا، فيكون كل جدار حماية في الزوج وكيلًا مستقلًا. ولا يغيّر هذا الإعداد وجهة مخططات البيانات: فهي تخرج كما يوجّهها جدار الحماية."
+
+#: os-sflow
+msgid "Agent address"
+msgstr "عنوان الوكيل"
+
+#: os-sflow
+msgid "Allow access to sFlow: where the interfaces' counters are sent, what was sent, and its settings"
+msgstr "السماح بالوصول إلى sFlow: أين تُرسَل عدّادات الواجهات، وما أُرسل، وإعداداته"
+
+#: os-sflow
+msgid "Reporting: sFlow"
+msgstr "التقارير: sFlow"
+
+#: os-sflow
+msgid "Seconds between two samples of each interface's counters: 20 by default, 5 to 120. The counters are read when each sample is made. At most 120, because the packet counts sFlow carries are 32 bits, and at 10 Gbit/s of the smallest frames such a count goes round in under five minutes: a collector that gets fewer samples would miss a turn."
+msgstr "الثواني بين عيّنتين من عدّادات كل واجهة: 20 افتراضيًا، من 5 إلى 120. تُقرأ العدّادات عند أخذ كل عيّنة. والحد الأقصى 120، لأن أعداد الحزم التي يحملها sFlow بطول 32 بت، وبسرعة 10 Gbit/s من أصغر الإطارات يلتف مثل هذا العدد في أقل من خمس دقائق: فالمُجمِّع الذي يتلقى عيّنات أقل سيفوته التفاف."
+
+#: os-sflow
+msgid "Send the counters of the interfaces chosen below to the collectors as sFlow version 5 counter samples, once each interval. Off by default. Counters only: no packet is sampled, and no port is put in promiscuous mode."
+msgstr "إرسال عدّادات الواجهات المختارة أدناه إلى المُجمِّعات في صورة عيّنات عدّادات بالإصدار 5 من sFlow، مرة في كل فاصل زمني. مُطفأ افتراضيًا. عدّادات فقط: لا تؤخذ عيّنة من أي حزمة، ولا يوضع أي منفذ في الوضع المختلط."
+
+#: os-sflow
+msgid "The interfaces whose counters are sent, each under its index, which the collector shows it by and this page lists. None chosen: every assigned interface, VLANs among them. os-xgs-npu's own links - the management link to the coprocessor and its inspector's port - are never sent."
+msgstr "الواجهات التي تُرسَل عدّاداتها، كلٌّ منها تحت فهرسها، الذي يعرضها به المُجمِّع وتسرده هذه الصفحة. إن لم تُختر واجهة: كل واجهة معيّنة، ومنها شبكات VLAN. ولا تُرسَل أبدًا روابط os-xgs-npu الخاصة - رابط الإدارة إلى المعالج المساعد ومنفذ الفاحص فيه."
+
+#: os-sflow
+msgid "Where the samples go, over UDP: up to two collectors, each given the same datagrams. An IPv4 or IPv6 address, with its port after a colon where it is not sFlow's own, 6343 - an IPv6 address with a port in brackets: 192.0.2.10, 192.0.2.10:6343, 2001:db8::10 or [2001:db8::10]:6343."
+msgstr "وجهة العيّنات، عبر UDP: حتى مُجمِّعين اثنين، يتلقى كلٌّ منهما مخططات البيانات نفسها. عنوان IPv4 أو IPv6، يليه منفذه بعد نقطتين حيث لا يكون منفذ sFlow نفسه، 6343 - ويوضع عنوان IPv6 مع منفذ بين قوسين معقوفين: 192.0.2.10 أو 192.0.2.10:6343 أو 2001:db8::10 أو [2001:db8::10]:6343."
