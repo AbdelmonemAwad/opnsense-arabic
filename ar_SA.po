@@ -69982,3 +69982,119 @@ msgstr "هوية المستخدم مطفأة: فعّلها في «الإعداد
 #: os-useridentity
 msgid "What each source sent since the collector started."
 msgstr "ما أرسله كل مصدر منذ بدأ المُجمِّع."
+
+#: os-quota
+msgid "A day of the month, from 1 to 31."
+msgstr "يوم من الشهر، من 1 إلى 31."
+
+#: os-quota
+msgid "A host, or a user or a group of User Identity (os-useridentity): a user's or a group's quota counts the addresses User Identity maps to it at each read, all of them together, and blocks them all when it is over. What an address moves is counted once a minute, for the user it is mapped to at the read after it moved it."
+msgstr "مضيف، أو مستخدم أو مجموعة من هوية المستخدم (os-useridentity): حصة المستخدم أو المجموعة تعدّ العناوين التي تربطها هوية المستخدم به في كل قراءة، كلها معًا، وتحظرها كلها حين تُتجاوز. ويُعدّ ما ينقله العنوان مرة كل دقيقة، للمستخدم المربوط به في القراءة التي تلي نقله."
+
+#: os-quota
+msgid "A quota is near its limit from this share of its volume or of its minutes, whichever is larger: the Quotas tab and the cards say so, and an alert goes once a cycle. 80 by default."
+msgstr "تكون الحصة قرب حدها ابتداءً من هذه النسبة من حجمها أو من دقائقها، أيهما أكبر: يذكر ذلك تبويب «الحصص» والبطاقات، ويُرسل تنبيه مرة في كل دورة. القيمة الافتراضية 80."
+
+#: os-quota
+msgid "A share from 1 to 99 %."
+msgstr "نسبة من 1 إلى 99 %."
+
+#: os-quota
+msgid "A user's or a group's quota counts the addresses User Identity maps to it at each read, all of them together: an address is counted for the user it was mapped to then, so the count is as right as that map."
+msgstr "حصة المستخدم أو المجموعة تعدّ العناوين التي تربطها هوية المستخدم به في كل قراءة، كلها معًا: يُعدّ العنوان للمستخدم الذي كان مربوطًا به حينئذ، فالعدّ صحيح بقدر صحة ذلك الربط."
+
+#: os-quota
+msgid "Alerts go through os-netreport, which is not installed: no alert is sent."
+msgstr "تمرّ التنبيهات عبر os-netreport، وهو غير مثبّت: لا يُرسل أي تنبيه."
+
+#: os-quota
+msgid "Applies to"
+msgstr "تنطبق على"
+
+#: os-quota
+msgid "Choose a group of User Identity."
+msgstr "اختر مجموعة من هوية المستخدم."
+
+#: os-quota
+msgid "Choose a user of User Identity."
+msgstr "اختر مستخدمًا من هوية المستخدم."
+
+#: os-quota
+msgid "Give the host: an IPv4 or IPv6 address, or a MAC address."
+msgstr "أدخل المضيف: عنوان IPv4 أو IPv6، أو عنوان MAC."
+
+#: os-quota
+msgid "Megabytes the quota allows in a cycle, both ways together and to the firewall itself too (1 MB = 1,000,000 bytes; 1000 is 1 GB). Empty: no volume limit."
+msgstr "الميغابايتات التي تسمح بها الحصة في الدورة، في الاتجاهين معًا، ويشمل ذلك ما يذهب إلى جدار الحماية نفسه (1 MB = 1,000,000 بايت؛ و1000 تعني 1 GB). فارغ: لا حد للحجم."
+
+#: os-quota
+msgid "Minutes of use the quota allows in a cycle: minutes in which its host or its user moved more than Settings' Minute of use above, all its addresses together - a group's, minutes in which one of its addresses did, so its idle members do not add up to one. Empty: no time limit."
+msgstr "دقائق الاستخدام التي تسمح بها الحصة في الدورة: الدقائق التي نقل فيها مضيفها أو مستخدمها أكثر من «عتبة دقيقة الاستخدام» في الإعدادات، بعناوينه كلها معًا - وللمجموعة، الدقائق التي فعل ذلك فيها أحد عناوينها، فلا يجتمع من أعضائها الخاملين دقيقة واحدة. فارغ: لا حد للوقت."
+
+#: os-quota
+msgid "Month starts on day"
+msgstr "يبدأ الشهر في اليوم"
+
+#: os-quota
+msgid "Monthly, from its start day 00:00"
+msgstr "شهرية، من يوم بدئها الساعة 00:00"
+
+#: os-quota
+msgid "Near the limit (%)"
+msgstr "قرب الحد (%)"
+
+#: os-quota
+msgid "No such group in User Identity."
+msgstr "لا توجد هذه المجموعة في هوية المستخدم."
+
+#: os-quota
+msgid "No such user in User Identity."
+msgstr "لا يوجد هذا المستخدم في هوية المستخدم."
+
+#: os-quota
+msgid "One of the groups on User Identity's Groups tab: the quota is the group's, shared by all its members' addresses. For a quota of each member's own, make a row for each user."
+msgstr "إحدى المجموعات في تبويب «المجموعات» في هوية المستخدم: الحصة للمجموعة، تتشاركها عناوين أعضائها كلهم. ولحصة خاصة بكل عضو، أنشئ صفًا لكل مستخدم."
+
+#: os-quota
+msgid "One of the users on User Identity's Users tab: its table holds the addresses of that user's logons."
+msgstr "أحد المستخدمين في تبويب «المستخدمون» في هوية المستخدم: يحوي جدوله عناوين جلسات دخول ذلك المستخدم."
+
+#: os-quota
+msgid "Send an alert through os-netreport when a quota comes near its limit and when it goes over and is blocked, once a cycle each - by the mail, webhook or ntfy set in its Settings, with its \"Alerts from other XGS plugins\" on. Without os-netreport no alert is sent."
+msgstr "أرسل تنبيهًا عبر os-netreport حين تقترب الحصة من حدها وحين تُتجاوز فيبدأ الحظر، مرة في كل دورة لكلٍّ منهما - بالبريد أو webhook أو ntfy المضبوط في إعداداته، مع تفعيل «تنبيهات إضافات XGS الأخرى» فيه. بدون os-netreport لا يُرسل أي تنبيه."
+
+#: os-quota
+msgid "The day a weekly cycle starts, at 00:00."
+msgstr "اليوم الذي تبدأ فيه الدورة الأسبوعية، الساعة 00:00."
+
+#: os-quota
+msgid "The day of the month a monthly cycle starts, at 00:00, from 1 to 31: a month with fewer days starts on its last day, so 31 is the last day of every month."
+msgstr "يوم الشهر الذي تبدأ فيه الدورة الشهرية، الساعة 00:00، من 1 إلى 31: في الشهر الأقل أيامًا تبدأ في يومه الأخير، فالقيمة 31 تعني آخر يوم من كل شهر."
+
+#: os-quota
+msgid "Week starts on"
+msgstr "يبدأ الأسبوع في"
+
+#: os-quota
+msgid "Weekly, from its start day 00:00"
+msgstr "أسبوعية، من يوم بدئها الساعة 00:00"
+
+#: os-quota
+msgid "When the count starts again from nothing, in the firewall's time zone: what this quota blocked passes again then. Changing the cycle or its start day starts the count again."
+msgstr "متى يبدأ العدّ من الصفر من جديد، بالمنطقة الزمنية لجدار الحماية: ما حظرته هذه الحصة يمرّ من جديد حينئذ. وتغيير الدورة أو يوم بدئها يبدأ العدّ من جديد."
+
+#: os-quota
+msgid "not found in User Identity"
+msgstr "غير موجود في هوية المستخدم"
+
+#: os-quota
+msgid "os-useridentity is not installed: a quota for a user or a group counts nothing and blocks nothing without it."
+msgstr "os-useridentity غير مثبّت: حصة المستخدم أو المجموعة لا تعدّ شيئًا ولا تحظر شيئًا بدونه."
+
+#: os-quota
+msgid "A quota of volume or time for each host, user or group, and what it has used this cycle."
+msgstr "حصة من الحجم أو الوقت لكل مضيف أو مستخدم أو مجموعة، وما استهلكه منها في هذه الدورة."
+
+#: os-quota
+msgid "No quota yet: add one with the + button, then Apply."
+msgstr "لا حصة بعد: أضف واحدة بالزر +، ثم «تطبيق»."
