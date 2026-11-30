@@ -71094,6 +71094,7 @@ msgid "Choose a zone of Services: Captive Portal."
 msgstr "اختر منطقة من «الخدمات: بوابة الدخول (Captive Portal)»."
 
 #: os-hotspotpolicy
+#: os-openwisp
 msgid "Clients now"
 msgstr "العملاء الآن"
 
@@ -72138,6 +72139,7 @@ msgid "every assigned one"
 msgstr "كل واجهة معيّنة"
 
 #: os-sflow
+#: os-openwisp
 msgid "late"
 msgstr "متأخر"
 
@@ -72596,3 +72598,379 @@ msgstr "الوصول دون عميل مُطفأ: فعّله في «الإعدا�
 #: os-clientless
 msgid "The last sign-ins through this firewall, newest first."
 msgstr "آخر تسجيلات الدخول عبر جدار الحماية هذا، الأحدث أولًا."
+
+#: os-openwisp
+msgid "%s critical"
+msgstr "%s حرجة"
+
+#: os-openwisp
+msgid "%s healthy"
+msgstr "%s سليمة"
+
+#: os-openwisp
+msgid "%s of them are kept while their access points are missing from the server's answer: for an hour of reads that work, or until Apply."
+msgstr "يُبقى %s منها ما دامت نقاط الوصول الخاصة بها غائبة عن إجابة الخادم: لمدة ساعة من القراءات الناجحة، أو حتى «تطبيق»."
+
+#: os-openwisp
+msgid "%s unknown"
+msgstr "%s غير معروفة"
+
+#: os-openwisp
+msgid "%s with a problem"
+msgstr "%s فيها مشكلة"
+
+#: os-openwisp
+msgid "A read was under way: what Apply saved takes effect with the next minute's read."
+msgstr "كانت قراءة جارية: ما حفظه «تطبيق» يسري مع قراءة الدقيقة التالية."
+
+#: os-openwisp
+msgid "A secret of 8 to 128 characters: letters, digits and signs, without a space, a double quote, a dollar sign or a backslash."
+msgstr "سرّ من 8 إلى 128 محرفًا: حروف وأرقام ورموز، دون مسافة أو علامة اقتباس مزدوجة أو علامة دولار أو شرطة مائلة عكسية."
+
+#: os-openwisp
+msgid "API token of an account on the server that manages the organizations to show, with permission to view them and nothing more: the plugin only reads. The server gives an account its token at /api/v1/users/token/. Kept in this firewall's configuration, never shown: left empty at a save, the one saved stays."
+msgstr "رمز API لحساب على الخادم يدير المؤسسات المراد عرضها، بصلاحية عرضها لا أكثر: فالمكوّن الإضافي يقرأ فقط. ويعطي الخادمُ الحسابَ رمزه في /api/v1/users/token/. يُحفظ في إعدادات جدار الحماية هذا، ولا يُعرض أبدًا: إن تُرك فارغًا عند الحفظ، يبقى المحفوظ."
+
+#: os-openwisp
+msgid "Access point"
+msgstr "نقطة الوصول"
+
+#: os-openwisp
+msgid "Access points"
+msgstr "نقاط الوصول"
+
+#: os-openwisp
+msgid "Account may not see this - it is to manage the organizations, with permission to view them:"
+msgstr "لا يُسمح للحساب برؤية هذا - يجب أن يدير المؤسسات، بصلاحية عرضها:"
+
+#: os-openwisp
+msgid "Allow access to OpenWISP: the access points of the OpenWISP server and their clients, and its settings"
+msgstr "السماح بالوصول إلى OpenWISP: نقاط الوصول في خادم OpenWISP وعملائها، وإعداداته"
+
+#: os-openwisp
+msgid "An https address: https://openwisp.example.com, https://192.0.2.10:8443 or https://[2001:db8::10]/openwisp."
+msgstr "عنوان https: https://openwisp.example.com أو https://192.0.2.10:8443 أو https://[2001:db8::10]/openwisp."
+
+#: os-openwisp
+msgid "Client address"
+msgstr "عنوان العميل"
+
+#: os-openwisp
+msgid "Clients now: %s."
+msgstr "العملاء الآن: %s."
+
+#: os-openwisp
+msgid "Connected: %s access points."
+msgstr "متصل: %s من نقاط الوصول."
+
+#: os-openwisp
+msgid "FreeRADIUS is not running after the plugin's last change: its log is in Services: FreeRADIUS."
+msgstr "FreeRADIUS لا يعمل بعد آخر تغيير أجراه المكوّن الإضافي: سجله في «الخدمات: FreeRADIUS»."
+
+#: os-openwisp
+msgid "FreeRADIUS itself is off in Services: FreeRADIUS."
+msgstr "FreeRADIUS نفسه مُطفأ في «الخدمات: FreeRADIUS»."
+
+#: os-openwisp
+msgid "Give the secret the access points use with FreeRADIUS, or turn RADIUS clients off."
+msgstr "حدّد السرّ الذي تستعمله نقاط الوصول مع FreeRADIUS، أو أطفئ «عملاء RADIUS»."
+
+#: os-openwisp
+msgid "Give the server's API token, or leave Enable off."
+msgstr "حدّد رمز API للخادم، أو اترك «تفعيل» مُطفأً."
+
+#: os-openwisp
+msgid "Give the server's address, or leave Enable off."
+msgstr "حدّد عنوان الخادم، أو اترك «تفعيل» مُطفأً."
+
+#: os-openwisp
+msgid "Last address"
+msgstr "آخر عنوان"
+
+#: os-openwisp
+msgid "Make each access point of the server a client (NAS) of Services: FreeRADIUS with the secret below, so the access points the server sets up for WPA-Enterprise can authenticate against this firewall. Needs os-freeradius. The plugin's clients are those it made, named openwisp- and the access point's name, and it adds, changes and removes those alone: a client of yours is never touched, whatever its name; an address one of yours already covers is left to it, and so is an address of this firewall. New clients ask for Message-Authenticator, which every EAP request carries. They follow the server's answer at most once in ten minutes, a change of yours in Services: FreeRADIUS within a minute, and once an hour; a client whose access point the answer no longer has is kept for an hour, and none is taken out when more than half would be - Apply follows the answer as it is. With this off, the plugin off or the plugin removed, its clients are taken out. Each change is a configuration save, and FreeRADIUS is restarted with it."
+msgstr "جعل كل نقطة وصول في الخادم عميلًا (NAS) في «الخدمات: FreeRADIUS» بالسرّ أدناه، لتتمكن نقاط الوصول التي يُعدّها الخادم لـ WPA-Enterprise من المصادقة مقابل جدار الحماية هذا. يحتاج os-freeradius. وعملاء المكوّن الإضافي هم الذين أنشأهم، باسمٍ هو openwisp- يليه اسم نقطة الوصول، وهو يضيفهم ويغيّرهم ويزيلهم وحدهم: فلا يُمسّ عميل من عملائك أبدًا، مهما كان اسمه؛ والعنوان الذي يغطيه أحد عملائك يُترك له، وكذلك عنوان جدار الحماية هذا. ويطلب العملاء الجدد Message-Authenticator، الذي يحمله كل طلب EAP. ويتبعون إجابة الخادم مرة كل عشر دقائق على الأكثر، وتغييرك في «الخدمات: FreeRADIUS» خلال دقيقة، ومرة كل ساعة؛ والعميل الذي لم تعد نقطة وصوله في الإجابة يُبقى ساعة، ولا يُزال أيٌّ منهم إذا كانت الإزالة ستشمل أكثر من النصف - و«تطبيق» يتبع الإجابة كما هي. وعند إطفاء هذا، أو إطفاء المكوّن الإضافي أو إزالته، يُزال عملاؤه. وكل تغيير هو حفظ للإعدادات، ويُعاد تشغيل FreeRADIUS معه."
+
+#: os-openwisp
+msgid "Management address"
+msgstr "عنوان الإدارة"
+
+#: os-openwisp
+msgid "More than this page keeps: the first 5,000 access points and 20,000 clients are shown."
+msgstr "أكثر مما تحتفظ به هذه الصفحة: تُعرض أول 5,000 نقطة وصول و20,000 عميل."
+
+#: os-openwisp
+msgid "No OpenWISP API at this address - check its path:"
+msgstr "لا توجد واجهة OpenWISP API على هذا العنوان - تحقّق من مساره:"
+
+#: os-openwisp
+msgid "OpenWISP"
+msgstr "OpenWISP"
+
+#: os-openwisp
+msgid "OpenWISP server's address, https only, with the path where OpenWISP is served under one: https://openwisp.example.com. Its certificate is checked against the authorities of System: Trust - the root authority of its chain must be there, imported or made in OPNsense, and the server is to send any intermediate one with its certificate - and against the name in this address, so give the name the certificate carries. OpenWISP 24.11 or later: its lists of devices with their health and of Wi-Fi sessions came with it."
+msgstr "عنوان خادم OpenWISP، بـ https فقط، مع المسار حيث يُقدَّم OpenWISP تحت مسار: https://openwisp.example.com. وتُفحص شهادته مقابل المراجع المصدقة في «النظام: الثقة» - فيجب أن يكون المرجع الجذري لسلسلتها هناك، مستوردًا أو منشأً في OPNsense، وعلى الخادم أن يرسل أي مرجع وسيط مع شهادته - ومقابل الاسم في هذا العنوان، فحدّد الاسم الذي تحمله الشهادة. OpenWISP 24.11 أو أحدث: فقوائم الأجهزة مع صحتها وقوائم جلسات Wi-Fi جاءت معه."
+
+#: os-openwisp
+msgid "Organization names could not be read, as the account may not see the organizations:"
+msgstr "تعذّرت قراءة أسماء المؤسسات، إذ لا يُسمح للحساب برؤية المؤسسات:"
+
+#: os-openwisp
+msgid "Organizations: %s."
+msgstr "المؤسسات: %s."
+
+#: os-openwisp
+msgid "Problem or critical"
+msgstr "مشكلة أو حرجة"
+
+#: os-openwisp
+msgid "RADIUS clients could not be put in order:"
+msgstr "تعذّر ترتيب عملاء RADIUS:"
+
+#: os-openwisp
+msgid "RADIUS clients is on without a secret: Settings, RADIUS secret."
+msgstr "«عملاء RADIUS» مفعّل دون سرّ: «الإعدادات»، «سرّ RADIUS»."
+
+#: os-openwisp
+msgid "RADIUS clients is on, but os-freeradius is not installed, so no access point is made a client: it is in System: Firmware: Plugins."
+msgstr "«عملاء RADIUS» مفعّل، لكن os-freeradius غير مثبّت، فلا تُجعل أي نقطة وصول عميلًا: تجده في «النظام: البرنامج الثابت: المكونات الإضافية»."
+
+#: os-openwisp
+msgid "RADIUS secret"
+msgstr "سرّ RADIUS"
+
+#: os-openwisp
+msgid "RADIUS: %s access points are clients of Services: FreeRADIUS."
+msgstr "RADIUS: %s من نقاط الوصول عملاء في «الخدمات: FreeRADIUS»."
+
+#: os-openwisp
+msgid "RADIUS: the access points are made clients of Services: FreeRADIUS after the first read."
+msgstr "RADIUS: تُجعل نقاط الوصول عملاء في «الخدمات: FreeRADIUS» بعد القراءة الأولى."
+
+#: os-openwisp
+msgid "RADIUS: the access points can be made clients of Services: FreeRADIUS (Settings, RADIUS clients); OPNsense can take the server's own RADIUS for its logins in System: Access: Servers."
+msgstr "RADIUS: يمكن جعل نقاط الوصول عملاء في «الخدمات: FreeRADIUS» («الإعدادات»، «عملاء RADIUS»)؛ ويمكن لـ OPNsense أن يعتمد RADIUS الخاص بالخادم لتسجيلات الدخول إليه في «النظام: الوصول: الخوادم»."
+
+#: os-openwisp
+msgid "Read from %s every minute."
+msgstr "يُقرأ من %s كل دقيقة."
+
+#: os-openwisp
+msgid "Read only: the server's REST API is asked, and nothing on the server is changed. Health and clients are as the server last learned them from its checks and from its agent on each access point."
+msgstr "للقراءة فقط: تُسأل واجهة REST API في الخادم، ولا يُغيَّر شيء على الخادم. والصحة والعملاء كما عرفها الخادم آخر مرة من فحوصه ومن وكيله على كل نقطة وصول."
+
+#: os-openwisp
+msgid "Read the access points of the OpenWISP server below, their health and their Wi-Fi clients, once a minute, and show them on this page. Off by default; try the settings with Test connection first. The plugin only reads: nothing on the server is changed, and nothing is asked of it while this is off."
+msgstr "قراءة نقاط الوصول في خادم OpenWISP أدناه، وصحتها وعملاء Wi-Fi فيها، مرة كل دقيقة، وعرضها في هذه الصفحة. مُطفأ افتراضيًا؛ جرّب الإعدادات بـ«اختبار الاتصال» أولًا. والمكوّن الإضافي يقرأ فقط: لا يُغيَّر شيء على الخادم، ولا يُطلب منه شيء ما دام هذا مُطفأً."
+
+#: os-openwisp
+msgid "Read took longer than 40 seconds."
+msgstr "استغرقت القراءة أكثر من 40 ثانية."
+
+#: os-openwisp
+msgid "Seconds each step of a request to the server may take: 5 by default, 2 to 30. A read gives up after 40 seconds in all, so a server that does not answer never holds the page."
+msgstr "الثواني التي قد تستغرقها كل خطوة من طلب إلى الخادم: 5 افتراضيًا، من 2 إلى 30. وتتوقف القراءة بعد 40 ثانية في المجموع، فلا يحبس الصفحةَ أبدًا خادمٌ لا يجيب."
+
+#: os-openwisp
+msgid "Seconds, from 2 to 30."
+msgstr "ثوانٍ، من 2 إلى 30."
+
+#: os-openwisp
+msgid "Secret the access points share with FreeRADIUS - the one the server's template gives them for this firewall: 8 to 128 characters, without a space, a double quote, a dollar sign or a backslash, which FreeRADIUS's configuration cannot hold as they are. Never shown: left empty at a save, the one saved stays."
+msgstr "السرّ الذي تتشاركه نقاط الوصول مع FreeRADIUS - وهو الذي يعطيها إياه قالب الخادم لجدار الحماية هذا: من 8 إلى 128 محرفًا، دون مسافة أو علامة اقتباس مزدوجة أو علامة دولار أو شرطة مائلة عكسية، فإعدادات FreeRADIUS لا تستطيع حملها كما هي. لا يُعرض أبدًا: إن تُرك فارغًا عند الحفظ، يبقى المحفوظ."
+
+#: os-openwisp
+msgid "Server answered with a redirect, which is not followed - give the address it answers at:"
+msgstr "أجاب الخادم بإعادة توجيه، ولا تُتبع - حدّد العنوان الذي يجيب عليه:"
+
+#: os-openwisp
+msgid "Server answered with an error:"
+msgstr "أجاب الخادم بخطأ:"
+
+#: os-openwisp
+msgid "Server could not be reached:"
+msgstr "تعذّر الوصول إلى الخادم:"
+
+#: os-openwisp
+msgid "Server did not answer in time."
+msgstr "لم يُجب الخادم في الوقت المحدد."
+
+#: os-openwisp
+msgid "Server has no monitoring module: it reports no health and no clients."
+msgstr "ليس في الخادم وحدة المراقبة: فلا يُبلغ عن صحة ولا عن عملاء."
+
+#: os-openwisp
+msgid "Server refused the connection:"
+msgstr "رفض الخادم الاتصال:"
+
+#: os-openwisp
+msgid "Server refused the token:"
+msgstr "رفض الخادم الرمز:"
+
+#: os-openwisp
+msgid "Server's answer could not be read:"
+msgstr "تعذّرت قراءة إجابة الخادم:"
+
+#: os-openwisp
+msgid "Server's answer is larger than a read takes:"
+msgstr "إجابة الخادم أكبر مما تقبله القراءة:"
+
+#: os-openwisp
+msgid "Server's certificate is not trusted - System: Trust: Authorities is to hold the root authority of its chain, and the address is to carry the name in it:"
+msgstr "شهادة الخادم غير موثوقة - يجب أن تحوي «النظام: الثقة: المراجع المصدقة» المرجع الجذري لسلسلتها، وأن يحمل العنوانُ الاسمَ الذي فيها:"
+
+#: os-openwisp
+msgid "Server's name could not be resolved:"
+msgstr "تعذّر تحليل اسم الخادم:"
+
+#: os-openwisp
+msgid "Services: OpenWISP"
+msgstr "الخدمات: OpenWISP"
+
+#: os-openwisp
+msgid "Settings has no server or no token."
+msgstr "لا خادم أو لا رمز في «الإعدادات»."
+
+#: os-openwisp
+msgid "Shown: the read of %s - the server has not answered since."
+msgstr "المعروض: قراءة %s - ولم يُجب الخادم منذ ذلك الحين."
+
+#: os-openwisp
+msgid "System's certificate bundle could not be read:"
+msgstr "تعذّرت قراءة حزمة شهادات النظام:"
+
+#: os-openwisp
+msgid "TLS connection failed:"
+msgstr "فشل اتصال TLS:"
+
+#: os-openwisp
+msgid "Test connection"
+msgstr "اختبار الاتصال"
+
+#: os-openwisp
+msgid "Test saves Server, API token and Timeout, then tries them; while OpenWISP is on, they are read from the next minute. Enable and RADIUS clients are put in force by Apply."
+msgstr "يحفظ «اختبار» «الخادم» و«رمز API» و«المهلة»، ثم يجرّبها؛ وما دام OpenWISP مفعّلًا، تُقرأ من الدقيقة التالية. أما «تفعيل» و«عملاء RADIUS» فيجعلهما «تطبيق» ساريين."
+
+#: os-openwisp
+msgid "The server's last answer would take out %s of them, more than half: none is taken out until Apply."
+msgstr "ستُزيل آخر إجابة للخادم %s منهم، أي أكثر من النصف: فلا يُزال أي منهم حتى «تطبيق»."
+
+#: os-openwisp
+msgid "This firewall's configuration could not be read; try again."
+msgstr "تعذّرت قراءة إعدادات جدار الحماية هذا؛ حاول مرة أخرى."
+
+#: os-openwisp
+msgid "Token as the server gives it: 8 to 512 letters, digits or signs, no space."
+msgstr "الرمز كما يعطيه الخادم: من 8 إلى 512 حرفًا أو رقمًا أو رمزًا، دون مسافة."
+
+#: os-openwisp
+msgid "What was read could not be kept:"
+msgstr "تعذّر الاحتفاظ بما قُرئ:"
+
+#: os-openwisp
+msgid "Which address of each access point its client is given. FreeRADIUS knows a client by the address its requests come from, so choose the one the access points send from to this firewall. Last address: where the server last saw each one - its own address where the server reaches the access points without NAT. Management address: the one the server reaches each one by. Where the access points reach the server through this firewall's NAT, the last address the server sees is this firewall's own, which the plugin leaves out."
+msgstr "أي عنوان لكل نقطة وصول يُعطى لعميلها. يعرف FreeRADIUS العميل بالعنوان الذي تأتي منه طلباته، فاختر العنوان الذي ترسل منه نقاط الوصول إلى جدار الحماية هذا. آخر عنوان: حيث رأى الخادم كلًّا منها آخر مرة - وهو عنوانها نفسه حيث يصل الخادم إلى نقاط الوصول دون NAT. عنوان الإدارة: العنوان الذي يصل به الخادم إلى كلٍّ منها. وحيث تصل نقاط الوصول إلى الخادم عبر NAT في جدار الحماية هذا، يكون آخر عنوان يراه الخادم هو عنوان جدار الحماية هذا نفسه، الذي يستبعده المكوّن الإضافي."
+
+#: os-openwisp
+msgid "Your own clients with a name beginning openwisp-, left as they are: %s."
+msgstr "عملاؤك أنت الذين يبدأ اسمهم بـ openwisp-، وقد تُركوا كما هم: %s."
+
+#: os-openwisp
+msgid "a server and a token are needed"
+msgstr "يلزم خادم ورمز"
+
+#: os-openwisp
+msgid "client %s"
+msgstr "العميل %s"
+
+#: os-openwisp
+msgid "connected"
+msgstr "متصل"
+
+#: os-openwisp
+msgid "covered by your client %s"
+msgstr "يغطيه عميلك %s"
+
+#: os-openwisp
+msgid "deactivating"
+msgstr "قيد التعطيل"
+
+#: os-openwisp
+msgid "first read within a minute"
+msgstr "أول قراءة خلال دقيقة"
+
+#: os-openwisp
+msgid "health not reported"
+msgstr "لم يُبلَّغ عن الصحة"
+
+#: os-openwisp
+msgid "modified"
+msgstr "معدّلة"
+
+#: os-openwisp
+msgid "no monitoring on the server"
+msgstr "لا مراقبة على الخادم"
+
+#: os-openwisp
+msgid "no read since %s"
+msgstr "لا قراءة منذ %s"
+
+#: os-openwisp
+msgid "nothing is read"
+msgstr "لا يُقرأ شيء"
+
+#: os-openwisp
+msgid "ok"
+msgstr "سليم"
+
+#: os-openwisp
+msgid "on %s access points"
+msgstr "على %s من نقاط الوصول"
+
+#: os-openwisp
+msgid "problem"
+msgstr "مشكلة"
+
+#: os-openwisp
+msgid "read at %s"
+msgstr "قُرئ في %s"
+
+#: os-openwisp
+msgid "shares the address of %s"
+msgstr "يشارك عنوان %s"
+
+#: os-openwisp
+msgid "this firewall's address %s, left out"
+msgstr "عنوان جدار الحماية هذا %s، مستبعد"
+
+#: os-openwisp
+msgid "Each access point the OpenWISP server manages, as it was last read."
+msgstr "كل نقطة وصول يديرها خادم OpenWISP، كما قُرئت آخر مرة."
+
+#: os-openwisp
+msgid "Each client on the access points, as the server last learned it."
+msgstr "كل عميل على نقاط الوصول، كما عرفه الخادم آخر مرة."
+
+#: os-openwisp
+msgid "No access point yet: the server lists none that this account can see."
+msgstr "لا نقطة وصول بعد: لا يذكر الخادم أي نقطة يمكن أن يراها هذا الحساب."
+
+#: os-openwisp
+msgid "No client is on the access points now."
+msgstr "لا عميل على نقاط الوصول الآن."
+
+#: os-openwisp
+msgid "No server or no token is set: fill in Server and API token in Settings, then Apply."
+msgstr "لم يُضبط خادم أو رمز: املأ «الخادم» و«رمز API» في «الإعدادات»، ثم «تطبيق»."
+
+#: os-openwisp
+msgid "Nothing read yet: the first read comes within a minute."
+msgstr "لم يُقرأ شيء بعد: تأتي أول قراءة خلال دقيقة."
+
+#: os-openwisp
+msgid "Nothing read yet: the server does not answer, as the Server card says."
+msgstr "لم يُقرأ شيء بعد: الخادم لا يجيب، كما تقول بطاقة «الخادم»."
+
+#: os-openwisp
+msgid "OpenWISP is off: turn it on in Settings."
+msgstr "OpenWISP مُطفأ: فعّله في «الإعدادات»."
