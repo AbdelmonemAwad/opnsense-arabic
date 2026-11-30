@@ -71034,3 +71034,279 @@ msgstr "الملفات التي طابقتها هذه القواعد، الأح�
 #: os-filetypes
 msgid "What each file type does: allowed, logged or blocked."
 msgstr "ما يُفعل بكل نوع من الملفات: سماح أو تسجيل أو حظر."
+
+#: os-hotspotpolicy
+msgid "%s is an address of this firewall: what a zone's clients reach on the firewall itself stays as your own rules make it."
+msgstr "%s عنوان لجدار الحماية هذا: ما يصل إليه عملاء المنطقة على جدار الحماية نفسه يبقى كما تجعله قواعدك أنت."
+
+#: os-hotspotpolicy
+msgid "%s is an alias of ports, not of addresses."
+msgstr "%s اسم مستعار لمنافذ، لا لعناوين."
+
+#: os-hotspotpolicy
+msgid "%s is every address: any is everywhere past this firewall."
+msgstr "%s هو كل عنوان: any هو كل مكان وراء جدار الحماية هذا."
+
+#: os-hotspotpolicy
+msgid "%s is not an address, a network, an interface's network or an alias."
+msgstr "%s ليس عنوانًا ولا شبكة ولا شبكة واجهة ولا اسمًا مستعارًا."
+
+#: os-hotspotpolicy
+msgid "A destination is listed twice."
+msgstr "وجهة مذكورة مرتين."
+
+#: os-hotspotpolicy
+msgid "A pf tag, set by a zone's rules that carry a limit. Named in XGS: Settings, Never offloaded by a rule's tag, it makes os-xgs-npu keep those connections with the host, where their pipes apply: a connection the coprocessor takes over leaves its pipe behind. This plugin never changes XGS: Settings itself. Without os-xgs-npu it changes nothing. A letter first, then letters, digits, \"_\", \"-\" and \".\"; empty: none."
+msgstr "وسم pf تضعه قواعد المنطقة التي تحمل حدًّا. وإذا ذُكر في «XGS: الإعدادات»، في «لا تُفرَّغ أبدًا بوسم قاعدة»، جعل os-xgs-npu يُبقي تلك الاتصالات مع المضيف، حيث تسري قنواتها: فالاتصال الذي يتولاه المعالج المساعد يترك قناته خلفه. ولا يغيّر هذا المكوّن الإضافي «XGS: الإعدادات» بنفسه أبدًا. ودون os-xgs-npu لا يغيّر الوسم شيئًا. حرف أولًا، ثم حروف وأرقام و\"_\" و\"-\" و\".\"؛ فارغ: لا وسم."
+
+#: os-hotspotpolicy
+msgid "A policy decides where its zone's logged-in clients may go past this firewall before your own firewall rules do, and blocks the rest past it; what they reach on the firewall itself, and what they send to their own segment's multicast and broadcast addresses, stay as your rules make them. pf decides a connection when it opens: Apply cuts each connection a policy's rules made that it no longer allows - a destination taken off, a limit set, changed or taken off - and, in a zone whose policy changed, its clients' connections past this firewall that its rules did not make; with os-xgs-npu, on the coprocessor first."
+msgstr "تقرّر السياسة إلى أين يمكن أن يذهب عملاء منطقتها المسجَّل دخولهم وراء جدار الحماية هذا قبل أن تقرّر ذلك قواعد جدار الحماية الخاصة بك، وتحظر ما سوى ذلك وراءه؛ أما ما يصلون إليه على جدار الحماية نفسه، وما يرسلونه إلى عناوين البث المتعدد والبث العام في مقطعهم الخاص، فيبقى كما تجعله قواعدك. ويقرّر pf الاتصال حين يُفتح: فيقطع «تطبيق» كل اتصال أنشأته قواعد سياسة لم تعد تسمح به - وجهة أُزيلت، أو حدّ ضُبط أو غُيّر أو أُزيل - وفي المنطقة التي تغيّرت سياستها، يقطع اتصالات عملائها وراء جدار الحماية هذا التي لم تنشئها قواعدها؛ ومع os-xgs-npu، على المعالج المساعد أولًا."
+
+#: os-hotspotpolicy
+msgid "A tag name: a letter, then letters, digits, \"_\", \"-\" and \".\", up to 63 in all; or empty for none."
+msgstr "اسم وسم: حرف، ثم حروف وأرقام و\"_\" و\"-\" و\".\"، حتى 63 في المجموع؛ أو فارغ لعدم وجود وسم."
+
+#: os-hotspotpolicy
+msgid "Addresses, networks, interfaces' networks, aliases, or any."
+msgstr "عناوين، أو شبكات، أو شبكات واجهات، أو أسماء مستعارة، أو any."
+
+#: os-hotspotpolicy
+msgid "Allow access to each captive portal zone's policy: the destinations its clients may reach past this firewall, their limits per client, and Apply"
+msgstr "السماح بالوصول إلى سياسة كل منطقة في بوابة الدخول: الوجهات التي يمكن أن يصل إليها عملاؤها وراء جدار الحماية هذا، وحدودها لكل عميل، و«تطبيق»"
+
+#: os-hotspotpolicy
+msgid "Allowed destinations"
+msgstr "الوجهات المسموح بها"
+
+#: os-hotspotpolicy
+msgid "At most %d destinations."
+msgstr "%d وجهة على الأكثر."
+
+#: os-hotspotpolicy
+msgid "Changes are saved that are not applied yet: Apply puts them in force."
+msgstr "توجد تغييرات محفوظة لم تُطبَّق بعد: «تطبيق» يجعلها سارية."
+
+#: os-hotspotpolicy
+msgid "Choose a zone of Services: Captive Portal."
+msgstr "اختر منطقة من «الخدمات: بوابة الدخول (Captive Portal)»."
+
+#: os-hotspotpolicy
+msgid "Clients now"
+msgstr "العملاء الآن"
+
+#: os-hotspotpolicy
+msgid "Download per client"
+msgstr "التنزيل لكل عميل"
+
+#: os-hotspotpolicy
+msgid "Download per client (Mbit/s)"
+msgstr "التنزيل لكل عميل (Mbit/s)"
+
+#: os-hotspotpolicy
+msgid "Each limit is per client: pipes in Firewall: Shaper with this plugin's origin, a download and an upload pipe for IPv4 and for IPv6, each client's address a queue of its own. Each Apply reloads the filter, and os-xgs-npu then takes every connection out of the coprocessor; each goes back to it as it carries traffic."
+msgstr "كل حدّ هو لكل عميل: قنوات في «جدار الحماية: مُشكّل حركة المرور» مصدرها هذا المكوّن الإضافي، قناة للتنزيل وقناة للرفع لـ IPv4 ولـ IPv6، ولعنوان كل عميل طابور خاص به. ويعيد كل «تطبيق» تحميل قواعد جدار الحماية، فيُخرج os-xgs-npu حينئذ كل اتصال من المعالج المساعد؛ ويعود كل اتصال إليه حين يحمل حركة."
+
+#: os-hotspotpolicy
+msgid "Edit policy"
+msgstr "تعديل السياسة"
+
+#: os-hotspotpolicy
+msgid "Hotspot Policy"
+msgstr "سياسة نقطة الاتصال"
+
+#: os-hotspotpolicy
+msgid "Hotspot Policy is off: no rule and no pipe of it is in force."
+msgstr "سياسة نقطة الاتصال مُطفأة: لا تسري أي قاعدة ولا أي قناة منها."
+
+#: os-hotspotpolicy
+msgid "How much each logged-in client may download at most, in Mbit/s with up to three decimals (0.5 is 500 kbit/s), from 0.1 to 4000; empty: no limit. Apply makes its pipes in Firewall: Shaper, IPv4 and IPv6, each client's address a queue of its own. Not measured on an appliance with this plugin yet."
+msgstr "أقصى ما يمكن لكل عميل مسجَّل دخوله تنزيله، بوحدة Mbit/s وبما يصل إلى ثلاث خانات عشرية (0.5 تعني 500 kbit/s)، من 0.1 إلى 4000؛ فارغ: بلا حدّ. ويُنشئ «تطبيق» قنواته في «جدار الحماية: مُشكّل حركة المرور»، لـ IPv4 وIPv6، ولعنوان كل عميل طابور خاص به. ولم يُقس بعد على جهاز مع هذا المكوّن الإضافي."
+
+#: os-hotspotpolicy
+msgid "How much each logged-in client may upload at most, as Download. Upload limits are not measured yet through an XGS appliance's ports: an upload through such a limit stopped after its first second while the limit acted where the upload comes in; it now acts on the upload's way out of this firewall."
+msgstr "أقصى ما يمكن لكل عميل مسجَّل دخوله رفعه، كما في التنزيل. لم تُقس حدود الرفع بعد عبر منافذ جهاز XGS: توقّف رفعٌ عبر حدّ كهذا بعد ثانيته الأولى حين كان الحدّ يعمل حيث يدخل الرفع؛ والحدّ يعمل الآن حيث يخرج الرفع من جدار الحماية هذا."
+
+#: os-hotspotpolicy
+msgid "Last Apply"
+msgstr "آخر «تطبيق»"
+
+#: os-hotspotpolicy
+msgid "Limits in hardware"
+msgstr "الحدود في العتاد"
+
+#: os-hotspotpolicy
+msgid "Mbit/s per client, from 0.1 to 4000, or empty for no limit."
+msgstr "Mbit/s لكل عميل، من 0.1 إلى 4000، أو فارغ لعدم وضع حدّ."
+
+#: os-hotspotpolicy
+msgid "No such policy."
+msgstr "لا توجد سياسة كهذه."
+
+#: os-hotspotpolicy
+msgid "No tag is set in Settings: on the coprocessor a limited connection leaves its limit behind."
+msgstr "لم يُضبط وسم في «الإعدادات»: على المعالج المساعد يترك الاتصال المحدود حدَّه خلفه."
+
+#: os-hotspotpolicy
+msgid "One of Services: Captive Portal's zones; a zone has one policy. It applies to the zone's logged-in clients, on each of its interfaces. A zone with Disable firewall rules set gets nothing: the portal registers none of its own rules then, and a policy's would stand alone."
+msgstr "إحدى مناطق «الخدمات: بوابة الدخول (Captive Portal)»؛ وللمنطقة سياسة واحدة. وتسري على عملاء المنطقة المسجَّل دخولهم، على كل واجهة من واجهاتها. والمنطقة التي ضُبط فيها «تعطيل قواعد جدار الحماية» لا تنال شيئًا: إذ لا تسجّل البوابة حينئذ أيًّا من قواعدها الخاصة، فتبقى قواعد السياسة وحدها."
+
+#: os-hotspotpolicy
+msgid "Pipes changed by hand"
+msgstr "قنوات غُيّرت يدويًا"
+
+#: os-hotspotpolicy
+msgid "Pipes changed by hand in Firewall: Shaper are kept as they are and named in their policy's row, until its command takes them back."
+msgstr "تُترك القنوات التي غُيّرت يدويًا في «جدار الحماية: مُشكّل حركة المرور» كما هي، وتُذكر في صف سياستها، حتى يستعيدها أمر تلك السياسة."
+
+#: os-hotspotpolicy
+msgid "Pipes of this plugin's that no policy needs any more are in Firewall: Shaper: Apply takes them out."
+msgstr "في «جدار الحماية: مُشكّل حركة المرور» قنوات لهذا المكوّن الإضافي لم تعد تحتاجها أي سياسة: «تطبيق» يزيلها."
+
+#: os-hotspotpolicy
+msgid "Pipes of this policy changed by hand in Firewall: Shaper are made again as the policy says, under new numbers, and the policy is applied; its other pipes are not touched."
+msgstr "تُنشأ من جديد قنوات هذه السياسة التي غُيّرت يدويًا في «جدار الحماية: مُشكّل حركة المرور» كما تقول السياسة، بأرقام جديدة، وتُطبَّق السياسة؛ ولا تُمسّ قنواتها الأخرى."
+
+#: os-hotspotpolicy
+msgid "Policies in force"
+msgstr "السياسات السارية"
+
+#: os-hotspotpolicy
+msgid "Register each zone's policy in the firewall, and keep the pipes of its limits in Firewall: Shaper. Off by default. Off, no rule and no pipe of it is in force, and the connections its rules made are cut at Apply; the policies stay as saved."
+msgstr "تسجيل سياسة كل منطقة في جدار الحماية، وإبقاء قنوات حدودها في «جدار الحماية: مُشكّل حركة المرور». مُطفأ افتراضيًا. وعند إطفائه لا تسري أي قاعدة ولا أي قناة منه، وتُقطع عند «تطبيق» الاتصالات التي أنشأتها قواعده؛ وتبقى السياسات كما حُفظت."
+
+#: os-hotspotpolicy
+msgid "Services: Captive Portal: Zone Policy"
+msgstr "الخدمات: بوابة الدخول (Captive Portal): سياسة المنطقة"
+
+#: os-hotspotpolicy
+msgid "Tag of limited connections"
+msgstr "وسم الاتصالات المحدودة"
+
+#: os-hotspotpolicy
+msgid "Take back"
+msgstr "استعادة"
+
+#: os-hotspotpolicy
+msgid "Take back its pipes"
+msgstr "استعادة قنواتها"
+
+#: os-hotspotpolicy
+msgid "This zone has a policy already."
+msgstr "لهذه المنطقة سياسة بالفعل."
+
+#: os-hotspotpolicy
+msgid "Upload limits are not measured yet through an XGS appliance's ports: an upload through such a limit stopped after its first second while the limit acted where the upload comes in; it now acts on the upload's way out of this firewall."
+msgstr "لم تُقس حدود الرفع بعد عبر منافذ جهاز XGS: توقّف رفعٌ عبر حدّ كهذا بعد ثانيته الأولى حين كان الحدّ يعمل حيث يدخل الرفع؛ والحدّ يعمل الآن حيث يخرج الرفع من جدار الحماية هذا."
+
+#: os-hotspotpolicy
+msgid "Upload per client"
+msgstr "الرفع لكل عميل"
+
+#: os-hotspotpolicy
+msgid "Upload per client (Mbit/s)"
+msgstr "الرفع لكل عميل (Mbit/s)"
+
+#: os-hotspotpolicy
+msgid "Where the zone's logged-in clients may go past this firewall, decided before your own firewall rules: addresses, networks, interfaces' networks (lan, opt1), aliases, or any - everywhere past this firewall, your other networks too. Every other destination past it is blocked. What they reach on the firewall itself - its web GUI, its DNS, the portal's pages - and what they send to their own segment's multicast, broadcast and link-local addresses (mDNS, SSDP and the like) stay as your own rules and the portal's make them: a policy never decides them, whatever a network or an alias listed here holds. An alias listed here that can no longer be found - renamed or deleted in Firewall: Aliases - is left out, and the policy's row says so; a policy left with no destination closes its zone."
+msgstr "إلى أين يمكن أن يذهب عملاء المنطقة المسجَّل دخولهم وراء جدار الحماية هذا، ويُقرَّر ذلك قبل قواعد جدار الحماية الخاصة بك: عناوين، أو شبكات، أو شبكات واجهات (lan، opt1)، أو أسماء مستعارة، أو any - أي كل مكان وراء جدار الحماية هذا، وشبكاتك الأخرى أيضًا. وتُحظر كل وجهة أخرى وراءه. أما ما يصلون إليه على جدار الحماية نفسه - واجهة الويب فيه، وDNS فيه، وصفحات البوابة - وما يرسلونه إلى عناوين البث المتعدد والبث العام وlink-local في مقطعهم الخاص (mDNS وSSDP وما شابههما)، فيبقى كما تجعله قواعدك وقواعد البوابة: لا تقرّره سياسة أبدًا، مهما احتوت شبكة أو اسم مستعار مذكور هنا. والاسم المستعار المذكور هنا الذي لم يعد يُعثر عليه - لأنه أُعيدت تسميته أو حُذف في «جدار الحماية: الأسماء المستعارة» - يُستبعد، ويذكر ذلك صفُّ السياسة؛ والسياسة التي لا تبقى لها أي وجهة تُغلق منطقتها."
+
+#: os-hotspotpolicy
+msgid "Without os-xgs-npu pf alone carries the traffic: every connection its zone's rules let through goes through its pipes; not measured with this plugin yet."
+msgstr "دون os-xgs-npu يحمل pf الحركة وحده: كل اتصال تمرّره قواعد منطقة السياسة يمرّ عبر قنواتها؛ ولم يُقس ذلك مع هذا المكوّن الإضافي بعد."
+
+#: os-hotspotpolicy
+msgid "XGS: Settings names the tag"
+msgstr "«XGS: الإعدادات» تذكر الوسم"
+
+#: os-hotspotpolicy
+msgid "Zone Policy"
+msgstr "سياسة المنطقة"
+
+#: os-hotspotpolicy
+msgid "an address of this firewall"
+msgstr "عنوان لجدار الحماية هذا"
+
+#: os-hotspotpolicy
+msgid "an alias of ports"
+msgstr "اسم مستعار لمنافذ"
+
+#: os-hotspotpolicy
+msgid "another policy has its zone"
+msgstr "منطقتها لسياسة أخرى"
+
+#: os-hotspotpolicy
+msgid "any stands alone: it holds every other destination past this firewall."
+msgstr "any يُذكر وحده: فهو يشمل كل وجهة أخرى وراء جدار الحماية هذا."
+
+#: os-hotspotpolicy
+msgid "clients"
+msgstr "عملاء"
+
+#: os-hotspotpolicy
+msgid "its zone is no longer there"
+msgstr "منطقتها لم تعد موجودة"
+
+#: os-hotspotpolicy
+msgid "its zone is off"
+msgstr "منطقتها مُطفأة"
+
+#: os-hotspotpolicy
+msgid "kept as they are until taken back"
+msgstr "تُترك كما هي حتى تُستعاد"
+
+#: os-hotspotpolicy
+msgid "kept with the host"
+msgstr "تبقى مع المضيف"
+
+#: os-hotspotpolicy
+msgid "left out:"
+msgstr "مستبعدة:"
+
+#: os-hotspotpolicy
+msgid "logged in, in the zones with a policy"
+msgstr "مسجَّل دخولهم، في المناطق التي لها سياسة"
+
+#: os-hotspotpolicy
+msgid "measured: 3.6 Gbit/s up and 4.0 Gbit/s down through 10 and 20 Mbit/s limits, on an XGS 3300"
+msgstr "المقيس: 3.6 Gbit/s رفعًا و4.0 Gbit/s تنزيلًا عبر حدّي 10 و20 Mbit/s، على XGS 3300"
+
+#: os-hotspotpolicy
+msgid "none of its destinations can be named: its clients reach nothing past this firewall"
+msgstr "لا يمكن تسمية أي وجهة من وجهاتها: لا يصل عملاؤها إلى شيء وراء جدار الحماية هذا"
+
+#: os-hotspotpolicy
+msgid "not held"
+msgstr "لا تُحترم"
+
+#: os-hotspotpolicy
+msgid "not yet"
+msgstr "ليس بعد"
+
+#: os-hotspotpolicy
+msgid "nothing in force"
+msgstr "لا شيء سارٍ"
+
+#: os-hotspotpolicy
+msgid "nothing registered: its zone has Disable firewall rules set"
+msgstr "لم يُسجَّل شيء: ضُبط في منطقتها «تعطيل قواعد جدار الحماية»"
+
+#: os-hotspotpolicy
+msgid "os-xgs-npu is installed and XGS: Settings does not name the tag %s in Never offloaded by a rule's tag: a connection the coprocessor takes over leaves its limit behind. Name it there; this plugin never changes XGS: Settings."
+msgstr "os-xgs-npu مثبت، و«XGS: الإعدادات» لا تذكر الوسم %s في «لا تُفرَّغ أبدًا بوسم قاعدة»: فالاتصال الذي يتولاه المعالج المساعد يترك حدَّه خلفه. اذكره هناك؛ فهذا المكوّن الإضافي لا يغيّر «XGS: الإعدادات» أبدًا."
+
+#: os-hotspotpolicy
+msgid "os-xgs-npu is installed: the connections of a zone with a limit carry the tag %s, which XGS: Settings names in Never offloaded by a rule's tag, so they stay with the host, where pf's pipes see them. In the lab on an XGS 3300 a download through a 20 Mbit/s limit kept to 19.4 Mbit/s; uploads are not measured yet."
+msgstr "os-xgs-npu مثبت: تحمل اتصالات المنطقة التي لها حدّ الوسم %s، الذي تذكره «XGS: الإعدادات» في «لا تُفرَّغ أبدًا بوسم قاعدة»، فتبقى مع المضيف، حيث تراها قنوات pf. في المختبر على XGS 3300 التزم تنزيلٌ عبر حدّ 20 Mbit/s بـ 19.4 Mbit/s؛ ولم يُقس الرفع بعد."
+
+#: os-hotspotpolicy
+msgid "pf's rules could not be read: whether each policy is in force is not known."
+msgstr "تعذّرت قراءة قواعد pf: فلا يُعرف هل كل سياسة سارية."
+
+#: os-hotspotpolicy
+msgid "pipes changed by hand:"
+msgstr "قنوات غُيّرت يدويًا:"
+
+#: os-hotspotpolicy
+msgid "zones on in Captive Portal"
+msgstr "مناطق مفعّلة في بوابة الدخول (Captive Portal)"
