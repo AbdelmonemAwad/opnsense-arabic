@@ -70658,3 +70658,379 @@ msgstr "لا تعمل أي خدمة من هذه الخدمات الآن، فلا
 #: os-whoisonline
 msgid "Who is connected now, through each service."
 msgstr "من المتصل الآن، عبر كل خدمة."
+
+#: os-filetypes
+msgid "%s blocked"
+msgstr "حُظر منها %s"
+
+#: os-filetypes
+msgid "%s not written: their ids taken by %s"
+msgstr "لم يُكتب منها %s: معرّفاتها مأخوذة في %s"
+
+#: os-filetypes
+msgid "%s refused by Suricata"
+msgstr "رفض Suricata منها %s"
+
+#: os-filetypes
+msgid "A blocked download stops before its file arrives, and the client waits until it gives up: it is not told."
+msgstr "يتوقف التنزيل المحظور قبل وصول ملفه، ويبقى العميل ينتظر إلى أن يستسلم: فلا يُبلَّغ بشيء."
+
+#: os-filetypes
+msgid "Android packages"
+msgstr "حزم Android"
+
+#: os-filetypes
+msgid "By content"
+msgstr "حسب المحتوى"
+
+#: os-filetypes
+msgid "By content and by extension."
+msgstr "حسب المحتوى وحسب الامتداد."
+
+#: os-filetypes
+msgid "By content: PE32, the header of a Windows program or library. An installer package (msi) by its extension only, and com takes a page whose address ends in .com too."
+msgstr "حسب المحتوى: PE32، وهي ترويسة البرنامج أو المكتبة في Windows. وحزمة المثبّت (msi) حسب امتدادها فقط، ويشمل com أيضًا كل صفحة ينتهي عنوانها بـ ‎.com."
+
+#: os-filetypes
+msgid "By content: Word, Excel and PowerPoint 2007+. libmagic names a document with macros the same, so this type takes those too."
+msgstr "حسب المحتوى: Word وExcel وPowerPoint 2007+. ويسمّي libmagic المستند ذا وحدات الماكرو بالاسم نفسه، فيشمل هذا النوع تلك المستندات أيضًا."
+
+#: os-filetypes
+msgid "By content: RAR, 7-zip, gzip and cabinet. A zip and a disk image (iso) by their extensions only: libmagic names a zip as data in the part of it Suricata holds."
+msgstr "حسب المحتوى: RAR و7-zip وgzip وcabinet. وملف zip وصورة القرص (iso) حسب امتداديهما فقط: يسمّي libmagic ملف zip «بيانات» في الجزء الذي يحتفظ به Suricata منه."
+
+#: os-filetypes
+msgid "By extension"
+msgstr "حسب الامتداد"
+
+#: os-filetypes
+msgid "By extension only: libmagic names a document with macros as its plain form, so one renamed passes unless Office 2007+ documents are set too."
+msgstr "حسب الامتداد فقط: يسمّي libmagic المستند ذا وحدات الماكرو باسم صيغته العادية، فالمستند الذي غُيّر اسمه يمرّ ما لم يُضبط نوع «مستندات Office 2007+» أيضًا."
+
+#: os-filetypes
+msgid "By extension only: libmagic names a script as plain text. js takes the scripts of every page served over HTTP too."
+msgstr "حسب الامتداد فقط: يسمّي libmagic السكربت نصًا عاديًا. ويشمل js أيضًا سكربتات كل صفحة تُقدَّم عبر HTTP."
+
+#: os-filetypes
+msgid "Each type set to Log or Block is written as Suricata rules - one for each text libmagic names it by, one for each extension - into the Intrusion Detection's rules, as the file os-filetypes.rules: Services: Intrusion Detection lists them under Rules, and its policies and its changes to a rule act on them as on any other. In force says what its installed rules do. A change here is written at Apply."
+msgstr "كل نوع مضبوط على «السجل» أو «حظر» يُكتب قواعدَ Suricata - قاعدة لكل نص يسمّيه libmagic به، وقاعدة لكل امتداد - ضمن قواعد كشف التسلل، في الملف os-filetypes.rules: تسردها «الخدمات: كشف التسلل» تحت «القواعد»، وتعمل عليها سياساته وتغييراته على القاعدة كما تعمل على أي قاعدة أخرى. ويبيّن «الساري» ما تفعله قواعد النوع المثبّتة. والتغيير هنا يُكتب عند «تطبيق»."
+
+#: os-filetypes
+msgid "Edit file type"
+msgstr "تعديل نوع الملف"
+
+#: os-filetypes
+msgid "File Types"
+msgstr "أنواع الملفات"
+
+#: os-filetypes
+msgid "File Types is off: no rule is written, and no file is logged or blocked by its type."
+msgstr "أنواع الملفات مُطفأة: لا تُكتب أي قاعدة، ولا يُسجَّل أي ملف ولا يُحظر بحسب نوعه."
+
+#: os-filetypes
+msgid "IDS mode"
+msgstr "وضع IDS"
+
+#: os-filetypes
+msgid "IPS mode (Netmap) does not start on %s: its MTU, %s, is above what netmap carries there, %s. Suricata does not run, and traffic passes uninspected."
+msgstr "لا يبدأ وضع IPS (Netmap) على %s: فقيمة MTU لها، %s، أعلى مما يحمله netmap هناك، %s. ولا يعمل Suricata، وتمر الحركة دون فحص."
+
+#: os-filetypes
+msgid "IPS mode (Netmap) starts on %s, but frames longer than %s bytes are cut there: its MTU, %s, is above the %s netmap carries."
+msgstr "يبدأ وضع IPS (Netmap) على %s، لكن الإطارات الأطول من %s بايت تُقصّ هناك: فقيمة MTU لها، %s، أعلى من %s التي يحملها netmap."
+
+#: os-filetypes
+msgid "In force"
+msgstr "الساري"
+
+#: os-filetypes
+msgid "Inspection"
+msgstr "الفحص"
+
+#: os-filetypes
+msgid "Its last error: %s"
+msgstr "آخر خطأ له: %s"
+
+#: os-filetypes
+msgid "Logged"
+msgstr "مُسجَّل"
+
+#: os-filetypes
+msgid "Matches today"
+msgstr "مطابقات اليوم"
+
+#: os-filetypes
+msgid "No rule written."
+msgstr "لم تُكتب أي قاعدة."
+
+#: os-filetypes
+msgid "Not seen: a file in HTTPS or QUIC, which carry it encrypted, and one that starts after the first 1 MiB of a connection kept open. The rules are written for HTTP."
+msgstr "لا يُرى: الملف في HTTPS أو QUIC، إذ يحملانه مشفّرًا، والملف الذي يبدأ بعد أول 1 MiB من اتصال يبقى مفتوحًا. فالقواعد مكتوبة لـ HTTP."
+
+#: os-filetypes
+msgid "Not written, their signature ids taken by another rules file: %s."
+msgstr "لم تُكتب، إذ أخذ معرّفاتِ توقيعها ملفُ قواعد آخر: %s."
+
+#: os-filetypes
+msgid "Nothing changed in them."
+msgstr "لم يتغير فيها شيء."
+
+#: os-filetypes
+msgid "Office 2007+ documents"
+msgstr "مستندات Office 2007+"
+
+#: os-filetypes
+msgid "Office documents with macros"
+msgstr "مستندات Office ذات وحدات الماكرو"
+
+#: os-filetypes
+msgid "On this appliance the coprocessor takes a connection after its first packets, and Suricata sees no file after them: Block is not offered. With IPS mode through Netmap, Inspect, then hardware (XGS: Settings) puts the start of each connection through Suricata first."
+msgstr "على هذا الجهاز يتولى المعالج المساعد الاتصال بعد حزمه الأولى، فلا يرى Suricata أي ملف بعدها: لذلك لا يُعرض «حظر». ومع وضع IPS عبر Netmap، يمرّر «الفحص ثم العتاد» (في «XGS: الإعدادات») بداية كل اتصال عبر Suricata أولًا."
+
+#: os-filetypes
+msgid "PDF documents"
+msgstr "مستندات PDF"
+
+#: os-filetypes
+msgid "Rules of the file not in the Intrusion Detection's installed rules yet: %s. Apply installs them."
+msgstr "قواعد من الملف ليست بعدُ في القواعد المثبّتة لكشف التسلل: %s. ويثبّتها «تطبيق»."
+
+#: os-filetypes
+msgid "Rules that do other than their type says, by the Intrusion Detection's policies or its changes in Rules: %s - the Types tab shows which."
+msgstr "قواعد تفعل غير ما يقوله نوعها، بسبب سياسات كشف التسلل أو تغييراته في «القواعد»: %s - ويبيّن تبويب «الأنواع» أيّها."
+
+#: os-filetypes
+msgid "Rules written: %s."
+msgstr "القواعد المكتوبة: %s."
+
+#: os-filetypes
+msgid "Saved and not applied yet: %s. Apply writes them."
+msgstr "محفوظة ولم تُطبَّق بعد: %s. ويكتبها «تطبيق»."
+
+#: os-filetypes
+msgid "Scripts"
+msgstr "السكربتات"
+
+#: os-filetypes
+msgid "Suricata could not reload its rules at the last Apply; its log says why: Services: Intrusion Detection: Log File."
+msgstr "تعذّر على Suricata إعادة تحميل قواعده عند آخر «تطبيق»؛ ويذكر سجله السبب: «الخدمات: كشف التسلل: ملف السجل»."
+
+#: os-filetypes
+msgid "Suricata could not reload its rules: its log says why."
+msgstr "تعذّر على Suricata إعادة تحميل قواعده: ويذكر سجله السبب."
+
+#: os-filetypes
+msgid "Suricata had not taken the reload after 30 s: it is asked again once Suricata has started."
+msgstr "لم يكن Suricata قد أخذ بإعادة التحميل بعد 30 ثانية: فتُطلب من جديد حالما يكتمل بدء Suricata."
+
+#: os-filetypes
+msgid "Suricata has not taken the last Apply's reload yet: it is asked again once Suricata has started, or at the next Apply."
+msgstr "لم يأخذ Suricata بعدُ بإعادة التحميل التي طلبها آخر «تطبيق»: فتُطلب من جديد حالما يكتمل بدء Suricata، أو عند «تطبيق» التالي."
+
+#: os-filetypes
+msgid "Suricata is not running"
+msgstr "Suricata لا يعمل"
+
+#: os-filetypes
+msgid "Suricata is not running: its installed rules carry them, and they act once it runs."
+msgstr "Suricata لا يعمل: قواعده المثبّتة تحملها، وتعمل حالما يعمل."
+
+#: os-filetypes
+msgid "Suricata is not running: its installed rules no longer carry them."
+msgstr "Suricata لا يعمل: قواعده المثبّتة لم تعد تحملها."
+
+#: os-filetypes
+msgid "Suricata is starting: it loads the rules as it starts."
+msgstr "Suricata قيد البدء: يحمّل القواعد أثناء بدئه."
+
+#: os-filetypes
+msgid "Suricata is still loading the rules of the last Apply."
+msgstr "ما زال Suricata يحمّل قواعد آخر «تطبيق»."
+
+#: os-filetypes
+msgid "Suricata loaded them in %s s."
+msgstr "حمّلها Suricata في %s ثانية."
+
+#: os-filetypes
+msgid "Suricata on %s"
+msgstr "Suricata على %s"
+
+#: os-filetypes
+msgid "Suricata refused %s of them."
+msgstr "رفض Suricata %s منها."
+
+#: os-filetypes
+msgid "Suricata refused %s of these rules when it last loaded them; its log says why: Services: Intrusion Detection: Log File."
+msgstr "رفض Suricata %s من هذه القواعد عند آخر تحميل لها؛ ويذكر سجله السبب: «الخدمات: كشف التسلل: ملف السجل»."
+
+#: os-filetypes
+msgid "Suricata reloaded its rules without them in %s s."
+msgstr "أعاد Suricata تحميل قواعده دونها في %s ثانية."
+
+#: os-filetypes
+msgid "Suricata started while the reload was asked for, so it is asked again."
+msgstr "بدأ Suricata في أثناء طلب إعادة التحميل، فتُطلب من جديد."
+
+#: os-filetypes
+msgid "Suricata was starting: it loads the rules as it starts."
+msgstr "كان Suricata قيد البدء: يحمّل القواعد أثناء بدئه."
+
+#: os-filetypes
+msgid "Suricata was still loading them after 30 s."
+msgstr "كان Suricata ما زال يحمّلها بعد 30 ثانية."
+
+#: os-filetypes
+msgid "Suricata's log is not kept on this firewall (System: Settings: Logging): the reload is not followed."
+msgstr "سجل Suricata لا يُحفظ على جدار الحماية هذا (النظام: الإعدادات: التسجيل): فلا تُتابَع إعادة التحميل."
+
+#: os-filetypes
+msgid "Suricata's log is not kept on this firewall (System: Settings: Logging): whether it loaded these rules, or refused any, is not known."
+msgstr "سجل Suricata لا يُحفظ على جدار الحماية هذا (النظام: الإعدادات: التسجيل): فلا يُعرف هل حمّل هذه القواعد، أو رفض أيًّا منها."
+
+#: os-filetypes
+msgid "Suricata's stream depth"
+msgstr "عمق التدفق في Suricata"
+
+#: os-filetypes
+msgid "The Intrusion Detection is in IDS mode, which only listens: a type set to Block is logged, not blocked."
+msgstr "كشف التسلل في وضع IDS، الذي يستمع فقط: فالنوع المضبوط على «حظر» يُسجَّل ولا يُحظر."
+
+#: os-filetypes
+msgid "The Intrusion Detection is off: the rules act once it is turned on in Services: Intrusion Detection: Administration."
+msgstr "كشف التسلل مُطفأ: تعمل القواعد حالما يُفعَّل في «الخدمات: كشف التسلل: الإدارة»."
+
+#: os-filetypes
+msgid "The Intrusion Detection is off: they act once it is on."
+msgstr "كشف التسلل مُطفأ: تعمل حالما يُفعَّل."
+
+#: os-filetypes
+msgid "The Intrusion Detection is on, but Suricata is not running: no file is seen, logged or blocked."
+msgstr "كشف التسلل مُفعَّل، لكن Suricata لا يعمل: لا يُرى أي ملف، ولا يُسجَّل ولا يُحظر."
+
+#: os-filetypes
+msgid "The Intrusion Detection's alerts could not be read."
+msgstr "تعذّرت قراءة تنبيهات كشف التسلل."
+
+#: os-filetypes
+msgid "The Intrusion Detection's alerts of these rules, the newest 500, one row a file: a file matched by its content and by its extension is one row. Each is in Services: Intrusion Detection: Alerts too."
+msgstr "تنبيهات كشف التسلل الخاصة بهذه القواعد، أحدث 500 منها، صفٌّ لكل ملف: فالملف المطابَق بمحتواه وبامتداده صفٌّ واحد. وكلٌّ منها في «الخدمات: كشف التسلل: التنبيهات» أيضًا."
+
+#: os-filetypes
+msgid "The rules could not be written: %s"
+msgstr "تعذّرت كتابة القواعد: %s"
+
+#: os-filetypes
+msgid "This file type has a row already."
+msgstr "لنوع الملف هذا صفٌّ بالفعل."
+
+#: os-filetypes
+msgid "Types"
+msgstr "الأنواع"
+
+#: os-filetypes
+msgid "Types logged %s, blocked %s"
+msgstr "الأنواع المسجَّلة %s، والمحظورة %s"
+
+#: os-filetypes
+msgid "Windows programs and libraries"
+msgstr "برامج Windows ومكتباته"
+
+#: os-filetypes
+msgid "Without os-xgs-npu: Suricata alone, on the interfaces Services: Intrusion Detection gives it."
+msgstr "دون os-xgs-npu: Suricata وحده، على الواجهات التي تعطيه إياها «الخدمات: كشف التسلل»."
+
+#: os-filetypes
+msgid "as set"
+msgstr "كما ضُبط"
+
+#: os-filetypes
+msgid "blocked only when seen in a connection's first packets"
+msgstr "لا يُحظر إلا إذا رُئي في الحزم الأولى للاتصال"
+
+#: os-filetypes
+msgid "first 1 MiB"
+msgstr "أول 1 MiB"
+
+#: os-filetypes
+msgid "logged only, in IDS mode"
+msgstr "يُسجَّل فقط، في وضع IDS"
+
+#: os-filetypes
+msgid "not installed yet"
+msgstr "لم يُثبَّت بعد"
+
+#: os-filetypes
+msgid "not loaded yet"
+msgstr "لم يُحمَّل بعد"
+
+#: os-filetypes
+msgid "nothing is inspected"
+msgstr "لا يُفحص شيء"
+
+#: os-filetypes
+msgid "off: none written"
+msgstr "مُطفأ: لم يُكتب شيء"
+
+#: os-filetypes
+msgid "os-xgs-npu's status could not be read"
+msgstr "تعذّرت قراءة حالة os-xgs-npu"
+
+#: os-filetypes
+msgid "os-xgs-npu's status could not be read: whether Suricata sees each connection past its first packets is not known."
+msgstr "تعذّرت قراءة حالة os-xgs-npu: فلا يُعرف هل يرى Suricata كل اتصال بعد حزمه الأولى."
+
+#: os-filetypes
+msgid "start only"
+msgstr "البداية فقط"
+
+#: os-filetypes
+msgid "the Intrusion Detection is off"
+msgstr "كشف التسلل مُطفأ"
+
+#: os-filetypes
+msgid "the alerts could not be read"
+msgstr "تعذّرت قراءة التنبيهات"
+
+#: os-filetypes
+msgid "the coprocessor takes each connection after its first packets"
+msgstr "يتولى المعالج المساعد كل اتصال بعد حزمه الأولى"
+
+#: os-filetypes
+msgid "Allow access to the file types policy: which types are logged or blocked, the rules it writes for the Intrusion Detection, and what they matched"
+msgstr "السماح بالوصول إلى سياسة أنواع الملفات: أيّ الأنواع تُسجَّل أو تُحظر، والقواعد التي تكتبها لكشف التسلل، وما طابقته"
+
+#: os-filetypes
+msgid "Allow writes no rule. Log raises an alert for each file of this type sent over HTTP - a download, and an upload too - shown on this page and in the Intrusion Detection's alerts. Block drops it, in IPS mode only: the transfer stops before the file arrives, and the client waits until it gives up. Block is not offered in IDS mode, nor on an appliance whose coprocessor takes a connection after its first packets."
+msgstr "«سماح» لا يكتب أي قاعدة. و«السجل» يرفع تنبيهًا لكل ملف من هذا النوع يُرسَل عبر HTTP - في التنزيل، وفي الرفع أيضًا - يظهر في هذه الصفحة وفي تنبيهات كشف التسلل. و«حظر» يُسقطه، في وضع IPS فقط: يتوقف النقل قبل وصول الملف، ويبقى العميل ينتظر إلى أن يستسلم. ولا يُعرض «حظر» في وضع IDS، ولا على جهاز يتولى معالجه المساعد الاتصال بعد حزمه الأولى."
+
+#: os-filetypes
+msgid "Match a file by the extension of its name, which the sender chooses."
+msgstr "مطابقة الملف بامتداد اسمه، الذي يختاره المرسل."
+
+#: os-filetypes
+msgid "Match a file by what libmagic names it from its first bytes, whatever its name. Scripts and documents with macros have no content of their own to match: libmagic names them as text and as their plain form."
+msgstr "مطابقة الملف بما يسمّيه به libmagic من بايتاته الأولى، أيًّا كان اسمه. وليس للسكربتات ولا للمستندات ذات وحدات الماكرو محتوى خاص بها يُطابَق: إذ يسمّي libmagic الأولى نصًا، والثانية باسم صيغتها العادية."
+
+#: os-filetypes
+msgid "Services: Intrusion Detection: File Types"
+msgstr "الخدمات: كشف التسلل: أنواع الملفات"
+
+#: os-filetypes
+msgid "Write the rules of the types set to Log or Block for the Intrusion Detection, and reload its rules at Apply. Off by default. Off, the rules file is taken out and no file is logged or blocked by its type; the types keep what they are set to."
+msgstr "كتابة قواعد الأنواع المضبوطة على «السجل» أو «حظر» لكشف التسلل، وإعادة تحميل قواعده عند «تطبيق». مُطفأ افتراضيًا. وعند إطفائه يُزال ملف القواعد، ولا يُسجَّل أي ملف ولا يُحظر بحسب نوعه؛ وتحتفظ الأنواع بما ضُبطت عليه."
+
+#: os-filetypes
+msgid "File Types is off: turn it on in Settings."
+msgstr "أنواع الملفات مُطفأة: فعّلها في «الإعدادات»."
+
+#: os-filetypes
+msgid "No file has matched these rules yet: a type set to Log or Block is matched when such a file is downloaded over HTTP."
+msgstr "لم يطابق أي ملف هذه القواعد بعد: يُطابَق النوع المضبوط على «السجل» أو «حظر» حين يُنزَّل ملف منه عبر HTTP."
+
+#: os-filetypes
+msgid "The files these rules matched, the newest first."
+msgstr "الملفات التي طابقتها هذه القواعد، الأحدث أولًا."
+
+#: os-filetypes
+msgid "What each file type does: allowed, logged or blocked."
+msgstr "ما يُفعل بكل نوع من الملفات: سماح أو تسجيل أو حظر."
