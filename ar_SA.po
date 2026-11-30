@@ -69727,3 +69727,71 @@ msgstr "العناوين المحتجزة لما أسقطته سياسة IPS ف�
 #: os-blocklists
 msgid "Web categories blocked for groups and users of User Identity, by DNS and by server name."
 msgstr "فئات ويب محظورة على مجموعات «هوية المستخدم» ومستخدميها، عبر DNS وحسب اسم الخادم."
+
+#: os-portguard
+msgid "An isolated device has been seen at an address it did not have when it was isolated - it may have changed its address to get around its isolation: %s, isolated at %s, seen since at %s. The Isolated devices tab shows the addresses held for it."
+msgstr "شوهد جهاز معزول على عنوان لم يكن له حين عُزل - ربما غيّر عنوانه ليلتفّ على عزله: %s، عُزل على %s، ويُرى منذ ذلك على %s. يعرض تبويب «الأجهزة المعزولة» العناوين المسجّلة له."
+
+#: os-portguard
+msgid "Static neighbour"
+msgstr "جار ثابت"
+
+#: os-portguard
+msgid "The device is let through at once. Neither automatic isolation nor a call by API isolates it again before its isolation would have ended."
+msgstr "يُسمح للجهاز بالمرور فوراً، ولا يعزله العزل التلقائي ولا طلب عبر API مرة أخرى قبل الموعد الذي كان سينتهي فيه عزله."
+
+#: os-portguard
+msgid "With Isolate devices by API on under Settings, a caller holding the privilege Firewall: Port Guard: isolate by API - Wazuh's active response, say - isolates a device the same way, for the time it gives; its reason is shown after its name. Never the addresses above, nor the address the call comes from."
+msgstr "مع تشغيل «عزل الأجهزة عبر API» في «الإعدادات»، يعزل الجهازَ بالطريقة نفسها مَن يحمل صلاحية «الجدار الناري: حارس المنافذ: العزل عبر API» - كالاستجابة النشطة في Wazuh مثلاً - للمدة التي يحددها، ويظهر سببه بعد اسمه. ولا يعزل أبداً العناوين أعلاه، ولا العنوان الذي يأتي منه الطلب."
+
+#: os-portguard
+msgid "How long a device stays isolated by automatic isolation, from 1 to 720 hours; a shorter time set ends the isolations already running sooner. A device isolated by API stays for the minutes its call gives. Undo on the Isolated devices tab lets a device go at once, and holds until its isolation would have ended."
+msgstr "المدة التي يبقى فيها الجهاز معزولاً بالعزل التلقائي، من 1 إلى 720 ساعة؛ وضبط مدة أقصر يُنهي العزل الجاري أبكر. أما الجهاز المعزول عبر API فيبقى الدقائق التي يحددها طلبه. زر «تراجع» في تبويب «الأجهزة المعزولة» يفك عزل الجهاز فوراً، ويبقى أثره حتى الموعد الذي كان سينتهي فيه عزله."
+
+#: os-portguard
+msgid "Isolate devices by API"
+msgstr "عزل الأجهزة عبر API"
+
+#: os-portguard
+msgid "Lets a caller isolate a device through the API, and let it go - POST /api/portguard/service/isolate and /api/portguard/service/release, with the device's IP address or MAC address, a reason, and a time from 1 to 43200 minutes - as Wazuh's active response does (see the plugin's README). Its key is that of a user made under System: Access: Users holding the privilege Firewall: Port Guard: isolate by API alone, which reaches those two calls and nothing else. An IP address is taken to the MAC address the ARP or NDP table shows at it at the time of the call: a device behind another router, and one not in those tables, is refused, and so is everything automatic isolation never isolates, the address the call comes from, and an address the same caller isolated a device for that another device has now. The device is isolated as above, shown on the Isolated devices tab with the caller's name and reason, and let go when its time ends, when its caller lets it go, or by Undo. The caller is told only whether it was done and a short reason; every call refused is written to the system log. Turned off, every device isolated by API is let go. Off by default."
+msgstr "يسمح لطالبٍ أن يعزل جهازاً عبر API وأن يفك عزله - POST إلى /api/portguard/service/isolate و/api/portguard/service/release، بعنوان IP للجهاز أو عنوان MAC، وسبب، ومدة من 1 إلى 43200 دقيقة - كما تفعل الاستجابة النشطة في Wazuh (انظر README الإضافة). ومفتاحه مفتاح مستخدم يُنشأ في «النظام: الوصول: المستخدمون» ولا يحمل إلا صلاحية «الجدار الناري: حارس المنافذ: العزل عبر API»، فلا يصل إلا إلى هذين الطلبين. ويُترجم عنوان IP إلى عنوان MAC الذي يظهره له جدول ARP أو NDP وقت الطلب: فيُرفض الجهاز الذي خلف موجّه آخر، والجهاز الذي ليس في هذين الجدولين، ويُرفض كذلك كل ما لا يعزله العزل التلقائي أبداً، والعنوان الذي يأتي منه الطلب، وعنوانٌ عزل الطالب نفسه جهازاً عليه ثم صار لجهاز آخر. ويُعزل الجهاز كما سبق، ويظهر في تبويب «الأجهزة المعزولة» باسم الطالب وسببه، ويُفك عزله حين تنتهي مدته، أو حين يفكه طالبه، أو بزر «تراجع». ولا يُخبَر الطالب إلا هل نُفّذ طلبه، مع سبب قصير؛ ويُكتب كل طلب مرفوض في سجل النظام. وعند الإطفاء يُفك عزل كل جهاز عُزل عبر API. مطفأ افتراضياً."
+
+#: os-portguard
+msgid "Devices isolated by API at most"
+msgstr "أقصى عدد للأجهزة المعزولة عبر API"
+
+#: os-portguard
+msgid "How many devices isolation by API keeps isolated at once, from 1 to 100: a call that would isolate one more is refused, and written to the system log. A device its caller isolated already is not counted twice."
+msgstr "كم جهازاً يبقيه العزل عبر API معزولاً في وقت واحد، من 1 إلى 100: يُرفض الطلب الذي يزيد جهازاً فوق ذلك، ويُكتب في سجل النظام. والجهاز الذي عزله طالبه من قبل لا يُعدّ مرتين."
+
+#: os-portguard
+msgid "From 1 to 100 devices."
+msgstr "من 1 إلى 100 جهاز."
+
+#: os-portguard
+msgid "Firewall: Port Guard: isolate by API"
+msgstr "الجدار الناري: حارس المنافذ: العزل عبر API"
+
+#: os-portguard
+msgid "No device is listed yet: add one with the + button, or Block one in Devices seen, then Apply in Settings."
+msgstr "لا جهاز مُدرج بعد: أضف واحدًا بالزر +، أو احظر واحدًا بزر «حظر» في «الأجهزة المرئية»، ثم «تطبيق» في «الإعدادات»."
+
+#: os-portguard
+msgid "No device is seen: the firewall's ARP and NDP tables, or the last day of its host discovery, hold none."
+msgstr "لا جهاز مرئي: لا يحوي جدولا ARP وNDP في جدار الحماية، ولا اليوم الأخير من اكتشاف المضيفين فيه، أي جهاز."
+
+#: os-portguard
+msgid "The devices isolated for reaching a command-and-control list or by API, and those that were not."
+msgstr "الأجهزة المعزولة لاتصالها بقائمة قيادة وتحكم أو عبر API، والأجهزة التي لم تُعزل."
+
+#: os-portguard
+msgid "The devices stopped at the firewall, each by its MAC address."
+msgstr "الأجهزة الموقوفة عند جدار الحماية، كلٌّ بعنوان MAC الخاص به."
+
+#: os-portguard
+msgid "The devices the firewall sees now or its host discovery saw in the last day, each with a button to block it."
+msgstr "الأجهزة التي يراها جدار الحماية الآن أو رآها اكتشاف المضيفين فيه خلال اليوم الأخير، ولكلٍّ منها زر لحظره."
+
+#: os-portguard
+msgid "Isolate a device and let it go through the API alone, as Wazuh's active response does: api/portguard/service/isolate and api/portguard/service/release"
+msgstr "عزل جهاز وفك عزله عبر API وحدها، كما تفعل الاستجابة النشطة في Wazuh: api/portguard/service/isolate وapi/portguard/service/release"
