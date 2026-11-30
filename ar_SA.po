@@ -66857,6 +66857,14 @@ msgid "NXLog Community Edition reads the Security log and sends the two events a
 msgstr "يقرأ NXLog Community Edition سجل الأمان، ويرسل الحدثين بصيغة JSON عبر TCP. وهذا إعداده كما شغّله مختبر المرحلة 0، يوضع في nxlog.conf على كل متحكم نطاق مسمّى في الإعدادات، ثم يُعاد تشغيل خدمته:"
 
 #: os-useridentity
+msgid "NXLog Community Edition reads the Security log and sends the two events as JSON over TCP. Its configuration, to put in nxlog.conf on each domain controller named in Settings, then restart its service:"
+msgstr "يقرأ NXLog Community Edition سجل الأمان، ويرسل الحدثين بصيغة JSON عبر TCP. وهذا إعداده، يوضع في nxlog.conf على كل متحكم نطاق مسمّى في الإعدادات، ثم يُعاد تشغيل خدمته:"
+
+#: os-useridentity
+msgid "Not copied: the configuration is selected, press Ctrl+C to copy it."
+msgstr "لم يُنسخ: الإعداد محدَّد، فاضغط Ctrl+C لنسخه."
+
+#: os-useridentity
 msgid "Nested groups (Active Directory)"
 msgstr "المجموعات المتداخلة (Active Directory)"
 
@@ -69801,50 +69809,62 @@ msgid "A rule of Firewall: Rules sends an application or a category by a gateway
 msgstr "ترسل قاعدةٌ في «جدار الحماية: القواعد» تطبيقًا أو فئة عبر بوابة حين يكون جدوله الوجهة وتكون تلك البوابة «البوابة» فيها: قاعدة سماح على الواجهة التي تدخل منها الأجهزة، فوق القاعدة التي تسمح لتلك الشبكة إلى أي وجهة. ويحتفظ الاتصال بالبوابة التي بدأ بها: ينضم الخادم إلى جدول التطبيق حين يسمّي nDPI اتصالًا إليه، فيأخذ ذلك الاتصال الأول المسار الرئيسي، وتأخذ الاتصالات التي تليه، ما دام الخادم في الجدول، بوابة القاعدة. ولا يُقطع شيء لقاعدة ذات بوابة. والخادم الذي تتشاركه عدة تطبيقات يُرسل عبر البوابة لها كلها. والاسم الذي يضع الخادم في الجدول هو الذي حمله اتصال إليه، ويكتبه الجهاز؛ وخلافًا للتطبيق المحظور، لا يُقارن بمحلّل جدار الحماية: فيستطيع جهاز بذلك أن يضع في الجدول عنوانًا من اختياره، فتأخذ اتصالات كل جهاز إلى ذلك العنوان بوابة القاعدة ما دام فيه."
 
 #: os-appcontrol
+#: os-useridentity
 msgid "IPv4 and IPv6 in one rule: only the family of its gateway goes by the gateway; OPNsense loads the other half switched off, and that family goes on to the rules below"
 msgstr "IPv4 وIPv6 في قاعدة واحدة: عائلة بوابتها وحدها تمرّ عبر البوابة؛ ويحمّل OPNsense النصف الآخر مطفأً، فتمضي تلك العائلة إلى القواعد التي تحتها"
 
 #: os-appcontrol
+#: os-useridentity
 msgid "In hardware a connection keeps the gateway of its rule"
 msgstr "في العتاد يحتفظ الاتصال ببوابة قاعدته"
 
 #: os-appcontrol
+#: os-useridentity
 msgid "Rules with a gateway"
 msgstr "القواعد ذات البوابة"
 
 #: os-appcontrol
+#: os-useridentity
 msgid "The driver loaded takes a connection in hardware by the main route, whatever the gateway of its rule: these rules need an os-xgs-npu whose driver keeps the gateway of a rule in hardware (#1184)."
 msgstr "التعريف المحمَّل يمرّر الاتصال في العتاد عبر المسار الرئيسي، أيًّا كانت بوابة قاعدته: تحتاج هذه القواعد إلى os-xgs-npu يحفظ تعريفه بوابة القاعدة في العتاد (#1184)."
 
 #: os-appcontrol
+#: os-useridentity
 msgid "a block or reject rule: OPNsense sends nothing by a gateway on it"
 msgstr "قاعدة حظر أو رفض: لا يرسل OPNsense عليها شيئًا عبر بوابة"
 
 #: os-appcontrol
+#: os-useridentity
 msgid "a gateway of the other family: OPNsense loads the rule switched off"
 msgstr "بوابة من العائلة الأخرى: يحمّل OPNsense القاعدة مطفأة"
 
 #: os-appcontrol
+#: os-useridentity
 msgid "an older rule, not checked against pf: the migration page moves it to Firewall: Rules"
 msgstr "قاعدة أقدم، لم تُقارن بـpf: صفحة الترحيل تنقلها إلى «جدار الحماية: القواعد»"
 
 #: os-appcontrol
+#: os-useridentity
 msgid "connections made with the next hop of a rule (route-to or reply-to, any rule) since the driver was loaded"
 msgstr "اتصالات أُنشئت بالقفزة التالية لقاعدة (route-to أو reply-to، أي قاعدة) منذ تحميل التعريف"
 
 #: os-appcontrol
+#: os-useridentity
 msgid "its gateway is switched off in System: Gateways"
 msgstr "بوابتها مطفأة في «النظام: البوابات»"
 
 #: os-appcontrol
+#: os-useridentity
 msgid "loaded without its gateway: its connections take the main route"
 msgstr "حُمّلت بلا بوابتها: اتصالاتها تأخذ المسار الرئيسي"
 
 #: os-appcontrol
+#: os-useridentity
 msgid "not in pf: not applied yet, or its gateway is down and Firewall: Settings: Advanced skips the rules of a gateway down"
 msgstr "ليست في pf: لم تُطبَّق بعد، أو أن بوابتها معطّلة و«جدار الحماية: الإعدادات: متقدم» يتخطى قواعد البوابة المعطّلة"
 
 #: os-appcontrol
+#: os-useridentity
 msgid "pf's rules could not be read"
 msgstr "تعذّرت قراءة قواعد pf"
 
@@ -69853,10 +69873,12 @@ msgid "the table holds servers and is the source: there it matches connections f
 msgstr "الجدول يحوي خوادم وهو المصدر: هناك يطابق الاتصالات منها، لا إليها"
 
 #: os-appcontrol
+#: os-useridentity
 msgid "the table it names is switched off"
 msgstr "الجدول الذي تسمّيه مطفأ"
 
 #: os-appcontrol
+#: os-useridentity
 msgid "times one was left to the host"
 msgstr "مرة تُرك فيها اتصال للمضيف"
 
@@ -69901,5 +69923,62 @@ msgid "The connections nDPI did not name, guessed, or named by protocol alone."
 msgstr "الاتصالات التي لم يسمّها nDPI، أو خمّنها، أو سمّاها ببروتوكولها وحده."
 
 #: os-appcontrol
+#: os-useridentity
 msgid "an earlier rule passes these connections first, so they go its way and not by this gateway: move this rule above it"
 msgstr "قاعدةٌ قبلها تسمح بهذه الاتصالات أولًا، فتأخذ طريق تلك القاعدة لا هذه البوابة: انقل هذه القاعدة فوقها"
+
+#: os-useridentity
+msgid "A rule of Firewall: Rules sends the devices of a group or a user by a gateway when their table is its source and the gateway is its Gateway: a pass rule on the interface they come in on, above the rule that passes that network to any. A connection keeps the gateway it began with. With os-xgs-npu, the connections an address has open when it joins a table are cut within a minute and start again by the rule's gateway; without it they keep the main route until they end. Leaving a table cuts nothing: what the rule sent by its gateway keeps it until it ends, and new connections take the main route."
+msgstr "ترسل قاعدةٌ في «جدار الحماية: القواعد» أجهزةَ مجموعة أو مستخدم عبر بوابة حين يكون جدولهم مصدرها وتكون تلك البوابة «البوابة» فيها: قاعدة سماح على الواجهة التي يدخلون منها، فوق القاعدة التي تسمح لتلك الشبكة إلى أي وجهة. ويحتفظ الاتصال بالبوابة التي بدأ بها. ومع os-xgs-npu تُقطع خلال دقيقة الاتصالاتُ المفتوحة للعنوان حين ينضم إلى جدول، وتبدأ من جديد عبر بوابة القاعدة؛ وبدونه تبقى على المسار الرئيسي حتى تنتهي. والخروج من جدول لا يقطع شيئًا: ما أرسلته القاعدة عبر بوابتها يبقى عليها حتى ينتهي، والاتصالات الجديدة تأخذ المسار الرئيسي."
+
+#: os-useridentity
+msgid "the table holds devices and is the destination: there it matches connections to them, not from them"
+msgstr "الجدول يحوي أجهزة وهو الوجهة: هناك يطابق الاتصالات إليها، لا منها"
+
+#: os-useridentity
+msgid "A table for each group: the addresses of its users, for a rule's source or destination."
+msgstr "جدول لكل مجموعة: عناوين مستخدميها، يصلح مصدراً لقاعدة أو وجهة لها."
+
+#: os-useridentity
+msgid "Each address with the user a source last saw on it."
+msgstr "كل عنوان مع آخر مستخدم رآه عليه مصدرٌ."
+
+#: os-useridentity
+msgid "NXLog configuration"
+msgstr "إعداد NXLog"
+
+#: os-useridentity
+msgid "No address is mapped yet: an address is mapped when a source next sees its user log on."
+msgstr "لم يُربط أي عنوان بعد: يُربط العنوان حين يرى مصدرٌ دخول مستخدمه في المرة التالية."
+
+#: os-useridentity
+msgid "No rule of Firewall: Rules sends one of these tables by a gateway yet."
+msgstr "لا قاعدة بعد في «جدار الحماية: القواعد» ترسل أحد هذه الجداول عبر بوابة."
+
+#: os-useridentity
+msgid "No source is chosen: name the domain controllers, or turn on RADIUS accounting or the captive portal, in Settings."
+msgstr "لم يُختر مصدر: أدخل متحكمات النطاق، أو فعّل محاسبة RADIUS أو بوابة الدخول، في «الإعدادات»."
+
+#: os-useridentity
+msgid "No table for a group yet: add one with the + button, then Apply."
+msgstr "لا جدول لمجموعة بعد: أضف واحداً بالزر +، ثم «تطبيق»."
+
+#: os-useridentity
+msgid "No table for a user yet: add one with the + button, then Apply."
+msgstr "لا جدول لمستخدم بعد: أضف واحداً بالزر +، ثم «تطبيق»."
+
+#: os-useridentity
+msgid "Nothing heard yet: no source has sent anything since the collector started."
+msgstr "لم يُسمع شيء بعد: لم يرسل أي مصدر شيئاً منذ بدأ المُجمِّع."
+
+#: os-useridentity
+msgid "The IPv4 addresses of the domain controllers that send their logon events, with NXLog CE (NXLog configuration on Sources gives its configuration). Only these are let in: pf redirects their port to syslog-ng on 127.0.0.1, and a line from any other address is never read."
+msgstr "عناوين IPv4 لمتحكمات النطاق التي ترسل أحداث الدخول عبر NXLog CE (يعطي «إعداد NXLog» في المصادر إعداده). ولا يُسمح إلا لها: يعيد pf توجيه منفذها إلى syslog-ng على 127.0.0.1، ولا يُقرأ أبداً سطر من أي عنوان آخر."
+
+#: os-useridentity
+msgid "User Identity is off: turn it on in Settings."
+msgstr "هوية المستخدم مطفأة: فعّلها في «الإعدادات»."
+
+#: os-useridentity
+msgid "What each source sent since the collector started."
+msgstr "ما أرسله كل مصدر منذ بدأ المُجمِّع."
