@@ -62868,6 +62868,14 @@ msgstr "كلمة المرور التي تُشفَّر بها النسخة الا
 msgid "Warn when the last remote configuration backup, or the last weekly backup by mail, is older than this. 0 disables the check."
 msgstr "التحذير عندما تكون آخر نسخة احتياطية بعيدة للإعدادات، أو آخر نسخة أسبوعية بالبريد، أقدم من هذه المدة. القيمة 0 تعطّل الفحص."
 
+# ---- os-netreport: the schedule dialog's heading over Repeat, the days, Time and Period covered.
+# Its own words, because OPNsense's "When" is also a column of its NTP status, so the plugin
+# could not fill it where a language lacks it without changing that column too (issue 28).
+
+#: os-netreport
+msgid "When to send"
+msgstr "موعد الإرسال"
+
 # ---- os-frontpanel: the keys card says whether the buttons beside the screen are being read.
 # Its own two strings, because "read" and "not read" mean "was read" and "has not been read"
 # elsewhere (os-xgs-npu, os-fanctl), and one msgid has one Arabic.
