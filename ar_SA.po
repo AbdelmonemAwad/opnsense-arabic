@@ -73044,3 +73044,98 @@ msgstr "غير مضبوط في ملفاته، فيسري افتراضيّه"
 #: os-xgs-npu
 msgid "Set apart for one limit:"
 msgstr "مضبوط على حدة لحدّ واحد:"
+
+# ---- os-xgs-npu: XGS: Updates, the Plugins tab - what each plugin is, the small line under its
+# repository's name, shown in English only until now. "hardware watchdog" is os-watchdog's above.
+
+#: os-xgs-npu
+msgid "Arabic translation"
+msgstr "ترجمة عربية"
+
+#: os-xgs-npu
+msgid "right-to-left layout"
+msgstr "تخطيط من اليمين لليسار"
+
+#: os-xgs-npu
+msgid "fan control"
+msgstr "تحكم بالمراوح"
+
+#: os-xgs-npu
+msgid "front panel"
+msgstr "لوحة أمامية"
+
+#: os-xgs-npu
+msgid "link health"
+msgstr "سلامة الارتباط"
+
+#: os-xgs-npu
+msgid "network report"
+msgstr "تقرير الشبكة"
+
+#: os-xgs-npu
+msgid "kernel follower"
+msgstr "متتبّع النواة"
+
+#: os-xgs-npu
+msgid "block lists"
+msgstr "قوائم الحظر"
+
+#: os-xgs-npu
+msgid "port guard"
+msgstr "حارس المنافذ"
+
+#: os-xgs-npu
+msgid "fallback crypto"
+msgstr "تشفير احتياطي"
+
+#: os-xgs-npu
+msgid "traffic priority"
+msgstr "أولوية حركة المرور"
+
+#: os-xgs-npu
+msgid "application control"
+msgstr "تحكم بالتطبيقات"
+
+#: os-xgs-npu
+msgid "user identity"
+msgstr "هوية المستخدم"
+
+#: os-xgs-npu
+msgid "quotas"
+msgstr "حصص"
+
+#: os-xgs-npu
+msgid "web application firewall"
+msgstr "جدار حماية تطبيقات الويب"
+
+#: os-xgs-npu
+msgid "configuration audit"
+msgstr "تدقيق الإعدادات"
+
+#: os-xgs-npu
+msgid "who is online"
+msgstr "متصلون الآن"
+
+#: os-xgs-npu
+msgid "file types"
+msgstr "أنواع الملفات"
+
+#: os-xgs-npu
+msgid "hotspot policy"
+msgstr "سياسة نقطة الاتصال"
+
+#: os-xgs-npu
+msgid "PIM multicast routing"
+msgstr "توجيه بث متعدد عبر PIM"
+
+#: os-xgs-npu
+msgid "sFlow export"
+msgstr "تصدير sFlow"
+
+#: os-xgs-npu
+msgid "clientless access"
+msgstr "وصول دون عميل"
+
+#: os-xgs-npu
+msgid "OpenWISP connector"
+msgstr "موصل OpenWISP"
