@@ -63607,6 +63607,14 @@ msgid "Its idle timeout or RADIUS accounting is given what the coprocessor carri
 msgstr "مهلة الخمول فيها أو محاسبة RADIUS تُعطى ما يحمله المعالج المساعد."
 
 #: os-xgs-npu
+msgid "Its idle timeout, RADIUS accounting or voucher data limit needs what the coprocessor carries counted, and that cannot reach the portal:"
+msgstr "مهلة الخمول فيها أو محاسبة RADIUS أو حد بيانات القسيمة يحتاج أن يُعدّ ما يحمله المعالج المساعد، وهذا العدّ لا يمكن أن يصل إلى البوابة:"
+
+#: os-xgs-npu
+msgid "Its idle timeout, RADIUS accounting or voucher data limit is given what the coprocessor carries."
+msgstr "مهلة الخمول فيها أو محاسبة RADIUS أو حد بيانات القسيمة يُعطى ما يحمله المعالج المساعد."
+
+#: os-xgs-npu
 msgid "Clients now: %s"
 msgstr "العملاء الآن: %s"
 
@@ -65517,6 +65525,10 @@ msgid "The Captive Portal lets a client through and stops it again in the firewa
 msgstr "تسمح بوابة الدخول للعميل بالمرور وتوقفه من جديد داخل جدار الحماية، حيث لا يمرّ الاتصال الذي يمرّره المعالج المساعد، لذلك تبقى كل منطقة مفعّلة مع جدار الحماية كأنها مدرجة في «لا تُفرَّغ أبدًا». مع تفعيل هذا، يُعطى كل عميل يسجّل دخوله للمعالج المساعد مستخدمًا حيًّا خاصًّا به، خلال ثانيتين من دخوله؛ وتوضع اتصالاته في العتاد معه، وحين تنتهي جلسته - بخروج أو انتهاء مهلة أو قطع - يعيدها المعالج المساعد كلها دفعة واحدة ولا تُصنع من جديد. مهلة الخمول ومحاسبة RADIUS تقرآن ما عدّه جدار الحماية لكل عميل، وهذا يفوته ما يحمله المعالج المساعد: فالمنطقة التي فيها إحداهما لا تعمل في العتاد إلا حيث تُضاف عدّادات المعالج المساعد إلى عدّادات البوابة نفسها، بتعديل على أحد ملفات البوابة لا يُجرى إلا على إصداراته التي يعرفها هذا المكوّن الإضافي. وأي منطقة أخرى تبقى مع جدار الحماية، والسطر أدناه يقول السبب. مفعّل في التثبيت الجديد."
 
 #: os-xgs-npu
+msgid "The Captive Portal lets a client through and stops it again in the firewall, where a connection the coprocessor forwards no longer passes, so every enabled zone is kept with the firewall as if it were listed under Never offloaded. With this on, each client that logs in is given to the coprocessor as a live user of its own, within two seconds of its login; its connections are put in hardware with it, and when its session ends - a logout, a timeout, a disconnect - the coprocessor gives all of them back at once and they are not made again. The idle timeout, RADIUS accounting and a voucher's data limit read what the firewall counted for each client, which misses what the coprocessor carries: a zone with any of them runs in hardware only where the coprocessor's counts are added to the portal's own, by a change to one of the portal's files that is made only on the versions of it this plugin knows. Any other zone stays with the firewall, and the row below says why. On in a new install."
+msgstr "تسمح بوابة الدخول للعميل بالمرور وتوقفه من جديد داخل جدار الحماية، حيث لا يمرّ الاتصال الذي يمرّره المعالج المساعد، لذلك تبقى كل منطقة مفعّلة مع جدار الحماية كأنها مدرجة في «لا تُفرَّغ أبدًا». مع تفعيل هذا، يُعطى كل عميل يسجّل دخوله للمعالج المساعد مستخدمًا حيًّا خاصًّا به، خلال ثانيتين من دخوله؛ وتوضع اتصالاته في العتاد معه، وحين تنتهي جلسته - بخروج أو انتهاء مهلة أو قطع - يعيدها المعالج المساعد كلها دفعة واحدة ولا تُصنع من جديد. مهلة الخمول ومحاسبة RADIUS وحدّ بيانات القسيمة تقرأ ما عدّه جدار الحماية لكل عميل، وهذا يفوته ما يحمله المعالج المساعد: فالمنطقة التي فيها أيٌّ منها لا تعمل في العتاد إلا حيث تُضاف عدّادات المعالج المساعد إلى عدّادات البوابة نفسها، بتعديل على أحد ملفات البوابة لا يُجرى إلا على إصداراته التي يعرفها هذا المكوّن الإضافي. وأي منطقة أخرى تبقى مع جدار الحماية، والسطر أدناه يقول السبب. مفعّل في التثبيت الجديد."
+
+#: os-xgs-npu
 msgid "Report, in the XGS log, what no normal day looks like - never block it. Every minute the firewall's connections are read every ten seconds, and for each host that opened any: a port scan (one host trying 100 ports or more on one address within a minute) and a sweep (one host reaching 256 new addresses or more) are reported at once; and a host that sends, receives or opens far more than it usually does - six spreads above its own moving mean, and above a floor of 200 MB sent, 1 GB received or 500 connections a minute - is reported once it has an hour of history. The same host is reported for the same thing at most once in ten minutes. On the XGS 3300 the volumes include what the coprocessor forwarded when \"Count hardware traffic in pf\" is on; on the XGS 136 a connection in hardware stops adding to them, so there the patterns are what is complete. Each check reads the whole state table six times a minute: on a firewall with hundreds of thousands of connections, that is work to weigh. Each report is also kept for os-netreport to send. On in a new install."
 msgstr "يبلّغ في سجل XGS عمّا لا يشبه يومًا عاديًا - ولا يحجبه أبدًا. كل دقيقة تُقرأ اتصالات جدار الحماية كل عشر ثوانٍ، ولكل مضيف فتح أي اتصال: يُبلَّغ فورًا عن فحص المنافذ (مضيف يجرّب 100 منفذ أو أكثر على عنوان واحد خلال دقيقة) وعن المسح (مضيف يصل إلى 256 عنوانًا جديدًا أو أكثر)؛ ويُبلَّغ عن المضيف الذي يرسل أو يستقبل أو يفتح أكثر بكثير مما اعتاد - ستة انحرافات فوق متوسطه المتحرك، وفوق حد أدنى قدره 200 MB مرسلة أو 1 GB مستقبلة أو 500 اتصال في الدقيقة - متى صار له تاريخ ساعة. لا يُبلَّغ عن المضيف نفسه للأمر نفسه أكثر من مرة كل عشر دقائق. على XGS 3300 تشمل الأحجام ما مرّره المعالج المساعد متى كان «عدّ حركة العتاد في pf» مفعّلًا؛ وعلى XGS 136 يتوقف الاتصال الذي في العتاد عن الإضافة إليها، فالأنماط هناك هي المكتملة. كل فحص يقرأ جدول الحالات كله ست مرات في الدقيقة: على جدار حماية بمئات الآلاف من الاتصالات، هذا عمل يُحسب حسابه. ويُحفظ كل تنبيه أيضًا ليرسله os-netreport. مفعّل في التثبيت الجديد."
 
@@ -66403,6 +66415,187 @@ msgstr "كيف تُعطى كلمة المرور: PAP يرسلها، وASCII يج
 #: os-xgs-npu
 msgid "The TACACS+ method must be PAP, ASCII or CHAP."
 msgstr "يجب أن تكون طريقة TACACS+ هي PAP أو ASCII أو CHAP."
+
+# ---- os-xgs-npu: phase 3, package 3.11 - a password of the day for the Captive Portal, a server type of
+# System: Access: Servers with its own page, and a voucher's data limit on XGS: Settings, with its check
+# and its line on the page. A voucher is القسيمة, its server خادم القسائم and the secret السر, as
+# OPNsense's own entries have them.
+
+#: os-xgs-npu
+msgid "zone %s"
+msgstr "المنطقة %s"
+
+#: os-xgs-npu
+msgid "Voucher data limits"
+msgstr "حدود بيانات القسائم"
+
+#: os-xgs-npu
+msgid "How much a voucher of the Captive Portal may carry, sent and received together, over all its sessions: one line each, as Guests = 2 GB for every voucher of the voucher server named Guests in System: Access: Servers, or Guests/Lobby = 500 MB for the vouchers of its group Lobby, which wins over its server's line. Sizes in MB or GB, of 1,000,000 and 1,000,000,000 bytes; a size of 0 is no limit, as 0 is no timeout in the portal's own settings, so Guests/Staff = 0 GB frees the group Staff from the line of Guests. A voucher that reaches its limit is expired, as Expire on Services: Captive Portal: Vouchers does, and its sessions are disconnected; it stays expired if its limit is raised later. The portal's own counts are read every five seconds, so a voucher goes over its limit by what it carries in those seconds; the XGS log says by how much. A voucher is counted from when a limit names its server. A zone that uses a limited voucher server needs those counts whole: with its clients in hardware it runs there only where the coprocessor's counts reach the portal, as for an idle timeout. Empty: no limit, as OPNsense has it."
+msgstr "كم يمكن أن تحمل قسيمة من قسائم بوابة الدخول، المرسَل والمستقبَل معًا، في كل جلساتها: سطر لكل حد، مثل Guests = 2 GB لكل قسائم خادم القسائم المسمّى Guests في النظام: الوصول: الخوادم، أو Guests/Lobby = 500 MB لقسائم مجموعته Lobby، وسطر المجموعة يغلب سطر خادمها. الأحجام بـ MB أو GB، أي 1,000,000 و1,000,000,000 بايت؛ والحجم 0 يعني بلا حد، كما يعني 0 بلا مهلة في إعدادات البوابة نفسها، فالسطر Guests/Staff = 0 GB يُعفي المجموعة Staff من سطر Guests. القسيمة التي تبلغ حدها تنتهي صلاحيتها، كما يفعل زر «الانتهاء» في الخدمات: بوابة الدخول: القسائم، وتُقطع جلساتها؛ وتبقى منتهية وإن رُفع حدها لاحقًا. تُقرأ عدّادات البوابة نفسها كل خمس ثوانٍ، فتتجاوز القسيمة حدها بقدر ما تحمله في تلك الثواني؛ وسجل XGS يقول بكم. وتُعدّ القسيمة منذ أن يذكر حدٌّ خادمَها. المنطقة التي تستعمل خادم قسائم محدودًا تحتاج تلك العدّادات كاملة: فإن كان عملاؤها في العتاد فهي لا تعمل فيه إلا حيث تصل عدّادات المعالج المساعد إلى البوابة، كما في مهلة الخمول. فارغ: بلا حد، كما في OPNsense."
+
+#: os-xgs-npu
+msgid "One line for each limit, as Guests = 2 GB for every voucher of a voucher server, or Guests/Lobby = 500 MB for one group of it: the server's name, a slash and the group's name if one, an equals sign, and a size in MB or GB."
+msgstr "سطر لكل حد، مثل Guests = 2 GB لكل قسائم خادم قسائم، أو Guests/Lobby = 500 MB لمجموعة واحدة منه: اسم الخادم، ثم شرطة مائلة واسم المجموعة إن كانت، ثم علامة يساوي، ثم حجم بـ MB أو GB."
+
+#: os-xgs-npu
+msgid "Voucher data limits now"
+msgstr "حدود بيانات القسائم الآن"
+
+#: os-xgs-npu
+msgid "What the watcher of the limits last found: the vouchers it counts, those it stopped, and any line whose server is not a voucher server."
+msgstr "ما وجده مراقب الحدود آخر مرة: القسائم التي يعدّها، والتي أوقفها، وكل سطر ليس خادمه خادم قسائم."
+
+#: os-xgs-npu
+msgid "Password of the day"
+msgstr "كلمة مرور اليوم"
+
+#: os-xgs-npu
+msgid "What every password of the day is made from: 16 to 128 letters, digits and signs, without spaces, quotes, &, < or >. Type a long random one, and keep it as you keep a RADIUS secret: whoever has it can work out the passwords of every day. A new secret gives new passwords from now on."
+msgstr "ما تُصنع منه كل كلمة مرور لليوم: من 16 إلى 128 حرفًا ورقمًا ورمزًا، بلا مسافات ولا علامات اقتباس ولا &، < أو >. اكتب سرًّا طويلًا عشوائيًّا، واحفظه كما تحفظ سر RADIUS: من يملكه يستطيع أن يستخرج كلمات مرور كل الأيام. والسر الجديد يعطي كلمات مرور جديدة من الآن."
+
+#: os-xgs-npu
+msgid "The secret must be 16 to 128 letters, digits and signs, without spaces, quotes, &, < or >."
+msgstr "يجب أن يكون السر من 16 إلى 128 حرفًا ورقمًا ورمزًا، بلا مسافات ولا علامات اقتباس ولا &، < أو >."
+
+#: os-xgs-npu
+msgid "Changes at"
+msgstr "تتغير عند"
+
+#: os-xgs-npu
+msgid "The time of day, HH:MM by the clock of this firewall, at which the password of the day changes."
+msgstr "وقت اليوم، HH:MM بساعة جدار الحماية هذا، الذي تتغير فيه كلمة مرور اليوم."
+
+#: os-xgs-npu
+msgid "The change must be a time of day as HH:MM, from 00:00 to 23:59."
+msgstr "يجب أن يكون التغيير وقتًا من اليوم بصيغة HH:MM، من 00:00 إلى 23:59."
+
+#: os-xgs-npu
+msgid "How many characters a password of the day has, 4 to 32."
+msgstr "كم حرفًا في كلمة مرور اليوم، من 4 إلى 32."
+
+#: os-xgs-npu
+msgid "The password length must be a number from 4 to 32."
+msgstr "يجب أن يكون طول كلمة المرور رقمًا من 4 إلى 32."
+
+#: os-xgs-npu
+msgid "Characters"
+msgstr "الأحرف"
+
+#: os-xgs-npu
+msgid "Letters and digits, easy to read"
+msgstr "حروف وأرقام سهلة القراءة"
+
+#: os-xgs-npu
+msgid "Digits only"
+msgstr "أرقام فقط"
+
+#: os-xgs-npu
+msgid "Letters and digits are those of the simple passwords of vouchers, without 0, O, 1, I or l, which are easily mistaken for one another; capitals and small letters differ. Digits only are easier to type on a phone, and easier to guess: keep them long."
+msgstr "الحروف والأرقام هي التي في كلمات المرور البسيطة للقسائم، بلا 0 وO و1 وI وl التي يسهل الخلط بينها؛ والحروف الكبيرة غير الصغيرة. والأرقام وحدها أسهل كتابة على الهاتف، وأسهل تخمينًا: فاجعلها طويلة."
+
+#: os-xgs-npu
+msgid "The characters must be letters and digits, or digits only."
+msgstr "يجب أن تكون الأحرف حروفًا وأرقامًا، أو أرقامًا فقط."
+
+#: os-xgs-npu
+msgid "User name"
+msgstr "اسم المستخدم"
+
+#: os-xgs-npu
+msgid "The user name a guest gives with the password, as guest, in capitals or not. Empty: any user name is taken, and only the password counts."
+msgstr "اسم المستخدم الذي يكتبه الضيف مع كلمة المرور، مثل guest، بحروف كبيرة أو صغيرة. فارغ: يُقبل أي اسم مستخدم، ولا يُعتدّ إلا بكلمة المرور."
+
+#: os-xgs-npu
+msgid "The user name must be at most 64 characters on one line."
+msgstr "يجب ألا يزيد اسم المستخدم على 64 حرفًا في سطر واحد."
+
+#: os-xgs-npu
+msgid "End sessions at the change"
+msgstr "إنهاء الجلسات عند التغيير"
+
+#: os-xgs-npu
+msgid "A session begun with a password ends when that password changes, so a guest of one day logs in again with the password of the next. Off: a session lasts as the timeouts of the zone say."
+msgstr "الجلسة التي بدأت بكلمة مرور تنتهي حين تتغير كلمة المرور تلك، فيسجّل ضيف اليوم دخوله من جديد بكلمة مرور اليوم التالي. معطّل: تدوم الجلسة كما تقول مهل المنطقة."
+
+#: os-xgs-npu
+msgid "XGS: Password of the Day"
+msgstr "XGS: كلمة مرور اليوم"
+
+#: os-xgs-npu
+msgid "Allow reading the password in force and the next of each Password of the day server, as given to the Captive Portal's guests"
+msgstr "السماح بقراءة كلمة المرور النافذة والتالية لكل خادم من نوع كلمة مرور اليوم، كما تُعطى لضيوف بوابة الدخول"
+
+#: os-xgs-npu
+msgid "Password of the Day"
+msgstr "كلمة مرور اليوم"
+
+#: os-xgs-npu
+msgid "not enabled"
+msgstr "غير مفعّلة"
+
+#: os-xgs-npu
+msgid "No zone picks it yet."
+msgstr "لا منطقة تختاره بعد."
+
+#: os-xgs-npu
+msgid "from %s until %s"
+msgstr "من %s حتى %s"
+
+#: os-xgs-npu
+msgid "user name: %s"
+msgstr "اسم المستخدم: %s"
+
+#: os-xgs-npu
+msgid "sessions end at the change"
+msgstr "تنتهي الجلسات عند التغيير"
+
+#: os-xgs-npu
+msgid "No password: the server has no valid secret. Set one in System: Access: Servers."
+msgstr "لا كلمة مرور: ليس للخادم سر صالح. اضبطه في النظام: الوصول: الخوادم."
+
+#: os-xgs-npu
+msgid "Each server of the type Password of the day in System: Access: Servers has one password a day, made from its secret, which changes at the time it names. A Captive Portal zone that picks the server under Authenticate using lets in whoever gives the password in force. Only the portal's login takes it: picked for any other service of the firewall, it refuses everyone."
+msgstr "لكل خادم من نوع كلمة مرور اليوم في النظام: الوصول: الخوادم كلمة مرور واحدة في اليوم، تُصنع من سره، وتتغير في الوقت الذي يحدده. ومنطقة بوابة الدخول التي تختار الخادم في «المصادقة باستخدام» تُدخل من يعطي كلمة المرور النافذة. ولا يقبلها إلا دخول البوابة: فإن اختيرت لأي خدمة أخرى في جدار الحماية رفضت الجميع."
+
+#: os-xgs-npu
+msgid "No server of the type Password of the day yet: add one in System: Access: Servers, then pick it for a zone in Services: Captive Portal."
+msgstr "لا خادم من نوع كلمة مرور اليوم بعد: أضف واحدًا في النظام: الوصول: الخوادم، ثم اختره لمنطقة في الخدمات: بوابة الدخول."
+
+#: os-xgs-npu
+msgid "Captive Portal zones"
+msgstr "مناطق بوابة الدخول"
+
+#: os-xgs-npu
+msgid "Password now"
+msgstr "كلمة المرور الآن"
+
+#: os-xgs-npu
+msgid "Next password"
+msgstr "كلمة المرور التالية"
+
+#: os-xgs-npu
+msgid "Read at"
+msgstr "قُرئت في"
+
+#: os-xgs-npu
+msgid "Not read yet: the watcher runs every minute."
+msgstr "لم يُقرأ بعد: المراقب يعمل كل دقيقة."
+
+#: os-xgs-npu
+msgid "No limit is set."
+msgstr "لم يُضبط أي حد."
+
+#: os-xgs-npu
+msgid "Vouchers counted: %s. Over their limit: %s."
+msgstr "القسائم المعدودة: %s. التي تجاوزت حدها: %s."
+
+#: os-xgs-npu
+msgid "Not a voucher server, so not limited: %s"
+msgstr "ليس خادم قسائم، فلا حد له: %s"
+
+#: os-xgs-npu
+msgid "Not read for %s minutes: the watcher may not be running."
+msgstr "لم يُقرأ منذ %s دقيقة: ربما لا يعمل المراقب."
 
 #: os-trafficpriority
 msgid "A class marks connections that come in on its interfaces and match it with its DSCP, both ways, written by pf. A connection keeps the mark it opened with: a change reaches new connections."
