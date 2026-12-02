@@ -62888,6 +62888,16 @@ msgstr "تُقرأ"
 msgid "not being read"
 msgstr "لا تُقرأ"
 
+# The desktops, which have no front panel (2026-12-02): their entry in panels.json.
+
+#: os-frontpanel
+msgid "Sophos XGS desktop, no front panel"
+msgstr "جهاز Sophos XGS مكتبي، بلا لوحة أمامية"
+
+#: os-frontpanel
+msgid "This model has no front panel: no display and no keys, so there is nothing for this plugin to light. If yours has one, choose a driver and a port by hand and send what worked."
+msgstr "لا لوحة أمامية لهذا الطراز: لا شاشة ولا أزرار، فليس لهذه الإضافة ما تُضيئه. وإن كانت في جهازك لوحة، فاختر المُشغِّل والمنفذ يدويًا وأرسل ما نجح."
+
 # ---- os-xgs-npu: nothing leaves an appliance unless its owner chooses - problem reports wait to be
 # sent and the appliance is not counted until the owner says so; XGS: Overview asks once.
 
