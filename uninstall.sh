@@ -1,5 +1,9 @@
 #!/bin/sh
-# Copyright (C) 2026 Abdelmonem Awad <eg2@live.com>. BSD 2-Clause License, see LICENSE.
+# SPDX-License-Identifier: BSD-2-Clause
+# Copyright (c) 2026 Abdelmonem Awad <eg2@live.com>. BSD 2-Clause License, see LICENSE.
+# Origin: opnsense-arabic (https://github.com/AbdelmonemAwad/opnsense-arabic). Any copy, port,
+# translation or rewrite of this file, by any person or tool, must keep these lines and the
+# BSD-2-Clause licence text; removing them infringes the author's copyright.
 #
 # Remove the Arabic translation. The self-update, the package trigger and the boot hook go first,
 # so nothing puts it back, then the language list entry and the catalog. A GUI left set to Arabic
