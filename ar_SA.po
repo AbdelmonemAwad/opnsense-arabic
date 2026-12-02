@@ -73139,3 +73139,18 @@ msgstr "وصول دون عميل"
 #: os-xgs-npu
 msgid "OpenWISP connector"
 msgstr "موصل OpenWISP"
+
+# ---- os-blocklists: the self-check at boot and after updates - the warning in OPNsense's status
+# while a part is switched off, and the line on the Web categories tab and under IPS drops.
+
+#: os-blocklists
+msgid "Block rules"
+msgstr "قواعد الحظر"
+
+#: os-blocklists
+msgid "Something Block Lists relies on in OPNsense changed, found by its check at boot or after an update. Switched off until a later check passes: %s. Traffic still passes, and the rest of Block Lists works."
+msgstr "وجد فحص قوائم الحظر عند الإقلاع أو بعد تحديث أن شيئاً تعتمد عليه في OPNsense قد تغيّر. أُطفئ حتى ينجح فحص لاحق: %s. الحركة ما زالت تمر، وبقية قوائم الحظر تعمل."
+
+#: os-blocklists
+msgid "switched off by the self-check: something it relies on in OPNsense changed. It is switched on again when a later check passes: every hour, and at the next boot or update."
+msgstr "أطفأه الفحص الذاتي: تغيّر شيء يعتمد عليه في OPNsense. يعود للعمل حين ينجح فحص لاحق: كل ساعة، وعند الإقلاع أو التحديث التالي."
