@@ -73154,3 +73154,78 @@ msgstr "وجد فحص قوائم الحظر عند الإقلاع أو بعد ت
 #: os-blocklists
 msgid "switched off by the self-check: something it relies on in OPNsense changed. It is switched on again when a later check passes: every hour, and at the next boot or update."
 msgstr "أطفأه الفحص الذاتي: تغيّر شيء يعتمد عليه في OPNsense. يعود للعمل حين ينجح فحص لاحق: كل ساعة، وعند الإقلاع أو التحديث التالي."
+
+# ---- the plugins' self-check (os-xgs-npu docs/selfcheck.md, 2026-12-02): the warning in OPNsense's status, the
+# bell in its header, while a part of a plugin is switched off, and the names of the parts it lists
+
+#: os-appcontrol os-clientless os-configaudit os-fallbackcrypto os-fanctl os-filetypes os-frontpanel os-hotspotpolicy os-kernelfollow os-linkhealth os-modsecurity os-netreport os-openwisp os-pimd os-portguard os-quota os-sflow os-trafficpriority os-useridentity os-watchdog os-whoisonline
+msgid "Something %1$s relies on in OPNsense changed, found by its check at boot or after an update. Switched off until a later check passes: %2$s. The rest of %1$s works."
+msgstr "وجد فحص %1$s عند الإقلاع أو بعد تحديث أن شيئاً يعتمد عليه في OPNsense قد تغيّر. أُطفئ حتى ينجح فحص لاحق: %2$s. وبقية %1$s تعمل."
+
+#: os-quota
+msgid "Quota blocks"
+msgstr "حظر الحصص"
+
+#: os-portguard
+msgid "Device blocks"
+msgstr "حظر الأجهزة"
+
+#: os-portguard
+msgid "Automatic isolation"
+msgstr "العزل التلقائي"
+
+#: os-hotspotpolicy
+msgid "Zone policies"
+msgstr "سياسات المناطق"
+
+#: os-pimd
+msgid "PIM and IGMP rules"
+msgstr "قواعد PIM وIGMP"
+
+#: os-trafficpriority
+msgid "DSCP marks"
+msgstr "علامات DSCP"
+
+#: os-appcontrol
+msgid "Application blocks"
+msgstr "حظر التطبيقات"
+
+#: os-useridentity
+msgid "Logon events"
+msgstr "أحداث تسجيل الدخول"
+
+#: os-filetypes
+msgid "File type rules"
+msgstr "قواعد أنواع الملفات"
+
+#: os-watchdog
+msgid "Watchdog arming"
+msgstr "تفعيل المراقب العتادي"
+
+#: os-fallbackcrypto
+msgid "Crypto driver choice"
+msgstr "اختيار برنامج تشغيل التشفير"
+
+#: os-kernelfollow
+msgid "Module rebuild"
+msgstr "إعادة بناء الوحدات"
+
+#: os-clientless
+msgid "Sign-in"
+msgstr "تسجيل الدخول"
+
+#: os-linkhealth
+msgid "Alert mails"
+msgstr "رسائل التنبيه"
+
+#: os-modsecurity
+msgid "Published sites"
+msgstr "المواقع المنشورة"
+
+#: os-sflow
+msgid "Export to the collectors"
+msgstr "التصدير إلى المُجمِّعات"
+
+#: os-netreport
+msgid "Configuration backup"
+msgstr "النسخة الاحتياطية للإعدادات"
