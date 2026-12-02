@@ -62888,6 +62888,16 @@ msgstr "تُقرأ"
 msgid "not being read"
 msgstr "لا تُقرأ"
 
+# The desktops, which have no front panel (2026-12-02): their entry in panels.json.
+
+#: os-frontpanel
+msgid "Sophos XGS desktop, no front panel"
+msgstr "جهاز Sophos XGS مكتبي، بلا لوحة أمامية"
+
+#: os-frontpanel
+msgid "This model has no front panel: no display and no keys, so there is nothing for this plugin to light. If yours has one, choose a driver and a port by hand and send what worked."
+msgstr "لا لوحة أمامية لهذا الطراز: لا شاشة ولا أزرار، فليس لهذه الإضافة ما تُضيئه. وإن كانت في جهازك لوحة، فاختر المُشغِّل والمنفذ يدويًا وأرسل ما نجح."
+
 # ---- os-xgs-npu: nothing leaves an appliance unless its owner chooses - problem reports wait to be
 # sent and the appliance is not counted until the owner says so; XGS: Overview asks once.
 
@@ -65499,6 +65509,10 @@ msgstr "قطع ما يُسقطه IPS"
 #: os-xgs-npu
 msgid "Suricata drops only the frames it sees. A connection the coprocessor already carries, or put in hardware after the inspector's depth, goes on there. On, every alert the Intrusion Detection logs as blocked for a TCP connection cuts it as a listed fingerprint does: its states are killed, and with Cut in hardware on it is dropped on the coprocessor first. Not UDP or ICMP, whose frames are easily forged with another's addresses, and not Suricata's own decoder, stream and application-layer event rules (signature ids 2200000 to 2299999): they drop the frame and let the connection go on. Only what is logged after it is turned on; read every two seconds. It acts only while the Intrusion Detection runs in IPS mode: in IDS mode nothing is logged as blocked. The XGS log says what was cut."
 msgstr "لا يُسقط Suricata إلا الإطارات التي يراها. والاتصال الذي يحمله المعالج المساعد أصلاً، أو الذي وُضع في العتاد بعد عمق الفاحص، يستمر هناك. عند التفعيل، كل تنبيه يسجّله كشف التسلل محجوباً لاتصال TCP يقطع ذلك الاتصال كما تفعل البصمة المدرجة: تُلغى حالاته، ومع تفعيل «القطع في العتاد» يُسقَط على المعالج المساعد أولاً. لا يُقطع UDP ولا ICMP، لأن إطاراتهما تُزوَّر بسهولة بعناوين غيرها، ولا تُقطع قواعد الأحداث الخاصة بـSuricata للمفكّك والتيار وطبقة التطبيقات (أرقام التوقيع من 2200000 إلى 2299999): فهي تُسقط الإطار وتترك الاتصال يستمر. ولا يُقطع إلا ما سُجّل بعد التفعيل؛ ويُقرأ كل ثانيتين. ولا يعمل إلا وكشف التسلل في وضع IPS: في وضع IDS لا يُسجَّل شيء محجوباً. ويذكر سجل XGS ما قُطع."
+
+#: os-xgs-npu
+msgid "Suricata drops only the frames it sees. A connection the coprocessor already carries, or put in hardware after the inspector's depth, goes on there. On, an alert the Intrusion Detection logs as blocked cuts its connection as a listed fingerprint does - its states are killed, and with Cut in hardware on it is dropped on the coprocessor first - when Suricata dropped the whole connection with the frame. Which a rule does is read from Suricata's own analysis of the rules it runs, made again at the lowest priority when they change, once ten minutes have passed since their last change and since Suricata started, and only while as much memory is free as Suricata holds: a rule on addresses alone, on the protocol or on application data (HTTP, DNS, TLS and the rest) drops the connection, TCP or UDP, and so does one on the content of a TCP stream that matched the stream; a rule on one frame, as most of Suricata's own decoder and stream event rules are, drops that frame and lets the connection go on, and is not cut; and a rule that names its scope (drop:flow, drop:packet) is taken at its word. ICMP is never cut. Until that analysis is first read, only TCP is cut, and not Suricata's own event rules (signature ids 2200000 to 2299999). Only what is logged after it is turned on; read every two seconds. It acts only while the Intrusion Detection runs in IPS mode: in IDS mode nothing is logged as blocked. The XGS log says what was cut."
+msgstr "لا يُسقط Suricata إلا الإطارات التي يراها. والاتصال الذي يحمله المعالج المساعد أصلاً، أو الذي وُضع في العتاد بعد عمق الفاحص، يستمر هناك. عند التفعيل، يقطع التنبيهُ الذي يسجّله كشف التسلل محجوباً اتصالَه كما تفعل البصمة المدرجة - تُلغى حالاته، ومع تفعيل «القطع في العتاد» يُسقَط على المعالج المساعد أولاً - متى أسقط Suricata الاتصال كله مع الإطار. وما تفعله كل قاعدة يُقرأ من تحليل Suricata نفسه للقواعد التي يعمل بها، ويُعاد بأدنى أولوية حين تتغيّر، بعد مضيّ عشر دقائق على آخر تغيير لها وعلى بدء Suricata، وما دام من الذاكرة الحرّة قدرُ ما يشغله Suricata: القاعدة على العناوين وحدها، أو على البروتوكول، أو على بيانات التطبيق (HTTP وDNS وTLS وغيرها) تُسقط الاتصال، TCP كان أو UDP، وكذلك القاعدة على محتوى تيار TCP إذا طابقت التيار؛ أما القاعدة على إطار واحد، كمعظم قواعد الأحداث الخاصة بـSuricata للمفكّك والتيار، فتُسقط ذلك الإطار وتترك الاتصال يستمر، فلا يُقطع؛ والقاعدة التي تسمّي نطاقها (drop:flow أو drop:packet) يؤخذ بما تقوله. ولا يُقطع ICMP أبداً. وإلى أن يُقرأ ذلك التحليل أول مرة، لا يُقطع إلا TCP، ولا تُقطع قواعد الأحداث الخاصة بـSuricata (أرقام التوقيع من 2200000 إلى 2299999). ولا يُقطع إلا ما سُجّل بعد التفعيل؛ ويُقرأ كل ثانيتين. ولا يعمل إلا وكشف التسلل في وضع IPS: في وضع IDS لا يُسجَّل شيء محجوباً. ويذكر سجل XGS ما قُطع."
 
 # ---- os-fanctl: the default sensors taken from the model's fans (os-fanctl #57); the XGS appliances'
 # network coprocessor die is a group of its own on the page.
@@ -73154,3 +73168,78 @@ msgstr "وجد فحص قوائم الحظر عند الإقلاع أو بعد ت
 #: os-blocklists
 msgid "switched off by the self-check: something it relies on in OPNsense changed. It is switched on again when a later check passes: every hour, and at the next boot or update."
 msgstr "أطفأه الفحص الذاتي: تغيّر شيء يعتمد عليه في OPNsense. يعود للعمل حين ينجح فحص لاحق: كل ساعة، وعند الإقلاع أو التحديث التالي."
+
+# ---- the plugins' self-check (os-xgs-npu docs/selfcheck.md, 2026-12-02): the warning in OPNsense's status, the
+# bell in its header, while a part of a plugin is switched off, and the names of the parts it lists
+
+#: os-appcontrol os-clientless os-configaudit os-fallbackcrypto os-fanctl os-filetypes os-frontpanel os-hotspotpolicy os-kernelfollow os-linkhealth os-modsecurity os-netreport os-openwisp os-pimd os-portguard os-quota os-sflow os-trafficpriority os-useridentity os-watchdog os-whoisonline
+msgid "Something %1$s relies on in OPNsense changed, found by its check at boot or after an update. Switched off until a later check passes: %2$s. The rest of %1$s works."
+msgstr "وجد فحص %1$s عند الإقلاع أو بعد تحديث أن شيئاً يعتمد عليه في OPNsense قد تغيّر. أُطفئ حتى ينجح فحص لاحق: %2$s. وبقية %1$s تعمل."
+
+#: os-quota
+msgid "Quota blocks"
+msgstr "حظر الحصص"
+
+#: os-portguard
+msgid "Device blocks"
+msgstr "حظر الأجهزة"
+
+#: os-portguard
+msgid "Automatic isolation"
+msgstr "العزل التلقائي"
+
+#: os-hotspotpolicy
+msgid "Zone policies"
+msgstr "سياسات المناطق"
+
+#: os-pimd
+msgid "PIM and IGMP rules"
+msgstr "قواعد PIM وIGMP"
+
+#: os-trafficpriority
+msgid "DSCP marks"
+msgstr "علامات DSCP"
+
+#: os-appcontrol
+msgid "Application blocks"
+msgstr "حظر التطبيقات"
+
+#: os-useridentity
+msgid "Logon events"
+msgstr "أحداث تسجيل الدخول"
+
+#: os-filetypes
+msgid "File type rules"
+msgstr "قواعد أنواع الملفات"
+
+#: os-watchdog
+msgid "Watchdog arming"
+msgstr "تفعيل المراقب العتادي"
+
+#: os-fallbackcrypto
+msgid "Crypto driver choice"
+msgstr "اختيار برنامج تشغيل التشفير"
+
+#: os-kernelfollow
+msgid "Module rebuild"
+msgstr "إعادة بناء الوحدات"
+
+#: os-clientless
+msgid "Sign-in"
+msgstr "تسجيل الدخول"
+
+#: os-linkhealth
+msgid "Alert mails"
+msgstr "رسائل التنبيه"
+
+#: os-modsecurity
+msgid "Published sites"
+msgstr "المواقع المنشورة"
+
+#: os-sflow
+msgid "Export to the collectors"
+msgstr "التصدير إلى المُجمِّعات"
+
+#: os-netreport
+msgid "Configuration backup"
+msgstr "النسخة الاحتياطية للإعدادات"
