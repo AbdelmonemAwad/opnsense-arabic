@@ -63745,6 +63745,14 @@ msgid "for another kernel"
 msgstr "لنواة أخرى"
 
 #: os-xgs-npu
+msgid "the signed prebuilt module from the library"
+msgstr "التعريف الجاهز الموقّع من المكتبة"
+
+#: os-xgs-npu
+msgid "built on this appliance"
+msgstr "بُني على هذا الجهاز"
+
+#: os-xgs-npu
 msgid "no run recorded yet"
 msgstr "لا تشغيل مسجّل بعد"
 
