@@ -17,6 +17,7 @@
 <p align="center">
   <a href="https://github.com/AbdelmonemAwad/opnsense-arabic/releases/latest"><img alt="the newest release" src="https://img.shields.io/github/v/release/AbdelmonemAwad/opnsense-arabic?sort=semver&amp;style=flat-square&amp;label=release&amp;color=8250df"></a>
   <a href="https://github.com/AbdelmonemAwad/opnsense-arabic/actions/workflows/checks.yml"><img alt="checks on main" src="https://img.shields.io/github/actions/workflow/status/AbdelmonemAwad/opnsense-arabic/checks.yml?branch=main&amp;style=flat-square&amp;label=checks"></a>
+  <a href="https://www.bestpractices.dev/projects/17960"><img alt="OpenSSF Best Practices" src="https://www.bestpractices.dev/projects/17960/badge"></a>
   <a href="LICENSE"><img alt="licence: BSD-2-Clause" src="https://img.shields.io/badge/licence-BSD--2--Clause-blue.svg?style=flat-square"></a>
   <a href="#arabic-translation-of-the-opnsense-gui"><img alt="OPNsense 26.7" src="https://img.shields.io/badge/OPNsense-26.7-d94f00.svg?style=flat-square"></a>
   <a href="#in-the-xgs-image"><img alt="in the XGS image" src="https://img.shields.io/badge/XGS%20image-included-9a6700.svg?style=flat-square"></a>
