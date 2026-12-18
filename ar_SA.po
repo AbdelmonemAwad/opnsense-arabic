@@ -73251,3 +73251,215 @@ msgstr "التصدير إلى المُجمِّعات"
 #: os-netreport
 msgid "Configuration backup"
 msgstr "النسخة الاحتياطية للإعدادات"
+
+#: os-xgs-npu
+msgid "This boot"
+msgstr "هذا الإقلاع"
+
+#: os-xgs-npu
+msgid "Boot screen"
+msgstr "شاشة الإقلاع"
+
+#: os-xgs-npu
+msgid "Records kept"
+msgstr "السجلات المحفوظة"
+
+#: os-xgs-npu
+msgid "Last failure"
+msgstr "آخر فشل"
+
+#: os-xgs-npu
+msgid "Took"
+msgstr "استغرق"
+
+#: os-xgs-npu
+msgid "Stages"
+msgstr "المراحل"
+
+#: os-xgs-npu
+msgid "Shown as"
+msgstr "طريقة العرض"
+
+#: os-xgs-npu
+msgid "Started"
+msgstr "بدأ"
+
+#: os-xgs-npu
+msgid "PASS"
+msgstr "نجح"
+
+#: os-xgs-npu
+msgid "FAIL"
+msgstr "فشل"
+
+#: os-xgs-npu
+msgid "Did not finish"
+msgstr "لم يكتمل"
+
+#: os-xgs-npu
+msgid "Every line"
+msgstr "كل الأسطر"
+
+#: os-xgs-npu
+msgid "Lines on failure"
+msgstr "الأسطر عند الفشل"
+
+#: os-xgs-npu
+msgid "Lasting choice"
+msgstr "الاختيار الدائم"
+
+#: os-xgs-npu
+msgid "For one boot: the entry Boot screen in the boot menu."
+msgstr "لإقلاع واحد: بند Boot screen في قائمة الإقلاع."
+
+#: os-xgs-npu
+msgid "In the boot"
+msgstr "في الإقلاع"
+
+#: os-xgs-npu
+msgid "In the boot menu"
+msgstr "في قائمة الإقلاع"
+
+#: os-xgs-npu
+msgid "Space"
+msgstr "المساحة"
+
+#: os-xgs-npu
+msgid "Kept"
+msgstr "يُحفظ"
+
+#: os-xgs-npu
+msgid "{b} boots, {d} days, {m} MB; a failed boot until deleted"
+msgstr "{b} إقلاعات، {d} يوماً، {m} MB؛ والإقلاع الفاشل حتى يُحذف"
+
+#: os-xgs-npu
+msgid "No kept boot failed."
+msgstr "لم يفشل أي إقلاع محفوظ."
+
+#: os-xgs-npu
+msgid "Stage"
+msgstr "المرحلة"
+
+#: os-xgs-npu
+msgid "Boots"
+msgstr "الإقلاعات"
+
+#: os-xgs-npu
+msgid "Stages of a boot"
+msgstr "مراحل إقلاع"
+
+#: os-xgs-npu
+msgid "Keeping and reports"
+msgstr "الحفظ والتقارير"
+
+#: os-xgs-npu
+msgid "No boot is recorded yet: the next boot is."
+msgstr "لا إقلاع مسجّل بعد: يُسجَّل الإقلاع القادم."
+
+#: os-xgs-npu
+msgid "Delete the record of the boot of {w}? This cannot be undone."
+msgstr "أتحذف سجل إقلاع {w}؟ لا يمكن التراجع عن هذا."
+
+#: os-xgs-npu
+msgid "This boot's own record stays."
+msgstr "يبقى سجل هذا الإقلاع."
+
+#: os-xgs-npu
+msgid "Kernel and hardware"
+msgstr "النواة والعتاد"
+
+#: os-xgs-npu
+msgid "Console, timed"
+msgstr "وحدة التحكم بالتوقيت"
+
+#: os-xgs-npu
+msgid "Find in the lines"
+msgstr "ابحث في الأسطر"
+
+#: os-xgs-npu
+msgid "{n} lines found"
+msgstr "وُجد {n} سطراً"
+
+#: os-xgs-npu
+msgid "Only the last 400 000 characters are shown."
+msgstr "تُعرض آخر 400 000 حرف فقط."
+
+#: os-xgs-npu
+msgid "{n} steps"
+msgstr "{n} خطوة"
+
+#: os-xgs-npu
+msgid "Steps"
+msgstr "الخطوات"
+
+#: os-xgs-npu
+msgid "{n} min {s} s"
+msgstr "{n} د {s} ث"
+
+#: os-xgs-npu
+msgid "Not run"
+msgstr "لم تُشغَّل"
+
+#: os-xgs-npu
+msgid "None on this appliance"
+msgstr "لا توجد في هذا الجهاز"
+
+#: os-xgs-npu
+msgid "{f}: {n} of its {m} steps"
+msgstr "{f}: {n} من خطواتها الـ {m}"
+
+#: os-xgs-npu
+msgid "taken up again {n} time(s)"
+msgstr "أُعيد تشغيله {n} مرة"
+
+#: os-xgs-npu
+msgid "No line was written in this stage."
+msgstr "لم يُكتب سطر في هذه المرحلة."
+
+#: os-xgs-npu
+msgid "Boots that passed, kept at most"
+msgstr "أقصى عدد للإقلاعات الناجحة المحفوظة"
+
+#: os-xgs-npu
+msgid "Days a boot that passed is kept"
+msgstr "أيام حفظ الإقلاع الناجح"
+
+#: os-xgs-npu
+msgid "Space for the records (MB)"
+msgstr "مساحة السجلات (MB)"
+
+#: os-xgs-npu
+msgid "Colours on the console"
+msgstr "الألوان على وحدة التحكم"
+
+#: os-xgs-npu
+msgid "A boot that failed, or did not finish, is kept until it is deleted here."
+msgstr "الإقلاع الفاشل أو غير المكتمل يُحفظ حتى يُحذف من هنا."
+
+#: os-xgs-npu
+msgid "Text, JSON and HTML downloads are cleaned on this appliance as the problem reports are: no address, MAC, serial, key or host name leaves it."
+msgstr "تنزيلات النص وJSON وHTML تُنظَّف على هذا الجهاز كما تُنظَّف تقارير المشاكل: لا يخرج منه عنوان ولا MAC ولا رقم تسلسلي ولا مفتاح ولا اسم مضيف."
+
+#: os-xgs-npu
+msgid "If the screen stays empty during a boot, restart and choose Boot screen: Every line in the boot menu; the choice holds for that boot only."
+msgstr "إذا بقيت الشاشة فارغة أثناء الإقلاع فأعد التشغيل واختر Boot screen: Every line في قائمة الإقلاع؛ يسري الاختيار على ذلك الإقلاع وحده."
+
+#: os-xgs-npu
+msgid "The appliance did not answer"
+msgstr "لم يُجب الجهاز"
+
+#: os-xgs-npu
+msgid "Network interfaces"
+msgstr "واجهات الشبكة"
+
+#: os-xgs-npu
+msgid "XGS: Boot Records"
+msgstr "XGS: سجلات الإقلاع"
+
+#: os-xgs-npu
+msgid "Boot Records"
+msgstr "سجلات الإقلاع"
+
+#: os-xgs-npu
+msgid "Allow reading, downloading, keeping and deleting the boot records and choosing how boots are shown"
+msgstr "السماح بقراءة سجلات الإقلاع وتنزيلها والاحتفاظ بها وحذفها، واختيار طريقة عرض الإقلاع"
