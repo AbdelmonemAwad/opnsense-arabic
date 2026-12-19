@@ -2117,7 +2117,7 @@ msgid "Authentication server \"%s\" is invalid."
 msgstr "خادم المصادقة \"%s\" غير صالح."
 
 msgid "Authority"
-msgstr "الجهة المُصدِرة"
+msgstr "المرجع المصدق"
 
 msgid "Auto created rule"
 msgstr "قاعدة منشأة تلقائيًا"
@@ -21871,11 +21871,10 @@ msgid ""
 " mode verifies that the provided certificate is signed by a trusted "
 "authority (CA), but does not perform any hostname verification."
 msgstr ""
-"يتحكم في التحقق من الشهادات. الوضع full يتحقق من أن الشهادة المقدَّمة موقّعة"
-" من جهة موثوقة (CA) ويتحقق أيضًا من أن اسم مضيف الخادم (أو عنوان IP) يطابق "
+"يتحكم في التحقق من الشهادات. الوضع full يتحقق من أن الشهادة المقدَّمة موقّعة من مرجع مصدق موثوق (CA) ويتحقق أيضًا من أن اسم مضيف الخادم (أو عنوان IP) يطابق "
 "الأسماء المحددة في الشهادة. الوضع strict مماثل لـ full لكنه يتطلب أيضًا "
 "تعريف Subject Alternative Name. الوضع certificate يتحقق من أن الشهادة "
-"المقدَّمة موقّعة من جهة موثوقة (CA) دون أي تحقق من اسم المضيف."
+"المقدَّمة موقّعة من مرجع مصدق موثوق (CA) دون أي تحقق من اسم المضيف."
 
 msgid "Cookie handling"
 msgstr "معالجة ملفات تعريف الارتباط"
@@ -32688,7 +32687,7 @@ msgstr "اشتراط NoLog"
 msgid ""
 "Require a client certificate signed by the provided authority before "
 "allowing a connection."
-msgstr "اشتراط شهادة عميل موقّعة من الجهة المحددة قبل السماح بالاتصال."
+msgstr "اشتراط شهادة عميل موقّعة من المرجع المصدق المحدد قبل السماح بالاتصال."
 
 msgid "Require domain"
 msgstr "اشتراط النطاق"
@@ -42709,7 +42708,7 @@ msgid "Authentik"
 msgstr "Authentik"
 
 msgid "Authorities"
-msgstr "الجهات"
+msgstr "المراجع المصدقة"
 
 msgid "Authorization"
 msgstr "التخويل"
@@ -72286,7 +72285,7 @@ msgstr "الشبكات المسموح بها"
 
 #: os-clientless
 msgid "An ACME authority sends its challenges to ports 80 and 443 of the name, and os-caddy listens on %s and %s: forward those ports to it on WAN, or choose os-caddy's DNS provider or a certificate from System: Trust."
-msgstr "ترسل جهة ACME تحدياتها إلى المنفذين 80 و443 للاسم، وos-caddy يستمع على %s و%s: أعد توجيه هذين المنفذين إليه على WAN، أو اختر مزوّد DNS الخاص بـ os-caddy أو شهادة من «النظام: الثقة»."
+msgstr "يرسل مرجع ACME المصدق تحدياته إلى المنفذين 80 و443 للاسم، وos-caddy يستمع على %s و%s: أعد توجيه هذين المنفذين إليه على WAN، أو اختر مزوّد DNS الخاص بـ os-caddy أو شهادة من «النظام: الثقة»."
 
 #: os-clientless
 msgid "An address has no ACME certificate: choose one from System: Trust."
@@ -72382,7 +72381,7 @@ msgstr "مدة رفض عنوان كهذا، والمدة التي تُعدّ ف�
 
 #: os-clientless
 msgid "How the name is served over HTTPS. ACME as os-caddy gets its certificates: Caddy's own challenges, which an ACME authority sends to ports 80 and 443 of the name - os-caddy's own ports, or forwarded to them on WAN where os-caddy listens on others. ACME with os-caddy's DNS provider: nothing opened for the challenge (Services: Caddy: General Settings, DNS Provider). A certificate from System: Trust: the one chosen below, with its private key."
-msgstr "كيف يُقدَّم الاسم عبر HTTPS. ACME كما يحصل os-caddy على شهاداته: تحديات Caddy نفسه، التي ترسلها جهة ACME إلى المنفذين 80 و443 للاسم - وهما منفذا os-caddy نفسه، أو يُعاد توجيههما إليه على WAN حيث يستمع os-caddy على غيرهما. ACME بمزوّد DNS الخاص بـ os-caddy: لا يُفتح شيء للتحدي («الخدمات: Caddy: الإعدادات العامة»، «مزوّد DNS»). شهادة من «النظام: الثقة»: الشهادة المختارة أدناه، مع مفتاحها الخاص."
+msgstr "كيف يُقدَّم الاسم عبر HTTPS. ACME كما يحصل os-caddy على شهاداته: تحديات Caddy نفسه، التي يرسلها مرجع ACME المصدق إلى المنفذين 80 و443 للاسم - وهما منفذا os-caddy نفسه، أو يُعاد توجيههما إليه على WAN حيث يستمع os-caddy على غيرهما. ACME بمزوّد DNS الخاص بـ os-caddy: لا يُفتح شيء للتحدي («الخدمات: Caddy: الإعدادات العامة»، «مزوّد DNS»). شهادة من «النظام: الثقة»: الشهادة المختارة أدناه، مع مفتاحها الخاص."
 
 #: os-clientless
 msgid "However much it is used, a sign-in is asked for again after this: 12 hours by default, 1 to 24. A user changed in config.xml - disabled, expired, out of the group, a new password - is asked again at her next request, and so is everyone when the servers, the group or the one-time password of these settings change. A session already open in Guacamole goes on until it ends: Guacamole's own Active Sessions ends one at once."
