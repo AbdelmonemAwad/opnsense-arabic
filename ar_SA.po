@@ -56926,7 +56926,7 @@ msgstr "عادةً 465 لـ SSL/TLS أو 587 لـ STARTTLS."
 msgid ""
 "Stored on this firewall only. Leave empty to keep the current password."
 msgstr ""
-"تُخزَّن على هذا الجدار الناري فقط. اتركها فارغة للإبقاء على كلمة المرور "
+"تُخزَّن على جدار الحماية هذا فقط. اتركها فارغة للإبقاء على كلمة المرور "
 "الحالية."
 
 #: os-netreport/controllers/OPNsense/NetReport/forms/general.xml
@@ -56977,7 +56977,7 @@ msgid ""
 "Copies of sent reports stay on the firewall for this many days and can be "
 "opened from the history tab. 0 keeps none."
 msgstr ""
-"تبقى نسخ التقارير المرسلة على الجدار الناري هذا العدد من الأيام، ويمكن فتحها"
+"تبقى نسخ التقارير المرسلة على جدار الحماية طوال هذا العدد من الأيام، ويمكن فتحها"
 " من تبويب السجل. القيمة 0 لا تحتفظ بأي نسخة."
 
 #: os-netreport/controllers/OPNsense/NetReport/forms/schedule.xml
@@ -57021,7 +57021,7 @@ msgid ""
 "24-hour clock, firewall time zone. If the firewall is off at that moment the"
 " report is sent when it comes back, up to 12 hours later."
 msgstr ""
-"بنظام 24 ساعة وبتوقيت الجدار الناري. إذا كان الجدار الناري متوقفًا في ذلك "
+"بنظام 24 ساعة وبتوقيت جدار الحماية. إذا كان جدار الحماية متوقفًا في ذلك "
 "الوقت، يُرسل التقرير عند عودته خلال 12 ساعة كحد أقصى."
 
 #: os-netreport/controllers/OPNsense/NetReport/forms/schedule.xml
@@ -57161,7 +57161,7 @@ msgstr "تصفية DNS"
 
 #: os-netreport/models/OPNsense/NetReport/NetReport.xml
 msgid "Firewall health"
-msgstr "حالة الجدار الناري"
+msgstr "حالة جدار الحماية"
 
 #: os-netreport/views/OPNsense/NetReport/index.volt
 msgid "The report was sent."
@@ -57963,7 +57963,7 @@ msgstr "لا شيء لعرضه: النسخة المثبّتة هي الأحدث�
 
 #: os-xgs-npu
 msgid "No update has run on this firewall from this page."
-msgstr "لم يجرِ أي تحديث على هذا الجدار الناري من هذه الصفحة."
+msgstr "لم يجرِ أي تحديث على جدار الحماية هذا من هذه الصفحة."
 
 #: os-xgs-npu
 msgid "Installer log"
@@ -58287,7 +58287,7 @@ msgstr "في العتاد الآن"
 
 #: os-xgs-npu
 msgid "No connection is forwarded by the coprocessor right now. With the flow maker on, a connection the firewall has let through is handed to it once it has settled."
-msgstr "لا يمرّر المعالج المساعد أي اتصال الآن. حين يكون صانع التدفقات مشغّلًا، يُسلَّم إليه الاتصال الذي سمح به الجدار الناري بعد أن يستقر."
+msgstr "لا يمرّر المعالج المساعد أي اتصال الآن. حين يكون صانع التدفقات مشغّلًا، يُسلَّم إليه الاتصال الذي سمح به جدار الحماية بعد أن يستقر."
 
 #: os-xgs-npu
 msgid "Offloaded Flows"
@@ -58675,7 +58675,7 @@ msgstr "مرة"
 
 #: os-xgs-npu
 msgid "Take this connection out of the coprocessor? The firewall forwards it from now on, and the flow maker leaves it alone until it closes."
-msgstr "إخراج هذا الاتصال من المعالج المساعد؟ يمرّره الجدار الناري من الآن، ولا يعيده صانع التدفقات إليه حتى يُغلق."
+msgstr "إخراج هذا الاتصال من المعالج المساعد؟ يمرّره جدار الحماية من الآن، ولا يعيده صانع التدفقات إليه حتى يُغلق."
 
 #: os-xgs-npu
 msgid "No answer: this account may lack the XGS: Settings privilege."
@@ -58699,7 +58699,7 @@ msgstr "لم تُعِد خلفية التدفقات شيئًا مقروءًا"
 
 #: os-xgs-npu
 msgid "Addresses, networks and ports whose connections the coprocessor never forwards by itself: they always pass through the firewall, as they would without offloading. An address (192.168.1.10, 2001:db8::5), a network (10.0.0.0/8, 2001:db8::/32) or a port (port 22), one per line or separated by commas; either end of a connection can match. Applied when you save - the connections in hardware that it names go back to the firewall at once - and at every boot. A connection can also be handed back by itself, from Offloaded Flows. At most 64 entries."
-msgstr "عناوين وشبكات ومنافذ لا يمرّر المعالج المساعد اتصالاتها بنفسه أبدًا: تمرّ دائمًا عبر الجدار الناري كما لو لم يكن هناك تفريغ. عنوان (192.168.1.10، 2001:db8::5) أو شبكة (10.0.0.0/8، 2001:db8::/32) أو منفذ (port 22)، واحد في كل سطر أو مفصولة بفواصل؛ ويكفي أن يطابق أحد طرفي الاتصال. تُطبَّق عند الحفظ - فتعود الاتصالات المطابقة التي في العتاد إلى الجدار الناري فورًا - وعند كل إقلاع. ويمكن أيضًا إعادة اتصال بمفرده من صفحة التدفقات المُفرَّغة. 64 مدخلًا على الأكثر."
+msgstr "عناوين وشبكات ومنافذ لا يمرّر المعالج المساعد اتصالاتها بنفسه أبدًا: تمرّ دائمًا عبر جدار الحماية كما لو لم يكن هناك تفريغ. عنوان (192.168.1.10، 2001:db8::5) أو شبكة (10.0.0.0/8، 2001:db8::/32) أو منفذ (port 22)، واحد في كل سطر أو مفصولة بفواصل؛ ويكفي أن يطابق أحد طرفي الاتصال. تُطبَّق عند الحفظ - فتعود الاتصالات المطابقة التي في العتاد إلى جدار الحماية فورًا - وعند كل إقلاع. ويمكن أيضًا إعادة اتصال بمفرده من صفحة التدفقات المُفرَّغة. 64 مدخلًا على الأكثر."
 
 #: os-xgs-npu
 msgid "Cut open connections when listed"
@@ -58719,7 +58719,7 @@ msgstr "بصمات JA4، مثل t13d1516h2_8daaf6152771_e5627efa2ab1، مفصو�
 
 #: os-xgs-npu
 msgid "Block lists - aliases such as a URL table of addresses to block - whose additions also cut the connections already open: a rule that blocks a list stops new connections only, and one opened before its address was listed would go on, in the firewall and in the coprocessor. Every minute, and when you save, each list chosen here is compared with what it held before, and every connection with either end in what it gained is cut; the coprocessor lets go of it with its state. Choosing a list cuts what it already names. The XGS log says what was cut."
-msgstr "قوائم الحظر - أسماء مستعارة مثل جدول عناوين من رابط يُراد حظرها - تقطع إضافاتُها الاتصالاتِ المفتوحة أيضًا: القاعدة التي تحظر قائمةً توقف الاتصالات الجديدة وحدها، والاتصال الذي فُتح قبل إدراج عنوانه يبقى مستمرًا في الجدار الناري وفي المعالج المساعد. كل دقيقة، وعند الحفظ، تُقارَن كل قائمة مختارة هنا بما كانت تحويه، ويُقطع كل اتصال أحد طرفيه فيما أُضيف إليها؛ ويتخلى عنه المعالج المساعد مع حالته. اختيار قائمة يقطع ما تسميه أصلًا. يذكر سجل XGS ما قُطع."
+msgstr "قوائم الحظر - أسماء مستعارة مثل جدول عناوين من رابط يُراد حظرها - تقطع إضافاتُها الاتصالاتِ المفتوحة أيضًا: القاعدة التي تحظر قائمةً توقف الاتصالات الجديدة وحدها، والاتصال الذي فُتح قبل إدراج عنوانه يبقى مستمرًا في جدار الحماية وفي المعالج المساعد. كل دقيقة، وعند الحفظ، تُقارَن كل قائمة مختارة هنا بما كانت تحويه، ويُقطع كل اتصال أحد طرفيه فيما أُضيف إليها؛ ويتخلى عنه المعالج المساعد مع حالته. اختيار قائمة يقطع ما تسميه أصلًا. يذكر سجل XGS ما قُطع."
 
 #: os-xgs-npu
 msgid "not counted yet"
@@ -58755,7 +58755,7 @@ msgstr "عدّ حركة العتاد على الواجهات"
 
 #: os-xgs-npu
 msgid "The interfaces' own counters - and every graph built on them, Reporting: Traffic and the dashboard among them - see only what passes through the firewall itself. With this on, what the coprocessor forwarded on each port, which it reports at least once a second, is added to that interface's counters, in and out; nothing is counted twice, because the coprocessor reports only what the firewall did not see. Both appliances; applied when you save and at every boot."
-msgstr "عدادات الواجهات نفسها - وكل رسم بياني مبني عليها، ومنها التقارير: الحركة ولوحة المعلومات - لا ترى إلا ما يمرّ عبر الجدار الناري نفسه. مع تفعيل هذا يُضاف ما مرّره المعالج المساعد على كل منفذ، والذي يبلّغ عنه مرة في الثانية على الأقل، إلى عدادات تلك الواجهة الواردة والصادرة؛ ولا يُعدّ شيء مرتين، لأن المعالج المساعد لا يبلّغ إلا عمّا لم يره الجدار الناري. على الجهازين كليهما؛ يُطبَّق عند الحفظ وعند كل إقلاع."
+msgstr "عدادات الواجهات نفسها - وكل رسم بياني مبني عليها، ومنها التقارير: الحركة ولوحة المعلومات - لا ترى إلا ما يمرّ عبر جدار الحماية نفسه. مع تفعيل هذا يُضاف ما مرّره المعالج المساعد على كل منفذ، والذي يبلّغ عنه مرة في الثانية على الأقل، إلى عدادات تلك الواجهة الواردة والصادرة؛ ولا يُعدّ شيء مرتين، لأن المعالج المساعد لا يبلّغ إلا عمّا لم يره جدار الحماية. على الجهازين كليهما؛ يُطبَّق عند الحفظ وعند كل إقلاع."
 
 #: os-xgs-npu
 msgid "Watch for unusual traffic"
@@ -58763,7 +58763,7 @@ msgstr "مراقبة الحركة غير المعتادة"
 
 #: os-xgs-npu
 msgid "Report, in the XGS log, what no normal day looks like - never block it. Every minute the firewall's connections are read every ten seconds, and for each host that opened any: a port scan (one host trying 100 ports or more on one address within a minute) and a sweep (one host reaching 256 new addresses or more) are reported at once; and a host that sends, receives or opens far more than it usually does - six spreads above its own moving mean, and above a floor of 200 MB sent, 1 GB received or 500 connections a minute - is reported once it has an hour of history. The same host is reported for the same thing at most once in ten minutes. On the XGS 3300 the volumes include what the coprocessor forwarded when \"Count hardware traffic in pf\" is on; on the XGS 136 a connection in hardware stops adding to them, so there the patterns are what is complete. Each check reads the whole state table six times a minute: on a firewall with hundreds of thousands of connections, that is work to weigh."
-msgstr "يبلّغ في سجل XGS عمّا لا يشبه يومًا عاديًا - ولا يحجبه أبدًا. كل دقيقة تُقرأ اتصالات الجدار الناري كل عشر ثوانٍ، ولكل مضيف فتح أي اتصال: يُبلَّغ فورًا عن فحص المنافذ (مضيف يجرّب 100 منفذ أو أكثر على عنوان واحد خلال دقيقة) وعن المسح (مضيف يصل إلى 256 عنوانًا جديدًا أو أكثر)؛ ويُبلَّغ عن المضيف الذي يرسل أو يستقبل أو يفتح أكثر بكثير مما اعتاد - ستة انحرافات فوق متوسطه المتحرك، وفوق حد أدنى قدره 200 MB مرسلة أو 1 GB مستقبلة أو 500 اتصال في الدقيقة - متى صار له تاريخ ساعة. لا يُبلَّغ عن المضيف نفسه للأمر نفسه أكثر من مرة كل عشر دقائق. على XGS 3300 تشمل الأحجام ما مرّره المعالج المساعد متى كان «عدّ حركة العتاد في pf» مفعّلًا؛ وعلى XGS 136 يتوقف الاتصال الذي في العتاد عن الإضافة إليها، فالأنماط هناك هي المكتملة. كل فحص يقرأ جدول الحالات كله ست مرات في الدقيقة: على جدار ناري بمئات الآلاف من الاتصالات، هذا عمل يُحسب حسابه."
+msgstr "يبلّغ في سجل XGS عمّا لا يشبه يومًا عاديًا - ولا يحجبه أبدًا. كل دقيقة تُقرأ اتصالات جدار الحماية كل عشر ثوانٍ، ولكل مضيف فتح أي اتصال: يُبلَّغ فورًا عن فحص المنافذ (مضيف يجرّب 100 منفذ أو أكثر على عنوان واحد خلال دقيقة) وعن المسح (مضيف يصل إلى 256 عنوانًا جديدًا أو أكثر)؛ ويُبلَّغ عن المضيف الذي يرسل أو يستقبل أو يفتح أكثر بكثير مما اعتاد - ستة انحرافات فوق متوسطه المتحرك، وفوق حد أدنى قدره 200 MB مرسلة أو 1 GB مستقبلة أو 500 اتصال في الدقيقة - متى صار له تاريخ ساعة. لا يُبلَّغ عن المضيف نفسه للأمر نفسه أكثر من مرة كل عشر دقائق. على XGS 3300 تشمل الأحجام ما مرّره المعالج المساعد متى كان «عدّ حركة العتاد في pf» مفعّلًا؛ وعلى XGS 136 يتوقف الاتصال الذي في العتاد عن الإضافة إليها، فالأنماط هناك هي المكتملة. كل فحص يقرأ جدول الحالات كله ست مرات في الدقيقة: على جدار حماية بمئات الآلاف من الاتصالات، هذا عمل يُحسب حسابه."
 
 #: os-xgs-npu
 msgid "Count this appliance"
@@ -58987,7 +58987,7 @@ msgstr "التكافؤ"
 
 #: os-xgs-npu
 msgid "An open-source project, run privately and without any commercial purpose: nothing is sold and nothing is advertised. It gives hardware whose vendor support has ended a second life as a firewall."
-msgstr "مشروع مفتوح المصدر، يُدار بصفة شخصية ودون أي غاية تجارية: لا يُباع فيه شيء ولا يُعلَن فيه عن شيء. يمنح عتادًا انتهى دعم مصنّعه حياة ثانية جدارًا ناريًا."
+msgstr "مشروع مفتوح المصدر، يُدار بصفة شخصية ودون أي غاية تجارية: لا يُباع فيه شيء ولا يُعلَن فيه عن شيء. يمنح عتادًا انتهى دعم مصنّعه حياة ثانية بوصفه جدار حماية."
 
 #: os-xgs-npu
 msgid "Author"
@@ -62394,7 +62394,7 @@ msgstr "المكتوب على الزر"
 
 #: os-frontpanel
 msgid "Read the buttons beside the screen. Most panels of this kind are polled: the firewall asks whether a button is down, and a panel that is never asked answers nothing. Some send a byte of their own accord instead - the XGS 3300's does - and the plugin then reads the port itself. What each button does is set on the Buttons tab. The rotation runs on its timer either way, and nothing on the screen waits for a press."
-msgstr "قراءة الأزرار بجانب الشاشة. أغلب اللوحات من هذا النوع تُسأل: يسأل الجدار الناري هل زرٌّ مضغوط، واللوحة التي لا تُسأل لا تجيب بشيء. وبعضها يرسل بايتًا من تلقاء نفسه بدلًا من ذلك - ولوحة XGS 3300 منها - فتقرأ الإضافة المنفذ بنفسها. يُحدَّد عمل كل زر في تبويب الأزرار. والتناوب يعمل بمؤقِّته في الحالتين، ولا شيء على الشاشة ينتظر ضغطة."
+msgstr "قراءة الأزرار بجانب الشاشة. أغلب اللوحات من هذا النوع تُسأل: يسأل جدار الحماية هل زرٌّ مضغوط، واللوحة التي لا تُسأل لا تجيب بشيء. وبعضها يرسل بايتًا من تلقاء نفسه بدلًا من ذلك - ولوحة XGS 3300 منها - فتقرأ الإضافة المنفذ بنفسها. يُحدَّد عمل كل زر في تبويب الأزرار. والتناوب يعمل بمؤقِّته في الحالتين، ولا شيء على الشاشة ينتظر ضغطة."
 
 #: os-frontpanel
 msgid "Reboot and shutdown from the panel"
@@ -64206,15 +64206,15 @@ msgstr "قوائم الحظر"
 
 #: os-blocklists
 msgid "Firewall: Block Lists"
-msgstr "الجدار الناري: قوائم الحظر"
+msgstr "جدار الحماية: قوائم الحظر"
 
 #: os-blocklists
 msgid "Allow access to the block lists: choosing lists and countries, the firewall aliases and rules they make, and cutting connections"
-msgstr "السماح بالوصول إلى قوائم الحظر: اختيار القوائم والدول، والأسماء المستعارة والقواعد التي تنشئها في الجدار الناري، وقطع الاتصالات"
+msgstr "السماح بالوصول إلى قوائم الحظر: اختيار القوائم والدول، والأسماء المستعارة والقواعد التي تنشئها في جدار الحماية، وقطع الاتصالات"
 
 #: os-blocklists
 msgid "Block what the lists below name. Off, the rules are gone at the next filter reload and nothing is cut; the lists stay chosen."
-msgstr "حظر ما تذكره القوائم أدناه. عند إطفائه تزول القواعد عند إعادة تحميل الجدار الناري التالية ولا يُقطع شيء، وتبقى القوائم مختارة."
+msgstr "حظر ما تذكره القوائم أدناه. عند إطفائه تزول القواعد عند إعادة تحميل جدار الحماية التالية ولا يُقطع شيء، وتبقى القوائم مختارة."
 
 #: os-blocklists
 msgid "Address lists"
@@ -64222,11 +64222,11 @@ msgstr "قوائم العناوين"
 
 #: os-blocklists
 msgid "Public lists of addresses to block, each fetched by the firewall once a day into an alias of its own (blocklists_...). The Lists tab says what each one is and whose terms it comes under."
-msgstr "قوائم عامة بعناوين يُراد حظرها، يجلب الجدار الناري كلًّا منها مرة في اليوم إلى اسم مستعار خاص بها (blocklists_...). يبيّن تبويب «القوائم» ما هي كل قائمة وتحت شروط من تأتي."
+msgstr "قوائم عامة بعناوين يُراد حظرها، يجلب جدار الحماية كلًّا منها مرة في اليوم إلى اسم مستعار خاص بها (blocklists_...). يبيّن تبويب «القوائم» ما هي كل قائمة وتحت شروط من تأتي."
 
 #: os-blocklists
 msgid "Block every address registered to these countries, in a GeoIP alias. It needs a GeoIP source set in Firewall: Aliases: GeoIP settings; without one the alias stays empty."
-msgstr "حظر كل عنوان مسجّل لهذه الدول، في اسم مستعار من نوع GeoIP. يحتاج مصدر GeoIP مضبوطًا في الجدار الناري: الأسماء المستعارة: إعدادات GeoIP؛ وبدونه يبقى الاسم المستعار فارغًا."
+msgstr "حظر كل عنوان مسجّل لهذه الدول، في اسم مستعار من نوع GeoIP. يحتاج مصدر GeoIP مضبوطًا في جدار الحماية: الأسماء المستعارة: إعدادات GeoIP؛ وبدونه يبقى الاسم المستعار فارغًا."
 
 #: os-blocklists
 msgid "Inbound only"
@@ -64246,7 +64246,7 @@ msgstr "تسجيل الحزم المحظورة"
 
 #: os-blocklists
 msgid "Write every packet the rules block to the firewall log. A long list blocks a lot."
-msgstr "كتابة كل حزمة تحظرها القواعد في سجل الجدار الناري. القائمة الطويلة تحظر كثيرًا."
+msgstr "كتابة كل حزمة تحظرها القواعد في سجل جدار الحماية. القائمة الطويلة تحظر كثيرًا."
 
 #: os-blocklists
 msgid "Cut open connections"
@@ -64505,7 +64505,7 @@ msgstr "حارس المنافذ"
 
 #: os-portguard
 msgid "Firewall: Port Guard"
-msgstr "الجدار الناري: حارس المنافذ"
+msgstr "جدار الحماية: حارس المنافذ"
 
 #: os-portguard
 msgid "Allow access to the port guard: the devices blocked by their MAC address, the devices seen, and the alias and rules it makes"
@@ -64513,11 +64513,11 @@ msgstr "السماح بالوصول إلى حارس المنافذ: الأجهز
 
 #: os-portguard
 msgid "Block the devices listed. Off, the rules are gone at the next filter reload; the list stays."
-msgstr "حظر الأجهزة المُدرجة. عند إطفائه تزول القواعد عند إعادة تحميل الجدار الناري التالية، وتبقى القائمة."
+msgstr "حظر الأجهزة المُدرجة. عند إطفائه تزول القواعد عند إعادة تحميل جدار الحماية التالية، وتبقى القائمة."
 
 #: os-portguard
 msgid "Write every packet the rules block to the firewall log."
-msgstr "كتابة كل حزمة تحظرها القواعد في سجل الجدار الناري."
+msgstr "كتابة كل حزمة تحظرها القواعد في سجل جدار الحماية."
 
 #: os-portguard
 msgid "The device's MAC address, 02:00:00:aa:bb:cc - or its first three to five bytes, to block every device of one maker. A device that changes its address (private Wi-Fi addresses do) is blocked only under the one listed."
@@ -64525,7 +64525,7 @@ msgstr "عنوان MAC للجهاز، 02:00:00:aa:bb:cc - أو أول ثلاثة
 
 #: os-portguard
 msgid "A listed device is stopped at the firewall: nothing it sends passes through it, and nothing reaches it through it. Two devices behind the same switch still reach each other - their frames never come to the firewall."
-msgstr "الجهاز المُدرج يُوقف عند الجدار الناري: لا يمر عبره شيء يرسله، ولا يصله عبره شيء. أما جهازان خلف المبدّل نفسه فيبقيان يصلان إلى بعضهما - فإطاراتهما لا تأتي إلى الجدار الناري أصلًا."
+msgstr "الجهاز المُدرج يُوقف عند جدار الحماية: لا يمر عبره شيء يرسله، ولا يصله عبره شيء. أما جهازان خلف المبدّل نفسه فيبقيان يصلان إلى بعضهما - فإطاراتهما لا تأتي إلى جدار الحماية أصلًا."
 
 #: os-portguard
 msgid "Devices listed"
@@ -64565,7 +64565,7 @@ msgstr "حظر هذا الجهاز"
 
 #: os-portguard
 msgid "Nothing will pass the firewall to or from it once applied - this page included, if it is the device you are using now."
-msgstr "بعد التطبيق لن يمر عبر الجدار الناري شيء منه أو إليه - وهذه الصفحة أيضًا، إن كان هو الجهاز الذي تستخدمه الآن."
+msgstr "بعد التطبيق لن يمر عبر جدار الحماية شيء منه أو إليه - وهذه الصفحة أيضًا، إن كان هو الجهاز الذي تستخدمه الآن."
 
 #: os-portguard
 msgid "No device seen."
@@ -64581,7 +64581,7 @@ msgstr "الصانع"
 
 #: os-portguard
 msgid "The list has changed; Apply puts it into the firewall."
-msgstr "تغيّرت القائمة؛ «تطبيق» يضعها في الجدار الناري."
+msgstr "تغيّرت القائمة؛ «تطبيق» يضعها في جدار الحماية."
 
 #: os-portguard
 msgid "Edit device"
@@ -64605,7 +64605,7 @@ msgstr "حزمة منذ تحميل الجدول"
 
 #: os-portguard
 msgid "List changed; Apply puts it into the firewall."
-msgstr "تغيّرت القائمة؛ زر تطبيق يضعها في الجدار الناري."
+msgstr "تغيّرت القائمة؛ زر تطبيق يضعها في جدار الحماية."
 
 #: os-portguard
 msgid "Isolate devices that reach a command-and-control list"
@@ -65010,7 +65010,7 @@ msgstr "تسمح بوابة الدخول للعميل بالمرور وتوقف�
 
 #: os-xgs-npu
 msgid "Report, in the XGS log, what no normal day looks like - never block it. Every minute the firewall's connections are read every ten seconds, and for each host that opened any: a port scan (one host trying 100 ports or more on one address within a minute) and a sweep (one host reaching 256 new addresses or more) are reported at once; and a host that sends, receives or opens far more than it usually does - six spreads above its own moving mean, and above a floor of 200 MB sent, 1 GB received or 500 connections a minute - is reported once it has an hour of history. The same host is reported for the same thing at most once in ten minutes. On the XGS 3300 the volumes include what the coprocessor forwarded when \"Count hardware traffic in pf\" is on; on the XGS 136 a connection in hardware stops adding to them, so there the patterns are what is complete. Each check reads the whole state table six times a minute: on a firewall with hundreds of thousands of connections, that is work to weigh. Each report is also kept for os-netreport to send. On in a new install."
-msgstr "يبلّغ في سجل XGS عمّا لا يشبه يومًا عاديًا - ولا يحجبه أبدًا. كل دقيقة تُقرأ اتصالات الجدار الناري كل عشر ثوانٍ، ولكل مضيف فتح أي اتصال: يُبلَّغ فورًا عن فحص المنافذ (مضيف يجرّب 100 منفذ أو أكثر على عنوان واحد خلال دقيقة) وعن المسح (مضيف يصل إلى 256 عنوانًا جديدًا أو أكثر)؛ ويُبلَّغ عن المضيف الذي يرسل أو يستقبل أو يفتح أكثر بكثير مما اعتاد - ستة انحرافات فوق متوسطه المتحرك، وفوق حد أدنى قدره 200 MB مرسلة أو 1 GB مستقبلة أو 500 اتصال في الدقيقة - متى صار له تاريخ ساعة. لا يُبلَّغ عن المضيف نفسه للأمر نفسه أكثر من مرة كل عشر دقائق. على XGS 3300 تشمل الأحجام ما مرّره المعالج المساعد متى كان «عدّ حركة العتاد في pf» مفعّلًا؛ وعلى XGS 136 يتوقف الاتصال الذي في العتاد عن الإضافة إليها، فالأنماط هناك هي المكتملة. كل فحص يقرأ جدول الحالات كله ست مرات في الدقيقة: على جدار ناري بمئات الآلاف من الاتصالات، هذا عمل يُحسب حسابه. ويُحفظ كل تنبيه أيضًا ليرسله os-netreport. مفعّل في التثبيت الجديد."
+msgstr "يبلّغ في سجل XGS عمّا لا يشبه يومًا عاديًا - ولا يحجبه أبدًا. كل دقيقة تُقرأ اتصالات جدار الحماية كل عشر ثوانٍ، ولكل مضيف فتح أي اتصال: يُبلَّغ فورًا عن فحص المنافذ (مضيف يجرّب 100 منفذ أو أكثر على عنوان واحد خلال دقيقة) وعن المسح (مضيف يصل إلى 256 عنوانًا جديدًا أو أكثر)؛ ويُبلَّغ عن المضيف الذي يرسل أو يستقبل أو يفتح أكثر بكثير مما اعتاد - ستة انحرافات فوق متوسطه المتحرك، وفوق حد أدنى قدره 200 MB مرسلة أو 1 GB مستقبلة أو 500 اتصال في الدقيقة - متى صار له تاريخ ساعة. لا يُبلَّغ عن المضيف نفسه للأمر نفسه أكثر من مرة كل عشر دقائق. على XGS 3300 تشمل الأحجام ما مرّره المعالج المساعد متى كان «عدّ حركة العتاد في pf» مفعّلًا؛ وعلى XGS 136 يتوقف الاتصال الذي في العتاد عن الإضافة إليها، فالأنماط هناك هي المكتملة. كل فحص يقرأ جدول الحالات كله ست مرات في الدقيقة: على جدار حماية بمئات الآلاف من الاتصالات، هذا عمل يُحسب حسابه. ويُحفظ كل تنبيه أيضًا ليرسله os-netreport. مفعّل في التثبيت الجديد."
 
 #: os-xgs-npu
 msgid "Each new connection the coprocessor carries is inspected by the Intrusion Detection first: every frame of it goes to Suricata through oxips0, the coprocessor's inspector interface, until Suricata has let a quarter more than its own stream depth through (1 MiB by default; a save sets the coprocessor's depth to it, so Suricata reaches its own and stops following the connection first), and the rest then runs in hardware. What Suricata drops never reaches its destination. It needs the Intrusion Detection on in IPS mode (Services: Intrusion Detection: Administration), on any interface: oxips0 is added to the interfaces it inspects without being assigned, and Suricata takes up a connection whose first frames it did not see. It does nothing while the Intrusion Detection is off or in IDS mode: connections then run in hardware as without it. On in a new install. It needs \"Cut in hardware\" on as well. Turned on, the coprocessor's inspector function is made at the next reboot; after that, a save applies it to the connections made from then on, and so does every boot. A connection's first frames, before it is in hardware, cross this firewall and are inspected only where the Intrusion Detection inspects the interface they arrive on. An experiment, measured on the XGS 3300 and the XGS 136."
@@ -66042,7 +66042,7 @@ msgstr "تعديل الفئة"
 
 #: os-trafficpriority
 msgid "Filter reload did not finish."
-msgstr "لم تكتمل إعادة تحميل الجدار الناري."
+msgstr "لم تكتمل إعادة تحميل جدار الحماية."
 
 #: os-trafficpriority
 msgid "Firewall: Traffic Priority"
@@ -66066,7 +66066,7 @@ msgstr "IPv4 افتراضياً. على جهاز XGS مع os-xgs-npu يبقى ا
 
 #: os-trafficpriority
 msgid "Mark connections of classes switched on with their DSCP. Off, their rules are gone at the next filter reload and connections opened after it are not marked; classes stay. Apply puts a change into the firewall."
-msgstr "وسم اتصالات الفئات المفعّلة بقيمة DSCP الخاصة بها. عند إطفائه تزول قواعدها عند إعادة تحميل الجدار الناري التالية، ولا تُوسم الاتصالات المفتوحة بعدها؛ وتبقى الفئات. و«تطبيق» يضع التغيير في الجدار الناري."
+msgstr "وسم اتصالات الفئات المفعّلة بقيمة DSCP الخاصة بها. عند إطفائه تزول قواعدها عند إعادة تحميل جدار الحماية التالية، ولا تُوسم الاتصالات المفتوحة بعدها؛ وتبقى الفئات. و«تطبيق» يضع التغيير في جدار الحماية."
 
 #: os-trafficpriority
 msgid "Marked now"
@@ -66086,7 +66086,7 @@ msgstr "لا يوجد هنا مصدر ووجهة يوافقان إصدار IP ا
 
 #: os-trafficpriority
 msgid "Not in pf: class saved and not applied yet, or Traffic Priority off. Written, not loaded: the last filter reload wrote its rules and pf does not hold them. Not placed: OPNsense wrote its rule commented out - an interface not there, an address or a port it could not map."
-msgstr "ليست في pf: فئة محفوظة لم تُطبَّق بعد، أو أولوية حركة المرور مطفأة. مكتوبة، غير محمَّلة: كتبت إعادة تحميل الجدار الناري الأخيرة قواعدها ولا يحملها pf. غير موضوعة: كتب OPNsense قاعدتها معطَّلةً بعلامة تعليق - واجهة غير موجودة، أو عنوان أو منفذ لم يستطع ربطه."
+msgstr "ليست في pf: فئة محفوظة لم تُطبَّق بعد، أو أولوية حركة المرور مطفأة. مكتوبة، غير محمَّلة: كتبت إعادة تحميل جدار الحماية الأخيرة قواعدها ولا يحملها pf. غير موضوعة: كتب OPNsense قاعدتها معطَّلةً بعلامة تعليق - واجهة غير موجودة، أو عنوان أو منفذ لم يستطع ربطه."
 
 #: os-trafficpriority
 msgid "Only connections whose first packet arrives with this DSCP - a phone or a game that marks its own traffic, say. Any: whatever they carry. Best Effort (0) cannot be told apart from Any in pf."
@@ -66198,7 +66198,7 @@ msgstr "تعذّر سؤال pf"
 
 #: os-trafficpriority
 msgid "pf refused the rule set of the last filter reload, and OPNsense loaded the one before it again: what pf holds of the classes is from that one. /tmp/rules.error says why."
-msgstr "رفض pf مجموعة القواعد في إعادة تحميل الجدار الناري الأخيرة، فأعاد OPNsense تحميل المجموعة التي قبلها: ما يحمله pf من الفئات هو منها. والسبب في /tmp/rules.error."
+msgstr "رفض pf مجموعة القواعد في إعادة تحميل جدار الحماية الأخيرة، فأعاد OPNsense تحميل المجموعة التي قبلها: ما يحمله pf من الفئات هو منها. والسبب في /tmp/rules.error."
 
 #: os-trafficpriority
 msgid "port field not readable"
@@ -66222,7 +66222,7 @@ msgstr "مكتوبة، غير محمَّلة"
 
 #: os-trafficpriority
 msgid "Matched now, Matched since reload, packets and bytes: what pf counted for the rules of each class. Every filter reload, an Apply among them, starts them again from 0 - packets and bytes too, unless the firewall keeps counters - while connections keep their mark; and a connection two classes match is counted under both, keeping the mark of the lower sequence. Marked now, above, counts each connection pf holds with a mark set coming in, once, whenever it opened, while a class marks. pfctl shows that a mark is set, not which one, so a normalization rule of yours setting any mark on connections coming in is counted too."
-msgstr "«المطابَقة الآن» و«المطابَقة منذ إعادة التحميل» والحزم والبايتات: ما عدّه pf لقواعد كل فئة. وكل إعادة تحميل للجدار الناري، ومنها «تطبيق»، تعيدها إلى 0 - والحزم والبايتات أيضاً، إلا إن كان جدار الحماية يحتفظ بالعدادات - بينما تحتفظ الاتصالات بوسمها؛ والاتصال الذي تطابقه فئتان يُعدّ تحت كلتيهما، ويبقى له وسم الفئة ذات التسلسل الأصغر. و«الموسومة الآن» أعلاه تعدّ مرةً واحدة كلَّ اتصال يحمله pf وُضع عليه وسمٌ عند دخوله، أياً كان وقت فتحه، ما دامت فئةٌ تَسِم. ويُظهر pfctl أن وسماً وُضع لا أيَّ وسم هو، فقاعدة تطبيع من عندك تضع أي وسم على الاتصالات الداخلة تُعدّ معها أيضاً."
+msgstr "«المطابَقة الآن» و«المطابَقة منذ إعادة التحميل» والحزم والبايتات: ما عدّه pf لقواعد كل فئة. وكل إعادة تحميل لجدار الحماية، ومنها «تطبيق»، تعيدها إلى 0 - والحزم والبايتات أيضاً، إلا إن كان جدار الحماية يحتفظ بالعدادات - بينما تحتفظ الاتصالات بوسمها؛ والاتصال الذي تطابقه فئتان يُعدّ تحت كلتيهما، ويبقى له وسم الفئة ذات التسلسل الأصغر. و«الموسومة الآن» أعلاه تعدّ مرةً واحدة كلَّ اتصال يحمله pf وُضع عليه وسمٌ عند دخوله، أياً كان وقت فتحه، ما دامت فئةٌ تَسِم. ويُظهر pfctl أن وسماً وُضع لا أيَّ وسم هو، فقاعدة تطبيع من عندك تضع أي وسم على الاتصالات الداخلة تُعدّ معها أيضاً."
 
 #: os-trafficpriority
 msgid "connections with a mark set coming in, each once"
@@ -68106,7 +68106,7 @@ msgstr "في المبدّل"
 
 #: os-trafficpriority
 msgid "Mark connections of classes switched on with their DSCP, and - on an XGS 3300 whose switch os-xgs-npu sets - give the first two DSCPs their own switch queue. While a class has a queue in the switch, every IPv4 connection no class marks has its DSCP set to 0, both ways: the switch queues every frame by its DSCP. Off, Traffic Priority's rules are gone at the next filter reload and connections opened after it keep the DSCP they come with, and Apply puts the switch back as it found it; classes stay. Apply puts a change into the firewall and the switch."
-msgstr "وسم اتصالات الفئات المفعّلة بقيمة DSCP الخاصة بها، وكذلك - على XGS 3300 يضبط os-xgs-npu مبدّله - إعطاء أول قيمتين من قيم DSCP طابورًا خاصًا بكلٍّ منهما في المبدّل. وما دام لفئةٍ طابورٌ في المبدّل، تُضبط قيمة DSCP على 0 في كل اتصال IPv4 لا تَسِمه أي فئة، في الاتجاهين: فالمبدّل يضع كل إطار في طابور قيمته. عند إطفائه تزول قواعد «أولوية حركة المرور» عند إعادة تحميل الجدار الناري التالية، وتحتفظ الاتصالات المفتوحة بعدها بقيمة DSCP التي جاءت بها، ويعيد «تطبيق» المبدّل كما وجده؛ وتبقى الفئات. و«تطبيق» يضع التغيير في جدار الحماية والمبدّل."
+msgstr "وسم اتصالات الفئات المفعّلة بقيمة DSCP الخاصة بها، وكذلك - على XGS 3300 يضبط os-xgs-npu مبدّله - إعطاء أول قيمتين من قيم DSCP طابورًا خاصًا بكلٍّ منهما في المبدّل. وما دام لفئةٍ طابورٌ في المبدّل، تُضبط قيمة DSCP على 0 في كل اتصال IPv4 لا تَسِمه أي فئة، في الاتجاهين: فالمبدّل يضع كل إطار في طابور قيمته. عند إطفائه تزول قواعد «أولوية حركة المرور» عند إعادة تحميل جدار الحماية التالية، وتحتفظ الاتصالات المفتوحة بعدها بقيمة DSCP التي جاءت بها، ويعيد «تطبيق» المبدّل كما وجده؛ وتبقى الفئات. و«تطبيق» يضع التغيير في جدار الحماية والمبدّل."
 
 #: os-trafficpriority
 msgid "On an XGS 3300 whose switch os-xgs-npu sets: the part of a full port, in percent, this class's switch queue gets at least. Without minimums the classes in the switch are strict, served before everything else, and can take a whole port; with them their queues are weighted and the rest of the port keeps what is left. To keep the parts, os-xgs-npu turns off flow control (pause) on the coprocessor's uplink while the switch has them, and puts it back as it found it when it has none: the switch then drops what the coprocessor sends beyond what a port takes, instead of holding the coprocessor back. Measured on an XGS 3300: minimums of 30 and 20 shared a full port 59 to 41, where with the pause on the first took 98 percent; it cost 1 to 4 percent of the port's rate, and more retransmissions. Strict classes leave the pause as it was. Strict and weighted are not mixed: every class with a switch queue has a minimum, or none has. Only the first two DSCPs in the list's order have a queue of their own, and the minimums of the classes switched on add up to 100 at most. The switch has one set of weights for every port in weighted mode, the coprocessor's own uplink among them, so the part is the same on each; queues 1 to 6, which no class takes, get one turn each in it - frames your clients mark themselves (DSCP 8 to 55) wait in those queues on their way into the coprocessor, and when that link is full each queue gets about one turn in a hundred. Not measured yet: whether the switch shares a port by frames or by bytes."
@@ -68234,7 +68234,7 @@ msgstr "لا تَسِم أي فئة هنا بقيمة DSCP %s"
 
 #: os-trafficpriority
 msgid "no queue at the last filter reload: Apply puts it in"
-msgstr "لا طابور لها عند إعادة تحميل الجدار الناري الأخيرة: يضعها «تطبيق» فيه"
+msgstr "لا طابور لها عند إعادة تحميل جدار الحماية الأخيرة: يضعها «تطبيق» فيه"
 
 #: os-trafficpriority
 msgid "no queue: pf was given no rule for it"
@@ -68274,7 +68274,7 @@ msgstr "pf وحده: يأخذ المبدّل قيمتين من قيم DSCP، و�
 
 #: os-trafficpriority
 msgid "pf refused the rule set of the last filter reload: the switch is left as it is."
-msgstr "رفض pf مجموعة القواعد في إعادة تحميل الجدار الناري الأخيرة: يُترك المبدّل على حاله."
+msgstr "رفض pf مجموعة القواعد في إعادة تحميل جدار الحماية الأخيرة: يُترك المبدّل على حاله."
 
 #: os-trafficpriority
 msgid "queue %s, strict"
@@ -68690,7 +68690,7 @@ msgstr "محظور:"
 
 #: os-appcontrol
 msgid "Blocked: chosen in Blocked applications. Connections cut: those nDPI named as the application, their pf states killed. Packets stopped: dropped by its block rules on their way to a server in its table, since the firewall's rules were last loaded."
-msgstr "محظور: مختار في «التطبيقات المحظورة». الاتصالات المقطوعة: ما سمّاه nDPI بهذا التطبيق، وقد أُنهيت حالاته في pf. الحزم الموقوفة: ما أسقطته قواعد حظره في طريقه إلى خادم في جدوله، منذ آخر تحميل لقواعد الجدار الناري."
+msgstr "محظور: مختار في «التطبيقات المحظورة». الاتصالات المقطوعة: ما سمّاه nDPI بهذا التطبيق، وقد أُنهيت حالاته في pf. الحزم الموقوفة: ما أسقطته قواعد حظره في طريقه إلى خادم في جدوله، منذ آخر تحميل لقواعد جدار الحماية."
 
 #: os-appcontrol
 msgid "Chosen to be blocked, not applied yet:"
@@ -68706,7 +68706,7 @@ msgstr "«القطع في العتاد» شغّال في XGS: الإعدادات
 
 #: os-appcontrol
 msgid "Each table is an External alias in Firewall: Aliases, for a rule's source or destination: servers nDPI named, each kept until unseen for the address expiry. The table of an application chosen in Blocked applications has a block rule of this plugin's as well, and takes a server only when the firewall's own resolver gives that address for the name its connection carried."
-msgstr "كل جدول اسم مستعار من نوع External في «جدار الحماية: الأسماء المستعارة»، يصلح مصدرًا لقاعدة أو وجهة لها: خوادم سمّاها nDPI، يبقى كلٌّ منها حتى يغيب مدة بقاء العنوان. ولجدول التطبيق المختار في «التطبيقات المحظورة» قاعدة حظر من هذه الإضافة أيضًا، ولا يأخذ خادمًا إلا حين يعطي محلّل أسماء الجدار الناري نفسه ذلك العنوان للاسم الذي حمله اتصاله."
+msgstr "كل جدول اسم مستعار من نوع External في «جدار الحماية: الأسماء المستعارة»، يصلح مصدرًا لقاعدة أو وجهة لها: خوادم سمّاها nDPI، يبقى كلٌّ منها حتى يغيب مدة بقاء العنوان. ولجدول التطبيق المختار في «التطبيقات المحظورة» قاعدة حظر من هذه الإضافة أيضًا، ولا يأخذ خادمًا إلا حين يعطي محلّل أسماء جدار الحماية نفسه ذلك العنوان للاسم الذي حمله اتصاله."
 
 #: os-appcontrol
 msgid "The os-xgs-npu installed is too old for Cut in hardware: a connection is cut by pf alone."
@@ -68738,7 +68738,7 @@ msgstr "التطبيقات المحظورة"
 
 #: os-appcontrol
 msgid "Each application chosen is blocked: a table of its own, as in Application tables, and a block rule of this plugin's on it, ahead of the rules of Firewall: Rules, so a new connection from any interface to a server in the table is dropped - on every port, so another service on the same address is blocked as well. A connection nDPI names as it from its packets is cut once its window is judged, some 10 to 70 seconds after it began: its pf states killed by its two ends and, with Cut in hardware on in os-xgs-npu's XGS: Settings, dropped on the coprocessor first. Its server goes into the table only when the firewall's own resolver gives that address for the name the connection carried, since a device can write any name to any address, and only when nothing named that address, within the address expiry, as an application not blocked; else that connection alone is cut. Those it named earlier and still remembers are cut at Apply. A guess, a connection whose beginning was not seen, and one to the firewall, a host of its internal networks or an address not on the internet - private, shared or unique-local - are never cut. Choosing a protocol that carries others - TLS, QUIC, HTTP, DNS - blocks every application it carries. None chosen, or classifying off: nothing is blocked."
-msgstr "يُحظر كل تطبيق مختار: له جدول خاص به، كما في «جداول التطبيقات»، وعليه قاعدة حظر من هذه الإضافة تسبق قواعد «جدار الحماية: القواعد»، فيُسقَط كل اتصال جديد من أي واجهة إلى خادم في الجدول - على كل منفذ، فتُحظر أيضًا أي خدمة أخرى على العنوان نفسه. والاتصال الذي يسمّيه nDPI بهذا التطبيق من حزمه يُقطع حين يُحكم على نافذته، بعد نحو 10 إلى 70 ثانية من بدايته: تُنهى حالاته في pf بطرفيه، ومع تشغيل «القطع في العتاد» في XGS: الإعدادات الخاصة بـ os-xgs-npu يُسقَط على المعالج المساعد أولًا. ولا يدخل خادمه الجدول إلا حين يعطي محلّل أسماء الجدار الناري نفسه ذلك العنوان للاسم الذي حمله الاتصال، لأن أي جهاز يستطيع أن يكتب أي اسم لأي عنوان، وبشرط ألا يكون شيء قد سمّى ذلك العنوان، خلال مدة بقاء العنوان، تطبيقًا غير محظور؛ وإلا قُطع ذلك الاتصال وحده. وما سمّاه من قبل وما زال يتذكره يُقطع عند «تطبيق». ولا يُقطع أبدًا تخمين، ولا اتصال لم تُرَ بدايته، ولا اتصال إلى الجدار الناري أو إلى مضيف من شبكاته الداخلية أو إلى عنوان ليس على الإنترنت - خاص أو مشترك أو محلي فريد. واختيار بروتوكول يحمل غيره - TLS أو QUIC أو HTTP أو DNS - يحظر كل تطبيق يحمله. وإن لم يُختر شيء، أو كان التصنيف مطفأً، فلا يُحظر شيء."
+msgstr "يُحظر كل تطبيق مختار: له جدول خاص به، كما في «جداول التطبيقات»، وعليه قاعدة حظر من هذه الإضافة تسبق قواعد «جدار الحماية: القواعد»، فيُسقَط كل اتصال جديد من أي واجهة إلى خادم في الجدول - على كل منفذ، فتُحظر أيضًا أي خدمة أخرى على العنوان نفسه. والاتصال الذي يسمّيه nDPI بهذا التطبيق من حزمه يُقطع حين يُحكم على نافذته، بعد نحو 10 إلى 70 ثانية من بدايته: تُنهى حالاته في pf بطرفيه، ومع تشغيل «القطع في العتاد» في XGS: الإعدادات الخاصة بـ os-xgs-npu يُسقَط على المعالج المساعد أولًا. ولا يدخل خادمه الجدول إلا حين يعطي محلّل أسماء جدار الحماية نفسه ذلك العنوان للاسم الذي حمله الاتصال، لأن أي جهاز يستطيع أن يكتب أي اسم لأي عنوان، وبشرط ألا يكون شيء قد سمّى ذلك العنوان، خلال مدة بقاء العنوان، تطبيقًا غير محظور؛ وإلا قُطع ذلك الاتصال وحده. وما سمّاه من قبل وما زال يتذكره يُقطع عند «تطبيق». ولا يُقطع أبدًا تخمين، ولا اتصال لم تُرَ بدايته، ولا اتصال إلى جدار الحماية أو إلى مضيف من شبكاته الداخلية أو إلى عنوان ليس على الإنترنت - خاص أو مشترك أو محلي فريد. واختيار بروتوكول يحمل غيره - TLS أو QUIC أو HTTP أو DNS - يحظر كل تطبيق يحمله. وإن لم يُختر شيء، أو كان التصنيف مطفأً، فلا يُحظر شيء."
 
 #: os-appcontrol
 msgid "Log what is blocked"
@@ -68790,7 +68790,7 @@ msgstr "جداولها"
 
 #: os-trafficpriority
 msgid "Their tables: the pf tables a class takes from User Identity and Application Control, each with how many addresses pf holds in it now - a group's or a user's are the addresses User Identity mapped to them, an application's or a category's the servers nDPI named as it - or why it has none. Neither plugin is written to here: each makes and fills its own tables, at its own Apply, and every filter reload, theirs among them, writes the classes' rules again from the tables there. A class whose groups and users have no table, or whose applications and categories have none, makes no rule - on an XGS 3300 it keeps its switch queue all the same, and with it the rule setting the DSCP of every IPv4 connection no class marks to 0 and, with minimums, port 0's pause off - and marks again once its tables are there, with no Apply here. A connection keeps the mark it opened with, for its whole life: one opened before its device joined a user's table, or its server an application's, is not marked - the first call to a server new to an application's table among them, since nDPI names a connection 10 to 70 seconds after it begins. A class by the call's own ports marks it from its first packet."
-msgstr "جداولها: جداول pf التي تأخذها الفئة من هوية المستخدم والتحكم في التطبيقات، كلٌّ منها مع عدد العناوين التي يحملها pf فيه الآن - ففي جدول المجموعة أو المستخدم العناوينُ التي ربطتها بهم هوية المستخدم، وفي جدول التطبيق أو فئة التطبيقات الخوادمُ التي سمّاها nDPI به - أو سبب غياب الجدول. ولا يُكتب هنا شيء في أيٍّ من المكوّنين الإضافيين: فكلٌّ منهما يصنع جداوله ويملؤها، عند «تطبيق» الخاص به، وكل إعادة تحميل للجدار الناري، ومنها ما يُجريانه، تكتب قواعد الفئات من جديد من الجداول الموجودة حينها. والفئة التي لا جدول لمجموعاتها ومستخدميها، أو لا جدول لتطبيقاتها وفئات تطبيقاتها، لا تصنع قاعدة - وعلى XGS 3300 تحتفظ مع ذلك بطابورها في المبدّل، ومعه بالقاعدة التي تضبط قيمة DSCP على 0 في كل اتصال IPv4 لا تَسِمه أي فئة، ومع الحدود الدنيا بإطفاء الإيقاف على المنفذ 0 - وتعود إلى الوسم حين تحضر جداولها، دون «تطبيق» هنا. ويبقى للاتصال الوسم الذي فُتح به، طوال عمره: فالاتصال الذي فُتح قبل أن يدخل جهازه جدولَ مستخدم، أو خادمه جدولَ تطبيق، لا يُوسم - ومن ذلك أول مكالمة إلى خادم جديد على جدول تطبيق، لأن nDPI يسمّي الاتصال بعد 10 إلى 70 ثانية من بدايته. والفئة القائمة على منافذ المكالمة نفسها تَسِمها من أول حزمة فيها."
+msgstr "جداولها: جداول pf التي تأخذها الفئة من هوية المستخدم والتحكم في التطبيقات، كلٌّ منها مع عدد العناوين التي يحملها pf فيه الآن - ففي جدول المجموعة أو المستخدم العناوينُ التي ربطتها بهم هوية المستخدم، وفي جدول التطبيق أو فئة التطبيقات الخوادمُ التي سمّاها nDPI به - أو سبب غياب الجدول. ولا يُكتب هنا شيء في أيٍّ من المكوّنين الإضافيين: فكلٌّ منهما يصنع جداوله ويملؤها، عند «تطبيق» الخاص به، وكل إعادة تحميل لجدار الحماية، ومنها ما يُجريانه، تكتب قواعد الفئات من جديد من الجداول الموجودة حينها. والفئة التي لا جدول لمجموعاتها ومستخدميها، أو لا جدول لتطبيقاتها وفئات تطبيقاتها، لا تصنع قاعدة - وعلى XGS 3300 تحتفظ مع ذلك بطابورها في المبدّل، ومعه بالقاعدة التي تضبط قيمة DSCP على 0 في كل اتصال IPv4 لا تَسِمه أي فئة، ومع الحدود الدنيا بإطفاء الإيقاف على المنفذ 0 - وتعود إلى الوسم حين تحضر جداولها، دون «تطبيق» هنا. ويبقى للاتصال الوسم الذي فُتح به، طوال عمره: فالاتصال الذي فُتح قبل أن يدخل جهازه جدولَ مستخدم، أو خادمه جدولَ تطبيق، لا يُوسم - ومن ذلك أول مكالمة إلى خادم جديد على جدول تطبيق، لأن nDPI يسمّي الاتصال بعد 10 إلى 70 ثانية من بدايته. والفئة القائمة على منافذ المكالمة نفسها تَسِمها من أول حزمة فيها."
 
 #: os-trafficpriority
 msgid "User Identity (os-useridentity) is not installed: Groups and users offers nothing, and a class that names some makes no rule."
@@ -68854,7 +68854,7 @@ msgstr "مُطفأ في هوية المستخدم"
 
 #: os-trafficpriority
 msgid "the next filter reload writes none:"
-msgstr "لن تكتب إعادة تحميل الجدار الناري التالية أيًّا منها:"
+msgstr "لن تكتب إعادة تحميل جدار الحماية التالية أيًّا منها:"
 
 #: os-trafficpriority
 msgid "Application categories"
@@ -68978,7 +68978,7 @@ msgstr "فشل اختبار Suricata نفسه لقواعد تبويب «القو
 
 #: os-appcontrol
 msgid "The Suricata rules go to the Intrusion Detection's own local rules: one for each name the installed nDPI knows the application by - in the server name of TLS and QUIC, the Host of HTTP and the name a DNS question asks for - and one for its protocol when Suricata reads that protocol itself. Each takes a device's connection to the internet alone, never one to the firewall itself or to its own networks, and follows its source as it changes, within five minutes; Suricata tests each new file first, and a line it refuses is kept out and said here. Suricata sees a device's own address on an internal interface it reads, before NAT; its alerts are in Services: Intrusion Detection."
-msgstr "تُضاف قواعد Suricata إلى القواعد المحلية لكشف التسلل نفسه: قاعدة لكل اسم للتطبيق يعرفه nDPI المثبت - في اسم الخادم في TLS وQUIC، وترويسة Host في HTTP، والاسم الذي يسأل عنه استعلام DNS - وقاعدة لبروتوكوله حين يقرأ Suricata ذلك البروتوكول بنفسه. وكل قاعدة منها تشمل اتصال الجهاز بالإنترنت وحده، ولا تشمل أبدًا اتصالًا بالجدار الناري نفسه أو بشبكاته الخاصة، وتتبع مصدرها كلما تغيّر، في غضون خمس دقائق؛ ويختبر Suricata كل ملف جديد أولًا، والسطر الذي يرفضه يُستبعد ويُذكر هنا. ويرى Suricata عنوان الجهاز نفسه على واجهة داخلية يقرؤها، قبل NAT؛ وتنبيهاته في «الخدمات: كشف التسلل»."
+msgstr "تُضاف قواعد Suricata إلى القواعد المحلية لكشف التسلل نفسه: قاعدة لكل اسم للتطبيق يعرفه nDPI المثبت - في اسم الخادم في TLS وQUIC، وترويسة Host في HTTP، والاسم الذي يسأل عنه استعلام DNS - وقاعدة لبروتوكوله حين يقرأ Suricata ذلك البروتوكول بنفسه. وكل قاعدة منها تشمل اتصال الجهاز بالإنترنت وحده، ولا تشمل أبدًا اتصالًا بجدار الحماية نفسه أو بشبكاته الخاصة، وتتبع مصدرها كلما تغيّر، في غضون خمس دقائق؛ ويختبر Suricata كل ملف جديد أولًا، والسطر الذي يرفضه يُستبعد ويُذكر هنا. ويرى Suricata عنوان الجهاز نفسه على واجهة داخلية يقرؤها، قبل NAT؛ وتنبيهاته في «الخدمات: كشف التسلل»."
 
 #: os-appcontrol
 msgid "The Suricata rules of the Rules tab taken away."
@@ -69046,7 +69046,7 @@ msgstr "كما يسمّيه nDPI المثبت. والبروتوكول الذي �
 
 #: os-appcontrol
 msgid "Block: a block rule of this plugin's on the application's table, from the source alone and ahead of the rules of Firewall: Rules, so a new connection from there to a server in the table is dropped; the connections nDPI names as the application from there cut, some 10 to 70 seconds after they began - in hardware too, where os-xgs-npu is installed with Cut in hardware on; and a Suricata rule that drops them on their way to the internet in the Intrusion Detection's IPS mode and alerts in its IDS mode - never a connection to the firewall itself or to its own networks. Alert: a Suricata rule that alerts on them, nothing blocked."
-msgstr "حظر: قاعدة حظر من هذه الإضافة على جدول التطبيق، من المصدر وحده، تسبق قواعد «جدار الحماية: القواعد»، فيُسقَط كل اتصال جديد من هناك إلى خادم في الجدول؛ وقطع الاتصالات التي يسمّيها nDPI بهذا التطبيق من هناك، بعد نحو 10 إلى 70 ثانية من بدايتها - وفي العتاد أيضًا، حيث os-xgs-npu مثبت مع تشغيل «القطع في العتاد»؛ وقاعدة Suricata تُسقطها في طريقها إلى الإنترنت حين يعمل كشف التسلل في وضع IPS، وتنبّه عليها في وضع IDS - ولا تشمل أبدًا اتصالًا بالجدار الناري نفسه أو بشبكاته الخاصة. تنبيه: قاعدة Suricata تنبّه عليها، ولا يُحظر شيء."
+msgstr "حظر: قاعدة حظر من هذه الإضافة على جدول التطبيق، من المصدر وحده، تسبق قواعد «جدار الحماية: القواعد»، فيُسقَط كل اتصال جديد من هناك إلى خادم في الجدول؛ وقطع الاتصالات التي يسمّيها nDPI بهذا التطبيق من هناك، بعد نحو 10 إلى 70 ثانية من بدايتها - وفي العتاد أيضًا، حيث os-xgs-npu مثبت مع تشغيل «القطع في العتاد»؛ وقاعدة Suricata تُسقطها في طريقها إلى الإنترنت حين يعمل كشف التسلل في وضع IPS، وتنبّه عليها في وضع IDS - ولا تشمل أبدًا اتصالًا بجدار الحماية نفسه أو بشبكاته الخاصة. تنبيه: قاعدة Suricata تنبّه عليها، ولا يُحظر شيء."
 
 #: os-appcontrol
 msgid "Every device but those of the source: a block for every device except one, say. One item only. An address written by hand leaves out that address alone, not the same device's address of the other family: an alias holding both does."
@@ -69062,7 +69062,7 @@ msgstr "عند الإطفاء لا تفعل القاعدة شيئًا، وتحت
 
 #: os-appcontrol
 msgid "The devices the rule is for: any, an interface's network - the guest network, say, or a group's such as OpenVPN's - an alias, or an address or a network written by hand. Several at once, but any, and an address or a network written by hand, only alone. Not the firewall itself nor one of its addresses: no device connects through it from there."
-msgstr "الأجهزة التي تخصها القاعدة: «أي»، أو شبكة واجهة - شبكة الضيوف مثلًا، أو شبكة مجموعة مثل مجموعة OpenVPN - أو اسم مستعار، أو عنوان أو شبكة مكتوبة يدويًا. يمكن اختيار عدة عناصر معًا، لكن «أي»، والعنوان أو الشبكة المكتوبة يدويًا، لا تُختار إلا وحدها. ولا يُقبل الجدار الناري نفسه ولا أحد عناوينه: فلا جهاز يتصل عبره من هناك."
+msgstr "الأجهزة التي تخصها القاعدة: «أي»، أو شبكة واجهة - شبكة الضيوف مثلًا، أو شبكة مجموعة مثل مجموعة OpenVPN - أو اسم مستعار، أو عنوان أو شبكة مكتوبة يدويًا. يمكن اختيار عدة عناصر معًا، لكن «أي»، والعنوان أو الشبكة المكتوبة يدويًا، لا تُختار إلا وحدها. ولا يُقبل جدار الحماية نفسه ولا أحد عناوينه: فلا جهاز يتصل عبره من هناك."
 
 #: os-appcontrol
 msgid "%s is a table of this plugin's: it holds servers, not devices."
@@ -69070,7 +69070,7 @@ msgstr "%s جدول من جداول هذه الإضافة: يحوي خوادم �
 
 #: os-appcontrol
 msgid "%s is the firewall itself, not a device connecting through it."
-msgstr "%s هو الجدار الناري نفسه، لا جهاز يتصل عبره."
+msgstr "%s هو جدار الحماية نفسه، لا جهاز يتصل عبره."
 
 #: os-appcontrol
 msgid "Inverted, any is no device: choose the devices to leave out."
@@ -69778,7 +69778,7 @@ msgstr "يُسمح للجهاز بالمرور فوراً، ولا يعزله ا
 
 #: os-portguard
 msgid "With Isolate devices by API on under Settings, a caller holding the privilege Firewall: Port Guard: isolate by API - Wazuh's active response, say - isolates a device the same way, for the time it gives; its reason is shown after its name. Never the addresses above, nor the address the call comes from."
-msgstr "مع تشغيل «عزل الأجهزة عبر API» في «الإعدادات»، يعزل الجهازَ بالطريقة نفسها مَن يحمل صلاحية «الجدار الناري: حارس المنافذ: العزل عبر API» - كالاستجابة النشطة في Wazuh مثلاً - للمدة التي يحددها، ويظهر سببه بعد اسمه. ولا يعزل أبداً العناوين أعلاه، ولا العنوان الذي يأتي منه الطلب."
+msgstr "مع تشغيل «عزل الأجهزة عبر API» في «الإعدادات»، يعزل الجهازَ بالطريقة نفسها مَن يحمل صلاحية «جدار الحماية: حارس المنافذ: العزل عبر API» - كالاستجابة النشطة في Wazuh مثلاً - للمدة التي يحددها، ويظهر سببه بعد اسمه. ولا يعزل أبداً العناوين أعلاه، ولا العنوان الذي يأتي منه الطلب."
 
 #: os-portguard
 msgid "How long a device stays isolated by automatic isolation, from 1 to 720 hours; a shorter time set ends the isolations already running sooner. A device isolated by API stays for the minutes its call gives. Undo on the Isolated devices tab lets a device go at once, and holds until its isolation would have ended."
@@ -69790,7 +69790,7 @@ msgstr "عزل الأجهزة عبر API"
 
 #: os-portguard
 msgid "Lets a caller isolate a device through the API, and let it go - POST /api/portguard/service/isolate and /api/portguard/service/release, with the device's IP address or MAC address, a reason, and a time from 1 to 43200 minutes - as Wazuh's active response does (see the plugin's README). Its key is that of a user made under System: Access: Users holding the privilege Firewall: Port Guard: isolate by API alone, which reaches those two calls and nothing else. An IP address is taken to the MAC address the ARP or NDP table shows at it at the time of the call: a device behind another router, and one not in those tables, is refused, and so is everything automatic isolation never isolates, the address the call comes from, and an address the same caller isolated a device for that another device has now. The device is isolated as above, shown on the Isolated devices tab with the caller's name and reason, and let go when its time ends, when its caller lets it go, or by Undo. The caller is told only whether it was done and a short reason; every call refused is written to the system log. Turned off, every device isolated by API is let go. Off by default."
-msgstr "يسمح لطالبٍ أن يعزل جهازاً عبر API وأن يفك عزله - POST إلى /api/portguard/service/isolate و/api/portguard/service/release، بعنوان IP للجهاز أو عنوان MAC، وسبب، ومدة من 1 إلى 43200 دقيقة - كما تفعل الاستجابة النشطة في Wazuh (انظر README الإضافة). ومفتاحه مفتاح مستخدم يُنشأ في «النظام: الوصول: المستخدمون» ولا يحمل إلا صلاحية «الجدار الناري: حارس المنافذ: العزل عبر API»، فلا يصل إلا إلى هذين الطلبين. ويُترجم عنوان IP إلى عنوان MAC الذي يظهره له جدول ARP أو NDP وقت الطلب: فيُرفض الجهاز الذي خلف موجّه آخر، والجهاز الذي ليس في هذين الجدولين، ويُرفض كذلك كل ما لا يعزله العزل التلقائي أبداً، والعنوان الذي يأتي منه الطلب، وعنوانٌ عزل الطالب نفسه جهازاً عليه ثم صار لجهاز آخر. ويُعزل الجهاز كما سبق، ويظهر في تبويب «الأجهزة المعزولة» باسم الطالب وسببه، ويُفك عزله حين تنتهي مدته، أو حين يفكه طالبه، أو بزر «تراجع». ولا يُخبَر الطالب إلا هل نُفّذ طلبه، مع سبب قصير؛ ويُكتب كل طلب مرفوض في سجل النظام. وعند الإطفاء يُفك عزل كل جهاز عُزل عبر API. مطفأ افتراضياً."
+msgstr "يسمح لطالبٍ أن يعزل جهازاً عبر API وأن يفك عزله - POST إلى /api/portguard/service/isolate و/api/portguard/service/release، بعنوان IP للجهاز أو عنوان MAC، وسبب، ومدة من 1 إلى 43200 دقيقة - كما تفعل الاستجابة النشطة في Wazuh (انظر README الإضافة). ومفتاحه مفتاح مستخدم يُنشأ في «النظام: الوصول: المستخدمون» ولا يحمل إلا صلاحية «جدار الحماية: حارس المنافذ: العزل عبر API»، فلا يصل إلا إلى هذين الطلبين. ويُترجم عنوان IP إلى عنوان MAC الذي يظهره له جدول ARP أو NDP وقت الطلب: فيُرفض الجهاز الذي خلف موجّه آخر، والجهاز الذي ليس في هذين الجدولين، ويُرفض كذلك كل ما لا يعزله العزل التلقائي أبداً، والعنوان الذي يأتي منه الطلب، وعنوانٌ عزل الطالب نفسه جهازاً عليه ثم صار لجهاز آخر. ويُعزل الجهاز كما سبق، ويظهر في تبويب «الأجهزة المعزولة» باسم الطالب وسببه، ويُفك عزله حين تنتهي مدته، أو حين يفكه طالبه، أو بزر «تراجع». ولا يُخبَر الطالب إلا هل نُفّذ طلبه، مع سبب قصير؛ ويُكتب كل طلب مرفوض في سجل النظام. وعند الإطفاء يُفك عزل كل جهاز عُزل عبر API. مطفأ افتراضياً."
 
 #: os-portguard
 msgid "Devices isolated by API at most"
@@ -69806,7 +69806,7 @@ msgstr "من 1 إلى 100 جهاز."
 
 #: os-portguard
 msgid "Firewall: Port Guard: isolate by API"
-msgstr "الجدار الناري: حارس المنافذ: العزل عبر API"
+msgstr "جدار الحماية: حارس المنافذ: العزل عبر API"
 
 #: os-portguard
 msgid "No device is listed yet: add one with the + button, or Block one in Devices seen, then Apply in Settings."
