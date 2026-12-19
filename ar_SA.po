@@ -36278,7 +36278,7 @@ msgid "Specify the scheduling algorithm to use"
 msgstr "حدد خوارزمية الجدولة المستخدمة"
 
 msgid "Specify the username to be used for database health checks."
-msgstr "حدد اسم المستخدم المستخدم للفحوص الصحية لقاعدة البيانات."
+msgstr "حدد اسم المستخدم الذي يُستخدم للفحوص الصحية لقاعدة البيانات."
 
 msgid "Specify the value for the URL parameter."
 msgstr "حدد القيمة لمعامل الرابط."
@@ -38023,7 +38023,7 @@ msgid "The username to login to the SSH server."
 msgstr "اسم المستخدم لتسجيل الدخول إلى خادم SSH."
 
 msgid "The username to use for SMTP authentication."
-msgstr "اسم المستخدم المستخدم لمصادقة SMTP."
+msgstr "اسم المستخدم الذي يُستخدم لمصادقة SMTP."
 
 msgid ""
 "The value in this field is sent as the DHCP client identifier and hostname "

@@ -1,0 +1,143 @@
+{
+ "_readme": "The terms GLOSSARY.md settled, as tools/check-terms.py holds every translation to them: each rule names a rejected wording (reject, a regular expression over the Arabic) and, where the wording is wrong only for one English word, that word (msgid, a regular expression over the English, case ignored), and an English word that lets the wording stand (msgid_not: إضافة where the English says add). bad and good are one string each way, which tools/test-check-terms.py feeds the check. The check also refuses one word written twice in a row, unless the word after the two is in doubled_ok_before (وشرطات وشرطات سفلية: dashes and underscores), and quotes written \"...\" or '...' around Arabic prose, which are «...» (GLOSSARY.md).",
+ "rules": [
+  {
+   "name": "firewall",
+   "why": "Firewall is جدار الحماية (GLOSSARY.md)",
+   "msgid": null,
+   "reject": "جدار\\S* (ال)?ناري|جدران نارية|الجدران النارية",
+   "sample_id": "Firewall rules",
+   "bad": "قواعد الجدار الناري",
+   "good": "قواعد جدار الحماية"
+  },
+  {
+   "name": "plugin",
+   "why": "Plugin is المكوّن الإضافي, plural المكونات الإضافية; إضافة stays where it means adding",
+   "msgid": "plug-?ins?\\b",
+   "reject": "(^|[\\s«(،:])(ال|لل|وال|بال|و)?إضاف(ة|ات|ته|تها|اته|اتها)($|[\\s».،:)])",
+   "sample_id": "The plugin is installed.",
+   "bad": "الإضافة مثبّتة.",
+   "good": "المكوّن الإضافي مثبّت.",
+   "msgid_not": "\\badd(s|ed|ing|itions?)?\\b"
+  },
+  {
+   "name": "switch",
+   "why": "Switch is المبدّل; السويتش is not Arabic",
+   "msgid": null,
+   "reject": "سويتش",
+   "sample_id": "Switch chip",
+   "bad": "شريحة السويتش",
+   "good": "شريحة المبدّل"
+  },
+  {
+   "name": "switch-adapter",
+   "why": "Switch is المبدّل; المحوّل is an adapter",
+   "msgid": "\\bswitch(es)?\\b",
+   "reject": "محو[ّ]?ل",
+   "sample_id": "Switch ports",
+   "bad": "منافذ المحوّل",
+   "good": "منافذ المبدّل"
+  },
+  {
+   "name": "chip",
+   "why": "Chip is الشريحة",
+   "msgid": null,
+   "reject": "رقاق[ةت]|رقائق",
+   "sample_id": "Crypto chip",
+   "bad": "رقاقة التشفير",
+   "good": "شريحة التشفير"
+  },
+  {
+   "name": "captive-portal",
+   "why": "Captive Portal is بوابة الدخول, as the menu says",
+   "msgid": null,
+   "reject": "بوابة\\S* (ال)?مقيدة",
+   "sample_id": "Captive Portal zone",
+   "bad": "منطقة البوابة المقيدة",
+   "good": "منطقة بوابة الدخول"
+  },
+  {
+   "name": "queue",
+   "why": "Queue is الطابور, plural الطوابير",
+   "msgid": "\\bqueue",
+   "reject": "قوائم الانتظار|قائمة الانتظار|قائمة انتظار",
+   "sample_id": "Queue length",
+   "bad": "طول قائمة الانتظار",
+   "good": "طول الطابور"
+  },
+  {
+   "name": "console",
+   "why": "Console is وحدة التحكم",
+   "msgid": null,
+   "reject": "كونسول",
+   "sample_id": "Serial console",
+   "bad": "الكونسول التسلسلي",
+   "good": "وحدة التحكم التسلسلية"
+  },
+  {
+   "name": "driver",
+   "why": "Driver is المشغّل",
+   "msgid": "\\bdrivers?\\b",
+   "reject": "برنامج التشغيل|برامج التشغيل|برنامج تشغيل|(^|\\s)(ال)?تعريفات?($|\\s)",
+   "sample_id": "Driver loaded",
+   "bad": "تم تحميل برنامج التشغيل",
+   "good": "حُمّل المشغّل"
+  },
+  {
+   "name": "throughput",
+   "why": "Throughput is معدّل النقل",
+   "msgid": "throughput",
+   "reject": "إنتاجية",
+   "sample_id": "Throughput",
+   "bad": "الإنتاجية",
+   "good": "معدّل النقل"
+  },
+  {
+   "name": "failover",
+   "why": "Failover is تجاوز الفشل",
+   "msgid": "fail-?over",
+   "reject": "التعافي|تبديل عند الفشل",
+   "sample_id": "Failover group",
+   "bad": "مجموعة التعافي",
+   "good": "مجموعة تجاوز الفشل"
+  },
+  {
+   "name": "authorities",
+   "why": "Certificate Authority is المرجع المصدق, plural المراجع المصدقة",
+   "msgid": "authorit(y|ies)",
+   "reject": "(^|\\s|«)(ال|لل)?جه(ة|ات)($|\\s|»)",
+   "sample_id": "Authorities",
+   "bad": "الجهات",
+   "good": "المراجع المصدقة"
+  },
+  {
+   "name": "allow-block-list",
+   "why": "Whitelist and blacklist are قائمة السماح and قائمة الحظر",
+   "msgid": null,
+   "reject": "القائمة (السوداء|البيضاء)|القوائم (السوداء|البيضاء)",
+   "sample_id": "Blacklist",
+   "bad": "القائمة السوداء",
+   "good": "قائمة الحظر"
+  },
+  {
+   "name": "tanween",
+   "why": "the fathatan sits on the letter before its alef: فورًا, not فوراً",
+   "msgid": null,
+   "reject": "[ء-ي]ّ?اً",
+   "sample_id": "Apply now",
+   "bad": "طبّق فوراً",
+   "good": "طبّق فورًا"
+  }
+ ],
+ "doubled_ok_before": [
+  "سفلية",
+  "السفلية",
+  "مائلة",
+  "المائلة"
+ ],
+ "quote_sample": {
+  "bad": "يرجى النقر على \"حساب\".",
+  "good": "يرجى النقر على «حساب».",
+  "kept": "مثل: \"^prefix-([A-Za-z0-9]*)$\" يطابق البادئة."
+ }
+}

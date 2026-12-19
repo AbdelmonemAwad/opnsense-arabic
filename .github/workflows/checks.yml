@@ -67,6 +67,14 @@ jobs:
           fi
           echo "the compiled catalogue matches its source"
 
+      # GLOSSARY.md settles which Arabic word a term takes; i18n/rejected-terms.json lists the
+      # wordings each choice replaced. A translation that brings one back, writes a word twice
+      # in a row or quotes Arabic prose with "..." is refused, named by its line.
+      - name: The Arabic keeps the terms of GLOSSARY.md
+        run: |
+          python3 tools/test-check-terms.py
+          python3 tools/check-terms.py ar_SA.po
+
       - name: Nothing left untranslated without saying so
         run: |
           total=$(msgfmt --statistics -o /dev/null ar_SA.po 2>&1 || true)
