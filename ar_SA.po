@@ -1487,8 +1487,8 @@ msgid ""
 "                      You can enable or disable the blacklist list.%s\n"
 "                      The active blacklists will be merged with the settings under %sForward Proxy -> Access Control List%s."
 msgstr ""
-"أضف عنصرًا إلى الجدول لجلب acl بعيدة للقائمة السوداء.%s\n"
-"                      يمكنك تفعيل قائمة قائمة الحظر أو تعطيلها.%s\n"
+"أضف عنصرًا إلى الجدول لجلب acl بعيدة لقائمة الحظر.%s\n"
+"                      يمكنك تفعيل قائمة الحظر أو تعطيلها.%s\n"
 "                      ستُدمج قوائم الحظر النشطة مع الإعدادات في %sForward Proxy -> Access Control List%s."
 
 msgid "Add associated filter rule"
@@ -1846,7 +1846,7 @@ msgid ""
 msgstr "لا يمكن ضبط عنوان (أحادي البث) إلا لنفس عائلة البروتوكول."
 
 msgid "An IPv4 destination for this relay is already set."
-msgstr "تم تعيين وجهة IPv4 لهذا الترحيل بالفعل."
+msgstr "تم تعيين وجهة IPv4 لهذا المُرحِّل بالفعل."
 
 msgid ""
 "An IPv4 protocol was selected, but the selected interface has no IPv4 "
@@ -1854,7 +1854,7 @@ msgid ""
 msgstr "تم اختيار بروتوكول IPv4، لكن الواجهة المحددة ليس لها عنوان IPv4."
 
 msgid "An IPv6 destination for this relay is already set."
-msgstr "تم تعيين وجهة IPv6 لهذا الترحيل بالفعل."
+msgstr "تم تعيين وجهة IPv6 لهذا المُرحِّل بالفعل."
 
 msgid ""
 "An IPv6 protocol was selected, but the selected interface has no IPv6 "
@@ -2372,7 +2372,7 @@ msgid ""
 msgstr ""
 "افتراضيًا تُعرض عقود إيجار DHCPv6 بتوقيت UTC. بتحديد هذا المربع ستُعرض مدة "
 "عقود إيجار DHCPv6 بالتوقيت المحلي وفق المنطقة الزمنية المختارة. سيُطبَّق ذلك"
-" على مدة عقود الإيجار إيجار لكل واجهات DHCPv6."
+" على مدة عقود الإيجار لكل واجهات DHCPv6."
 
 msgid ""
 "By default NTP will listen for all supported NMEA sentences. Here one or "
@@ -5833,7 +5833,7 @@ msgid "Forward Zones"
 msgstr "مناطق التحويل"
 
 msgid "Forwarder IPs"
-msgstr "عناوين IP للخوادم إعادة توجيه"
+msgstr "عناوين IP لخوادم إعادة التوجيه"
 
 msgid "Forwarders"
 msgstr "خوادم إعادة التوجيه"
@@ -5863,23 +5863,23 @@ msgid "Fudge time"
 msgstr "وقت التعديل (fudge)"
 
 msgid "Fudge time 1 (seconds)"
-msgstr "وقت التصحيح 1 (بالثواني)"
+msgstr "وقت التعديل 1 (بالثواني)"
 
 msgid ""
 "Fudge time 1 is used to specify the GPS PPS signal offset (default: 0.0)."
-msgstr "يُستخدم وقت التصحيح 1 لتحديد إزاحة إشارة GPS PPS (الافتراضي: 0.0)."
+msgstr "يُستخدم وقت التعديل 1 لتحديد إزاحة إشارة GPS PPS (الافتراضي: 0.0)."
 
 msgid "Fudge time 2 (seconds)"
-msgstr "وقت التصحيح 2 (بالثواني)"
+msgstr "وقت التعديل 2 (بالثواني)"
 
 msgid "Fudge time 2 is used to specify the GPS time offset (default: 0.0)."
-msgstr "يُستخدم وقت التصحيح 2 لتحديد إزاحة وقت GPS (الافتراضي: 0.0)."
+msgstr "يُستخدم وقت التعديل 2 لتحديد إزاحة وقت GPS (الافتراضي: 0.0)."
 
 msgid ""
 "Fudge time is used to specify the PPS signal offset from the actual second "
 "such as the transmission delay between the transmitter and the receiver."
 msgstr ""
-"يُستخدم وقت التصحيح لتحديد إزاحة إشارة PPS عن الثانية الفعلية، مثل تأخير "
+"يُستخدم وقت التعديل لتحديد إزاحة إشارة PPS عن الثانية الفعلية، مثل تأخير "
 "الإرسال بين المُرسل والمستقبل."
 
 msgid "Fully qualified hostname of the host to be updated."
@@ -6537,7 +6537,7 @@ msgid ""
 "services with lease registration enabled."
 msgstr ""
 "إذا لم يُحدد عنوان IP أعلاه، فلن يكون اسم المضيف مرئيًا لخدمات DNS التي "
-"فُعّل فيها تسجيل عقود الإيجار إيجار."
+"فُعّل فيها تسجيل عقود الإيجار."
 
 msgid ""
 "If no IPv4 address is given, one will be dynamically allocated from the "
@@ -7071,7 +7071,7 @@ msgstr "شهادة X509 المقدمة غير صالحة"
 
 #, php-format
 msgid "Invalid X509 certificate provided : %s"
-msgstr "شهادة X509 المقدمة غير صالحة : %s"
+msgstr "شهادة X509 المقدمة غير صالحة: %s"
 
 msgid "Invalid argument for DPD action."
 msgstr "معامل غير صالح لإجراء DPD."
@@ -7470,7 +7470,7 @@ msgstr ""
 "اتركه فارغًا للتعطيل. أدخل عنوان IP لواجهة الجهاز الآخر. يجب أن يستخدم "
 "الجهازان CARP. تحدد قيمة advskew للواجهة ما إذا كانت عملية DHCPd أساسية أو "
 "ثانوية. تأكد من أن advskew لأحد الجهازين أقل من 20 (وللآخر أكبر من 20). لاحظ"
-" أن تغيير هذه القيمة سيحذف قاعدة بيانات عقود الإيجار إيجار الحالية!"
+" أن تغيير هذه القيمة سيحذف قاعدة بيانات عقود الإيجار الحالية!"
 
 msgid ""
 "Leave blank to use default (128) which should be fine for most cases. Enter "
@@ -7608,7 +7608,7 @@ msgid "Linked user"
 msgstr "المستخدم المرتبط"
 
 msgid "Linkstate"
-msgstr "حالة الرابط"
+msgstr "حالة الارتباط"
 
 msgid "List validation error."
 msgstr "خطأ في التحقق من القائمة."
@@ -8087,7 +8087,7 @@ msgid ""
 "More detailed information about lease requirements and requests can be found"
 " in the %sFreeBSD Manual%s."
 msgstr ""
-"يمكن العثور على معلومات أكثر تفصيلًا حول متطلبات عقود الإيجار إيجار وطلباتها"
+"يمكن العثور على معلومات أكثر تفصيلًا حول متطلبات عقود الإيجار وطلباتها"
 " في %sدليل FreeBSD%s."
 
 msgid "Move Error"
@@ -10886,7 +10886,7 @@ msgid "Save and Force Update"
 msgstr "الحفظ وفرض التحديث"
 
 msgid "Save as :"
-msgstr "حفظ باسم :"
+msgstr "حفظ باسم:"
 
 msgid "Save filters template"
 msgstr "حفظ قالب المرشحات"
@@ -11359,7 +11359,7 @@ msgid ""
 "Set priority for low latency and acknowledgements must be an integer between"
 " 0 and 7."
 msgstr ""
-"يجب أن تكون الأولوية للتأخير المنخفض وإشعارات الاستلام عددًا صحيحًا بين 0 "
+"يجب أن تكون الأولوية لزمن الانتقال المنخفض وإشعارات الاستلام عددًا صحيحًا بين 0 "
 "و7."
 
 msgid ""
@@ -11937,7 +11937,7 @@ msgid "Start this redirect"
 msgstr "تشغيل إعادة التوجيه هذه"
 
 msgid "Start this relay"
-msgstr "تشغيل هذا الترحيل"
+msgstr "تشغيل هذا المُرحِّل"
 
 msgid "Start this table"
 msgstr "تشغيل هذا الجدول"
@@ -12052,7 +12052,7 @@ msgid "Stop this redirect"
 msgstr "إيقاف إعادة التوجيه هذه"
 
 msgid "Stop this relay"
-msgstr "إيقاف هذا الترحيل"
+msgstr "إيقاف هذا المُرحِّل"
 
 msgid "Stop this table"
 msgstr "إيقاف هذا الجدول"
@@ -13887,7 +13887,7 @@ msgid ""
 "This is useful for rejecting leases from cable modems that offer private IPs"
 " when they lose upstream sync."
 msgstr ""
-"هذا مفيد لرفض عقود الإيجار إيجار من مودمات الكابل التي تعرض عناوين IP خاصة "
+"هذا مفيد لرفض عقود الإيجار من مودمات الكابل التي تعرض عناوين IP خاصة "
 "عند فقدان المزامنة مع الشبكة العليا."
 
 msgid "This is usually"
@@ -14010,8 +14010,7 @@ msgid ""
 "frame. It is not necessary to disable this for connections that are not "
 "multi-link."
 msgstr ""
-"هذا الخيار ذو معنى فقط إذا تم التفاوض على multi-link PPP. يمنع ترويسات أجزاء"
-" multi-link الأقصر، مما يوفّر بايتين في كل إطار. لا حاجة لتعطيله للاتصالات "
+"هذا الخيار ذو معنى فقط إذا تم التفاوض على multi-link PPP. يفرض ترويسات أقصر لأجزاء multi-link، مما يوفّر بايتين في كل إطار. لا حاجة لتعطيله للاتصالات "
 "غير multi-link."
 
 msgid ""
@@ -17223,7 +17222,7 @@ msgid ""
 "        "
 msgstr ""
 "\n"
-"            تفعيل الاستخدام الهجومي لذاكرة DNSSEC المُتحقَّق منها وفق RFC8198. يساعد في تقليل معدل الاستعلامات نحو الأهداف لكنه قد يؤدي إلى استجابات سلبية خاطئة إذا كانت هناك أخطاء في إعداد المنطقة.\n"
+"            تفعيل الاستخدام الاستباقي للذاكرة المؤقتة المُتحقَّق منها بـ DNSSEC وفق RFC8198. يساعد في تقليل معدل الاستعلامات نحو الأهداف لكنه قد يؤدي إلى استجابات سلبية خاطئة إذا كانت هناك أخطاء في إعداد المنطقة.\n"
 "        "
 
 msgid ""
@@ -19462,7 +19461,7 @@ msgid "Add supplement-attribute(s)"
 msgstr "إضافة سمة (سمات) تكميلية"
 
 msgid "Add supplement-vendor-attribute(s)"
-msgstr "إضافة سمة (سمات) مورّد تكميلية"
+msgstr "إضافة سمة (سمات) المورّد تكميلية"
 
 msgid ""
 "Add the HA Proxy Protocol header. Either version 1 or 2 can be chosen. The "
@@ -19517,7 +19516,7 @@ msgid "Add userlist"
 msgstr "إضافة قائمة مستخدمين"
 
 msgid "Add vendor-attribute(s)"
-msgstr "إضافة سمة (سمات) مورّد"
+msgstr "إضافة سمة (سمات) المورّد"
 
 msgid "Additional exceptions for TLD rules."
 msgstr "استثناءات إضافية لقواعد TLD."
@@ -19693,7 +19692,7 @@ msgid ""
 "have wrong SPF records or are on multiple blacklists."
 msgstr ""
 "كل نطاقات المرسلين المدرجة هنا تُضاف إلى قائمة السماح، بغض النظر عن أخطاء "
-"سجلات SPF أو وجودها في عدة قوائم سوداء."
+"سجلات SPF أو وجودها في عدة قوائم حظر."
 
 msgid "All-Inkl.com domain API"
 msgstr "واجهة API للنطاقات من All-Inkl.com"
@@ -20609,7 +20608,7 @@ msgid "Brief description for reference."
 msgstr "وصف مختصر للرجوع إليه."
 
 msgid "Brief description of this udp relay"
-msgstr "وصف مختصر لترحيل udp هذا"
+msgstr "وصف مختصر لمُرحِّل udp هذا"
 
 msgid "Briefly description of this ftp proxy"
 msgstr "وصف مختصر لوكيل ftp هذا"
@@ -21229,7 +21228,7 @@ msgid ""
 "protocols."
 msgstr ""
 "اختر كيفية تتبّع HAProxy لربط المستخدم بالخادم. الاستمرارية عبر Stick-table "
-"تعمل مع كل البروتوكولات لكنها معطوبة في أوضاع العمليات والخيوط المتعددة. "
+"تعمل مع كل البروتوكولات لكنها لا تعمل بشكل صحيح في أوضاع العمليات والخيوط المتعددة. "
 "الاستمرارية المعتمدة على ملفات تعريف الارتباط تعمل فقط مع بروتوكولي "
 "HTTP/HTTPS."
 
@@ -21339,7 +21338,7 @@ msgstr ""
 "شهادة."
 
 msgid "Choose the members that will be used for the link aggregation"
-msgstr "اختر الأعضاء الذين سيُستخدمون لتجميع الروابط"
+msgstr "اختر الأعضاء التي ستُستخدم لتجميع الروابط"
 
 msgid "Choose the type of client. Default Radius-clients use UDP."
 msgstr "اختر نوع العميل. عملاء Radius الافتراضيون يستخدمون UDP."
@@ -22524,13 +22523,13 @@ msgid ""
 "Defines how long the addresses (leases) given out by the server are valid "
 "(in seconds)"
 msgstr ""
-"يحدد مدة صلاحية العناوين (عقود الإيجار إيجار) التي يوزعها الخادم (بالثواني)"
+"يحدد مدة صلاحية العناوين (عقود الإيجار) التي يوزعها الخادم (بالثواني)"
 
 msgid ""
 "Defines how long the addresses (leases) given out by the server are valid "
 "(in seconds). Set 0 for infinite."
 msgstr ""
-"يحدد مدة صلاحية العناوين (عقود الإيجار إيجار) التي يوزعها الخادم (بالثواني)."
+"يحدد مدة صلاحية العناوين (عقود الإيجار) التي يوزعها الخادم (بالثواني)."
 " اضبطها على 0 لمدة غير محدودة."
 
 msgid ""
@@ -24254,7 +24253,7 @@ msgid ""
 "should be preferred."
 msgstr ""
 "تفعيل أو تعطيل التخزين المؤقت لتحديثات Windows. هذا منطقي إذا لم يكن لديك "
-"خادم WSUS. إذا أمكنك إعداد خادم WSUS فيُفضَّل هذا الحل."
+"خادم WSUS. وإذا أمكنك إعداد خادم WSUS فهو الحل المفضَّل."
 
 msgid ""
 "Enable or disable the caching of packages for linux distributions. This "
@@ -24313,13 +24312,13 @@ msgid "Enable or disable this ftp proxy."
 msgstr "تفعيل أو تعطيل وكيل ftp هذا."
 
 msgid "Enable or disable this relay."
-msgstr "تفعيل أو تعطيل هذا الترحيل."
+msgstr "تفعيل أو تعطيل هذا المُرحِّل."
 
 msgid "Enable or disable this server."
 msgstr "تفعيل أو تعطيل هذا الخادم."
 
 msgid "Enable or disable this udp relay."
-msgstr "تفعيل أو تعطيل ترحيل udp هذا."
+msgstr "تفعيل أو تعطيل مُرحِّل udp هذا."
 
 msgid "Enable or disable traffic management."
 msgstr "تفعيل أو تعطيل إدارة حركة المرور."
@@ -28761,7 +28760,7 @@ msgid ""
 "lots of memory in the Dnsmasq process."
 msgstr ""
 "يقصر Dnsmasq على الحد الأقصى المحدد لعدد عقود إيجار DHCP. هذا الحد لمنع "
-"هجمات حجب الخدمة من مضيفين ينشئون آلاف عقود الإيجار إيجار ويستهلكون كثيرًا "
+"هجمات حجب الخدمة من مضيفين ينشئون آلاف عقود الإيجار ويستهلكون كثيرًا "
 "من الذاكرة في عملية Dnsmasq."
 
 msgid ""
@@ -30188,7 +30187,7 @@ msgid "Modify attribute(s)"
 msgstr "تعديل سمة (سمات)"
 
 msgid "Modify vendor-attribute(s)"
-msgstr "تعديل سمة (سمات) مورّد"
+msgstr "تعديل سمة (سمات) المورّد"
 
 msgid "Modules"
 msgstr "الوحدات"
@@ -32628,7 +32627,7 @@ msgid "Remove the HTTP header field with the specified name."
 msgstr "إزالة حقل ترويسة HTTP بالاسم المحدد."
 
 msgid "Remove vendor-attribute(s)"
-msgstr "إزالة سمة (سمات) مورّد"
+msgstr "إزالة سمة (سمات) المورّد"
 
 msgid "Renewal Interval"
 msgstr "فاصل التجديد"
@@ -33546,7 +33545,7 @@ msgstr "اختر كل الواجهات لتفعيل NetFlow عليها."
 
 msgid "Select allocator method to use when offering leases to clients."
 msgstr ""
-"اختر طريقة المُخصِّص المستخدمة عند عرض عقود الإيجار إيجار على العملاء."
+"اختر طريقة المُخصِّص المستخدمة عند عرض عقود الإيجار على العملاء."
 
 msgid ""
 "Select allocator method to use when offering prefix delegations to clients"
@@ -35504,7 +35503,7 @@ msgid ""
 "health monitors and real servers."
 msgstr ""
 "يعيّن الفاصل (بالميلي ثانية) لتشغيل الفحوص الصحية على كل الخوادم المُعدّة. "
-"لهذا الإعداد الأولية على القيم الافتراضية في مراقبي الصحة والخوادم الحقيقية."
+"لهذا الإعداد الأولوية على القيم الافتراضية في مراقبي الصحة والخوادم الحقيقية."
 
 msgid ""
 "Sets the interval (in milliseconds) for running health checks on the server "
@@ -40294,7 +40293,7 @@ msgid ""
 msgstr ""
 "عند الوصول إلى هذا العدد من إدخالات الحالات، تصبح كل قيم المهلات صفرًا، "
 "فتُحذف كل الحالات فورًا. تُستخدم هذه القيمة لتحديد معامل التحجيم، ولا ينبغي "
-"الوصول إليها فعليًا (اضبط حدًا أدنى للحالات)."
+"الوصول إليها فعليًا (اضبط حدًّا للحالات أقل من هذه القيمة)."
 
 msgid "When selected, metrics will have the RETAIN flag set."
 msgstr "عند التحديد، سيُعيَّن علم RETAIN للمقاييس."
@@ -40544,7 +40543,7 @@ msgstr ""
 "\"\\test.gif\""
 
 msgid "Whitelist vendor-attribute(s)"
-msgstr "سمة (سمات) مورّد في قائمة السماح"
+msgstr "سمة (سمات) المورّد في قائمة السماح"
 
 msgid "Whitelist-mode"
 msgstr "وضع قائمة السماح"
@@ -43470,7 +43469,7 @@ msgid "DNS Made Easy (digicert)"
 msgstr "DNS Made Easy (digicert)"
 
 msgid "DNS over TLS"
-msgstr "DNS over TLS"
+msgstr "DNS عبر TLS"
 
 msgid "DNS-O-Matic"
 msgstr "DNS-O-Matic"
@@ -44022,7 +44021,7 @@ msgid "Four (Client+3xIntermediate+Server)"
 msgstr "أربعة (عميل + 3 وسطاء + خادم)"
 
 msgid "Free Lease Queue Allocator"
-msgstr "مُخصِّص قائمة عقود الإيجار إيجار الحرة"
+msgstr "مُخصِّص قائمة عقود الإيجار الحرة"
 
 msgid "FreeRADIUS"
 msgstr "FreeRADIUS"
@@ -45198,7 +45197,7 @@ msgid "OPTIONS"
 msgstr "OPTIONS"
 
 msgid "OPTIONS [default]"
-msgstr "OPTIONS [default]"
+msgstr "OPTIONS [افتراضي]"
 
 msgid "OR"
 msgstr "أو"
@@ -46377,7 +46376,7 @@ msgid "Related server not found"
 msgstr "الخادم المرتبط غير موجود"
 
 msgid "Related subnet not found"
-msgstr "الشبكة الفرعية المرتبط غير موجود"
+msgstr "الشبكة الفرعية المرتبطة غير موجودة"
 
 msgid "Related template not found"
 msgstr "القالب المرتبط غير موجود"
@@ -47888,7 +47887,7 @@ msgid "URL (IPs)"
 msgstr "رابط URL (عناوين IP)"
 
 msgid "URL Matches"
-msgstr "URL Matches"
+msgstr "الرابط يطابق"
 
 msgid "URL Table (IPs)"
 msgstr "جدول URL (عناوين IP)"
@@ -47900,7 +47899,7 @@ msgid "URL has to start with http:// or https://"
 msgstr "يجب أن يبدأ الرابط بـ http:// أو https://"
 
 msgid "URL parameter contains"
-msgstr "URL parameter contains"
+msgstr "معامل الرابط يحتوي"
 
 msgid "USB"
 msgstr "USB"
@@ -48343,7 +48342,7 @@ msgid "[hagezi] Multi PRO - Extended protection"
 msgstr "[hagezi] Multi PRO - حماية موسّعة"
 
 msgid "[hagezi] Multi PRO mini "
-msgstr "[hagezi] Multi PRO mini  "
+msgstr "[hagezi] Multi PRO mini "
 
 msgid "[hagezi] Multi PRO++ - Maximum protection"
 msgstr "[hagezi] Multi PRO++ - أقصى حماية"
@@ -48985,7 +48984,7 @@ msgid "hpHosts PUP"
 msgstr "hpHosts PUP"
 
 msgid "http-keep-alive [default]"
-msgstr "http-keep-alive [default]"
+msgstr "http-keep-alive [افتراضي]"
 
 msgid "http-request allow"
 msgstr "http-request allow"
@@ -49198,7 +49197,7 @@ msgid "local0"
 msgstr "local0"
 
 msgid "local0 [default]"
-msgstr "local0 [default]"
+msgstr "local0 [افتراضي]"
 
 msgid "local1"
 msgstr "local1"
@@ -56028,8 +56027,7 @@ msgid ""
 "proscribes shorter multi-link fragment headers, saving two bytes on every "
 "frame. "
 msgstr ""
-"لا يكون لهذا الخيار معنى إلا إذا جرى التفاوض على PPP متعدد الارتباطات. يمنع "
-"ترويسات أجزاء متعدد الارتباطات الأقصر، مما يوفر بايتين في كل إطار. "
+"لا يكون لهذا الخيار معنى إلا إذا جرى التفاوض على PPP متعدد الارتباطات. يفرض ترويسات أقصر لأجزاء PPP متعدد الارتباطات، مما يوفر بايتين في كل إطار. "
 
 #: usr/local/www/services_ntpd.php
 msgid ""
@@ -56220,7 +56218,7 @@ msgid ""
 "When syncookies are active, the firewall will answer each incoming TCP SYN "
 "with a syncookie SYN ACK for all state tracked connections "
 msgstr ""
-"عندما تكون ملفات syncookies نشطة، سيرد جدار الحماية على كل TCP SYN وارد بـ "
+"عندما تكون syncookies نشطة، سيرد جدار الحماية على كل TCP SYN وارد بـ "
 "SYN ACK من نوع syncookie لجميع الاتصالات المتتبَّعة الحالة "
 
 #: usr/local/www/system_advanced_misc.php
@@ -59339,7 +59337,7 @@ msgstr "التحكم"
 
 #: os-fanctl
 msgid "Watch only never writes to the chip at all: the fans stay under whatever law the firmware left them under, and this page fills with real readings. It is what a fresh installation runs, and on hardware nobody has measured it is all this plugin will do. The other two write a duty, and neither of them writes anything until the whole safety contract on the Fans tab is satisfied."
-msgstr "«المراقبة فقط» لا يكتب إلى الرقاقة أبدًا: تبقى المراوح على القانون الذي تركها البرنامج الثابت عليه، وتمتلئ هذه الصفحة بقراءات حقيقية. هو ما يعمل في كل تثبيت جديد، وعلى عتاد لم يقسه أحد هو كل ما سيفعله هذا المكوّن الإضافي. الوضعان الآخران يكتبان نسبة تشغيل، ولا يكتب أيّ منهما شيئًا حتى يتحقق عقد الأمان كله في تبويب المراوح."
+msgstr "«مراقَبة فقط» لا يكتب إلى الرقاقة أبدًا: تبقى المراوح على القانون الذي تركها البرنامج الثابت عليه، وتمتلئ هذه الصفحة بقراءات حقيقية. هو ما يعمل في كل تثبيت جديد، وعلى عتاد لم يقسه أحد هو كل ما سيفعله هذا المكوّن الإضافي. الوضعان الآخران يكتبان نسبة تشغيل، ولا يكتب أيّ منهما شيئًا حتى يتحقق عقد الأمان كله في تبويب المراوح."
 
 #: os-fanctl
 msgid "Fans to control"
@@ -61410,11 +61408,11 @@ msgstr "قفصا SFP+ بسرعة 10G على المعالج المساعد"
 
 #: os-linkhealth
 msgid "The two cages on the coprocessor's own MAC (BGX2), 10G. Transceiver data comes from the 88X5113 PHY on the coprocessor side, which this host cannot read yet, so these report link and counters only."
-msgstr "القفصان على MAC المعالج المساعد نفسه (BGX2)، بسرعة 10G. بيانات وحدة الإرسال والاستقبال تأتي من PHY طراز 88X5113 على جانب المعالج المساعد ولا يستطيع هذا المضيف قراءتها بعد، لذا يُبلّغ هذان عن الوصلة والعدّادات فقط."
+msgstr "القفصان على MAC المعالج المساعد نفسه (BGX2)، بسرعة 10G. بيانات وحدة الإرسال والاستقبال تأتي من PHY طراز 88X5113 على جانب المعالج المساعد ولا يستطيع هذا المضيف قراءتها بعد، لذا يُبلّغ هذان عن الارتباط والعدّادات فقط."
 
 #: os-linkhealth
 msgid "The two cages on the coprocessor's own MAC (BGX2), 10G. Their modules are read on the coprocessor, and XGS: Transceivers shows what they report; here, link and counters."
-msgstr "القفصان على MAC المعالج المساعد نفسه (BGX2)، بسرعة 10G. تُقرأ وحداتهما على المعالج المساعد، وتعرض صفحة XGS: Transceivers ما تُبلّغ عنه؛ وهنا الوصلة والعدّادات."
+msgstr "القفصان على MAC المعالج المساعد نفسه (BGX2)، بسرعة 10G. تُقرأ وحداتهما على المعالج المساعد، وتعرض صفحة XGS: Transceivers ما تُبلّغ عنه؛ وهنا الارتباط والعدّادات."
 
 #: os-linkhealth
 msgid "The cage lights are the PHY's and nothing on the host drives them."
@@ -61426,7 +61424,7 @@ msgstr "الواجهة الأمامية، منافذ نحاسية 1G خلف ال
 
 #: os-linkhealth
 msgid "Eight RJ45s on the switch chip. Link state is the switch's; the counters are the driver's per port."
-msgstr "ثمانية منافذ RJ45 على رقاقة السويتش. حالة الوصلة من السويتش، والعدّادات من التعريف لكل منفذ."
+msgstr "ثمانية منافذ RJ45 على رقاقة السويتش. حالة الارتباط من السويتش، والعدّادات من التعريف لكل منفذ."
 
 #: os-linkhealth
 msgid "The panel LEDs are driven by the switch from the coprocessor; the host has no path to them."
@@ -61470,7 +61468,7 @@ msgstr "بطاقة الشبكة الجيجابت الخاصة بالمضيف، �
 
 #: os-linkhealth
 msgid "Eight RJ45s on the switch chip. Link state and media come from the coprocessor's network agent; the counters are the driver's per port."
-msgstr "ثمانية مقابس RJ45 على رقاقة المبدّل. حالة الوصلة والوسط تأتيان من وكيل الشبكة في المعالج المساعد، والعدّادات عدّادات التعريف لكل منفذ."
+msgstr "ثمانية مقابس RJ45 على رقاقة المبدّل. حالة الارتباط والوسط تأتيان من وكيل الشبكة في المعالج المساعد، والعدّادات عدّادات التعريف لكل منفذ."
 
 #: os-linkhealth
 msgid "faceplate, 1G copper on the coprocessor's own MACs"
@@ -68748,7 +68746,7 @@ msgstr "تسجيل ما يُحظر"
 
 #: os-appcontrol
 msgid "Log each packet the block rules drop, in Firewall: Log Files: Live View, under the rule's description: Application Control: block and the application's name. Off, they are counted on the Applications tab, not logged."
-msgstr "تسجيل كل حزمة تُسقطها قواعد الحظر في «جدار الحماية: ملفات السجل: العرض الحي»، تحت وصف القاعدة: Application Control: block واسم التطبيق. وعند الإطفاء تُعدّ في تبويب «التطبيقات» ولا تُسجَّل."
+msgstr "تسجيل كل حزمة تُسقطها قواعد الحظر في «جدار الحماية: ملفات السجل: العرض المباشر»، تحت وصف القاعدة: Application Control: block واسم التطبيق. وعند الإطفاء تُعدّ في تبويب «التطبيقات» ولا تُسجَّل."
 
 #: os-trafficpriority
 msgid "%s (a category)"
@@ -69076,7 +69074,7 @@ msgstr "%s هو الجدار الناري نفسه، لا جهاز يتصل عب
 
 #: os-appcontrol
 msgid "Inverted, any is no device: choose the devices to leave out."
-msgstr "عكس «أي» لا يترك أي جهاز: اختر الأجهزة المراد استثناؤها."
+msgstr "إذا عُكس «أي» فلا يشمل أي جهاز: اختر الأجهزة المراد استثناؤها."
 
 #: os-modsecurity
 msgid "%s and %s of another site would take the same requests: a host name belongs to one site."
@@ -71089,7 +71087,7 @@ msgstr "وجهة مذكورة مرتين."
 
 #: os-hotspotpolicy
 msgid "A pf tag, set by a zone's rules that carry a limit. Named in XGS: Settings, Never offloaded by a rule's tag, it makes os-xgs-npu keep those connections with the host, where their pipes apply: a connection the coprocessor takes over leaves its pipe behind. This plugin never changes XGS: Settings itself. Without os-xgs-npu it changes nothing. A letter first, then letters, digits, \"_\", \"-\" and \".\"; empty: none."
-msgstr "وسم pf تضعه قواعد المنطقة التي تحمل حدًّا. وإذا ذُكر في «XGS: الإعدادات»، في «لا تُفرَّغ أبدًا بوسم قاعدة»، جعل os-xgs-npu يُبقي تلك الاتصالات مع المضيف، حيث تسري قنواتها: فالاتصال الذي يتولاه المعالج المساعد يترك قناته خلفه. ولا يغيّر هذا المكوّن الإضافي «XGS: الإعدادات» بنفسه أبدًا. ودون os-xgs-npu لا يغيّر الوسم شيئًا. حرف أولًا، ثم حروف وأرقام و\"_\" و\"-\" و\".\"؛ فارغ: لا وسم."
+msgstr "وسم pf تضعه قواعد المنطقة التي تحمل حدًّا. وإذا ذُكر في «XGS: الإعدادات»، في «لا تُفرَّغ أبدًا: وسم قاعدة»، جعل os-xgs-npu يُبقي تلك الاتصالات مع المضيف، حيث تسري قنواتها: فالاتصال الذي يتولاه المعالج المساعد يترك قناته خلفه. ولا يغيّر هذا المكوّن الإضافي «XGS: الإعدادات» بنفسه أبدًا. ودون os-xgs-npu لا يغيّر الوسم شيئًا. حرف أولًا، ثم حروف وأرقام و\"_\" و\"-\" و\".\"؛ فارغ: لا وسم."
 
 #: os-hotspotpolicy
 msgid "A policy decides where its zone's logged-in clients may go past this firewall before your own firewall rules do, and blocks the rest past it; what they reach on the firewall itself, and what they send to their own segment's multicast and broadcast addresses, stay as your rules make them. pf decides a connection when it opens: Apply cuts each connection a policy's rules made that it no longer allows - a destination taken off, a limit set, changed or taken off - and, in a zone whose policy changed, its clients' connections past this firewall that its rules did not make; with os-xgs-npu, on the coprocessor first."
@@ -71326,11 +71324,11 @@ msgstr "لم يُسجَّل شيء: ضُبط في منطقتها «تعطيل ق
 
 #: os-hotspotpolicy
 msgid "os-xgs-npu is installed and XGS: Settings does not name the tag %s in Never offloaded by a rule's tag: a connection the coprocessor takes over leaves its limit behind. Name it there; this plugin never changes XGS: Settings."
-msgstr "os-xgs-npu مثبت، و«XGS: الإعدادات» لا تذكر الوسم %s في «لا تُفرَّغ أبدًا بوسم قاعدة»: فالاتصال الذي يتولاه المعالج المساعد يترك حدَّه خلفه. اذكره هناك؛ فهذا المكوّن الإضافي لا يغيّر «XGS: الإعدادات» أبدًا."
+msgstr "os-xgs-npu مثبت، و«XGS: الإعدادات» لا تذكر الوسم %s في «لا تُفرَّغ أبدًا: وسم قاعدة»: فالاتصال الذي يتولاه المعالج المساعد يترك حدَّه خلفه. اذكره هناك؛ فهذا المكوّن الإضافي لا يغيّر «XGS: الإعدادات» أبدًا."
 
 #: os-hotspotpolicy
 msgid "os-xgs-npu is installed: the connections of a zone with a limit carry the tag %s, which XGS: Settings names in Never offloaded by a rule's tag, so they stay with the host, where pf's pipes see them. In the lab on an XGS 3300 a download through a 20 Mbit/s limit kept to 19.4 Mbit/s; uploads are not measured yet."
-msgstr "os-xgs-npu مثبت: تحمل اتصالات المنطقة التي لها حدّ الوسم %s، الذي تذكره «XGS: الإعدادات» في «لا تُفرَّغ أبدًا بوسم قاعدة»، فتبقى مع المضيف، حيث تراها قنوات pf. في المختبر على XGS 3300 التزم تنزيلٌ عبر حدّ 20 Mbit/s بـ 19.4 Mbit/s؛ ولم يُقس الرفع بعد."
+msgstr "os-xgs-npu مثبت: تحمل اتصالات المنطقة التي لها حدّ الوسم %s، الذي تذكره «XGS: الإعدادات» في «لا تُفرَّغ أبدًا: وسم قاعدة»، فتبقى مع المضيف، حيث تراها قنوات pf. في المختبر على XGS 3300 التزم تنزيلٌ عبر حدّ 20 Mbit/s بـ 19.4 Mbit/s؛ ولم يُقس الرفع بعد."
 
 #: os-hotspotpolicy
 msgid "pf's rules could not be read: whether each policy is in force is not known."
@@ -71346,7 +71344,7 @@ msgstr "مناطق مفعّلة في بوابة الدخول (Captive Portal)"
 
 #: os-hotspotpolicy
 msgid "A pf tag, set by a zone's rules that carry a limit or are inspected. Named in XGS: Settings, Never offloaded by a rule's tag, it makes os-xgs-npu keep those connections with the host, where their pipes apply and Suricata sees them whole: a connection the coprocessor takes over leaves its pipe behind, and Suricata sees only how it starts. This plugin never changes XGS: Settings itself. Without os-xgs-npu it changes nothing. A letter first, then letters, digits, \"_\", \"-\" and \".\"; empty: none."
-msgstr "وسم pf تضعه قواعد المنطقة التي تحمل حدًّا أو التي تُفحص. وإذا ذُكر في «XGS: الإعدادات»، في «لا تُفرَّغ أبدًا بوسم قاعدة»، جعل os-xgs-npu يُبقي تلك الاتصالات مع المضيف، حيث تسري قنواتها ويراها Suricata كاملة: فالاتصال الذي يتولاه المعالج المساعد يترك قناته خلفه، ولا يرى Suricata منه إلا بدايته. ولا يغيّر هذا المكوّن الإضافي «XGS: الإعدادات» بنفسه أبدًا. ودون os-xgs-npu لا يغيّر الوسم شيئًا. حرف أولًا، ثم حروف وأرقام و\"_\" و\"-\" و\".\"؛ فارغ: لا وسم."
+msgstr "وسم pf تضعه قواعد المنطقة التي تحمل حدًّا أو التي تُفحص. وإذا ذُكر في «XGS: الإعدادات»، في «لا تُفرَّغ أبدًا: وسم قاعدة»، جعل os-xgs-npu يُبقي تلك الاتصالات مع المضيف، حيث تسري قنواتها ويراها Suricata كاملة: فالاتصال الذي يتولاه المعالج المساعد يترك قناته خلفه، ولا يرى Suricata منه إلا بدايته. ولا يغيّر هذا المكوّن الإضافي «XGS: الإعدادات» بنفسه أبدًا. ودون os-xgs-npu لا يغيّر الوسم شيئًا. حرف أولًا، ثم حروف وأرقام و\"_\" و\"-\" و\".\"؛ فارغ: لا وسم."
 
 #: os-hotspotpolicy
 msgid "A policy asks for inspection and Intrusion Detection is not on in Divert mode: pf's rules for its zone hand nothing to Suricata, so the zone is not inspected. Turn Intrusion Detection on in Services: Intrusion Detection: Administration with Divert (IPS) as its mode, then Apply here; this plugin never changes it."
@@ -71414,7 +71412,7 @@ msgstr "غير معروف: تعذّرت قراءة قواعد pf"
 
 #: os-hotspotpolicy
 msgid "os-xgs-npu is installed: Suricata sees only how a connection the coprocessor takes over starts - in the lab on an XGS 3300 its last alert came in a connection's first 10 seconds, on less than a tenth of its bytes. To inspect a zone whole, set a tag in Settings and name it in XGS: Settings, Never offloaded by a rule's tag; this plugin never changes XGS: Settings."
-msgstr "os-xgs-npu مثبت: لا يرى Suricata من الاتصال الذي يتولاه المعالج المساعد إلا بدايته - في المختبر على XGS 3300 جاء آخر تنبيه له في أول 10 ثوانٍ من الاتصال، على أقل من عُشر بايتاته. ولفحص منطقة كاملة، اضبط وسمًا في «الإعدادات» واذكره في «XGS: الإعدادات»، في «لا تُفرَّغ أبدًا بوسم قاعدة»؛ فهذا المكوّن الإضافي لا يغيّر «XGS: الإعدادات» أبدًا."
+msgstr "os-xgs-npu مثبت: لا يرى Suricata من الاتصال الذي يتولاه المعالج المساعد إلا بدايته - في المختبر على XGS 3300 جاء آخر تنبيه له في أول 10 ثوانٍ من الاتصال، على أقل من عُشر بايتاته. ولفحص منطقة كاملة، اضبط وسمًا في «الإعدادات» واذكره في «XGS: الإعدادات»، في «لا تُفرَّغ أبدًا: وسم قاعدة»؛ فهذا المكوّن الإضافي لا يغيّر «XGS: الإعدادات» أبدًا."
 
 #: os-hotspotpolicy
 msgid "waits: Intrusion Detection is not in Divert mode"
