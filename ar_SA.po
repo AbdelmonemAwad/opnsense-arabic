@@ -15363,7 +15363,7 @@ msgid ""
 "existing entry)."
 msgstr ""
 "عند إزالة شهادة من المكوّن الإضافي، فإن الشهادة في %sمخزن شهادات OPNsense%s "
-"%sلا تُزال%s، لأنها قد تظل مستخدمة من تطبيق أساسي أو إضافة أخرى. يجب إزالة "
+"%sلا تُزال%s، لأنها قد تظل مستخدمة من تطبيق أساسي أو مكوّن إضافي آخر. يجب إزالة "
 "الشهادات المتقادمة يدويًا من مخزن شهادات OPNsense. لاحظ أنه عند إنشاء شهادة "
 "جديدة بالاسم نفسه، ستُستورد شهادة جديدة إلى مخزن شهادات OPNsense (بدلًا من "
 "تحديث الإدخال الموجود)."
@@ -16978,7 +16978,7 @@ msgid ""
 "            "
 msgstr ""
 "\n"
-"                عدد خيوط العمّال. يُحجز عدد منها للمهام طويلة التشغيل في الوحدات والإضافات الداخلية، لذا تأكد من عدم ضبط هذه القيمة على رقم منخفض جدًا.\n"
+"                عدد خيوط العمّال. يُحجز عدد منها للمهام طويلة التشغيل في الوحدات الداخلية والمكونات الإضافية، لذا تأكد من عدم ضبط هذه القيمة على رقم منخفض جدًا.\n"
 "            "
 
 msgid ""
@@ -21548,8 +21548,7 @@ msgid ""
 "plugin will sleep for a random time within jitter before collecting. Input "
 "value are seconds."
 msgstr ""
-"يُستخدم تذبذب الجمع للمكوّن الإضافي تأخير عشوائي للجمع. ستنام كل إضافة لوقت "
-"عشوائي ضمن التذبذب قبل الجمع. القيمة المُدخلة بالثواني."
+"يُستخدم تذبذب الجمع لتأخير الجمع مدة عشوائية: ينتظر كل مكوّن إضافي مدة عشوائية ضمن التذبذب قبل الجمع. القيمة المُدخلة بالثواني."
 
 msgid ""
 "Collectors to enable, valid entries are \"gocollector\" and \"process\". If "
@@ -21639,7 +21638,7 @@ msgid "Configuration constraints"
 msgstr "قيود الإعدادات"
 
 msgid "Configuration management and plugins"
-msgstr "إدارة الإعدادات والإضافات"
+msgstr "إدارة الإعدادات والمكونات الإضافية"
 
 msgid "Configure DHCP server"
 msgstr "إعداد خادم DHCP"
@@ -23306,7 +23305,7 @@ msgid "Enable ACME"
 msgstr "تفعيل ACME"
 
 msgid "Enable ACME client plugin."
-msgstr "تفعيل إضافة عميل ACME."
+msgstr "تفعيل المكوّن الإضافي لعميل ACME."
 
 msgid "Enable AS-Override"
 msgstr "تفعيل AS-Override"
@@ -38539,7 +38538,7 @@ msgid ""
 "This specifies the maximum number of seconds that the NRPE daemon will allow"
 " plugins to finish executing before killing them off."
 msgstr ""
-"يحدد هذا أقصى عدد من الثواني تسمح فيه خدمة NRPE للإضافات بإنهاء التنفيذ قبل "
+"يحدد هذا أقصى عدد من الثواني تسمح فيه خدمة NRPE للمكونات الإضافية بإنهاء التنفيذ قبل "
 "إيقافها قسرًا."
 
 msgid ""
@@ -57771,7 +57770,7 @@ msgstr "تقارير المشاكل"
 
 #: os-xgs-npu
 msgid "What this appliance does when something goes wrong in the coprocessor's drivers, their kernel follower, an update, or one of the installed appliance plugins: it writes a report, takes every address, serial and name out of it, and files it as an issue in the repository of the part it belongs to, so it can be fixed. Manual, the default, keeps each one here until you press its Send. Automatic sends each report as it is found - a new one at once, a repeat at most once a day. Off looks for nothing. The reports below show exactly what is sent, and nobody needs a GitHub account: the project's relay files them."
-msgstr "ما يفعله هذا الجهاز حين يحدث خطأ في برامج تشغيل المعالج المساعد، أو في مُلاحِق النواة لها، أو في تحديث، أو في إحدى إضافات الجهاز المثبّتة: يكتب تقريراً، ويحذف منه كل عنوان ورقم تسلسلي واسم، ويسجّله Issue في مستودع الجزء الذي ينتمي إليه ليُصلَح. اليدوي، وهو الافتراضي، يُبقي كل تقرير هنا حتى تضغط «إرسال». التلقائي يرسل كل تقرير فور اكتشافه - الجديد فوراً، والمتكرر مرة في اليوم على الأكثر. الإيقاف لا يبحث عن شيء. التقارير أدناه تعرض ما يُرسل حرفياً، ولا يحتاج أحد إلى حساب GitHub: وسيط المشروع هو من يسجّلها."
+msgstr "ما يفعله هذا الجهاز حين يحدث خطأ في برامج تشغيل المعالج المساعد، أو في مُلاحِق النواة لها، أو في تحديث، أو في أحد المكونات الإضافية المثبّتة للجهاز: يكتب تقريراً، ويحذف منه كل عنوان ورقم تسلسلي واسم، ويسجّله Issue في مستودع الجزء الذي ينتمي إليه ليُصلَح. اليدوي، وهو الافتراضي، يُبقي كل تقرير هنا حتى تضغط «إرسال». التلقائي يرسل كل تقرير فور اكتشافه - الجديد فوراً، والمتكرر مرة في اليوم على الأكثر. الإيقاف لا يبحث عن شيء. التقارير أدناه تعرض ما يُرسل حرفياً، ولا يحتاج أحد إلى حساب GitHub: وسيط المشروع هو من يسجّلها."
 
 #: os-xgs-npu
 msgid "Sent through"
@@ -57971,7 +57970,7 @@ msgstr "سجل المثبّت"
 
 #: os-xgs-npu
 msgid "GitHub: the newest version whose checks passed. System: Firmware does not list this plugin, and nothing here reboots on its own."
-msgstr "GitHub: أحدث نسخة نجحت فحوصها. صفحة System: Firmware لا تعرض هذه الإضافة، ولا شيء هنا يعيد التشغيل من تلقاء نفسه."
+msgstr "GitHub: أحدث نسخة نجحت فحوصها. صفحة System: Firmware لا تعرض هذا المكوّن الإضافي، ولا شيء هنا يعيد التشغيل من تلقاء نفسه."
 
 #: os-xgs-npu
 msgid "Last update"
@@ -58255,7 +58254,7 @@ msgstr "تنزيل حزمة الدعم"
 
 #: os-xgs-npu
 msgid "One file with what somebody helping with this appliance needs: the coprocessor's state as these pages read it, the driver's counters, the boot messages, the plugin's lines from the system log and the network interfaces. Addresses, MACs, serial numbers, the host and domain names, e-mail addresses and keys are replaced before anything is written, and no configuration, password or certificate is in it. It is made now, kept nowhere on the appliance and sent nowhere: you decide whom to give it to."
-msgstr "ملف واحد فيه ما يحتاجه من يساعد في هذا الجهاز: حالة المعالج المساعد كما تقرؤها هذه الصفحات، وعدادات التعريف، ورسائل الإقلاع، وسطور الإضافة من سجل النظام، وواجهات الشبكة. تُستبدل العناوين وعناوين MAC والأرقام التسلسلية واسم المضيف والنطاق وعناوين البريد والمفاتيح قبل كتابة أي شيء، ولا يحتوي على أي إعداد أو كلمة مرور أو شهادة. يُصنع الآن، ولا يُحفظ على الجهاز، ولا يُرسل إلى أي جهة: أنت من يقرر لمن تعطيه."
+msgstr "ملف واحد فيه ما يحتاجه من يساعد في هذا الجهاز: حالة المعالج المساعد كما تقرؤها هذه الصفحات، وعدادات التعريف، ورسائل الإقلاع، وسطور المكوّن الإضافي من سجل النظام، وواجهات الشبكة. تُستبدل العناوين وعناوين MAC والأرقام التسلسلية واسم المضيف والنطاق وعناوين البريد والمفاتيح قبل كتابة أي شيء، ولا يحتوي على أي إعداد أو كلمة مرور أو شهادة. يُصنع الآن، ولا يُحفظ على الجهاز، ولا يُرسل إلى أي جهة: أنت من يقرر لمن تعطيه."
 
 #: os-xgs-npu
 msgid "Support bundle"
@@ -58447,7 +58446,7 @@ msgstr "النسخة المثبَّتة ليست على GitHub - بناء من �
 
 #: os-xgs-npu
 msgid "GitHub: the newest release. A release is made when a fix is ready, or when improvements have been gathered - not for every change. System: Firmware does not list this plugin, and nothing here reboots on its own."
-msgstr "GitHub: أحدث إصدار. يصدر الإصدار عند جاهزية إصلاح، أو عند تجمّع التحسينات - لا مع كل تغيير. صفحة النظام: البرامج الثابتة لا تعرض هذه الإضافة، ولا شيء هنا يعيد التشغيل من تلقاء نفسه."
+msgstr "GitHub: أحدث إصدار. يصدر الإصدار عند جاهزية إصلاح، أو عند تجمّع التحسينات - لا مع كل تغيير. صفحة النظام: البرامج الثابتة لا تعرض هذا المكوّن الإضافي، ولا شيء هنا يعيد التشغيل من تلقاء نفسه."
 
 #: os-xgs-npu
 msgid "Release"
@@ -58479,7 +58478,7 @@ msgstr "جارٍ فك حزمته"
 
 #: os-xgs-npu
 msgid "Installing the plugin, its pages and its boot hooks"
-msgstr "جارٍ تثبيت الإضافة وصفحاتها وخطّافات الإقلاع"
+msgstr "جارٍ تثبيت المكوّن الإضافي وصفحاته وخطّافات إقلاعه"
 
 #: os-xgs-npu
 msgid "Making the kernel sources ready for the build"
@@ -58915,7 +58914,7 @@ msgstr "عروض تُركت للمضيف"
 
 #: os-xgs-npu
 msgid "not a plugin name"
-msgstr "ليس اسم إضافة"
+msgstr "ليس اسم مكوّن إضافي"
 
 #: os-xgs-npu
 msgid "no release published"
@@ -58927,7 +58926,7 @@ msgstr "يجري التحديث..."
 
 #: os-xgs-npu
 msgid "None of the appliance plugins is installed."
-msgstr "لا شيء من إضافات الجهاز مثبّت."
+msgstr "لم يُثبَّت أيٌّ من المكونات الإضافية للجهاز."
 
 #: os-xgs-npu
 msgid "Last checked"
@@ -58935,11 +58934,11 @@ msgstr "آخر فحص"
 
 #: os-xgs-npu
 msgid "This installs the latest release of this plugin with the installer it carries. The web GUI restarts while it runs."
-msgstr "يثبّت هذا أحدث إصدار من هذه الإضافة بالمثبّت الذي يحمله. تُعاد واجهة الويب أثناء ذلك."
+msgstr "يثبّت هذا أحدث إصدار من هذا المكوّن الإضافي بالمثبّت الذي يحمله. تُعاد واجهة الويب أثناء ذلك."
 
 #: os-xgs-npu
 msgid "Plugin"
-msgstr "الإضافة"
+msgstr "المكوّن الإضافي"
 
 #: os-xgs-npu
 msgid "Latest release"
@@ -58947,7 +58946,7 @@ msgstr "أحدث إصدار"
 
 #: os-xgs-npu
 msgid "Each plugin follows the latest release of its own repository on GitHub and installs it with the installer that release carries. Nothing is installed on its own: a plugin is updated when Update is pressed here. Its installer restarts the web GUI, so this page may need a reload afterwards."
-msgstr "تتبع كل إضافة أحدث إصدار من مستودعها على GitHub وتثبّته بالمثبّت الذي يحمله ذلك الإصدار. لا يُثبَّت شيء من تلقاء نفسه: تُحدَّث الإضافة عند الضغط على «تحديث» هنا. يعيد مثبّتها تشغيل واجهة الويب، فقد تحتاج هذه الصفحة إلى إعادة تحميل بعد ذلك."
+msgstr "يتبع كل مكوّن إضافي أحدث إصدار من مستودعه على GitHub ويثبّته بالمثبّت الذي يحمله ذلك الإصدار. لا يُثبَّت شيء من تلقاء نفسه: يُحدَّث المكوّن الإضافي عند الضغط على «تحديث» هنا. يعيد مثبّته تشغيل واجهة الويب، فقد تحتاج هذه الصفحة إلى إعادة تحميل بعد ذلك."
 
 #: os-xgs-npu
 msgid "Project"
@@ -58975,7 +58974,7 @@ msgstr "التراخيص"
 
 #: os-xgs-npu
 msgid "OPNsense on Sophos XGS appliances. The appliance is two computers in one box: an x86 host, and a coprocessor that owns every front port. This project is the two FreeBSD drivers for that coprocessor - npuep for the ARMADA family (the XGS 136), octep for the OCTEON TX family (the XGS 3300) - and this plugin around them: the ports, connections and IPsec forwarded by the coprocessor itself, the transceivers, the problem reports and the updates."
-msgstr "‏OPNsense على أجهزة Sophos XGS. الجهاز حاسوبان في صندوق واحد: مضيف x86، ومعالج مساعد يملك كل المنافذ الأمامية. هذا المشروع هو مشغّلا FreeBSD لهذا المعالج المساعد - npuep لعائلة ARMADA ‏(XGS 136)، وoctep لعائلة OCTEON TX ‏(XGS 3300) - وهذه الإضافة حولهما: المنافذ، والاتصالات وIPsec التي يمرّرها المعالج المساعد بنفسه، ووحدات الإرسال والاستقبال، وتقارير المشكلات، والتحديثات."
+msgstr "‏OPNsense على أجهزة Sophos XGS. الجهاز حاسوبان في صندوق واحد: مضيف x86، ومعالج مساعد يملك كل المنافذ الأمامية. هذا المشروع هو مشغّلا FreeBSD لهذا المعالج المساعد - npuep لعائلة ARMADA ‏(XGS 136)، وoctep لعائلة OCTEON TX ‏(XGS 3300) - وهذا المكوّن الإضافي حولهما: المنافذ، والاتصالات وIPsec التي يمرّرها المعالج المساعد بنفسه، ووحدات الإرسال والاستقبال، وتقارير المشكلات، والتحديثات."
 
 #: os-xgs-npu
 msgid "Alpha. The main part of the work is done; what each appliance still lacks is listed, measured, on the parity page."
@@ -59007,7 +59006,7 @@ msgstr "من المؤلف نفسه"
 
 #: os-xgs-npu
 msgid "The appliance plugins this one works with: the Arabic translation and right-to-left layout of OPNsense, fan control, the front panel, link health, the network report and the XGS theme - each in its own repository, under Links."
-msgstr "إضافات الجهاز التي تعمل معها هذه الإضافة: الترجمة العربية لـ OPNsense واتجاهها من اليمين إلى اليسار، والتحكم بالمراوح، واللوحة الأمامية، وصحة الروابط، وتقرير الشبكة، وسمة XGS - كل منها في مستودعه، في تبويب الروابط."
+msgstr "المكونات الإضافية للجهاز التي يعمل معها هذا المكوّن الإضافي: الترجمة العربية لـ OPNsense واتجاهها من اليمين إلى اليسار، والتحكم بالمراوح، واللوحة الأمامية، وصحة الروابط، وتقرير الشبكة، وسمة XGS - كل منها في مستودعه، في تبويب الروابط."
 
 #: os-xgs-npu
 msgid "The site"
@@ -59031,7 +59030,7 @@ msgstr "المشكلات"
 
 #: os-xgs-npu
 msgid "The plugins"
-msgstr "الإضافات"
+msgstr "المكونات الإضافية"
 
 #: os-xgs-npu
 msgid "A question, an idea, an appliance not listed"
@@ -59115,7 +59114,7 @@ msgstr ": استخدمها بحرية، مع ذكر المؤلف والإشار�
 
 #: os-xgs-npu
 msgid "Each plugin"
-msgstr "كل إضافة"
+msgstr "كل مكوّن إضافي"
 
 #: os-xgs-npu
 msgid "Under the licence of its own repository."
@@ -61340,7 +61339,7 @@ msgstr "المقبس الخاص بـ {if} ينبض ضوء الحركة الآن:
 
 #: os-linkhealth
 msgid "The socket this plugin calls {label} is beating its activity light now: one second of traffic, one second of silence."
-msgstr "المقبس الذي تسمّيه هذه الإضافة {label} ينبض ضوء الحركة الآن: ثانية حركة، ثم ثانية صمت."
+msgstr "المقبس الذي يسمّيه هذا المكوّن الإضافي {label} ينبض ضوء الحركة الآن: ثانية حركة، ثم ثانية صمت."
 
 #: os-linkhealth
 msgid "Go and look at the front of the appliance, then answer for what you saw there. The traffic is deliberately small - about a quarter of a megabit - so the link carries it without noticing, but this is real traffic and it does reach the device at the other end."
@@ -62394,7 +62393,7 @@ msgstr "المكتوب على الزر"
 
 #: os-frontpanel
 msgid "Read the buttons beside the screen. Most panels of this kind are polled: the firewall asks whether a button is down, and a panel that is never asked answers nothing. Some send a byte of their own accord instead - the XGS 3300's does - and the plugin then reads the port itself. What each button does is set on the Buttons tab. The rotation runs on its timer either way, and nothing on the screen waits for a press."
-msgstr "قراءة الأزرار بجانب الشاشة. أغلب اللوحات من هذا النوع تُسأل: يسأل جدار الحماية هل زرٌّ مضغوط، واللوحة التي لا تُسأل لا تجيب بشيء. وبعضها يرسل بايتًا من تلقاء نفسه بدلًا من ذلك - ولوحة XGS 3300 منها - فتقرأ الإضافة المنفذ بنفسها. يُحدَّد عمل كل زر في تبويب الأزرار. والتناوب يعمل بمؤقِّته في الحالتين، ولا شيء على الشاشة ينتظر ضغطة."
+msgstr "قراءة الأزرار بجانب الشاشة. أغلب اللوحات من هذا النوع تُسأل: يسأل جدار الحماية هل زرٌّ مضغوط، واللوحة التي لا تُسأل لا تجيب بشيء. وبعضها يرسل بايتًا من تلقاء نفسه بدلًا من ذلك - ولوحة XGS 3300 منها - فيقرأ المكوّن الإضافي المنفذ بنفسه. يُحدَّد عمل كل زر في تبويب الأزرار. والتناوب يعمل بمؤقِّته في الحالتين، ولا شيء على الشاشة ينتظر ضغطة."
 
 #: os-frontpanel
 msgid "Reboot and shutdown from the panel"
@@ -62410,7 +62409,7 @@ msgstr "عرض شاشة واحدة"
 
 #: os-frontpanel
 msgid "The byte this key sends, as two hexadecimal digits. Only panels whose bridge sends a byte by itself have one - the XGS 3300 does - and the plugin then reads the port itself. Leave it empty to use the code the appliance table measured, or use Learn the codes to read it from the panel."
-msgstr "البايت الذي يرسله هذا الزر، برقمين ست عشريين. لا يوجد إلا في اللوحات التي يرسل جسرها بايتًا من تلقاء نفسه - ولوحة XGS 3300 منها - فتقرأ الإضافة المنفذ بنفسها. اتركه فارغًا لاستخدام الرمز المقيس في جدول الأجهزة، أو استخدم تعلُّم الرموز لقراءته من اللوحة."
+msgstr "البايت الذي يرسله هذا الزر، برقمين ست عشريين. لا يوجد إلا في اللوحات التي يرسل جسرها بايتًا من تلقاء نفسه - ولوحة XGS 3300 منها - فيقرأ المكوّن الإضافي المنفذ بنفسه. اتركه فارغًا لاستخدام الرمز المقيس في جدول الأجهزة، أو استخدم تعلُّم الرموز لقراءته من اللوحة."
 
 #: os-frontpanel
 msgid "The codes could not be learned."
@@ -62422,7 +62421,7 @@ msgstr "اسم الزر كما يذكره برنامج تشغيل اللوحة: 
 
 #: os-frontpanel
 msgid "The keys are not read by LCDd here. The bridge never answers LCDd's key request (FE 06) and sends a letter of its own accord instead, which LCDd would discard - so LCDd is told Keypad=no and the plugin reads the port itself."
-msgstr "لا يقرأ LCDd الأزرار هنا. الجسر لا يجيب أبدًا عن طلب LCDd للأزرار (FE 06) ويرسل حرفًا من تلقاء نفسه بدلًا من ذلك، وكان LCDd سيتجاهله - لذلك يُضبط LCDd على Keypad=no وتقرأ الإضافة المنفذ بنفسها."
+msgstr "لا يقرأ LCDd الأزرار هنا. الجسر لا يجيب أبدًا عن طلب LCDd للأزرار (FE 06) ويرسل حرفًا من تلقاء نفسه بدلًا من ذلك، وكان LCDd سيتجاهله - لذلك يُضبط LCDd على Keypad=no ويقرأ المكوّن الإضافي المنفذ بنفسه."
 
 #: os-frontpanel
 msgid "The keys could not be added."
@@ -62538,7 +62537,7 @@ msgstr "طلب محاذاة غير معروف."
 
 #: os-frontpanel
 msgid "The panel is not drawn by LCDd either. Its bridge carries out no positioning command at all - clear, home and the line addresses are swallowed and do nothing - and writes every character at a cursor that runs round all forty cells, the first row and then the second. LCDd rewrites only what changed, so each update moved the whole picture by however many characters it wrote. The plugin draws this panel itself, always forty characters at once, which leaves the cursor where it was; the owner lines the text up once from the Buttons tab."
-msgstr "ولا يرسم LCDd هذه اللوحة أيضًا. جسرها لا ينفِّذ أي أمر لتحديد الموضع إطلاقًا - المسح والرجوع للبداية وعناوين الأسطر تُبتلع ولا تفعل شيئًا - ويكتب كل حرف عند مؤشر يدور على الخلايا الأربعين كلها، السطر الأول ثم الثاني. يعيد LCDd كتابة ما تغيَّر فقط، فكان كل تحديث يزيح الصورة كلها بعدد الحروف التي كتبها. ترسم الإضافة هذه اللوحة بنفسها، أربعين حرفًا دائمًا في كل مرة، فيبقى المؤشر في مكانه؛ ويحاذي المالك النص مرة واحدة من تبويب الأزرار."
+msgstr "ولا يرسم LCDd هذه اللوحة أيضًا. جسرها لا ينفِّذ أي أمر لتحديد الموضع إطلاقًا - المسح والرجوع للبداية وعناوين الأسطر تُبتلع ولا تفعل شيئًا - ويكتب كل حرف عند مؤشر يدور على الخلايا الأربعين كلها، السطر الأول ثم الثاني. يعيد LCDd كتابة ما تغيَّر فقط، فكان كل تحديث يزيح الصورة كلها بعدد الحروف التي كتبها. يرسم المكوّن الإضافي هذه اللوحة بنفسه، أربعين حرفًا دائمًا في كل مرة، فيبقى المؤشر في مكانه؛ ويحاذي المالك النص مرة واحدة من تبويب الأزرار."
 
 #: os-frontpanel
 msgid "The ruler is on the panel. Click the character you see in its top-left corner - or move the text with the arrow keys on the panel until 0 is there, then press Enter."
@@ -62696,11 +62695,11 @@ msgstr "ينبّه في أول مرة يحاول فيها جهاز من الشب
 
 #: os-netreport
 msgid "Alerts from other XGS plugins"
-msgstr "تنبيهات إضافات XGS الأخرى"
+msgstr "تنبيهات مكونات XGS الإضافية الأخرى"
 
 #: os-netreport
 msgid "Pass on the alerts that os-xgs-npu leaves for this plugin."
-msgstr "يمرّر التنبيهات التي يتركها os-xgs-npu لهذه الإضافة."
+msgstr "يمرّر التنبيهات التي يتركها os-xgs-npu لهذا المكوّن الإضافي."
 
 #: os-netreport
 msgid "Thresholds"
@@ -62894,7 +62893,7 @@ msgstr "جهاز Sophos XGS مكتبي، بلا لوحة أمامية"
 
 #: os-frontpanel
 msgid "This model has no front panel: no display and no keys, so there is nothing for this plugin to light. If yours has one, choose a driver and a port by hand and send what worked."
-msgstr "لا لوحة أمامية لهذا الطراز: لا شاشة ولا أزرار، فليس لهذه الإضافة ما تُضيئه. وإن كانت في جهازك لوحة، فاختر المُشغِّل والمنفذ يدويًا وأرسل ما نجح."
+msgstr "لا لوحة أمامية لهذا الطراز: لا شاشة ولا أزرار، فليس لهذا المكوّن الإضافي ما يُضيئه. وإن كانت في جهازك لوحة، فاختر المُشغِّل والمنفذ يدويًا وأرسل ما نجح."
 
 # ---- os-xgs-npu: nothing leaves an appliance unless its owner chooses - problem reports wait to be
 # sent and the appliance is not counted until the owner says so; XGS: Overview asks once.
@@ -63027,7 +63026,7 @@ msgstr "تحديث الكل"
 
 #: os-xgs-npu
 msgid "This installs the latest release of every plugin the last check offered, one after the other, each with the installer it carries. The web GUI restarts while they run."
-msgstr "يثبّت هذا أحدث إصدار لكل إضافة عرضها آخر تحقق، واحدة تلو الأخرى، كلٌّ بالمثبّت الذي يحمله. تُعاد واجهة الويب أثناء ذلك."
+msgstr "يثبّت هذا أحدث إصدار لكل مكوّن إضافي عرضه آخر تحقق، واحدًا تلو الآخر، كلٌّ بالمثبّت الذي يحمله. تُعاد واجهة الويب أثناء ذلك."
 
 #: os-xgs-npu
 msgid "The web GUI is restarting; this page carries on when it is back."
@@ -63035,11 +63034,11 @@ msgstr "يُعاد تشغيل واجهة الويب؛ وتتابع هذه الص
 
 #: os-xgs-npu
 msgid "Each plugin follows the latest release of its own repository on GitHub and installs it with the installer that release carries. Nothing is installed on its own: a plugin is updated when Update is pressed here. Its installer restarts the web GUI; this page follows the update through it."
-msgstr "تتبع كل إضافة أحدث إصدار من مستودعها على GitHub وتثبّته بالمثبّت الذي يحمله ذلك الإصدار. لا يُثبَّت شيء من تلقاء نفسه: تُحدَّث الإضافة عند الضغط على «تحديث» هنا. يعيد مثبّتها تشغيل واجهة الويب، وتتابع هذه الصفحة التحديث خلال ذلك."
+msgstr "يتبع كل مكوّن إضافي أحدث إصدار من مستودعه على GitHub ويثبّته بالمثبّت الذي يحمله ذلك الإصدار. لا يُثبَّت شيء من تلقاء نفسه: يُحدَّث المكوّن الإضافي عند الضغط على «تحديث» هنا. يعيد مثبّته تشغيل واجهة الويب، وتتابع هذه الصفحة التحديث خلال ذلك."
 
 #: os-xgs-npu
 msgid "Each plugin follows the latest release of its own repository on GitHub and installs it with the installer that release carries. An update of the project brings them along; here a plugin is updated or installed when its button is pressed. Its installer restarts the web GUI; this page follows the update through it."
-msgstr "تتبع كل إضافة أحدث إصدار من مستودعها على GitHub وتثبّته بالمثبّت الذي يحمله ذلك الإصدار. يأتي بها تحديثُ المشروع معه، وهنا تُحدَّث الإضافة أو تُثبَّت عند الضغط على زرّها. يعيد مثبّتها تشغيل واجهة الويب، وتتابع هذه الصفحة التحديث خلال ذلك."
+msgstr "يتبع كل مكوّن إضافي أحدث إصدار من مستودعه على GitHub ويثبّته بالمثبّت الذي يحمله ذلك الإصدار. يأتي بها تحديثُ المشروع معه، وهنا يُحدَّث المكوّن الإضافي أو يُثبَّت عند الضغط على زرّه. يعيد مثبّته تشغيل واجهة الويب، وتتابع هذه الصفحة التحديث خلال ذلك."
 
 #: os-xgs-npu
 msgid "Checking for updates..."
@@ -63084,7 +63083,7 @@ msgstr "عملاء بوابة الدخول في العتاد"
 
 #: os-xgs-npu
 msgid "The Captive Portal lets a client through and stops it again in the firewall, where a connection the coprocessor forwards no longer passes, so every enabled zone is kept with the firewall as if it were listed under Never offloaded. With this on, each client that logs in is given to the coprocessor as a live user of its own, within two seconds of its login; its connections are put in hardware with it, and when its session ends - a logout, a timeout, a disconnect - the coprocessor gives all of them back at once and they are not made again. The idle timeout and RADIUS accounting read what the firewall counted for each client, which misses what the coprocessor carries: a zone with either runs in hardware only where the coprocessor's counts are added to the portal's own, by a change to one of the portal's files that is made only on the versions of it this plugin knows. Any other zone stays with the firewall, and the row below says why."
-msgstr "تسمح بوابة الدخول للعميل بالمرور وتوقفه من جديد داخل جدار الحماية، حيث لا يمرّ الاتصال الذي يمرّره المعالج المساعد، لذلك تبقى كل منطقة مفعّلة مع جدار الحماية كأنها مدرجة في «لا تُفرَّغ أبدًا». مع تفعيل هذا، يُعطى كل عميل يسجّل دخوله للمعالج المساعد مستخدمًا حيًّا خاصًّا به، خلال ثانيتين من دخوله؛ وتوضع اتصالاته في العتاد معه، وحين تنتهي جلسته - بخروج أو انتهاء مهلة أو قطع - يعيدها المعالج المساعد كلها دفعة واحدة ولا تُصنع من جديد. مهلة الخمول ومحاسبة RADIUS تقرآن ما عدّه جدار الحماية لكل عميل، وهذا يفوته ما يحمله المعالج المساعد: فالمنطقة التي فيها إحداهما لا تعمل في العتاد إلا حيث تُضاف عدّادات المعالج المساعد إلى عدّادات البوابة نفسها، بتعديل على أحد ملفات البوابة لا يُجرى إلا على إصداراته التي تعرفها هذه الإضافة. وأي منطقة أخرى تبقى مع جدار الحماية، والسطر أدناه يقول السبب."
+msgstr "تسمح بوابة الدخول للعميل بالمرور وتوقفه من جديد داخل جدار الحماية، حيث لا يمرّ الاتصال الذي يمرّره المعالج المساعد، لذلك تبقى كل منطقة مفعّلة مع جدار الحماية كأنها مدرجة في «لا تُفرَّغ أبدًا». مع تفعيل هذا، يُعطى كل عميل يسجّل دخوله للمعالج المساعد مستخدمًا حيًّا خاصًّا به، خلال ثانيتين من دخوله؛ وتوضع اتصالاته في العتاد معه، وحين تنتهي جلسته - بخروج أو انتهاء مهلة أو قطع - يعيدها المعالج المساعد كلها دفعة واحدة ولا تُصنع من جديد. مهلة الخمول ومحاسبة RADIUS تقرآن ما عدّه جدار الحماية لكل عميل، وهذا يفوته ما يحمله المعالج المساعد: فالمنطقة التي فيها إحداهما لا تعمل في العتاد إلا حيث تُضاف عدّادات المعالج المساعد إلى عدّادات البوابة نفسها، بتعديل على أحد ملفات البوابة لا يُجرى إلا على إصداراته التي يعرفها هذا المكوّن الإضافي. وأي منطقة أخرى تبقى مع جدار الحماية، والسطر أدناه يقول السبب."
 
 #: os-xgs-npu
 msgid "Captive Portal zones now"
@@ -63096,7 +63095,7 @@ msgstr "أين تعمل كل منطقة مفعّلة الآن، ولماذا، �
 
 #: os-xgs-npu
 msgid "Not decided yet: the watcher has not run since the plugin was installed."
-msgstr "لم يُقرَّر بعد: لم يعمل المراقب منذ تثبيت الإضافة."
+msgstr "لم يُقرَّر بعد: لم يعمل المراقب منذ تثبيت المكوّن الإضافي."
 
 #: os-xgs-npu
 msgid "No Captive Portal zone is enabled."
@@ -63108,7 +63107,7 @@ msgstr "التعديل على ملف المحاسبة في البوابة غير
 
 #: os-xgs-npu
 msgid "the portal's accounting file is a version this plugin was not written for, so it was left as it is."
-msgstr "ملف المحاسبة في البوابة إصدار لم تُكتب له هذه الإضافة، فتُرك كما هو."
+msgstr "ملف المحاسبة في البوابة إصدار لم يُكتب له هذا المكوّن الإضافي، فتُرك كما هو."
 
 #: os-xgs-npu
 msgid "the portal's accounting file was not found."
@@ -63796,7 +63795,7 @@ msgstr "غير مُفعَّل"
 
 #: os-watchdog
 msgid "by this plugin"
-msgstr "بهذه الإضافة"
+msgstr "بهذا المكوّن الإضافي"
 
 #: os-watchdog
 msgid "by os-xgs-npu"
@@ -63828,7 +63827,7 @@ msgstr "تعذّرت قراءة الحالة."
 
 #: os-watchdog
 msgid "os-xgs-npu arms the watchdog of this host, by its own setting in XGS: Settings. This plugin leaves the timer to it and only shows it; the settings below take over once os-xgs-npu no longer arms it."
-msgstr "يفعّل os-xgs-npu مراقب هذا المضيف بإعداده الخاص في XGS: الإعدادات. تترك هذه الإضافة المؤقّت له وتكتفي بعرضه؛ وتتولى الإعدادات أدناه الأمر عندما يتوقف os-xgs-npu عن تفعيله."
+msgstr "يفعّل os-xgs-npu مراقب هذا المضيف بإعداده الخاص في XGS: الإعدادات. يترك هذا المكوّن الإضافي المؤقّت له ويكتفي بعرضه؛ وتتولى الإعدادات أدناه الأمر عندما يتوقف os-xgs-npu عن تفعيله."
 
 #: os-watchdog
 msgid "Why the host last reset, as its chipset recorded it: one bit for each cause, read early in every boot and cleared for the next. Only on AMD processors of family 17h or later."
@@ -64016,11 +64015,11 @@ msgstr "غير متاح على هذا المضيف."
 
 #: os-watchdog
 msgid "os-xgs-npu arms the watchdog of this host, by its own setting in XGS: Settings. While its watchdog script is installed this plugin leaves the timer to it and only shows it; the settings below take over once that script is removed."
-msgstr "يفعّل os-xgs-npu مراقب هذا المضيف بإعداده الخاص في XGS: الإعدادات. وما دام سكربت المراقب الخاص به مثبّتًا تترك هذه الإضافة المؤقّت له وتكتفي بعرضه؛ وتتولى الإعدادات أدناه الأمر عندما يُزال ذلك السكربت."
+msgstr "يفعّل os-xgs-npu مراقب هذا المضيف بإعداده الخاص في XGS: الإعدادات. وما دام سكربت المراقب الخاص به مثبّتًا يترك هذا المكوّن الإضافي المؤقّت له ويكتفي بعرضه؛ وتتولى الإعدادات أدناه الأمر عندما يُزال ذلك السكربت."
 
 #: os-watchdog
 msgid "os-xgs-npu has its watchdog switched off in XGS: Settings. While its watchdog script is installed this plugin does not arm the timer either, so nothing arms it; the settings below take over once that script is removed."
-msgstr "المراقب في os-xgs-npu مُطفأ في XGS: الإعدادات. وما دام سكربت المراقب الخاص به مثبّتًا لا تفعّل هذه الإضافة المؤقّت هي أيضًا، فلا شيء يفعّله؛ وتتولى الإعدادات أدناه الأمر عندما يُزال ذلك السكربت."
+msgstr "المراقب في os-xgs-npu مُطفأ في XGS: الإعدادات. وما دام سكربت المراقب الخاص به مثبّتًا لا يفعّل هذا المكوّن الإضافي المؤقّت هو أيضًا، فلا شيء يفعّله؛ وتتولى الإعدادات أدناه الأمر عندما يُزال ذلك السكربت."
 
 #: os-watchdog
 msgid "Why the host last reset, as its chipset recorded it: one bit for each cause, read early in every boot and cleared for the next. Only on AMD processors of family 17h or later, and not in a virtual machine."
@@ -64040,7 +64039,7 @@ msgstr "لم يُقرأ شيء من ichwd في هذا الإقلاع."
 
 #: os-watchdog
 msgid "Why the host last reset, as its chipset recorded it. On AMD processors of family 17h or later: one bit for each cause, read early in every boot and cleared for the next. On Intel: only whether the hardware watchdog caused it, as ichwd says when it attaches - where ichwd knows the chipset and this plugin arms the timer, so the setting is on and neither os-xgs-npu nor another watchdogd holds the timer. Not in a virtual machine."
-msgstr "سبب آخر إعادة تشغيل للمضيف كما سجّلته شريحته. على معالجات AMD من العائلة 17h وما بعدها: بت لكل سبب، يُقرأ مبكرًا في كل إقلاع ويُمسح للإقلاع التالي. وعلى Intel: هل كان المراقب العتادي سببها فقط، كما يقول ichwd عند ارتباطه بالشريحة - حيث يعرف ichwd الشريحة وتفعّل هذه الإضافة المؤقّت، أي أن الإعداد مفعّل ولا يمسك المؤقّتَ os-xgs-npu ولا عملية watchdogd أخرى. ولا في آلة افتراضية."
+msgstr "سبب آخر إعادة تشغيل للمضيف كما سجّلته شريحته. على معالجات AMD من العائلة 17h وما بعدها: بت لكل سبب، يُقرأ مبكرًا في كل إقلاع ويُمسح للإقلاع التالي. وعلى Intel: هل كان المراقب العتادي سببها فقط، كما يقول ichwd عند ارتباطه بالشريحة - حيث يعرف ichwd الشريحة ويفعّل هذا المكوّن الإضافي المؤقّت، أي أن الإعداد مفعّل ولا يمسك المؤقّتَ os-xgs-npu ولا عملية watchdogd أخرى. ولا في آلة افتراضية."
 
 #: os-watchdog
 msgid "maybe an earlier watchdog reset"
@@ -64139,7 +64138,7 @@ msgstr "لا أرشيفات محمولة"
 
 #: os-kernelfollow
 msgid "os-xgs-npu follows its own two modules on this host with its own follower. This plugin leaves them to it and only shows them, and leaves the old kernel sources in /usr/src for it to remove."
-msgstr "يتتبّع os-xgs-npu وحدتيه على هذا المضيف بمتتبّعه الخاص. تتركهما هذه الإضافة له وتكتفي بعرضهما، وتترك له حذف مصادر النوى القديمة في /usr/src."
+msgstr "يتتبّع os-xgs-npu وحدتيه على هذا المضيف بمتتبّعه الخاص. يتركهما هذا المكوّن الإضافي له ويكتفي بعرضهما، ويترك له حذف مصادر النوى القديمة في /usr/src."
 
 #: os-kernelfollow
 msgid "A module the network needs could not be rebuilt, so the next boot takes the previous kernel, which it matches. The next run that rebuilds it cancels this."
@@ -64151,7 +64150,7 @@ msgstr "مطابقة"
 
 #: os-kernelfollow
 msgid "No module is registered. A plugin that installs one registers it in /usr/local/etc/kernelfollow.d."
-msgstr "لا توجد وحدة مسجّلة. الإضافة التي تثبّت وحدة تسجّلها في /usr/local/etc/kernelfollow.d."
+msgstr "لا توجد وحدة مسجّلة. المكوّن الإضافي الذي يثبّت وحدة يسجّلها في /usr/local/etc/kernelfollow.d."
 
 #: os-kernelfollow
 msgid "Registered by"
@@ -64423,7 +64422,7 @@ msgstr "جلب القوائم"
 
 #: os-blocklists
 msgid "How often the firewall fetches each address list again. Each list keeps a floor of its own: Spamhaus DROP once a day, as Spamhaus asks, and Emerging Threats and CINS Army, which publish no rule, once a day too. A list is fetched at once, whatever its floor, when its alias is made again: the list chosen again, or the plugin or the alias switched off and on. A change reaches the lists at the next Apply, and at the plugin's update."
-msgstr "عدد المرات التي يعيد فيها جدار الحماية جلب كل قائمة عناوين. لكل قائمة حد أدنى خاص بها: Spamhaus DROP مرة في اليوم كما تطلب Spamhaus، وEmerging Threats وCINS Army، اللتان لم تنشرا قاعدة لذلك، مرة في اليوم كذلك. وتُجلب القائمة فورًا، أيًّا كان حدها، حين يُنشأ اسمها المستعار من جديد: إذا اختيرت القائمة مرة أخرى، أو أُطفئت الإضافة أو الاسم المستعار ثم شُغّل. يصل التغيير إلى القوائم عند التطبيق التالي، وعند تحديث الإضافة."
+msgstr "عدد المرات التي يعيد فيها جدار الحماية جلب كل قائمة عناوين. لكل قائمة حد أدنى خاص بها: Spamhaus DROP مرة في اليوم كما تطلب Spamhaus، وEmerging Threats وCINS Army، اللتان لم تنشرا قاعدة لذلك، مرة في اليوم كذلك. وتُجلب القائمة فورًا، أيًّا كان حدها، حين يُنشأ اسمها المستعار من جديد: إذا اختيرت القائمة مرة أخرى، أو أُطفئ المكوّن الإضافي أو الاسم المستعار ثم شُغّل. يصل التغيير إلى القوائم عند التطبيق التالي، وعند تحديث المكوّن الإضافي."
 
 #: os-blocklists
 msgid "Every 2 hours"
@@ -64487,7 +64486,7 @@ msgstr "للقائمة ThreatFox: command-and-control addresses في «قوائ�
 
 #: os-blocklists
 msgid "How often the firewall fetches each address list again. Each list keeps a floor of its own: Spamhaus DROP once a day, as Spamhaus asks, and Emerging Threats and CINS Army, which publish no rule, once a day too. A list is fetched at once, whatever its floor, when its alias is made again: the list chosen again, or the plugin or the alias switched off and on. ThreatFox is fetched by the plugin itself, as abuse.ch asks: its whole export once a day, whatever this says, and its recent additions as often as this says, an hour apart at the least. A change reaches the lists at the next Apply, and at the plugin's update."
-msgstr "عدد المرات التي يعيد فيها جدار الحماية جلب كل قائمة عناوين. لكل قائمة حد أدنى خاص بها: Spamhaus DROP مرة في اليوم كما تطلب Spamhaus، وEmerging Threats وCINS Army، اللتان لم تنشرا قاعدة لذلك، مرة في اليوم كذلك. وتُجلب القائمة فورًا، أيًّا كان حدها، حين يُنشأ اسمها المستعار من جديد: إذا اختيرت القائمة مرة أخرى، أو أُطفئت الإضافة أو الاسم المستعار ثم شُغّل. وتجلب الإضافة ThreatFox بنفسها، كما يطلب abuse.ch: تصديره الكامل مرة في اليوم أيًّا كان هذا الإعداد، وإضافاته الحديثة بالتواتر الذي يحدده هذا الإعداد، بفاصل ساعة على الأقل. يصل التغيير إلى القوائم عند التطبيق التالي، وعند تحديث الإضافة."
+msgstr "عدد المرات التي يعيد فيها جدار الحماية جلب كل قائمة عناوين. لكل قائمة حد أدنى خاص بها: Spamhaus DROP مرة في اليوم كما تطلب Spamhaus، وEmerging Threats وCINS Army، اللتان لم تنشرا قاعدة لذلك، مرة في اليوم كذلك. وتُجلب القائمة فورًا، أيًّا كان حدها، حين يُنشأ اسمها المستعار من جديد: إذا اختيرت القائمة مرة أخرى، أو أُطفئ المكوّن الإضافي أو الاسم المستعار ثم شُغّل. ويجلب المكوّن الإضافي ThreatFox بنفسه، كما يطلب abuse.ch: تصديره الكامل مرة في اليوم أيًّا كان هذا الإعداد، وإضافاته الحديثة بالتواتر الذي يحدده هذا الإعداد، بفاصل ساعة على الأقل. يصل التغيير إلى القوائم عند التطبيق التالي، وعند تحديث المكوّن الإضافي."
 
 #: os-blocklists
 msgid "Write every packet the rules block to the firewall log. A long list blocks a lot. With Both ways, a device trying to reach a command-and-control list (Feodo Tracker, ThreatFox) is logged whatever this says, by its own address, so it can be found - where it comes in on an inside interface: one with an address of its own, not taken by DHCP, PPPoE or the like, and no gateway on it. Elsewhere (a VPN group, or a LAN with a router behind it set as a gateway) it is blocked all the same, and logged only as this says."
@@ -65006,7 +65005,7 @@ msgstr "يمرّر المعالج المساعد بنفسه الاتجاه ال�
 
 #: os-xgs-npu
 msgid "The Captive Portal lets a client through and stops it again in the firewall, where a connection the coprocessor forwards no longer passes, so every enabled zone is kept with the firewall as if it were listed under Never offloaded. With this on, each client that logs in is given to the coprocessor as a live user of its own, within two seconds of its login; its connections are put in hardware with it, and when its session ends - a logout, a timeout, a disconnect - the coprocessor gives all of them back at once and they are not made again. The idle timeout and RADIUS accounting read what the firewall counted for each client, which misses what the coprocessor carries: a zone with either runs in hardware only where the coprocessor's counts are added to the portal's own, by a change to one of the portal's files that is made only on the versions of it this plugin knows. Any other zone stays with the firewall, and the row below says why. On in a new install."
-msgstr "تسمح بوابة الدخول للعميل بالمرور وتوقفه من جديد داخل جدار الحماية، حيث لا يمرّ الاتصال الذي يمرّره المعالج المساعد، لذلك تبقى كل منطقة مفعّلة مع جدار الحماية كأنها مدرجة في «لا تُفرَّغ أبدًا». مع تفعيل هذا، يُعطى كل عميل يسجّل دخوله للمعالج المساعد مستخدمًا حيًّا خاصًّا به، خلال ثانيتين من دخوله؛ وتوضع اتصالاته في العتاد معه، وحين تنتهي جلسته - بخروج أو انتهاء مهلة أو قطع - يعيدها المعالج المساعد كلها دفعة واحدة ولا تُصنع من جديد. مهلة الخمول ومحاسبة RADIUS تقرآن ما عدّه جدار الحماية لكل عميل، وهذا يفوته ما يحمله المعالج المساعد: فالمنطقة التي فيها إحداهما لا تعمل في العتاد إلا حيث تُضاف عدّادات المعالج المساعد إلى عدّادات البوابة نفسها، بتعديل على أحد ملفات البوابة لا يُجرى إلا على إصداراته التي تعرفها هذه الإضافة. وأي منطقة أخرى تبقى مع جدار الحماية، والسطر أدناه يقول السبب. مفعّل في التثبيت الجديد."
+msgstr "تسمح بوابة الدخول للعميل بالمرور وتوقفه من جديد داخل جدار الحماية، حيث لا يمرّ الاتصال الذي يمرّره المعالج المساعد، لذلك تبقى كل منطقة مفعّلة مع جدار الحماية كأنها مدرجة في «لا تُفرَّغ أبدًا». مع تفعيل هذا، يُعطى كل عميل يسجّل دخوله للمعالج المساعد مستخدمًا حيًّا خاصًّا به، خلال ثانيتين من دخوله؛ وتوضع اتصالاته في العتاد معه، وحين تنتهي جلسته - بخروج أو انتهاء مهلة أو قطع - يعيدها المعالج المساعد كلها دفعة واحدة ولا تُصنع من جديد. مهلة الخمول ومحاسبة RADIUS تقرآن ما عدّه جدار الحماية لكل عميل، وهذا يفوته ما يحمله المعالج المساعد: فالمنطقة التي فيها إحداهما لا تعمل في العتاد إلا حيث تُضاف عدّادات المعالج المساعد إلى عدّادات البوابة نفسها، بتعديل على أحد ملفات البوابة لا يُجرى إلا على إصداراته التي يعرفها هذا المكوّن الإضافي. وأي منطقة أخرى تبقى مع جدار الحماية، والسطر أدناه يقول السبب. مفعّل في التثبيت الجديد."
 
 #: os-xgs-npu
 msgid "Report, in the XGS log, what no normal day looks like - never block it. Every minute the firewall's connections are read every ten seconds, and for each host that opened any: a port scan (one host trying 100 ports or more on one address within a minute) and a sweep (one host reaching 256 new addresses or more) are reported at once; and a host that sends, receives or opens far more than it usually does - six spreads above its own moving mean, and above a floor of 200 MB sent, 1 GB received or 500 connections a minute - is reported once it has an hour of history. The same host is reported for the same thing at most once in ten minutes. On the XGS 3300 the volumes include what the coprocessor forwarded when \"Count hardware traffic in pf\" is on; on the XGS 136 a connection in hardware stops adding to them, so there the patterns are what is complete. Each check reads the whole state table six times a minute: on a firewall with hundreds of thousands of connections, that is work to weigh. Each report is also kept for os-netreport to send. On in a new install."
@@ -66390,7 +66389,7 @@ msgstr "مخدرات"
 
 #: os-appcontrol
 msgid "Each table is an External alias in Firewall: Aliases, for a rule's source or destination: servers nDPI named, each kept until unseen for the address expiry. Nothing is blocked by this plugin yet."
-msgstr "كل جدول اسم مستعار من نوع External في جدار الحماية: الأسماء المستعارة، يصلح مصدرًا لقاعدة أو وجهة لها: خوادم سمّاها nDPI، يبقى كلٌّ منها حتى يغيب مدة بقاء العنوان. ولا تحظر هذه الإضافة شيئًا بعد."
+msgstr "كل جدول اسم مستعار من نوع External في جدار الحماية: الأسماء المستعارة، يصلح مصدرًا لقاعدة أو وجهة لها: خوادم سمّاها nDPI، يبقى كلٌّ منها حتى يغيب مدة بقاء العنوان. ولا يحظر هذا المكوّن الإضافي شيئًا بعد."
 
 #: os-appcontrol
 msgid "Education"
@@ -66854,7 +66853,7 @@ msgstr "تسجيل أسماء المستخدمين"
 
 #: os-useridentity
 msgid "Map each address to its user from the domain controllers' logon events, and fill the tables of the group and user rows. Off by default: nothing is mapped until domain controllers and groups are named. Off, every mapping is forgotten and the plugin's aliases leave Firewall: Aliases - switched off instead where a rule or a setting still names one."
-msgstr "ربط كل عنوان بمستخدمه من أحداث الدخول في متحكمات النطاق، وملء جداول صفوف المجموعات والمستخدمين. مطفأ افتراضياً: لا يُربط شيء حتى تُسمّى متحكمات النطاق والمجموعات. وحين يُطفأ يُنسى كل ربط، وتخرج الأسماء المستعارة للإضافة من جدار الحماية: الأسماء المستعارة - وتُطفأ بدلاً من ذلك إن كانت قاعدة أو إعداد ما زال يذكرها."
+msgstr "ربط كل عنوان بمستخدمه من أحداث الدخول في متحكمات النطاق، وملء جداول صفوف المجموعات والمستخدمين. مطفأ افتراضياً: لا يُربط شيء حتى تُسمّى متحكمات النطاق والمجموعات. وحين يُطفأ يُنسى كل ربط، وتخرج الأسماء المستعارة للمكوّن الإضافي من جدار الحماية: الأسماء المستعارة - وتُطفأ بدلاً من ذلك إن كانت قاعدة أو إعداد ما زال يذكرها."
 
 #: os-useridentity
 msgid "Mapped"
@@ -67874,7 +67873,7 @@ msgstr "أقل من 1 MiB"
 
 #: os-blocklists
 msgid "UT1's categories of web sites, blocked by DNS through OPNsense's own Unbound blocklist, in a policy of this plugin's for every client: a name of a category chosen, and every name under it, is answered 0.0.0.0 as Unbound DNS: Blocklists answers by default. Each category says its size: its names, and the memory they would take in Unbound - an estimate, at about 820 bytes a name, as measured on a firewall. Adult cannot be chosen: about 4.6 million names, about 3.5 GiB in Unbound, too much for a firewall. The firewall fetches each category chosen from UT1 and checks it again as often as Fetch the lists says, in the Settings tab; the table below says what each one holds. It works only where Unbound DNS is the resolver the clients use, and while Block Lists is on."
-msgstr "فئات مواقع الويب من UT1، تُحظر عبر DNS بقائمة حظر Unbound في OPNsense نفسه، في سياسة خاصة بهذه الإضافة لكل العملاء: يُجاب عن كل اسم من فئة مختارة، وعن كل اسم تحته، بالعنوان 0.0.0.0 كما تجيب Unbound DNS: قوائم الحظر افتراضيًا. وتذكر كل فئة حجمها: عدد أسمائها، والذاكرة التي ستأخذها في Unbound - تقديرًا بنحو 820 بايت للاسم كما قيس على جدار حماية. ولا يمكن اختيار فئة البالغين: نحو 4.6 مليون اسم، ونحو 3.5 GiB في Unbound، أكثر مما يحتمله جدار حماية. ويجلب جدار الحماية كل فئة مختارة من UT1 ويعيد فحصها بالوتيرة التي يحددها «جلب القوائم» في تبويب الإعدادات؛ والجدول أدناه يبيّن ما تحويه كل فئة. ولا تعمل إلا حين يكون Unbound DNS هو المحلِّل الذي يستعمله العملاء، وما دامت قوائم الحظر مفعّلة."
+msgstr "فئات مواقع الويب من UT1، تُحظر عبر DNS بقائمة حظر Unbound في OPNsense نفسه، في سياسة خاصة بهذا المكوّن الإضافي لكل العملاء: يُجاب عن كل اسم من فئة مختارة، وعن كل اسم تحته، بالعنوان 0.0.0.0 كما تجيب Unbound DNS: قوائم الحظر افتراضيًا. وتذكر كل فئة حجمها: عدد أسمائها، والذاكرة التي ستأخذها في Unbound - تقديرًا بنحو 820 بايت للاسم كما قيس على جدار حماية. ولا يمكن اختيار فئة البالغين: نحو 4.6 مليون اسم، ونحو 3.5 GiB في Unbound، أكثر مما يحتمله جدار حماية. ويجلب جدار الحماية كل فئة مختارة من UT1 ويعيد فحصها بالوتيرة التي يحددها «جلب القوائم» في تبويب الإعدادات؛ والجدول أدناه يبيّن ما تحويه كل فئة. ولا تعمل إلا حين يكون Unbound DNS هو المحلِّل الذي يستعمله العملاء، وما دامت قوائم الحظر مفعّلة."
 
 #: os-blocklists
 msgid "Names the web categories let through, each with every name under it: example.com lets www.example.com through, and not example.com.evil.net. They apply to the web categories' policy only, as an allowlist in Unbound DNS: Blocklists applies to its own policy only; to let a name through a blocklist of Unbound DNS, allow it there. This field is the way to let a name of a category through: the Allow and Block buttons of Reporting: Unbound DNS do not work on the web categories' names."
@@ -68418,7 +68417,7 @@ msgstr "جلسات بوابة الدخول"
 
 #: os-useridentity
 msgid "Map each address to its user - from the domain controllers' logon events, RADIUS accounting and the captive portal's sessions, as chosen here - and fill the tables of the group and user rows. Off by default: nothing is mapped until a source is chosen and groups or users are named. Off, every mapping is forgotten and the plugin's aliases leave Firewall: Aliases - switched off instead where a rule or a setting still names one."
-msgstr "ربط كل عنوان بمستخدمه - من أحداث الدخول في متحكمات النطاق، ومحاسبة RADIUS، وجلسات بوابة الدخول، كما يُختار هنا - وملء جداول صفوف المجموعات والمستخدمين. مطفأ افتراضياً: لا يُربط شيء حتى يُختار مصدر وتُسمّى مجموعات أو مستخدمون. وعند الإطفاء يُنسى كل ربط، وتخرج الأسماء المستعارة للإضافة من «جدار الحماية: الأسماء المستعارة» - أو تُطفأ بدل ذلك حيث ما زالت قاعدة أو إعداد يسمّي أحدها."
+msgstr "ربط كل عنوان بمستخدمه - من أحداث الدخول في متحكمات النطاق، ومحاسبة RADIUS، وجلسات بوابة الدخول، كما يُختار هنا - وملء جداول صفوف المجموعات والمستخدمين. مطفأ افتراضياً: لا يُربط شيء حتى يُختار مصدر وتُسمّى مجموعات أو مستخدمون. وعند الإطفاء يُنسى كل ربط، وتخرج الأسماء المستعارة للمكوّن الإضافي من «جدار الحماية: الأسماء المستعارة» - أو تُطفأ بدل ذلك حيث ما زالت قاعدة أو إعداد يسمّي أحدها."
 
 #: os-useridentity
 msgid "Map the address of each RADIUS session to its user, from the accounting os-freeradius writes as each request comes, for the RADIUS clients named below alone: a Start maps its Framed-IP-Address, an Interim-Update renews it, a Stop takes it out. A NAS - or another RADIUS server that forwards its accounting - must be a client of Services: FreeRADIUS. A NAS that sends no Interim-Update leaves the mapping to the end of its lifetime, even while the session goes on. With a directory chosen in Groups from, a name written with a realm or a domain that is not the directory's maps nothing: its groups would be another user's."
@@ -68706,7 +68705,7 @@ msgstr "«القطع في العتاد» شغّال في XGS: الإعدادات
 
 #: os-appcontrol
 msgid "Each table is an External alias in Firewall: Aliases, for a rule's source or destination: servers nDPI named, each kept until unseen for the address expiry. The table of an application chosen in Blocked applications has a block rule of this plugin's as well, and takes a server only when the firewall's own resolver gives that address for the name its connection carried."
-msgstr "كل جدول اسم مستعار من نوع External في «جدار الحماية: الأسماء المستعارة»، يصلح مصدرًا لقاعدة أو وجهة لها: خوادم سمّاها nDPI، يبقى كلٌّ منها حتى يغيب مدة بقاء العنوان. ولجدول التطبيق المختار في «التطبيقات المحظورة» قاعدة حظر من هذه الإضافة أيضًا، ولا يأخذ خادمًا إلا حين يعطي محلّل أسماء جدار الحماية نفسه ذلك العنوان للاسم الذي حمله اتصاله."
+msgstr "كل جدول اسم مستعار من نوع External في «جدار الحماية: الأسماء المستعارة»، يصلح مصدرًا لقاعدة أو وجهة لها: خوادم سمّاها nDPI، يبقى كلٌّ منها حتى يغيب مدة بقاء العنوان. ولجدول التطبيق المختار في «التطبيقات المحظورة» قاعدة حظر من هذا المكوّن الإضافي أيضًا، ولا يأخذ خادمًا إلا حين يعطي محلّل أسماء جدار الحماية نفسه ذلك العنوان للاسم الذي حمله اتصاله."
 
 #: os-appcontrol
 msgid "The os-xgs-npu installed is too old for Cut in hardware: a connection is cut by pf alone."
@@ -68738,7 +68737,7 @@ msgstr "التطبيقات المحظورة"
 
 #: os-appcontrol
 msgid "Each application chosen is blocked: a table of its own, as in Application tables, and a block rule of this plugin's on it, ahead of the rules of Firewall: Rules, so a new connection from any interface to a server in the table is dropped - on every port, so another service on the same address is blocked as well. A connection nDPI names as it from its packets is cut once its window is judged, some 10 to 70 seconds after it began: its pf states killed by its two ends and, with Cut in hardware on in os-xgs-npu's XGS: Settings, dropped on the coprocessor first. Its server goes into the table only when the firewall's own resolver gives that address for the name the connection carried, since a device can write any name to any address, and only when nothing named that address, within the address expiry, as an application not blocked; else that connection alone is cut. Those it named earlier and still remembers are cut at Apply. A guess, a connection whose beginning was not seen, and one to the firewall, a host of its internal networks or an address not on the internet - private, shared or unique-local - are never cut. Choosing a protocol that carries others - TLS, QUIC, HTTP, DNS - blocks every application it carries. None chosen, or classifying off: nothing is blocked."
-msgstr "يُحظر كل تطبيق مختار: له جدول خاص به، كما في «جداول التطبيقات»، وعليه قاعدة حظر من هذه الإضافة تسبق قواعد «جدار الحماية: القواعد»، فيُسقَط كل اتصال جديد من أي واجهة إلى خادم في الجدول - على كل منفذ، فتُحظر أيضًا أي خدمة أخرى على العنوان نفسه. والاتصال الذي يسمّيه nDPI بهذا التطبيق من حزمه يُقطع حين يُحكم على نافذته، بعد نحو 10 إلى 70 ثانية من بدايته: تُنهى حالاته في pf بطرفيه، ومع تشغيل «القطع في العتاد» في XGS: الإعدادات الخاصة بـ os-xgs-npu يُسقَط على المعالج المساعد أولًا. ولا يدخل خادمه الجدول إلا حين يعطي محلّل أسماء جدار الحماية نفسه ذلك العنوان للاسم الذي حمله الاتصال، لأن أي جهاز يستطيع أن يكتب أي اسم لأي عنوان، وبشرط ألا يكون شيء قد سمّى ذلك العنوان، خلال مدة بقاء العنوان، تطبيقًا غير محظور؛ وإلا قُطع ذلك الاتصال وحده. وما سمّاه من قبل وما زال يتذكره يُقطع عند «تطبيق». ولا يُقطع أبدًا تخمين، ولا اتصال لم تُرَ بدايته، ولا اتصال إلى جدار الحماية أو إلى مضيف من شبكاته الداخلية أو إلى عنوان ليس على الإنترنت - خاص أو مشترك أو محلي فريد. واختيار بروتوكول يحمل غيره - TLS أو QUIC أو HTTP أو DNS - يحظر كل تطبيق يحمله. وإن لم يُختر شيء، أو كان التصنيف مطفأً، فلا يُحظر شيء."
+msgstr "يُحظر كل تطبيق مختار: له جدول خاص به، كما في «جداول التطبيقات»، وعليه قاعدة حظر من هذا المكوّن الإضافي تسبق قواعد «جدار الحماية: القواعد»، فيُسقَط كل اتصال جديد من أي واجهة إلى خادم في الجدول - على كل منفذ، فتُحظر أيضًا أي خدمة أخرى على العنوان نفسه. والاتصال الذي يسمّيه nDPI بهذا التطبيق من حزمه يُقطع حين يُحكم على نافذته، بعد نحو 10 إلى 70 ثانية من بدايته: تُنهى حالاته في pf بطرفيه، ومع تشغيل «القطع في العتاد» في XGS: الإعدادات الخاصة بـ os-xgs-npu يُسقَط على المعالج المساعد أولًا. ولا يدخل خادمه الجدول إلا حين يعطي محلّل أسماء جدار الحماية نفسه ذلك العنوان للاسم الذي حمله الاتصال، لأن أي جهاز يستطيع أن يكتب أي اسم لأي عنوان، وبشرط ألا يكون شيء قد سمّى ذلك العنوان، خلال مدة بقاء العنوان، تطبيقًا غير محظور؛ وإلا قُطع ذلك الاتصال وحده. وما سمّاه من قبل وما زال يتذكره يُقطع عند «تطبيق». ولا يُقطع أبدًا تخمين، ولا اتصال لم تُرَ بدايته، ولا اتصال إلى جدار الحماية أو إلى مضيف من شبكاته الداخلية أو إلى عنوان ليس على الإنترنت - خاص أو مشترك أو محلي فريد. واختيار بروتوكول يحمل غيره - TLS أو QUIC أو HTTP أو DNS - يحظر كل تطبيق يحمله. وإن لم يُختر شيء، أو كان التصنيف مطفأً، فلا يُحظر شيء."
 
 #: os-appcontrol
 msgid "Log what is blocked"
@@ -68938,7 +68937,7 @@ msgstr "السماح بالوصول إلى أولوية حركة المرور: �
 
 #: os-appcontrol
 msgid "Each rule acts on its application for the devices of its source. Block: a block rule of this plugin's on the application's table, from that source alone and ahead of the rules of Firewall: Rules; the connections nDPI names as the application from there cut, in hardware too where os-xgs-npu is installed; and a Suricata rule. Alert: a Suricata rule alone, which alerts. Every device but those of a source: invert it - a block for all but one device, say."
-msgstr "تعمل كل قاعدة على تطبيقها، لأجهزة مصدرها. حظر: قاعدة حظر من هذه الإضافة على جدول التطبيق، من ذلك المصدر وحده، تسبق قواعد «جدار الحماية: القواعد»؛ وقطع الاتصالات التي يسمّيها nDPI بهذا التطبيق من هناك، وفي العتاد أيضًا حيث os-xgs-npu مثبت؛ وقاعدة Suricata. تنبيه: قاعدة Suricata وحدها، تنبّه. ولكل الأجهزة إلا أجهزة مصدر ما: اعكسه - حظر لكل الأجهزة إلا جهازًا واحدًا، مثلًا."
+msgstr "تعمل كل قاعدة على تطبيقها، لأجهزة مصدرها. حظر: قاعدة حظر من هذا المكوّن الإضافي على جدول التطبيق، من ذلك المصدر وحده، تسبق قواعد «جدار الحماية: القواعد»؛ وقطع الاتصالات التي يسمّيها nDPI بهذا التطبيق من هناك، وفي العتاد أيضًا حيث os-xgs-npu مثبت؛ وقاعدة Suricata. تنبيه: قاعدة Suricata وحدها، تنبّه. ولكل الأجهزة إلا أجهزة مصدر ما: اعكسه - حظر لكل الأجهزة إلا جهازًا واحدًا، مثلًا."
 
 #: os-appcontrol
 msgid "Intrusion Detection is off: the Suricata rules of the Rules tab wait for it."
@@ -69046,7 +69045,7 @@ msgstr "كما يسمّيه nDPI المثبت. والبروتوكول الذي �
 
 #: os-appcontrol
 msgid "Block: a block rule of this plugin's on the application's table, from the source alone and ahead of the rules of Firewall: Rules, so a new connection from there to a server in the table is dropped; the connections nDPI names as the application from there cut, some 10 to 70 seconds after they began - in hardware too, where os-xgs-npu is installed with Cut in hardware on; and a Suricata rule that drops them on their way to the internet in the Intrusion Detection's IPS mode and alerts in its IDS mode - never a connection to the firewall itself or to its own networks. Alert: a Suricata rule that alerts on them, nothing blocked."
-msgstr "حظر: قاعدة حظر من هذه الإضافة على جدول التطبيق، من المصدر وحده، تسبق قواعد «جدار الحماية: القواعد»، فيُسقَط كل اتصال جديد من هناك إلى خادم في الجدول؛ وقطع الاتصالات التي يسمّيها nDPI بهذا التطبيق من هناك، بعد نحو 10 إلى 70 ثانية من بدايتها - وفي العتاد أيضًا، حيث os-xgs-npu مثبت مع تشغيل «القطع في العتاد»؛ وقاعدة Suricata تُسقطها في طريقها إلى الإنترنت حين يعمل كشف التسلل في وضع IPS، وتنبّه عليها في وضع IDS - ولا تشمل أبدًا اتصالًا بجدار الحماية نفسه أو بشبكاته الخاصة. تنبيه: قاعدة Suricata تنبّه عليها، ولا يُحظر شيء."
+msgstr "حظر: قاعدة حظر من هذا المكوّن الإضافي على جدول التطبيق، من المصدر وحده، تسبق قواعد «جدار الحماية: القواعد»، فيُسقَط كل اتصال جديد من هناك إلى خادم في الجدول؛ وقطع الاتصالات التي يسمّيها nDPI بهذا التطبيق من هناك، بعد نحو 10 إلى 70 ثانية من بدايتها - وفي العتاد أيضًا، حيث os-xgs-npu مثبت مع تشغيل «القطع في العتاد»؛ وقاعدة Suricata تُسقطها في طريقها إلى الإنترنت حين يعمل كشف التسلل في وضع IPS، وتنبّه عليها في وضع IDS - ولا تشمل أبدًا اتصالًا بجدار الحماية نفسه أو بشبكاته الخاصة. تنبيه: قاعدة Suricata تنبّه عليها، ولا يُحظر شيء."
 
 #: os-appcontrol
 msgid "Every device but those of the source: a block for every device except one, say. One item only. An address written by hand leaves out that address alone, not the same device's address of the other family: an alias holding both does."
@@ -69066,7 +69065,7 @@ msgstr "الأجهزة التي تخصها القاعدة: «أي»، أو شب�
 
 #: os-appcontrol
 msgid "%s is a table of this plugin's: it holds servers, not devices."
-msgstr "%s جدول من جداول هذه الإضافة: يحوي خوادم لا أجهزة."
+msgstr "%s جدول من جداول هذا المكوّن الإضافي: يحوي خوادم لا أجهزة."
 
 #: os-appcontrol
 msgid "%s is the firewall itself, not a device connecting through it."
@@ -69790,7 +69789,7 @@ msgstr "عزل الأجهزة عبر API"
 
 #: os-portguard
 msgid "Lets a caller isolate a device through the API, and let it go - POST /api/portguard/service/isolate and /api/portguard/service/release, with the device's IP address or MAC address, a reason, and a time from 1 to 43200 minutes - as Wazuh's active response does (see the plugin's README). Its key is that of a user made under System: Access: Users holding the privilege Firewall: Port Guard: isolate by API alone, which reaches those two calls and nothing else. An IP address is taken to the MAC address the ARP or NDP table shows at it at the time of the call: a device behind another router, and one not in those tables, is refused, and so is everything automatic isolation never isolates, the address the call comes from, and an address the same caller isolated a device for that another device has now. The device is isolated as above, shown on the Isolated devices tab with the caller's name and reason, and let go when its time ends, when its caller lets it go, or by Undo. The caller is told only whether it was done and a short reason; every call refused is written to the system log. Turned off, every device isolated by API is let go. Off by default."
-msgstr "يسمح لطالبٍ أن يعزل جهازاً عبر API وأن يفك عزله - POST إلى /api/portguard/service/isolate و/api/portguard/service/release، بعنوان IP للجهاز أو عنوان MAC، وسبب، ومدة من 1 إلى 43200 دقيقة - كما تفعل الاستجابة النشطة في Wazuh (انظر README الإضافة). ومفتاحه مفتاح مستخدم يُنشأ في «النظام: الوصول: المستخدمون» ولا يحمل إلا صلاحية «جدار الحماية: حارس المنافذ: العزل عبر API»، فلا يصل إلا إلى هذين الطلبين. ويُترجم عنوان IP إلى عنوان MAC الذي يظهره له جدول ARP أو NDP وقت الطلب: فيُرفض الجهاز الذي خلف موجّه آخر، والجهاز الذي ليس في هذين الجدولين، ويُرفض كذلك كل ما لا يعزله العزل التلقائي أبداً، والعنوان الذي يأتي منه الطلب، وعنوانٌ عزل الطالب نفسه جهازاً عليه ثم صار لجهاز آخر. ويُعزل الجهاز كما سبق، ويظهر في تبويب «الأجهزة المعزولة» باسم الطالب وسببه، ويُفك عزله حين تنتهي مدته، أو حين يفكه طالبه، أو بزر «تراجع». ولا يُخبَر الطالب إلا هل نُفّذ طلبه، مع سبب قصير؛ ويُكتب كل طلب مرفوض في سجل النظام. وعند الإطفاء يُفك عزل كل جهاز عُزل عبر API. مطفأ افتراضياً."
+msgstr "يسمح لطالبٍ أن يعزل جهازاً عبر API وأن يفك عزله - POST إلى /api/portguard/service/isolate و/api/portguard/service/release، بعنوان IP للجهاز أو عنوان MAC، وسبب، ومدة من 1 إلى 43200 دقيقة - كما تفعل الاستجابة النشطة في Wazuh (انظر README المكوّن الإضافي). ومفتاحه مفتاح مستخدم يُنشأ في «النظام: الوصول: المستخدمون» ولا يحمل إلا صلاحية «جدار الحماية: حارس المنافذ: العزل عبر API»، فلا يصل إلا إلى هذين الطلبين. ويُترجم عنوان IP إلى عنوان MAC الذي يظهره له جدول ARP أو NDP وقت الطلب: فيُرفض الجهاز الذي خلف موجّه آخر، والجهاز الذي ليس في هذين الجدولين، ويُرفض كذلك كل ما لا يعزله العزل التلقائي أبداً، والعنوان الذي يأتي منه الطلب، وعنوانٌ عزل الطالب نفسه جهازاً عليه ثم صار لجهاز آخر. ويُعزل الجهاز كما سبق، ويظهر في تبويب «الأجهزة المعزولة» باسم الطالب وسببه، ويُفك عزله حين تنتهي مدته، أو حين يفكه طالبه، أو بزر «تراجع». ولا يُخبَر الطالب إلا هل نُفّذ طلبه، مع سبب قصير؛ ويُكتب كل طلب مرفوض في سجل النظام. وعند الإطفاء يُفك عزل كل جهاز عُزل عبر API. مطفأ افتراضياً."
 
 #: os-portguard
 msgid "Devices isolated by API at most"
@@ -70089,7 +70088,7 @@ msgstr "أحد المستخدمين في تبويب «المستخدمون» ف�
 
 #: os-quota
 msgid "Send an alert through os-netreport when a quota comes near its limit and when it goes over and is blocked, once a cycle each - by the mail, webhook or ntfy set in its Settings, with its \"Alerts from other XGS plugins\" on. Without os-netreport no alert is sent."
-msgstr "أرسل تنبيهًا عبر os-netreport حين تقترب الحصة من حدها وحين تُتجاوز فيبدأ الحظر، مرة في كل دورة لكلٍّ منهما - بالبريد أو webhook أو ntfy المضبوط في إعداداته، مع تفعيل «تنبيهات إضافات XGS الأخرى» فيه. بدون os-netreport لا يُرسل أي تنبيه."
+msgstr "أرسل تنبيهًا عبر os-netreport حين تقترب الحصة من حدها وحين تُتجاوز فيبدأ الحظر، مرة في كل دورة لكلٍّ منهما - بالبريد أو webhook أو ntfy المضبوط في إعداداته، مع تفعيل «تنبيهات مكونات XGS الإضافية الأخرى» فيه. بدون os-netreport لا يُرسل أي تنبيه."
 
 #: os-quota
 msgid "The day a weekly cycle starts, at 00:00."
@@ -73019,7 +73018,7 @@ msgstr "Suricata عند حدوده"
 
 #: os-xgs-npu
 msgid "What Suricata does while it runs and reaches one of its own limits - the memory it keeps for connections, streams or reassembly is full, a connection is taken up midway, an application-layer parser fails: its exception policy, read from the files it starts with (suricata.yaml and conf.d). Drop when the inspection stops is for a Suricata that is not reading at all; this is for one that is. drop-flow drops the frame and the rest of its connection, so new connections fail while a memory limit holds; drop-packet drops the frame; ignore, pass-packet, pass-flow and bypass let traffic through with less inspection or none; auto drops in IPS mode. One setting covers every limit unless a line below it sets one limit apart. This plugin sets none of them, and in IDS mode Suricata drops nothing whatever they say."
-msgstr "ما يفعله Suricata وهو يعمل حين يبلغ أحد حدوده - امتلاء الذاكرة التي يحفظها للاتصالات أو للتدفقات أو لإعادة التجميع، أو التقاط اتصال من منتصفه، أو إخفاق محلّل لطبقة التطبيقات: سياسة الاستثناء عنده، مقروءة من الملفات التي يبدأ بها (suricata.yaml وconf.d). «الإسقاط عند توقف الفحص» لـ Suricata لا يقرأ أصلًا؛ وهذا لـ Suricata يقرأ. drop-flow يُسقط الإطار وبقية اتصاله، فتفشل الاتصالات الجديدة ما دام حدّ الذاكرة قائمًا؛ وdrop-packet يُسقط الإطار؛ وignore وpass-packet وpass-flow وbypass تمرّر حركة المرور بفحص أقل أو بلا فحص؛ وauto يُسقط في وضع IPS. إعداد واحد يشمل كل الحدود ما لم يضبط سطر تحته حدًّا واحدًا على حدة. لا تضبط هذه الإضافة شيئًا منها، وفي وضع IDS لا يُسقط Suricata شيئًا مهما قالت."
+msgstr "ما يفعله Suricata وهو يعمل حين يبلغ أحد حدوده - امتلاء الذاكرة التي يحفظها للاتصالات أو للتدفقات أو لإعادة التجميع، أو التقاط اتصال من منتصفه، أو إخفاق محلّل لطبقة التطبيقات: سياسة الاستثناء عنده، مقروءة من الملفات التي يبدأ بها (suricata.yaml وconf.d). «الإسقاط عند توقف الفحص» لـ Suricata لا يقرأ أصلًا؛ وهذا لـ Suricata يقرأ. drop-flow يُسقط الإطار وبقية اتصاله، فتفشل الاتصالات الجديدة ما دام حدّ الذاكرة قائمًا؛ وdrop-packet يُسقط الإطار؛ وignore وpass-packet وpass-flow وbypass تمرّر حركة المرور بفحص أقل أو بلا فحص؛ وauto يُسقط في وضع IPS. إعداد واحد يشمل كل الحدود ما لم يضبط سطر تحته حدًّا واحدًا على حدة. لا يضبط هذا المكوّن الإضافي شيئًا منها، وفي وضع IDS لا يُسقط Suricata شيئًا مهما قالت."
 
 #: os-xgs-npu
 msgid "The files Suricata starts with could not be read."
