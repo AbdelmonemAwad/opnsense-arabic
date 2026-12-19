@@ -102,6 +102,15 @@
    "good": "مجموعة تجاوز الفشل"
   },
   {
+   "name": "range",
+   "why": "The Range option of Dnsmasq's DHCP ranges is المدى, not the domain's النطاق",
+   "msgid": "^Range$|['\"]Range['\"]",
+   "reject": "«النطاق»|^النطاق$",
+   "sample_id": "Range",
+   "bad": "النطاق",
+   "good": "المدى"
+  },
+  {
    "name": "authorities",
    "why": "Certificate Authority is المرجع المصدق, plural المراجع المصدقة",
    "msgid": "authorit(y|ies)",
