@@ -59282,7 +59282,7 @@ msgstr "أخطاء الإرسال"
 
 #: os-xgs-npu
 msgid "The switch chip counts these itself for the ports behind it: Port1 to Port8 and two of the cages. On an XGS 3300 the coprocessor's own MACs count F1, F2 and the expansion module's ports. A frame taken in with a bad checksum, too short or too long, or dropped, never reaches the host or its interface counters. Counted since the coprocessor last started; read every five minutes."
-msgstr "تعدّ شريحة المحوّل هذه بنفسها للمنافذ التي خلفها: من Port1 إلى Port8 واثنتان من الفتحات. وفي XGS 3300 تعدّ وحدات MAC الخاصة بالمعالج المساعد المنافذ F1 وF2 ومنافذ وحدة التوسعة. الإطار الذي يُستقبَل بمجموع تحقق خاطئ، أو قصيرًا جدًا أو طويلًا جدًا، أو يُسقَط، لا يصل أبدًا إلى المضيف ولا إلى عدّادات واجهاته. تُعدّ منذ آخر تشغيل للمعالج المساعد؛ وتُقرأ كل خمس دقائق."
+msgstr "تعدّ شريحة المبدّل هذه بنفسها للمنافذ التي خلفها: من Port1 إلى Port8 واثنتان من الفتحات. وفي XGS 3300 تعدّ وحدات MAC الخاصة بالمعالج المساعد المنافذ F1 وF2 ومنافذ وحدة التوسعة. الإطار الذي يُستقبَل بمجموع تحقق خاطئ، أو قصيرًا جدًا أو طويلًا جدًا، أو يُسقَط، لا يصل أبدًا إلى المضيف ولا إلى عدّادات واجهاته. تُعدّ منذ آخر تشغيل للمعالج المساعد؛ وتُقرأ كل خمس دقائق."
 
 #: os-xgs-npu
 msgid "This install keeps no list of the releases; the releases page on GitHub has them all."
@@ -61419,23 +61419,23 @@ msgstr "أضواء القفصين تابعة لـ PHY ولا شيء على ال�
 
 #: os-linkhealth
 msgid "faceplate, 1G copper behind the 88E6193X switch"
-msgstr "الواجهة الأمامية، منافذ نحاسية 1G خلف السويتش 88E6193X"
+msgstr "الواجهة الأمامية، منافذ نحاسية 1G خلف المبدّل 88E6193X"
 
 #: os-linkhealth
 msgid "Eight RJ45s on the switch chip. Link state is the switch's; the counters are the driver's per port."
-msgstr "ثمانية منافذ RJ45 على رقاقة السويتش. حالة الارتباط من السويتش، والعدّادات من التعريف لكل منفذ."
+msgstr "ثمانية منافذ RJ45 على رقاقة المبدّل. حالة الارتباط من المبدّل، والعدّادات من التعريف لكل منفذ."
 
 #: os-linkhealth
 msgid "The panel LEDs are driven by the switch from the coprocessor; the host has no path to them."
-msgstr "أضواء اللوحة يقودها السويتش من المعالج المساعد، ولا طريق للمضيف إليها."
+msgstr "أضواء اللوحة يقودها المبدّل من المعالج المساعد، ولا طريق للمضيف إليها."
 
 #: os-linkhealth
 msgid "faceplate, SFP cages on the switch"
-msgstr "الواجهة الأمامية، قفصا SFP على السويتش"
+msgstr "الواجهة الأمامية، قفصا SFP على المبدّل"
 
 #: os-linkhealth
 msgid "The switch's two SFP cages, 1G. No transceiver access from the host."
-msgstr "قفصا SFP التابعان للسويتش، بسرعة 1G. لا وصول إلى وحدة الإرسال والاستقبال من المضيف."
+msgstr "قفصا SFP التابعان للمبدّل، بسرعة 1G. لا وصول إلى وحدة الإرسال والاستقبال من المضيف."
 
 #: os-linkhealth
 msgid "The sockets, their labels and their bays are measured: every oxp port was matched to its printed label with a cable on the appliance this project is developed on (os-xgs-npu, 2026-10-13). The left-to-right ORDER of the bays and the two-row arrangement of the copper block are drawn from the appliance's documented layout and have not yet been checked against the metal; a photograph of the front, or the owner's word, confirms it."
@@ -61443,11 +61443,11 @@ msgstr "المقابس وملصقاتها وفتحاتها مقيسة: كل من
 
 #: os-linkhealth
 msgid "Eight RJ45 in a block of two rows of four, Port1 above Port2 and so on across; the switch chip drives their LEDs from the coprocessor, so the host cannot blink them."
-msgstr "ثمانية منافذ RJ45 في كتلة من صفّين بأربعة في كل صف، Port1 فوق Port2 وهكذا بالعرض؛ رقاقة السويتش تقود أضواءها من المعالج المساعد، فلا يستطيع المضيف إيماضها."
+msgstr "ثمانية منافذ RJ45 في كتلة من صفّين بأربعة في كل صف، Port1 فوق Port2 وهكذا بالعرض؛ رقاقة المبدّل تقود أضواءها من المعالج المساعد، فلا يستطيع المضيف إيماضها."
 
 #: os-linkhealth
 msgid "Two 1G SFP cages on the same switch chip (F3, F4). No transceiver data from the host: the cage EEPROMs are on the coprocessor's I2C."
-msgstr "قفصا SFP بسرعة 1G على رقاقة السويتش نفسها (F3، F4). لا بيانات لوحدة الإرسال والاستقبال من المضيف: ذواكر EEPROM للقفصين على I2C المعالج المساعد."
+msgstr "قفصا SFP بسرعة 1G على رقاقة المبدّل نفسها (F3، F4). لا بيانات لوحدة الإرسال والاستقبال من المضيف: ذواكر EEPROM للقفصين على I2C المعالج المساعد."
 
 #: os-linkhealth
 msgid "Two 10G SFP+ cages on the coprocessor's own MAC through one 88X5113 PHY (F1, F2). Their lights are the PHY's."
