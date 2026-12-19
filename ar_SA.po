@@ -2797,7 +2797,7 @@ msgid ""
 "impact performance with some specific NICs."
 msgstr ""
 "تحديد هذا الخيار سيعطّل تفريغ تقسيم TCP بالعتاد (TSO وTSO4 وTSO6). هذا "
-"التفريغ معطوب في بعض مشغلات العتاد، وقد يؤثر على الأداء مع بعض بطاقات "
+"التفريغ معطوب في بعض مشغّلات العتاد، وقد يؤثر على الأداء مع بعض بطاقات "
 "الشبكة."
 
 msgid ""
@@ -2807,7 +2807,7 @@ msgid ""
 " NICs."
 msgstr ""
 "تحديد هذا الخيار سيعطّل تفريغ المجموع الاختباري بالعتاد. هذا التفريغ معطوب "
-"في بعض العتاد، خاصةً بعض بطاقات Realtek. ونادرًا ما تواجه المشغلات مشكلات مع"
+"في بعض العتاد، خاصةً بعض بطاقات Realtek. ونادرًا ما تواجه المشغّلات مشكلات مع"
 " تفريغ المجموع الاختباري وبعض بطاقات الشبكة."
 
 msgid ""
@@ -2816,7 +2816,7 @@ msgid ""
 "performance with some specific NICs."
 msgstr ""
 "تحديد هذا الخيار سيعطّل تفريغ الاستقبال الكبير بالعتاد (LRO). هذا التفريغ "
-"معطوب في بعض مشغلات العتاد، وقد يؤثر على الأداء مع بعض بطاقات الشبكة."
+"معطوب في بعض مشغّلات العتاد، وقد يؤثر على الأداء مع بعض بطاقات الشبكة."
 
 msgid "Checksum:"
 msgstr "المجموع الاختباري:"
@@ -3182,7 +3182,7 @@ msgid "Console"
 msgstr "وحدة التحكم"
 
 msgid "Console driver"
-msgstr "برنامج تشغيل وحدة التحكم"
+msgstr "مشغّل وحدة التحكم"
 
 msgid "Console menu"
 msgstr "قائمة وحدة التحكم"
@@ -4162,7 +4162,7 @@ msgid "Downtime"
 msgstr "مدة التوقف"
 
 msgid "Driver"
-msgstr "برنامج التشغيل"
+msgstr "المشغّل"
 
 msgid "Drop Bytes"
 msgstr "البايتات المُسقطة"
@@ -57284,7 +57284,7 @@ msgstr "تسريع الاتصالات تلقائيًا"
 
 #: os-xgs-npu
 msgid "The flow maker: the driver puts established connections in hardware on its own (dp.auto on the XGS 3300, flow.auto on the XGS 136, which also opens its ports to the coprocessor's flow table). Nothing leaves the firewall's path while this is off, even with offloading on. Applied when you save and at every boot. Suricata sees only how a connection in hardware starts, so its inline IPS and this are, for now, one or the other: what it must see in full goes in Never offloaded below, or this stays off."
-msgstr "صانع التدفقات: يضع برنامج التشغيل الاتصالات القائمة في العتاد من تلقاء نفسه (dp.auto على XGS 3300، وflow.auto على XGS 136، الذي يفتح أيضًا منافذه لجدول تدفقات المعالج المساعد). لا يخرج شيء من مسار جدار الحماية ما دام هذا معطّلًا، حتى مع تفعيل التفريغ. يُطبَّق عند الحفظ وعند كل إقلاع. لا يرى Suricata من الاتصال الذي في العتاد إلا بدايته، فوضع IPS المضمَّن فيه وهذا الخيار، حتى الآن، إما هذا وإما ذاك: ما يجب أن يراه كاملًا يوضع في «لا تُفرَّغ أبدًا» أدناه، أو يبقى هذا معطّلًا."
+msgstr "صانع التدفقات: يضع المشغّل الاتصالات القائمة في العتاد من تلقاء نفسه (dp.auto على XGS 3300، وflow.auto على XGS 136، الذي يفتح أيضًا منافذه لجدول تدفقات المعالج المساعد). لا يخرج شيء من مسار جدار الحماية ما دام هذا معطّلًا، حتى مع تفعيل التفريغ. يُطبَّق عند الحفظ وعند كل إقلاع. لا يرى Suricata من الاتصال الذي في العتاد إلا بدايته، فوضع IPS المضمَّن فيه وهذا الخيار، حتى الآن، إما هذا وإما ذاك: ما يجب أن يراه كاملًا يوضع في «لا تُفرَّغ أبدًا» أدناه، أو يبقى هذا معطّلًا."
 
 #: os-xgs-npu
 msgid "IPsec in the coprocessor's engine"
@@ -57292,7 +57292,7 @@ msgstr "IPsec في محرك المعالج المساعد"
 
 #: os-xgs-npu
 msgid "Encrypt and decrypt the tunnels configured under VPN: IPsec in the coprocessor's crypto engine instead of the host's CPU (AES-GCM, and AES-CBC with an HMAC). Written as a loader tunable through System: Settings: Tunables, because the driver has to have it before the tunnels come up: it takes effect at the next reboot."
-msgstr "تشفير الأنفاق المضبوطة في VPN: IPsec وفك تشفيرها في محرك التشفير الخاص بالمعالج المساعد بدلًا من معالج المضيف (AES-GCM، وAES-CBC مع HMAC). يُكتب كمتغيّر إقلاع عبر النظام: الإعدادات: المتغيرات القابلة للضبط، لأن برنامج التشغيل يحتاجه قبل أن تقوم الأنفاق: يسري عند إعادة التشغيل التالية."
+msgstr "تشفير الأنفاق المضبوطة في VPN: IPsec وفك تشفيرها في محرك التشفير الخاص بالمعالج المساعد بدلًا من معالج المضيف (AES-GCM، وAES-CBC مع HMAC). يُكتب كمتغيّر إقلاع عبر النظام: الإعدادات: المتغيرات القابلة للضبط، لأن المشغّل يحتاجه قبل أن تقوم الأنفاق: يسري عند إعادة التشغيل التالية."
 
 #: os-xgs-npu
 msgid "Outbound tunnel flows forwarded by the coprocessor"
@@ -57300,7 +57300,7 @@ msgstr "تدفقات الأنفاق الصادرة يمرّرها المعالج
 
 #: os-xgs-npu
 msgid "The direction of a tunnel's connections that leaves encrypted is forwarded by the coprocessor itself, with its association named in the flow; the direction that arrives as ESP still crosses the host. Needs IPsec in the engine. Takes effect at the next reboot. The XGS 3300's driver has a third mode, both directions, never offered here: it also forwards clear text that arrives on the tunnel's port and matches a connection, past the policy that says it must have come through the tunnel."
-msgstr "يمرّر المعالج المساعد بنفسه الاتجاه الذي يخرج مشفّرًا من اتصالات النفق، والارتباط مسمّى في التدفق؛ أما الاتجاه الذي يصل بصيغة ESP فما زال يمرّ عبر المضيف. يتطلّب IPsec في المحرك. يسري عند إعادة التشغيل التالية. لبرنامج تشغيل XGS 3300 وضع ثالث، أي الاتجاهين معًا، لا يُعرض هنا أبدًا: فهو يمرّر أيضًا نصًا غير مشفّر يصل إلى منفذ النفق ويطابق اتصالًا قائمًا، متجاوزًا السياسة التي تشترط أن يكون قد جاء عبر النفق."
+msgstr "يمرّر المعالج المساعد بنفسه الاتجاه الذي يخرج مشفّرًا من اتصالات النفق، والارتباط مسمّى في التدفق؛ أما الاتجاه الذي يصل بصيغة ESP فما زال يمرّ عبر المضيف. يتطلّب IPsec في المحرك. يسري عند إعادة التشغيل التالية. لمشغّل XGS 3300 وضع ثالث، أي الاتجاهين معًا، لا يُعرض هنا أبدًا: فهو يمرّر أيضًا نصًا غير مشفّر يصل إلى منفذ النفق ويطابق اتصالًا قائمًا، متجاوزًا السياسة التي تشترط أن يكون قد جاء عبر النفق."
 
 #: os-xgs-npu
 msgid "Keep IPsec's software sessions off ccp"
@@ -57364,7 +57364,7 @@ msgstr "XGS: التحديثات"
 
 #: os-xgs-npu
 msgid "Allow updating the XGS coprocessor driver from its repository, and rebooting to load it"
-msgstr "السماح بتحديث برنامج تشغيل المعالج المساعد XGS من مستودعه، وإعادة التشغيل لتحميله"
+msgstr "السماح بتحديث مشغّل المعالج المساعد XGS من مستودعه، وإعادة التشغيل لتحميله"
 
 #: os-xgs-npu
 msgid "XGS Coprocessor"
@@ -57384,7 +57384,7 @@ msgstr "الجلسات البرمجية بعيدة عن ccp"
 
 #: os-xgs-npu
 msgid "The driver is not loaded, or was started without IPsec."
-msgstr "برنامج التشغيل غير محمّل، أو بدأ دون IPsec."
+msgstr "المشغّل غير محمّل، أو بدأ دون IPsec."
 
 #: os-xgs-npu
 msgid "The tunnels themselves are configured under VPN: IPsec. Whether their associations go to the crypto engine of the coprocessor is set on the Settings page and takes effect at the next reboot; this page shows what the engine holds now."
@@ -57416,7 +57416,7 @@ msgstr "لم يُرجع التطبيق شيئًا يمكن قراءته."
 
 #: os-xgs-npu
 msgid "The coprocessor could not be read - the driver may not be loaded."
-msgstr "تعذّرت قراءة المعالج المساعد - ربما لم يُحمَّل برنامج التشغيل."
+msgstr "تعذّرت قراءة المعالج المساعد - ربما لم يُحمَّل المشغّل."
 
 #: os-xgs-npu
 msgid "Assign the ports again"
@@ -57452,7 +57452,7 @@ msgstr "تعيين المنافذ من جديد في الإقلاع التالي
 
 #: os-xgs-npu
 msgid "the coprocessor driver is not attached"
-msgstr "برنامج تشغيل المعالج المساعد غير مرتبط بالجهاز"
+msgstr "مشغّل المعالج المساعد غير مرتبط بالجهاز"
 
 #: os-xgs-npu
 msgid "Rings"
@@ -57540,7 +57540,7 @@ msgstr "فشل التحديث."
 
 #: os-xgs-npu
 msgid "Installed. The coprocessor driver takes effect at the next boot."
-msgstr "ثُبِّت. يسري برنامج تشغيل المعالج المساعد عند الإقلاع التالي."
+msgstr "ثُبِّت. يسري مشغّل المعالج المساعد عند الإقلاع التالي."
 
 #: os-xgs-npu
 msgid "Installed, and loaded by the boot since."
@@ -57564,11 +57564,11 @@ msgstr "جارٍ سؤال GitHub..."
 
 #: os-xgs-npu
 msgid "Update the coprocessor driver"
-msgstr "تحديث برنامج تشغيل المعالج المساعد"
+msgstr "تحديث مشغّل المعالج المساعد"
 
 #: os-xgs-npu
 msgid "This downloads the version shown, runs its installer and builds the driver for the running kernel. The driver that is running now stays until the next boot, so the firewall keeps forwarding meanwhile."
-msgstr "ينزّل هذا الإصدارَ المعروض، ويشغّل مثبّته، ويبني برنامج التشغيل للنواة العاملة. يبقى برنامج التشغيل العامل الآن حتى الإقلاع التالي، فيواصل جدار الحماية التمرير في الأثناء."
+msgstr "ينزّل هذا الإصدارَ المعروض، ويشغّل مثبّته، ويبني المشغّل للنواة العاملة. يبقى المشغّل العامل الآن حتى الإقلاع التالي، فيواصل جدار الحماية التمرير في الأثناء."
 
 #: os-xgs-npu
 msgid "Reboot now"
@@ -57576,7 +57576,7 @@ msgstr "إعادة التشغيل الآن"
 
 #: os-xgs-npu
 msgid "The firewall reboots now and loads the new driver. Traffic stops until it is back - a few minutes."
-msgstr "يُعاد تشغيل جدار الحماية الآن ويُحمَّل برنامج التشغيل الجديد. تتوقف الحركة حتى يعود - بضع دقائق."
+msgstr "يُعاد تشغيل جدار الحماية الآن ويُحمَّل المشغّل الجديد. تتوقف الحركة حتى يعود - بضع دقائق."
 
 #: os-xgs-npu
 msgid "Later"
@@ -57588,7 +57588,7 @@ msgstr "جارٍ إعادة التشغيل. أعد تحميل هذه الصفح�
 
 #: os-xgs-npu
 msgid "An update is installed and waits for a reboot to load the new driver."
-msgstr "ثُبِّت تحديث وينتظر إعادة تشغيل لتحميل برنامج التشغيل الجديد."
+msgstr "ثُبِّت تحديث وينتظر إعادة تشغيل لتحميل المشغّل الجديد."
 
 #: os-xgs-npu
 msgid "An update is installed and waits for a reboot to run its new boot steps."
@@ -57732,7 +57732,7 @@ msgstr "IPsec في المحرك منذ هذا الإقلاع"
 
 #: os-xgs-npu
 msgid "What the driver was started with. The setting below takes effect at the next reboot, so the two can differ until then."
-msgstr "ما بدأ به برنامج التشغيل. الإعداد أدناه يسري عند إعادة الإقلاع التالية، لذا قد يختلف الاثنان حتى ذلك الحين."
+msgstr "ما بدأ به المشغّل. الإعداد أدناه يسري عند إعادة الإقلاع التالية، لذا قد يختلف الاثنان حتى ذلك الحين."
 
 #: os-xgs-npu
 msgid "bay"
@@ -57748,7 +57748,7 @@ msgstr "السرعة"
 
 #: os-xgs-npu
 msgid "The driver is loaded, but the gate has not been written since boot - Apply writes it."
-msgstr "برنامج التشغيل محمّل، لكن البوابة لم تُكتب منذ الإقلاع - زر «تطبيق» يكتبها."
+msgstr "المشغّل محمّل، لكن البوابة لم تُكتب منذ الإقلاع - زر «تطبيق» يكتبها."
 
 #: os-xgs-npu
 msgid "No answer from the problem reporter."
@@ -57768,7 +57768,7 @@ msgstr "تقارير المشاكل"
 
 #: os-xgs-npu
 msgid "What this appliance does when something goes wrong in the coprocessor's drivers, their kernel follower, an update, or one of the installed appliance plugins: it writes a report, takes every address, serial and name out of it, and files it as an issue in the repository of the part it belongs to, so it can be fixed. Manual, the default, keeps each one here until you press its Send. Automatic sends each report as it is found - a new one at once, a repeat at most once a day. Off looks for nothing. The reports below show exactly what is sent, and nobody needs a GitHub account: the project's relay files them."
-msgstr "ما يفعله هذا الجهاز حين يحدث خطأ في برامج تشغيل المعالج المساعد، أو في مُلاحِق النواة لها، أو في تحديث، أو في أحد المكونات الإضافية المثبّتة للجهاز: يكتب تقريراً، ويحذف منه كل عنوان ورقم تسلسلي واسم، ويسجّله Issue في مستودع الجزء الذي ينتمي إليه ليُصلَح. اليدوي، وهو الافتراضي، يُبقي كل تقرير هنا حتى تضغط «إرسال». التلقائي يرسل كل تقرير فور اكتشافه - الجديد فوراً، والمتكرر مرة في اليوم على الأكثر. الإيقاف لا يبحث عن شيء. التقارير أدناه تعرض ما يُرسل حرفياً، ولا يحتاج أحد إلى حساب GitHub: وسيط المشروع هو من يسجّلها."
+msgstr "ما يفعله هذا الجهاز حين يحدث خطأ في مشغّلات المعالج المساعد، أو في مُلاحِق النواة لها، أو في تحديث، أو في أحد المكونات الإضافية المثبّتة للجهاز: يكتب تقريراً، ويحذف منه كل عنوان ورقم تسلسلي واسم، ويسجّله Issue في مستودع الجزء الذي ينتمي إليه ليُصلَح. اليدوي، وهو الافتراضي، يُبقي كل تقرير هنا حتى تضغط «إرسال». التلقائي يرسل كل تقرير فور اكتشافه - الجديد فوراً، والمتكرر مرة في اليوم على الأكثر. الإيقاف لا يبحث عن شيء. التقارير أدناه تعرض ما يُرسل حرفياً، ولا يحتاج أحد إلى حساب GitHub: وسيط المشروع هو من يسجّلها."
 
 #: os-xgs-npu
 msgid "Sent through"
@@ -57828,7 +57828,7 @@ msgstr "إيقاف: لا تبحث عن شيء ولا ترسل شيئاً"
 
 #: os-xgs-npu
 msgid "driver"
-msgstr "برنامج التشغيل"
+msgstr "المشغّل"
 
 #: os-xgs-npu
 msgid "logged error"
@@ -57844,11 +57844,11 @@ msgstr "حادثة مراوح"
 
 #: os-xgs-npu
 msgid "driver missing"
-msgstr "برنامج التشغيل غائب"
+msgstr "المشغّل غائب"
 
 #: os-xgs-npu
 msgid "driver not ready"
-msgstr "برنامج التشغيل غير جاهز"
+msgstr "المشغّل غير جاهز"
 
 #: os-xgs-npu
 msgid "module and kernel"
@@ -58084,7 +58084,7 @@ msgstr "استعادته في مكانه، أو إعادة التشغيل"
 
 #: os-xgs-npu
 msgid "The host asks the coprocessor's fast path every five seconds whether it is there, and takes it as stopped after 30 seconds without an answer. Every frame through the front ports goes through the fast path, so while it is stopped nothing passes. Either way it is written in the system log and, unless problem reporting is off, reported. Take it up again, the default: the driver stops reading the coprocessor, which restarts by itself or is restarted, and is brought up again with the host running - every port back in about four minutes, nothing of the host's lost; if that does not bring the fast path back, the appliance is restarted. A restart comes once the fast path has gone that long without answering, the report collected first, and never more than three times a day, so an appliance whose coprocessor does not come back stays up for somebody to look at. On the XGS 136, whose fast path does not answer the heartbeat message, the answer is the message being taken off the host's queue by the fast path."
-msgstr "يسأل المضيفُ المسارَ السريع في المعالج المساعد كل خمس ثوانٍ إن كان موجوداً، ويعدّه متوقفاً بعد 30 ثانية بلا رد. كل إطار يمر عبر المنافذ الأمامية يمر عبر المسار السريع، فلا يمر شيء ما دام متوقفاً. وفي الحالتين يُكتب ذلك في سجل النظام ويُبلَّغ عنه، ما لم تكن تقارير المشاكل متوقفة. والخيار الافتراضي هو الاستعادة في المكان: يكفّ التعريف عن القراءة من المعالج المساعد، فيعيد تشغيل نفسه أو يُعاد تشغيله، ثم يُشغَّل من جديد والمضيف قائم - فتعود المنافذ كلها في نحو أربع دقائق دون أن يضيع شيء مما في المضيف؛ فإن لم يعد المسار السريع بذلك أُعيد تشغيل الجهاز. وإعادة التشغيل تأتي حين يمضي المسار السريع تلك المدة بلا رد، بعد جمع التقرير أولاً، ولا تتجاوز ثلاث مرات في اليوم، حتى يبقى الجهاز الذي لا يعود معالجه المساعد قائماً لمن يفحصه. وعلى XGS 136، الذي لا يجيب مساره السريع على رسالة النبض، تكون الإجابة أن يأخذ المسار السريع الرسالة من طابور المضيف."
+msgstr "يسأل المضيفُ المسارَ السريع في المعالج المساعد كل خمس ثوانٍ إن كان موجوداً، ويعدّه متوقفاً بعد 30 ثانية بلا رد. كل إطار يمر عبر المنافذ الأمامية يمر عبر المسار السريع، فلا يمر شيء ما دام متوقفاً. وفي الحالتين يُكتب ذلك في سجل النظام ويُبلَّغ عنه، ما لم تكن تقارير المشاكل متوقفة. والخيار الافتراضي هو الاستعادة في المكان: يكفّ المشغّل عن القراءة من المعالج المساعد، فيعيد تشغيل نفسه أو يُعاد تشغيله، ثم يُشغَّل من جديد والمضيف قائم - فتعود المنافذ كلها في نحو أربع دقائق دون أن يضيع شيء مما في المضيف؛ فإن لم يعد المسار السريع بذلك أُعيد تشغيل الجهاز. وإعادة التشغيل تأتي حين يمضي المسار السريع تلك المدة بلا رد، بعد جمع التقرير أولاً، ولا تتجاوز ثلاث مرات في اليوم، حتى يبقى الجهاز الذي لا يعود معالجه المساعد قائماً لمن يفحصه. وعلى XGS 136، الذي لا يجيب مساره السريع على رسالة النبض، تكون الإجابة أن يأخذ المسار السريع الرسالة من طابور المضيف."
 
 #: os-xgs-npu
 msgid "Restart the appliance after 2 minutes"
@@ -58252,7 +58252,7 @@ msgstr "تنزيل حزمة الدعم"
 
 #: os-xgs-npu
 msgid "One file with what somebody helping with this appliance needs: the coprocessor's state as these pages read it, the driver's counters, the boot messages, the plugin's lines from the system log and the network interfaces. Addresses, MACs, serial numbers, the host and domain names, e-mail addresses and keys are replaced before anything is written, and no configuration, password or certificate is in it. It is made now, kept nowhere on the appliance and sent nowhere: you decide whom to give it to."
-msgstr "ملف واحد فيه ما يحتاجه من يساعد في هذا الجهاز: حالة المعالج المساعد كما تقرؤها هذه الصفحات، وعدادات التعريف، ورسائل الإقلاع، وسطور المكوّن الإضافي من سجل النظام، وواجهات الشبكة. تُستبدل العناوين وعناوين MAC والأرقام التسلسلية واسم المضيف والنطاق وعناوين البريد والمفاتيح قبل كتابة أي شيء، ولا يحتوي على أي إعداد أو كلمة مرور أو شهادة. يُصنع الآن، ولا يُحفظ على الجهاز، ولا يُرسل إلى أي جهة: أنت من يقرر لمن تعطيه."
+msgstr "ملف واحد فيه ما يحتاجه من يساعد في هذا الجهاز: حالة المعالج المساعد كما تقرؤها هذه الصفحات، وعدادات المشغّل، ورسائل الإقلاع، وسطور المكوّن الإضافي من سجل النظام، وواجهات الشبكة. تُستبدل العناوين وعناوين MAC والأرقام التسلسلية واسم المضيف والنطاق وعناوين البريد والمفاتيح قبل كتابة أي شيء، ولا يحتوي على أي إعداد أو كلمة مرور أو شهادة. يُصنع الآن، ولا يُحفظ على الجهاز، ولا يُرسل إلى أي جهة: أنت من يقرر لمن تعطيه."
 
 #: os-xgs-npu
 msgid "Support bundle"
@@ -58328,7 +58328,7 @@ msgstr "في العتاد"
 
 #: os-xgs-npu
 msgid "since the driver loaded"
-msgstr "منذ تحميل التعريف"
+msgstr "منذ تحميل المشغّل"
 
 #: os-xgs-npu
 msgid "with their association in hardware"
@@ -58420,11 +58420,11 @@ msgstr "حجم جدول التدفقات (اتصالات)"
 
 #: os-xgs-npu
 msgid "How many connections the driver's flow table holds. 0 takes the figure the board states for itself - 2,000,000 on an XGS 3300, 1,500,000 on an XGS 136 - or what a sixteenth of this host's memory holds, if that is fewer. Set a number to hold less on a host with little memory, 1,024 at the least. Takes effect at the next reboot; the Overview shows what is in use."
-msgstr "كم اتصالاً يتسع له جدول التدفقات في التعريف. القيمة 0 تأخذ الرقم الذي تعلنه اللوحة عن نفسها - 2,000,000 في XGS 3300 و1,500,000 في XGS 136 - أو ما يتسع له جزء من ستة عشر من ذاكرة هذا المضيف إن كان أقل. ضع رقماً ليتسع لأقل على مضيف ذاكرته قليلة، و1,024 على الأقل. يسري عند إعادة التشغيل التالية، وصفحة النظرة العامة تعرض المستخدَم."
+msgstr "كم اتصالاً يتسع له جدول التدفقات في المشغّل. القيمة 0 تأخذ الرقم الذي تعلنه اللوحة عن نفسها - 2,000,000 في XGS 3300 و1,500,000 في XGS 136 - أو ما يتسع له جزء من ستة عشر من ذاكرة هذا المضيف إن كان أقل. ضع رقماً ليتسع لأقل على مضيف ذاكرته قليلة، و1,024 على الأقل. يسري عند إعادة التشغيل التالية، وصفحة النظرة العامة تعرض المستخدَم."
 
 #: os-xgs-npu
 msgid "How many of the coprocessor's transmit queues the host sends on. 0 lets the driver choose: as many as the host has CPUs, up to seven on an XGS 3300 and four on an XGS 136. 1 sends everything on one queue, as every build before 2026-10-18 did. Takes effect at the next reboot."
-msgstr "على كم طابور إرسال من طوابير المعالج المساعد يرسل المضيف. القيمة 0 تترك الاختيار للتعريف: بعدد معالجات المضيف، حتى سبعة في XGS 3300 وأربعة في XGS 136. القيمة 1 ترسل كل شيء على طابور واحد كما كان كل إصدار قبل 2026-10-18. يسري عند إعادة التشغيل التالية."
+msgstr "على كم طابور إرسال من طوابير المعالج المساعد يرسل المضيف. القيمة 0 تترك الاختيار للمشغّل: بعدد معالجات المضيف، حتى سبعة في XGS 3300 وأربعة في XGS 136. القيمة 1 ترسل كل شيء على طابور واحد كما كان كل إصدار قبل 2026-10-18. يسري عند إعادة التشغيل التالية."
 
 #: os-xgs-npu
 msgid "Up to date with the newest release."
@@ -58464,7 +58464,7 @@ msgstr "مصادر النواة"
 
 #: os-xgs-npu
 msgid "Build the driver"
-msgstr "بناء برنامج التشغيل"
+msgstr "بناء المشغّل"
 
 #: os-xgs-npu
 msgid "Downloading the release from GitHub"
@@ -58484,7 +58484,7 @@ msgstr "جارٍ تجهيز مصادر النواة للبناء"
 
 #: os-xgs-npu
 msgid "Building the driver for the running kernel"
-msgstr "جارٍ بناء برنامج التشغيل للنواة العاملة"
+msgstr "جارٍ بناء المشغّل للنواة العاملة"
 
 #: os-xgs-npu
 msgid "Finishing"
@@ -58504,11 +58504,11 @@ msgstr "توقّف عند:"
 
 #: os-xgs-npu
 msgid "The driver that is running stays as it was; the installer log says why."
-msgstr "يبقى برنامج التشغيل العامل كما هو، وسجل المثبِّت يذكر السبب."
+msgstr "يبقى المشغّل العامل كما هو، وسجل المثبِّت يذكر السبب."
 
 #: os-xgs-npu
 msgid "Updating. The firewall keeps running meanwhile, and the new driver loads at the next boot."
-msgstr "جارٍ التحديث. يبقى جدار الحماية عاملاً في الأثناء، ويُحمَّل برنامج التشغيل الجديد في الإقلاع التالي."
+msgstr "جارٍ التحديث. يبقى جدار الحماية عاملاً في الأثناء، ويُحمَّل المشغّل الجديد في الإقلاع التالي."
 
 #: os-xgs-npu
 msgid "Nothing newer to install. What the newest release carries - all of it in what is installed:"
@@ -59358,7 +59358,7 @@ msgstr "القرار كل (ثانية)"
 
 #: os-fanctl
 msgid "How often the temperatures are read and a duty decided. Ten seconds is unhurried on purpose: a tachometer on this class of chip is itself averaged over a window, so a faster loop reads the same number twice, and every write is a moment of exposure to the kernel driver that reads the same chip without taking a lock."
-msgstr "كم مرة تُقرأ درجات الحرارة وتُقرَّر نسبة التشغيل. عشر ثوانٍ تمهّل مقصود: مقياس الدوران في هذا الصنف من الشرائح متوسَّط هو نفسه على نافذة زمنية، فالحلقة الأسرع تقرأ الرقم نفسه مرتين، وكل كتابة لحظة تعرّض لبرنامج تشغيل النواة الذي يقرأ الشريحة نفسها دون قفل."
+msgstr "كم مرة تُقرأ درجات الحرارة وتُقرَّر نسبة التشغيل. عشر ثوانٍ تمهّل مقصود: مقياس الدوران في هذا الصنف من الشرائح متوسَّط هو نفسه على نافذة زمنية، فالحلقة الأسرع تقرأ الرقم نفسه مرتين، وكل كتابة لحظة تعرّض لمشغّل النواة الذي يقرأ الشريحة نفسها دون قفل."
 
 #: os-fanctl
 msgid "The floor"
@@ -59434,7 +59434,7 @@ msgstr "التقريب إلى (%)"
 
 #: os-fanctl
 msgid "The duty is rounded up to a multiple of this, so that a temperature wobbling by a degree does not become a write to the chip every cycle for ever. Up rather than to the nearest, deliberately: the fan is allowed to be louder than the curve asked for and is never allowed to be quieter. Fewer writes is also the only mitigation this plugin has against the kernel driver that reads the same chip without taking a lock, so a larger step is quieter in both senses."
-msgstr "تُقرَّب نسبة التشغيل صعودًا إلى مضاعف هذه القيمة، حتى لا يصير تذبذب الحرارة بدرجة واحدة كتابةً إلى الشريحة في كل دورة إلى الأبد. صعودًا لا إلى الأقرب، عن قصد: يُسمح للمروحة أن تكون أعلى صوتًا مما طلبه المنحنى ولا يُسمح لها أبدًا أن تكون أهدأ. وقلّة الكتابات هي أيضًا الوقاية الوحيدة لدى هذا المكوّن الإضافي من برنامج تشغيل النواة الذي يقرأ الشريحة نفسها دون قفل، فالخطوة الأكبر أهدأ بالمعنيين."
+msgstr "تُقرَّب نسبة التشغيل صعودًا إلى مضاعف هذه القيمة، حتى لا يصير تذبذب الحرارة بدرجة واحدة كتابةً إلى الشريحة في كل دورة إلى الأبد. صعودًا لا إلى الأقرب، عن قصد: يُسمح للمروحة أن تكون أعلى صوتًا مما طلبه المنحنى ولا يُسمح لها أبدًا أن تكون أهدأ. وقلّة الكتابات هي أيضًا الوقاية الوحيدة لدى هذا المكوّن الإضافي من مشغّل النواة الذي يقرأ الشريحة نفسها دون قفل، فالخطوة الأكبر أهدأ بالمعنيين."
 
 #: os-fanctl
 msgid "Hardware nobody has measured"
@@ -59663,7 +59663,7 @@ msgstr "القناة 1 مضبوطة على خرج DC، الذي يقود مرو�
 
 #: os-fanctl
 msgid "The helper could not be used, so these readings came from the kernel driver instead:"
-msgstr "تعذّر استخدام الأداة المساعدة، فجاءت هذه القراءات من برنامج تشغيل النواة بدلًا منها:"
+msgstr "تعذّر استخدام الأداة المساعدة، فجاءت هذه القراءات من مشغّل النواة بدلًا منها:"
 
 #: os-fanctl
 msgid "Without the hardware layer this plugin reads and reports and can write nothing at all. Everything on the Fans tab is still a real reading."
@@ -60183,7 +60183,7 @@ msgstr "الخدمة تعمل وتمسك بالشريحة، فلا يمكن اس
 
 #: os-fanctl
 msgid "Two writers on the same two ports, with nothing to serialise either of them against the kernel driver that reads the same chip without a lock, is exactly the race this plugin is arranged to avoid."
-msgstr "كاتبان على المنفذين نفسيهما، ولا شيء ينظّم أيًّا منهما مع برنامج تشغيل النواة الذي يقرأ الشريحة نفسها دون قفل، هو بالضبط السباق الذي رُتّب هذا المكوّن الإضافي لتجنّبه."
+msgstr "كاتبان على المنفذين نفسيهما، ولا شيء ينظّم أيًّا منهما مع مشغّل النواة الذي يقرأ الشريحة نفسها دون قفل، هو بالضبط السباق الذي رُتّب هذا المكوّن الإضافي لتجنّبه."
 
 #: os-fanctl
 msgid "lowest"
@@ -60481,7 +60481,7 @@ msgstr "أومِض هذا المقبس لمدة {count} ثانية"
 
 #: os-linkhealth
 msgid "The driver of this port registers no identification LED, so there is no light here to blink. Pull the cable and watch which row on this page goes down: that is the other way to be sure, and it is just as good a witness."
-msgstr "لا يسجّل برنامج تشغيل هذا المنفذ أي مؤشر LED للتعريف، فلا يوجد هنا ضوء يمكن إيماضه. انزع الكابل وراقب أي صف في هذه الصفحة يتوقف: تلك هي الطريقة الأخرى للتيقّن، وهي شاهد جيد بالقدر نفسه."
+msgstr "لا يسجّل مشغّل هذا المنفذ أي مؤشر LED للتعريف، فلا يوجد هنا ضوء يمكن إيماضه. انزع الكابل وراقب أي صف في هذه الصفحة يتوقف: تلك هي الطريقة الأخرى للتيقّن، وهي شاهد جيد بالقدر نفسه."
 
 #: os-linkhealth
 msgid "the name printed on this socket is not the one above"
@@ -60517,7 +60517,7 @@ msgstr "عطل مادي"
 
 #: os-linkhealth
 msgid "the total the driver keeps"
-msgstr "الإجمالي الذي يحتفظ به برنامج التشغيل"
+msgstr "الإجمالي الذي يحتفظ به المشغّل"
 
 #: os-linkhealth
 msgid "duplex mismatch"
@@ -60713,7 +60713,7 @@ msgstr "ما يستطيعه هذا المنفذ"
 
 #: os-linkhealth
 msgid "The marked rung is the one in use. This list is the richest signal available on every driver, including the ones that keep no error counters at all."
-msgstr "الدرجة المعلَّمة هي الدرجة المستخدمة. هذه القائمة أغنى إشارة متاحة في كل برامج التشغيل، بما فيها تلك التي لا تحتفظ بأي عدّادات أخطاء إطلاقًا."
+msgstr "الدرجة المعلَّمة هي الدرجة المستخدمة. هذه القائمة أغنى إشارة متاحة في كل المشغّلات، بما فيها تلك التي لا تحتفظ بأي عدّادات أخطاء إطلاقًا."
 
 #: os-linkhealth
 msgid "allowed {low} to {high}"
@@ -60973,7 +60973,7 @@ msgstr "يمكن أن يُطلب من المنفذ أن يومض لمدة تتر
 
 #: os-linkhealth
 msgid "This port has no identification LED: its driver registers no /dev/led entry for it."
-msgstr "لا يملك هذا المنفذ مؤشر LED للتعريف: لا يسجّل برنامج التشغيل الخاص به أي إدخال /dev/led له."
+msgstr "لا يملك هذا المنفذ مؤشر LED للتعريف: لا يسجّل المشغّل الخاص به أي إدخال /dev/led له."
 
 #: os-linkhealth
 msgid "The warning rate must be higher than the watch rate."
@@ -61421,7 +61421,7 @@ msgstr "الواجهة الأمامية، منافذ نحاسية 1G خلف ال
 
 #: os-linkhealth
 msgid "Eight RJ45s on the switch chip. Link state is the switch's; the counters are the driver's per port."
-msgstr "ثمانية منافذ RJ45 على شريحة المبدّل. حالة الارتباط من المبدّل، والعدّادات من التعريف لكل منفذ."
+msgstr "ثمانية منافذ RJ45 على شريحة المبدّل. حالة الارتباط من المبدّل، والعدّادات من المشغّل لكل منفذ."
 
 #: os-linkhealth
 msgid "The panel LEDs are driven by the switch from the coprocessor; the host has no path to them."
@@ -61465,7 +61465,7 @@ msgstr "بطاقة الشبكة الجيجابت الخاصة بالمضيف، �
 
 #: os-linkhealth
 msgid "Eight RJ45s on the switch chip. Link state and media come from the coprocessor's network agent; the counters are the driver's per port."
-msgstr "ثمانية مقابس RJ45 على شريحة المبدّل. حالة الارتباط والوسط تأتيان من وكيل الشبكة في المعالج المساعد، والعدّادات عدّادات التعريف لكل منفذ."
+msgstr "ثمانية مقابس RJ45 على شريحة المبدّل. حالة الارتباط والوسط تأتيان من وكيل الشبكة في المعالج المساعد، والعدّادات عدّادات المشغّل لكل منفذ."
 
 #: os-linkhealth
 msgid "faceplate, 1G copper on the coprocessor's own MACs"
@@ -61489,7 +61489,7 @@ msgstr "فتحتا SFP في المبدّل (منفذاه 9 و10)، 1G. لا وص
 
 #: os-linkhealth
 msgid "The sockets, their labels and their bays are the driver's front-port table and the hardware page (os-xgs-npu, docs/hardware/xgs136.md); their left-to-right order on the panel has not been confirmed at the appliance. The rows are in label order."
-msgstr "المقابس وتسمياتها ومواضعها مأخوذة من جدول المنافذ الأمامية في التعريف وصفحة العتاد (os-xgs-npu، docs/hardware/xgs136.md)؛ ترتيبها من اليسار إلى اليمين على اللوحة لم يُؤكَّد عند الجهاز. الصفوف بترتيب التسميات."
+msgstr "المقابس وتسمياتها ومواضعها مأخوذة من جدول المنافذ الأمامية في المشغّل وصفحة العتاد (os-xgs-npu، docs/hardware/xgs136.md)؛ ترتيبها من اليسار إلى اليمين على اللوحة لم يُؤكَّد عند الجهاز. الصفوف بترتيب التسميات."
 
 #: os-linkhealth
 msgid "Eight RJ45 on the switch chip, labels 1 to 8; the switch drives their LEDs from the coprocessor, so the host cannot blink them."
@@ -61725,7 +61725,7 @@ msgstr "نحاس 1G على المبدّل 88E6193X"
 
 #: os-linkhealth
 msgid "Named by the npuep driver's port table in os-xgs-npu, which numbers each npup unit by its printed label; link state and media come from the coprocessor's network agent."
-msgstr "أسماؤها من جدول المنافذ لبرنامج التشغيل npuep في os-xgs-npu، الذي يرقّم كل وحدة npup بتسميتها المطبوعة؛ وحالة الارتباط والوسيط تأتيان من وكيل الشبكة في المعالج المساعد."
+msgstr "أسماؤها من جدول المنافذ للمشغّل npuep في os-xgs-npu، الذي يرقّم كل وحدة npup بتسميتها المطبوعة؛ وحالة الارتباط والوسيط تأتيان من وكيل الشبكة في المعالج المساعد."
 
 #: os-linkhealth
 msgid "1G SFP cage on the 88E6193X switch"
@@ -61843,7 +61843,7 @@ msgstr "لم تذكر الخدمة ما إذا كانت تعمل."
 
 #: os-frontpanel
 msgid "This driver lights the screen and cannot read a key at all. The rotation runs on its timer, which is all it ever needed."
-msgstr "يضيء برنامج التشغيل هذا الشاشة ولا يستطيع قراءة أي مفتاح إطلاقًا. ويعمل التناوب بمؤقّته، وهذا كل ما احتاجه يومًا."
+msgstr "يضيء هذا المشغّل الشاشة ولا يستطيع قراءة أي مفتاح إطلاقًا. ويعمل التناوب بمؤقّته، وهذا كل ما احتاجه يومًا."
 
 #: os-frontpanel
 msgid "The keys are not being polled. Turn on Read the keys in the settings to find out whether this panel answers."
@@ -61879,7 +61879,7 @@ msgstr "على هذا المنفذ موجّه تسجيل دخول"
 
 #: os-frontpanel
 msgid "The chosen driver is not among the drivers installed on this firewall, so LCDproc will refuse to start."
-msgstr "برنامج التشغيل المختار ليس ضمن برامج التشغيل المثبّتة على جدار الحماية هذا، لذا سيرفض LCDproc أن يبدأ."
+msgstr "المشغّل المختار ليس ضمن المشغّلات المثبّتة على جدار الحماية هذا، لذا سيرفض LCDproc أن يبدأ."
 
 #: os-frontpanel
 msgid "This machine has:"
@@ -61919,7 +61919,7 @@ msgstr "لم يُرسَل السطر."
 
 #: os-frontpanel
 msgid "The chosen driver lights the screen and cannot read a key, so this switch will make no difference."
-msgstr "برنامج التشغيل المختار يضيء الشاشة ولا يستطيع قراءة مفتاح، فلن يُحدث هذا الخيار أي فرق."
+msgstr "المشغّل المختار يضيء الشاشة ولا يستطيع قراءة مفتاح، فلن يُحدث هذا الخيار أي فرق."
 
 #: os-frontpanel
 msgid "Asking the firewall what the panel would show..."
@@ -61963,11 +61963,11 @@ msgstr "اللوحة"
 
 #: os-frontpanel
 msgid "Which LCDproc driver speaks to the panel. The list is the 36 drivers the lcdproc package installs on this firewall, offered by name: choosing one is not the same as knowing it fits, and the only way to find out is to enable the service and look at the screen. This appliance's panel answers to hd44780 over a serial connection of type ezio."
-msgstr "أيّ برنامج تشغيل من LCDproc يخاطب اللوحة. القائمة هي برامج التشغيل الستة والثلاثون التي تثبّتها حزمة lcdproc على جدار الحماية هذا، معروضة بأسمائها فقط: اختيار واحد منها ليس كمعرفة أنه يناسب، والطريقة الوحيدة لمعرفة ذلك هي تفعيل الخدمة والنظر إلى الشاشة. لوحة هذا الجهاز تستجيب لـhd44780 عبر اتصال تسلسلي من نوع ezio."
+msgstr "أيّ مشغّل من LCDproc يخاطب اللوحة. القائمة هي المشغّلات الستة والثلاثون التي تثبّتها حزمة lcdproc على جدار الحماية هذا، معروضة بأسمائها فقط: اختيار واحد منها ليس كمعرفة أنه يناسب، والطريقة الوحيدة لمعرفة ذلك هي تفعيل الخدمة والنظر إلى الشاشة. لوحة هذا الجهاز تستجيب لـhd44780 عبر اتصال تسلسلي من نوع ezio."
 
 #: os-frontpanel
 msgid "How the driver reaches the panel, in LCDproc's own words: this appliance is ezio, a serial adapter in front of an ordinary character display. Only some drivers have such a setting, hd44780 among them; leave this empty for a driver that has none, and the generated configuration will not mention it. LCDproc's sample configuration does not list the types, so this is a box rather than a menu."
-msgstr "كيف يصل برنامج التشغيل إلى اللوحة، بكلمات LCDproc نفسه: هذا الجهاز ezio، وهو مُهايئ تسلسلي أمام شاشة حرفية عادية. ولا يملك هذا الإعداد إلا بعض برامج التشغيل، ومنها hd44780؛ اترك هذا فارغًا لبرنامج تشغيل لا يملكه، ولن تذكره الإعدادات المولَّدة. ولا يُدرج ملف الإعدادات النموذجي لـLCDproc الأنواعَ، لذا فهذا حقل نصي لا قائمة."
+msgstr "كيف يصل المشغّل إلى اللوحة، بكلمات LCDproc نفسه: هذا الجهاز ezio، وهو مُهايئ تسلسلي أمام شاشة حرفية عادية. ولا يملك هذا الإعداد إلا بعض المشغّلات، ومنها hd44780؛ اترك هذا فارغًا لمشغّل لا يملكه، ولن تذكره الإعدادات المولَّدة. ولا يُدرج ملف الإعدادات النموذجي لـLCDproc الأنواعَ، لذا فهذا حقل نصي لا قائمة."
 
 #: os-frontpanel
 msgid "ezio"
@@ -62015,7 +62015,7 @@ msgstr "مُضاعِف التأخير"
 
 #: os-frontpanel
 msgid "Raise this if characters go missing. The driver waits a fixed moment after each byte it sends; this multiplies that wait, for a panel that cannot keep up with the firewall and drops or scrambles what it could not take in. 1 is the driver's own default and 2 is what this appliance runs at. Every step up makes the whole display slower to write, so raise it one at a time and stop as soon as the text is clean. Drivers other than hd44780 mostly have no such setting, and the plugin leaves it out of the configuration it writes for them."
-msgstr "ارفع هذا إذا اختفت أحرف. ينتظر برنامج التشغيل لحظة ثابتة بعد كل بايت يرسله؛ وهذا يضاعف ذلك الانتظار، من أجل لوحة لا تستطيع مجاراة جدار الحماية فتُسقط ما عجزت عن استيعابه أو تخلطه. و1 هو الافتراضي الخاص ببرنامج التشغيل، و2 هو ما يعمل عليه هذا الجهاز. وكل درجة أعلى تجعل الكتابة إلى الشاشة كلها أبطأ، فارفعه درجة واحدة في كل مرة وتوقّف حالما يصير النص سليمًا. وبرامج التشغيل غير hd44780 لا تملك هذا الإعداد في الغالب، ويتركه المكوّن الإضافي خارج الإعدادات التي يكتبها لها."
+msgstr "ارفع هذا إذا اختفت أحرف. ينتظر المشغّل لحظة ثابتة بعد كل بايت يرسله؛ وهذا يضاعف ذلك الانتظار، من أجل لوحة لا تستطيع مجاراة جدار الحماية فتُسقط ما عجزت عن استيعابه أو تخلطه. و1 هو الافتراضي الخاص بالمشغّل، و2 هو ما يعمل عليه هذا الجهاز. وكل درجة أعلى تجعل الكتابة إلى الشاشة كلها أبطأ، فارفعه درجة واحدة في كل مرة وتوقّف حالما يصير النص سليمًا. والمشغّلات غير hd44780 لا تملك هذا الإعداد في الغالب، ويتركه المكوّن الإضافي خارج الإعدادات التي يكتبها لها."
 
 #: os-frontpanel
 msgid "Redraw every (seconds)"
@@ -62155,7 +62155,7 @@ msgstr "XG 330 rev 2 (إصدار smbios 330r2)، 2026-09-21: الشاشة مُت
 
 #: os-frontpanel
 msgid "ConnectionType=ezio fixes the line at 2400 baud by itself - the driver reported 'serial: using speed: 2400' with no Speed option set, so this entry deliberately does not write one."
-msgstr "يثبّت ConnectionType=ezio الخطّ عند 2400 بود من تلقاء نفسه - أبلغ برنامج التشغيل 'serial: using speed: 2400' دون ضبط أي خيار Speed، لذا لا يكتب هذا المدخل خيار سرعة عمدًا."
+msgstr "يثبّت ConnectionType=ezio الخطّ عند 2400 بود من تلقاء نفسه - أبلغ المشغّل 'serial: using speed: 2400' دون ضبط أي خيار Speed، لذا لا يكتب هذا المدخل خيار سرعة عمدًا."
 
 #: os-frontpanel
 msgid "Heartbeat must stay off. This panel has no programmable character for LCDproc's heartbeat glyph and draws it as a solid black block in the corner."
@@ -62179,11 +62179,11 @@ msgstr "Sophos XG / XGS (اللوحة غير مؤكَّدة على هذا الط
 
 #: os-frontpanel
 msgid "Nobody has confirmed this model yet. Press Test after applying: if the panel stays dark, try the driver list - mtc_s16209x lights a screen of this shape and cannot read a button, which is the honest fallback. The key map is copied from the XG 330 rev 2 and is a guess here: measure it with the key test before you trust which button is which."
-msgstr "لم يؤكّد أحد هذا الطراز بعد. اضغط اختبار بعد التطبيق: إن بقيت اللوحة مظلمة، فجرّب قائمة برامج التشغيل - فـmtc_s16209x يضيء شاشة بهذا الشكل ولا يستطيع قراءة زرّ، وهو البديل الصادق. وخريطة المفاتيح منقولة عن XG 330 rev 2 وهي تخمين هنا: قِسها باختبار المفاتيح قبل أن تثق بأنّ هذا الزرّ هو ذاك."
+msgstr "لم يؤكّد أحد هذا الطراز بعد. اضغط اختبار بعد التطبيق: إن بقيت اللوحة مظلمة، فجرّب قائمة المشغّلات - فـmtc_s16209x يضيء شاشة بهذا الشكل ولا يستطيع قراءة زرّ، وهو البديل الصادق. وخريطة المفاتيح منقولة عن XG 330 rev 2 وهي تخمين هنا: قِسها باختبار المفاتيح قبل أن تثق بأنّ هذا الزرّ هو ذاك."
 
 #: os-frontpanel
 msgid "No proposal for this machine. Choose a driver and a serial port by hand - the page lists the drivers this installation of LCDproc actually carries and the ports this machine actually has - then press Test. Sending a report of what worked is how this table grows."
-msgstr "لا اقتراح لهذا الجهاز. اختر برنامج تشغيل ومنفذًا تسلسليًا بنفسك - تسرد الصفحة برامج التشغيل التي يحملها هذا التثبيت من LCDproc فعلًا، والمنافذ التي يملكها هذا الجهاز فعلًا - ثم اضغط اختبار. وإرسال تقرير بما نجح هو ما يُنمي هذا الجدول."
+msgstr "لا اقتراح لهذا الجهاز. اختر مشغّلًا ومنفذًا تسلسليًا بنفسك - تسرد الصفحة المشغّلات التي يحملها هذا التثبيت من LCDproc فعلًا، والمنافذ التي يملكها هذا الجهاز فعلًا - ثم اضغط اختبار. وإرسال تقرير بما نجح هو ما يُنمي هذا الجدول."
 
 #: os-frontpanel
 msgid "System: Front Panel"
@@ -62415,7 +62415,7 @@ msgstr "تعذَّر تعلُّم الرموز."
 
 #: os-frontpanel
 msgid "The key's name, as the panel's driver reports it: Enter, Escape, Up and Down on the Sophos panels. A press is matched to its row by this name."
-msgstr "اسم الزر كما يذكره برنامج تشغيل اللوحة: Enter وEscape وUp وDown في لوحات سوفوس. تُطابَق الضغطة مع صفها بهذا الاسم."
+msgstr "اسم الزر كما يذكره مشغّل اللوحة: Enter وEscape وUp وDown في لوحات سوفوس. تُطابَق الضغطة مع صفها بهذا الاسم."
 
 #: os-frontpanel
 msgid "The keys are not read by LCDd here. The bridge never answers LCDd's key request (FE 06) and sends a letter of its own accord instead, which LCDd would discard - so LCDd is told Keypad=no and the plugin reads the port itself."
@@ -63047,7 +63047,7 @@ msgstr "جارٍ التحقق من وجود تحديثات..."
 
 #: os-xgs-npu
 msgid "The flow maker: the driver puts established connections in hardware on its own (dp.auto on the XGS 3300, flow.auto on the XGS 136, which also opens its ports to the coprocessor's flow table). Nothing leaves the firewall's path while this is off, even with offloading on. Applied when you save and at every boot. Suricata sees how a connection in hardware starts and, with Inspect, then hardware on the Security tab, its first megabyte; what it must see in full goes in Never offloaded below, or this stays off."
-msgstr "صانع التدفقات: يضع برنامج التشغيل الاتصالات القائمة في العتاد من تلقاء نفسه (dp.auto على XGS 3300، وflow.auto على XGS 136، الذي يفتح أيضًا منافذه لجدول تدفقات المعالج المساعد). لا يخرج شيء من مسار جدار الحماية ما دام هذا معطّلًا، حتى مع تفعيل التفريغ. يُطبَّق عند الحفظ وعند كل إقلاع. يرى Suricata كيف يبدأ الاتصال الذي في العتاد، ومع «الفحص ثم العتاد» في تبويب الأمان يرى أول ميغابايت منه؛ وما يجب أن يراه كاملًا يوضع في «لا تُفرَّغ أبدًا» أدناه، أو يبقى هذا معطّلًا."
+msgstr "صانع التدفقات: يضع المشغّل الاتصالات القائمة في العتاد من تلقاء نفسه (dp.auto على XGS 3300، وflow.auto على XGS 136، الذي يفتح أيضًا منافذه لجدول تدفقات المعالج المساعد). لا يخرج شيء من مسار جدار الحماية ما دام هذا معطّلًا، حتى مع تفعيل التفريغ. يُطبَّق عند الحفظ وعند كل إقلاع. يرى Suricata كيف يبدأ الاتصال الذي في العتاد، ومع «الفحص ثم العتاد» في تبويب الأمان يرى أول ميغابايت منه؛ وما يجب أن يراه كاملًا يوضع في «لا تُفرَّغ أبدًا» أدناه، أو يبقى هذا معطّلًا."
 
 # ---- os-xgs-npu: the Overview and XGS: Settings say when the Intrusion Detection does not see what
 # the coprocessor carries - IDS mode, or IPS mode without "Inspect, then hardware" running.
@@ -63227,7 +63227,7 @@ msgstr "لم يُقرأ بعد: اضغط اقرأ الآن."
 
 #: os-xgs-npu
 msgid "Generation the driver found"
-msgstr "الجيل الذي وجده التعريف"
+msgstr "الجيل الذي وجده المشغّل"
 
 #: os-xgs-npu
 msgid "commands from 36 one higher"
@@ -63725,7 +63725,7 @@ msgstr "تعذّرت قراءة النواة التي يُقلع بها الإق
 
 #: os-xgs-npu
 msgid "No driver module is installed."
-msgstr "لا وحدة مثبّتة لبرنامج التشغيل."
+msgstr "لا وحدة مثبّتة للمشغّل."
 
 #: os-xgs-npu
 msgid "Last run of the kernel follower"
@@ -63817,7 +63817,7 @@ msgstr "المؤقّت"
 
 #: os-watchdog
 msgid "Apply loads its driver"
-msgstr "يحمّل «تطبيق» برنامج تشغيله"
+msgstr "يحمّل «تطبيق» مشغّله"
 
 #: os-watchdog
 msgid "The status could not be read."
@@ -64769,7 +64769,7 @@ msgstr "مزوّد التشفير لـ IPsec"
 
 #: os-fallbackcrypto
 msgid "Which of the kernel's crypto drivers encrypts the IPsec tunnels the host carries itself - on a Sophos XGS, those the coprocessor does not take. aesni is what OPNsense ships with. ossl uses OpenSSL's own AES-GCM code, which on a processor with AVX, PCLMULQDQ and MOVBE processes several blocks at once. Beside aesni, the kernel shares new sessions between the two; ossl only takes effect fully after a reboot. An open tunnel keeps its provider until its SAs are made again."
-msgstr "أي برامج تشغيل التشفير في النواة يشفّر أنفاق IPsec التي يحملها المضيف بنفسه - على Sophos XGS تلك التي لا يأخذها المعالج المساعد. aesni هو ما يأتي مع OPNsense. ويستخدم ossl شيفرة AES-GCM الخاصة بـ OpenSSL، التي تعالج عدة كتل معًا على معالج فيه AVX وPCLMULQDQ وMOVBE. بجانب aesni تقسم النواة الجلسات الجديدة بينهما، ولا يعمل «ossl فقط» كاملًا إلا بعد إعادة التشغيل. والنفق المفتوح يبقى على مزوّده حتى تُنشأ اتفاقياته الأمنية من جديد."
+msgstr "أيُّ مشغّلات التشفير في النواة يشفّر أنفاق IPsec التي يحملها المضيف بنفسه - على Sophos XGS تلك التي لا يأخذها المعالج المساعد. aesni هو ما يأتي مع OPNsense. ويستخدم ossl شيفرة AES-GCM الخاصة بـ OpenSSL، التي تعالج عدة كتل معًا على معالج فيه AVX وPCLMULQDQ وMOVBE. بجانب aesni تقسم النواة الجلسات الجديدة بينهما، ولا يعمل «ossl فقط» كاملًا إلا بعد إعادة التشغيل. والنفق المفتوح يبقى على مزوّده حتى تُنشأ اتفاقياته الأمنية من جديد."
 
 #: os-fallbackcrypto
 msgid "aesni only, as OPNsense ships"
@@ -64983,7 +64983,7 @@ msgstr "اسمح للمعالج المساعد بتمرير الحركة الت�
 
 #: os-xgs-npu
 msgid "The flow maker: the driver puts established connections in hardware on its own (dp.auto on the XGS 3300, flow.auto on the XGS 136, which also opens its ports to the coprocessor's flow table). Nothing leaves the firewall's path while this is off, even with offloading on. On in a new install. A connection on a port the Intrusion Detection reads in IPS mode is never put in hardware. Applied when you save and at every boot. Suricata sees how a connection in hardware starts and, with Inspect, then hardware on the Security tab, its first megabyte; what it must see in full goes in Never offloaded below, or this stays off."
-msgstr "صانع التدفقات: يضع برنامج التشغيل الاتصالات القائمة في العتاد من تلقاء نفسه (dp.auto على XGS 3300، وflow.auto على XGS 136، الذي يفتح أيضًا منافذه لجدول تدفقات المعالج المساعد). لا يخرج شيء من مسار جدار الحماية ما دام هذا معطّلًا، حتى مع تفعيل التفريغ. مفعّل في التثبيت الجديد. الاتصال على منفذ يقرؤه كشف التسلل في وضع IPS لا يوضع في العتاد أبدًا. يُطبَّق عند الحفظ وعند كل إقلاع. يرى Suricata بداية الاتصال الذي في العتاد، ومع «الفحص ثم العتاد» في تبويب الأمان يرى أول ميغابايت منه؛ وما يجب أن يراه كاملًا يوضع في «لا تُفرَّغ أبدًا» أدناه، وإلا يبقى هذا معطّلًا."
+msgstr "صانع التدفقات: يضع المشغّل الاتصالات القائمة في العتاد من تلقاء نفسه (dp.auto على XGS 3300، وflow.auto على XGS 136، الذي يفتح أيضًا منافذه لجدول تدفقات المعالج المساعد). لا يخرج شيء من مسار جدار الحماية ما دام هذا معطّلًا، حتى مع تفعيل التفريغ. مفعّل في التثبيت الجديد. الاتصال على منفذ يقرؤه كشف التسلل في وضع IPS لا يوضع في العتاد أبدًا. يُطبَّق عند الحفظ وعند كل إقلاع. يرى Suricata بداية الاتصال الذي في العتاد، ومع «الفحص ثم العتاد» في تبويب الأمان يرى أول ميغابايت منه؛ وما يجب أن يراه كاملًا يوضع في «لا تُفرَّغ أبدًا» أدناه، وإلا يبقى هذا معطّلًا."
 
 #: os-xgs-npu
 msgid "A firewall rule with \"Max new connections\" (advanced options) puts a source that opens connections faster than it allows in a table - virusprot, or the rule's own overload table - and the firewall blocks it and cuts its connections at once. With this on, those tables are watched like a block list under Cut open connections when listed: what such a source still has in the coprocessor is dropped there as well, both ways, with Cut in hardware on. The limits are the rules' own; this sets none. Checked every minute. On in a new install."
@@ -64995,11 +64995,11 @@ msgstr "مع تفعيل «الفحص ثم العتاد» يذهب كل اتصا�
 
 #: os-xgs-npu
 msgid "Encrypt and decrypt the tunnels configured under VPN: IPsec in the coprocessor's crypto engine instead of the host's CPU (AES-GCM, and AES-CBC with an HMAC). Written as a loader tunable through System: Settings: Tunables, because the driver has to have it before the tunnels come up: it takes effect at the next reboot. On in a new install: the install writes the tunable, and the driver has it from its next start."
-msgstr "تشفير الأنفاق المضبوطة في VPN: IPsec وفك تشفيرها في محرك التشفير الخاص بالمعالج المساعد بدلًا من معالج المضيف (AES-GCM، وAES-CBC مع HMAC). يُكتب كمتغيّر إقلاع عبر النظام: الإعدادات: المتغيرات القابلة للضبط، لأن برنامج التشغيل يحتاجه قبل أن تقوم الأنفاق: يسري عند إعادة التشغيل التالية. مفعّل في التثبيت الجديد: يكتب التثبيت المتغيّر، فيأخذه برنامج التشغيل من تشغيله التالي."
+msgstr "تشفير الأنفاق المضبوطة في VPN: IPsec وفك تشفيرها في محرك التشفير الخاص بالمعالج المساعد بدلًا من معالج المضيف (AES-GCM، وAES-CBC مع HMAC). يُكتب كمتغيّر إقلاع عبر النظام: الإعدادات: المتغيرات القابلة للضبط، لأن المشغّل يحتاجه قبل أن تقوم الأنفاق: يسري عند إعادة التشغيل التالية. مفعّل في التثبيت الجديد: يكتب التثبيت المتغيّر، فيأخذه المشغّل من تشغيله التالي."
 
 #: os-xgs-npu
 msgid "The direction of a tunnel's connections that leaves encrypted is forwarded by the coprocessor itself, with its association named in the flow; the direction that arrives as ESP still crosses the host. Needs IPsec in the engine. Takes effect at the next reboot. On in a new install, as IPsec in the engine is. The XGS 3300's driver has a third mode, both directions, never offered here: it also forwards clear text that arrives on the tunnel's port and matches a connection, past the policy that says it must have come through the tunnel."
-msgstr "يمرّر المعالج المساعد بنفسه الاتجاه الذي يخرج مشفّرًا من اتصالات النفق، والارتباط مسمّى في التدفق؛ أما الاتجاه الذي يصل بصيغة ESP فما زال يمرّ عبر المضيف. يتطلّب IPsec في المحرك. يسري عند إعادة التشغيل التالية. مفعّل في التثبيت الجديد، كما هو IPsec في المحرك. لبرنامج تشغيل XGS 3300 وضع ثالث، أي الاتجاهين معًا، لا يُعرض هنا أبدًا: فهو يمرّر أيضًا نصًا غير مشفّر يصل إلى منفذ النفق ويطابق اتصالًا قائمًا، متجاوزًا السياسة التي تشترط أن يكون قد جاء عبر النفق."
+msgstr "يمرّر المعالج المساعد بنفسه الاتجاه الذي يخرج مشفّرًا من اتصالات النفق، والارتباط مسمّى في التدفق؛ أما الاتجاه الذي يصل بصيغة ESP فما زال يمرّ عبر المضيف. يتطلّب IPsec في المحرك. يسري عند إعادة التشغيل التالية. مفعّل في التثبيت الجديد، كما هو IPsec في المحرك. لمشغّل XGS 3300 وضع ثالث، أي الاتجاهين معًا، لا يُعرض هنا أبدًا: فهو يمرّر أيضًا نصًا غير مشفّر يصل إلى منفذ النفق ويطابق اتصالًا قائمًا، متجاوزًا السياسة التي تشترط أن يكون قد جاء عبر النفق."
 
 #: os-xgs-npu
 msgid "The Captive Portal lets a client through and stops it again in the firewall, where a connection the coprocessor forwards no longer passes, so every enabled zone is kept with the firewall as if it were listed under Never offloaded. With this on, each client that logs in is given to the coprocessor as a live user of its own, within two seconds of its login; its connections are put in hardware with it, and when its session ends - a logout, a timeout, a disconnect - the coprocessor gives all of them back at once and they are not made again. The idle timeout and RADIUS accounting read what the firewall counted for each client, which misses what the coprocessor carries: a zone with either runs in hardware only where the coprocessor's counts are added to the portal's own, by a change to one of the portal's files that is made only on the versions of it this plugin knows. Any other zone stays with the firewall, and the row below says why. On in a new install."
@@ -65143,7 +65143,7 @@ msgstr "لم يُعدّ شيء بعد"
 
 #: os-xgs-npu
 msgid "of the frames since the driver started"
-msgstr "من الإطارات منذ بدء برنامج التشغيل"
+msgstr "من الإطارات منذ بدء المشغّل"
 
 #: os-xgs-npu
 msgid "Frames the coprocessor forwarded itself"
@@ -65231,11 +65231,11 @@ msgstr "تقول النواة إن المنفذ %s أخذه، وهو ليس في
 
 #: os-xgs-npu
 msgid "not in the driver list of offers: it came before the driver loaded, or the list (the last sixteen) moved on"
-msgstr "ليس في قائمة ما عُرض على برنامج التشغيل: جاء قبل تحميله، أو تجاوزته القائمة (آخر ستة عشر)"
+msgstr "ليس في قائمة ما عُرض على المشغّل: جاء قبل تحميله، أو تجاوزته القائمة (آخر ستة عشر)"
 
 #: os-xgs-npu
 msgid "its local address is on %s, not on a front port: the driver takes only an association whose address is on its port"
-msgstr "عنوانه المحلي على %s لا على منفذ أمامي: لا يأخذ برنامج التشغيل إلا اقتراناً عنوانه على منفذه نفسه"
+msgstr "عنوانه المحلي على %s لا على منفذ أمامي: لا يأخذ المشغّل إلا اقتراناً عنوانه على منفذه نفسه"
 
 #: os-xgs-npu
 msgid "depends on the peer"
@@ -65571,7 +65571,7 @@ msgstr "خيوط الفحص لكل منفذ"
 
 #: os-xgs-npu
 msgid "How many threads the Intrusion Detection inspects each of its ports with in IPS mode (Netmap). Each port gets this many netmap rings and Suricata a thread for each, and the coprocessor's driver gives every frame it receives the number of the receive queue the coprocessor put it in, chosen by the connection, so each connection stays with one thread. The coprocessor has 8 receive queues on the XGS 3300 and 4 on the XGS 136: threads beyond those stay idle. Empty: one ring and one thread a port, as before. Saving restarts the Intrusion Detection when it runs in IPS mode, as a port's rings are made when Suricata opens it, and the number is kept for every boot under System: Settings: Tunables (dev.netmap.generic_rings). More threads use more processors and help where one thread was the limit; the inspector's interface, oxips0, keeps one busy thread whatever this says."
-msgstr "عدد الخيوط التي يفحص بها كشف التسلل كل منفذ من منافذه في وضع IPS (Netmap). يأخذ كل منفذ هذا العدد من حلقات netmap، ويأخذ Suricata خيطاً لكل حلقة، ويعطي برنامج تشغيل المعالج المساعد كل إطار يستقبله رقمَ طابور الاستقبال الذي وضعه فيه المعالج المساعد، وهو يختاره بحسب الاتصال، فيبقى كل اتصال مع خيط واحد. للمعالج المساعد 8 طوابير استقبال في XGS 3300 و4 في XGS 136، وما زاد عليها من الخيوط يبقى خاملاً. فارغ: حلقة واحدة وخيط واحد لكل منفذ، كما كان. والحفظ يعيد تشغيل كشف التسلل إذا كان يعمل في وضع IPS، لأن حلقات المنفذ تُصنع حين يفتحه Suricata، ويُحفظ العدد لكل إقلاع في النظام: الإعدادات: المتغيرات القابلة للضبط (dev.netmap.generic_rings). والخيوط الأكثر تستعمل معالجات أكثر، وتفيد حيث كان الخيط الواحد هو الحد؛ أما واجهة الفاحص oxips0 فيبقى فيها خيط واحد مشغول أياً كان هذا العدد."
+msgstr "عدد الخيوط التي يفحص بها كشف التسلل كل منفذ من منافذه في وضع IPS (Netmap). يأخذ كل منفذ هذا العدد من حلقات netmap، ويأخذ Suricata خيطاً لكل حلقة، ويعطي مشغّل المعالج المساعد كل إطار يستقبله رقمَ طابور الاستقبال الذي وضعه فيه المعالج المساعد، وهو يختاره بحسب الاتصال، فيبقى كل اتصال مع خيط واحد. للمعالج المساعد 8 طوابير استقبال في XGS 3300 و4 في XGS 136، وما زاد عليها من الخيوط يبقى خاملاً. فارغ: حلقة واحدة وخيط واحد لكل منفذ، كما كان. والحفظ يعيد تشغيل كشف التسلل إذا كان يعمل في وضع IPS، لأن حلقات المنفذ تُصنع حين يفتحه Suricata، ويُحفظ العدد لكل إقلاع في النظام: الإعدادات: المتغيرات القابلة للضبط (dev.netmap.generic_rings). والخيوط الأكثر تستعمل معالجات أكثر، وتفيد حيث كان الخيط الواحد هو الحد؛ أما واجهة الفاحص oxips0 فيبقى فيها خيط واحد مشغول أياً كان هذا العدد."
 
 #: os-xgs-npu
 msgid "From 1 to 8, or empty for one."
@@ -69851,7 +69851,7 @@ msgstr "القواعد ذات البوابة"
 #: os-appcontrol
 #: os-useridentity
 msgid "The driver loaded takes a connection in hardware by the main route, whatever the gateway of its rule: these rules need an os-xgs-npu whose driver keeps the gateway of a rule in hardware (#1184)."
-msgstr "التعريف المحمَّل يمرّر الاتصال في العتاد عبر المسار الرئيسي، أيًّا كانت بوابة قاعدته: تحتاج هذه القواعد إلى os-xgs-npu يحفظ تعريفه بوابة القاعدة في العتاد (#1184)."
+msgstr "المشغّل المحمَّل يمرّر الاتصال في العتاد عبر المسار الرئيسي، أيًّا كانت بوابة قاعدته: تحتاج هذه القواعد إلى os-xgs-npu يحفظ مشغّله بوابة القاعدة في العتاد (#1184)."
 
 #: os-appcontrol
 #: os-useridentity
@@ -69871,7 +69871,7 @@ msgstr "قاعدة أقدم، لم تُقارن بـpf: صفحة الترحيل 
 #: os-appcontrol
 #: os-useridentity
 msgid "connections made with the next hop of a rule (route-to or reply-to, any rule) since the driver was loaded"
-msgstr "اتصالات أُنشئت بالقفزة التالية لقاعدة (route-to أو reply-to، أي قاعدة) منذ تحميل التعريف"
+msgstr "اتصالات أُنشئت بالقفزة التالية لقاعدة (route-to أو reply-to، أي قاعدة) منذ تحميل المشغّل"
 
 #: os-appcontrol
 #: os-useridentity
@@ -73221,7 +73221,7 @@ msgstr "تفعيل المراقب العتادي"
 
 #: os-fallbackcrypto
 msgid "Crypto driver choice"
-msgstr "اختيار برنامج تشغيل التشفير"
+msgstr "اختيار مشغّل التشفير"
 
 #: os-kernelfollow
 msgid "Module rebuild"
