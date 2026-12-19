@@ -5574,13 +5574,13 @@ msgid "Failed to resolve hostname."
 msgstr "فشل تحليل اسم المضيف."
 
 msgid "Failover peer IP:"
-msgstr "عنوان IP لنظير التعافي:"
+msgstr "عنوان IP لنظير تجاوز الفشل:"
 
 msgid "Failover split must be a number between 0 and 256."
 msgstr "يجب أن يكون تقسيم تجاوز الفشل رقمًا بين 0 و256."
 
 msgid "Failover split:"
-msgstr "تقسيم التعافي:"
+msgstr "تقسيم تجاوز الفشل:"
 
 msgid "False Ticker"
 msgstr "مصدر وقت كاذب"
@@ -65560,7 +65560,7 @@ msgstr "العتاد يتبع الجهاز الرئيسي في CARP"
 
 #: os-xgs-npu
 msgid "With High Availability: an appliance that is no longer master of any virtual address stops putting connections in hardware and empties it, so it does not go on forwarding them without pf; one that becomes master puts them in hardware again, as Accelerate connections automatically asks. A connection's numbers reach the peer through pfsync either way. Off by default: in a planned failover measured with it on, a stream waited about 5 seconds for TCP to resend before the new master carried it."
-msgstr "مع التوفر العالي: الجهاز الذي لم يعد رئيسياً لأي عنوان افتراضي يتوقف عن وضع الاتصالات في العتاد ويفرغه، فلا يظل يمرّرها دون pf؛ والجهاز الذي يصير رئيسياً يعيدها إلى العتاد كما يطلب «تسريع الاتصالات تلقائيًا». وأرقام الاتصال تصل إلى النظير عبر pfsync في الحالين. مطفأ افتراضياً: في انتقال مخطط له قيس وهو مشغّل، انتظر تيار نحو 5 ثوانٍ حتى أعاد TCP الإرسال قبل أن يحمله الرئيسي الجديد."
+msgstr "مع التوفر العالي: الجهاز الذي لم يعد رئيسياً لأي عنوان افتراضي يتوقف عن وضع الاتصالات في العتاد ويفرغه، فلا يظل يمرّرها دون pf؛ والجهاز الذي يصير رئيسياً يعيدها إلى العتاد كما يطلب «تسريع الاتصالات تلقائيًا». وأرقام الاتصال تصل إلى النظير عبر pfsync في الحالين. مطفأ افتراضياً: في تجاوز فشل مخطط له قيس وهو مشغّل، انتظر تيار نحو 5 ثوانٍ حتى أعاد TCP الإرسال قبل أن يحمله الرئيسي الجديد."
 
 # ---- os-xgs-npu: phase 3, package 3.1 - Suricata's threads in IPS mode: the netmap rings each port gets, one
 # thread a ring, and the receive queue as each frame's flow id. "Thread" is خيط, as OPNsense's own pages have it.
