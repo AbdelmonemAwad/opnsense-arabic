@@ -57760,7 +57760,7 @@ msgstr "تقارير المشاكل"
 
 #: os-xgs-npu
 msgid "What this appliance does when something goes wrong in the coprocessor's drivers, their kernel follower, an update, or one of the installed appliance plugins: it writes a report, takes every address, serial and name out of it, and files it as an issue in the repository of the part it belongs to, so it can be fixed. Manual, the default, keeps each one here until you press its Send. Automatic sends each report as it is found - a new one at once, a repeat at most once a day. Off looks for nothing. The reports below show exactly what is sent, and nobody needs a GitHub account: the project's relay files them."
-msgstr "ما يفعله هذا الجهاز حين يحدث خطأ في مشغّلات المعالج المساعد، أو في مُلاحِق النواة لها، أو في تحديث، أو في أحد المكونات الإضافية المثبّتة للجهاز: يكتب تقريراً، ويحذف منه كل عنوان ورقم تسلسلي واسم، ويسجّله Issue في مستودع الجزء الذي ينتمي إليه ليُصلَح. اليدوي، وهو الافتراضي، يُبقي كل تقرير هنا حتى تضغط «إرسال». التلقائي يرسل كل تقرير فور اكتشافه - الجديد فوراً، والمتكرر مرة في اليوم على الأكثر. الإيقاف لا يبحث عن شيء. التقارير أدناه تعرض ما يُرسل حرفياً، ولا يحتاج أحد إلى حساب GitHub: وسيط المشروع هو من يسجّلها."
+msgstr "ما يفعله هذا الجهاز حين يحدث خطأ في مشغّلات المعالج المساعد، أو في مُلاحِق النواة لها، أو في تحديث، أو في أحد المكونات الإضافية المثبّتة للجهاز: يكتب تقريرًا، ويحذف منه كل عنوان ورقم تسلسلي واسم، ويسجّله Issue في مستودع الجزء الذي ينتمي إليه ليُصلَح. اليدوي، وهو الافتراضي، يُبقي كل تقرير هنا حتى تضغط «إرسال». التلقائي يرسل كل تقرير فور اكتشافه - الجديد فورًا، والمتكرر مرة في اليوم على الأكثر. الإيقاف لا يبحث عن شيء. التقارير أدناه تعرض ما يُرسل حرفيًا، ولا يحتاج أحد إلى حساب GitHub: وسيط المشروع هو من يسجّلها."
 
 #: os-xgs-npu
 msgid "Sent through"
@@ -57776,7 +57776,7 @@ msgstr "عنوان التواصل"
 
 #: os-xgs-npu
 msgid "Optional. Given, it travels with each report to the relay, which keeps it beside the issue so the project can ask you about it; it is never written into the issue, which anybody can read. Empty, nobody can reach you about a report."
-msgstr "اختياري. إن أُعطي، يذهب مع كل تقرير إلى الوسيط، الذي يحفظه بجانب الـIssue ليتمكن المشروع من سؤالك عنها؛ ولا يُكتب أبداً في الـIssue التي يستطيع أي أحد قراءتها. إن تُرك فارغاً، فلا أحد يستطيع التواصل معك بشأن تقرير."
+msgstr "اختياري. إن أُعطي، يذهب مع كل تقرير إلى الوسيط، الذي يحفظه بجانب الـIssue ليتمكن المشروع من سؤالك عنها؛ ولا يُكتب أبدًا في الـIssue التي يستطيع أي أحد قراءتها. إن تُرك فارغًا، فلا أحد يستطيع التواصل معك بشأن تقرير."
 
 #: os-xgs-npu
 msgid "Problem reports are off on this appliance. XGS: Problem Reports is where to turn them on."
@@ -57784,7 +57784,7 @@ msgstr "تقارير المشاكل متوقفة على هذا الجهاز. ت�
 
 #: os-xgs-npu
 msgid "This appliance reports its problems to the project on GitHub, without addresses or serials, so they can be fixed. XGS: Problem Reports shows what is sent and is where to make it manual or turn it off."
-msgstr "يُبلّغ هذا الجهاز المشروعَ على GitHub بمشاكله، دون عناوين أو أرقام تسلسلية، لتُصلَح. صفحة XGS: تقارير المشاكل تعرض ما يُرسل، ومنها تجعله يدوياً أو توقفه."
+msgstr "يُبلّغ هذا الجهاز المشروعَ على GitHub بمشاكله، دون عناوين أو أرقام تسلسلية، لتُصلَح. صفحة XGS: تقارير المشاكل تعرض ما يُرسل، ومنها تجعله يدويًا أو توقفه."
 
 #: os-xgs-npu
 msgid "%d problem report(s) are waiting for you to send them."
@@ -57816,7 +57816,7 @@ msgstr "يدوي: احتفظ بكل تقرير حتى أرسله بنفسي"
 
 #: os-xgs-npu
 msgid "Off: look for nothing and send nothing"
-msgstr "إيقاف: لا تبحث عن شيء ولا ترسل شيئاً"
+msgstr "إيقاف: لا تبحث عن شيء ولا ترسل شيئًا"
 
 #: os-xgs-npu
 msgid "driver"
@@ -57856,7 +57856,7 @@ msgstr "إعادة تشغيل دون إيقاف"
 
 #: os-xgs-npu
 msgid "written by hand"
-msgstr "مكتوب يدوياً"
+msgstr "مكتوب يدويًا"
 
 #: os-xgs-npu
 msgid "seen again"
@@ -58064,7 +58064,7 @@ msgstr "عند توقف المسار السريع"
 
 #: os-xgs-npu
 msgid "The host asks the coprocessor's fast path every five seconds whether it is there, and takes it as stopped after 30 seconds without an answer. Every frame through the front ports goes through the fast path, so while it is stopped nothing passes. Either way it is written in the system log and, unless problem reporting is off, reported. A restart comes once the fast path has gone that long without answering, the report collected first, and never more than three times a day, so an appliance whose coprocessor does not come back stays up for somebody to look at. On the XGS 136, whose fast path does not answer the heartbeat message, the answer is the message being taken off the host's queue by the fast path."
-msgstr "يسأل المضيفُ المسارَ السريع في المعالج المساعد كل خمس ثوانٍ إن كان موجوداً، ويعدّه متوقفاً بعد 30 ثانية بلا رد. كل إطار يمر عبر المنافذ الأمامية يمر عبر المسار السريع، فلا يمر شيء ما دام متوقفاً. وفي الحالتين يُكتب ذلك في سجل النظام ويُبلَّغ عنه، ما لم تكن تقارير المشاكل متوقفة. وإعادة التشغيل تأتي حين يمضي المسار السريع تلك المدة بلا رد، بعد جمع التقرير أولاً، ولا تتجاوز ثلاث مرات في اليوم، حتى يبقى الجهاز الذي لا يعود معالجه المساعد قائماً لمن يفحصه. وعلى XGS 136، الذي لا يجيب مساره السريع على رسالة النبض، تكون الإجابة أن يأخذ المسار السريع الرسالة من طابور المضيف."
+msgstr "يسأل المضيفُ المسارَ السريع في المعالج المساعد كل خمس ثوانٍ إن كان موجودًا، ويعدّه متوقفًا بعد 30 ثانية بلا رد. كل إطار يمر عبر المنافذ الأمامية يمر عبر المسار السريع، فلا يمر شيء ما دام متوقفًا. وفي الحالتين يُكتب ذلك في سجل النظام ويُبلَّغ عنه، ما لم تكن تقارير المشاكل متوقفة. وإعادة التشغيل تأتي حين يمضي المسار السريع تلك المدة بلا رد، بعد جمع التقرير أولًا، ولا تتجاوز ثلاث مرات في اليوم، حتى يبقى الجهاز الذي لا يعود معالجه المساعد قائمًا لمن يفحصه. وعلى XGS 136، الذي لا يجيب مساره السريع على رسالة النبض، تكون الإجابة أن يأخذ المسار السريع الرسالة من طابور المضيف."
 
 #: os-xgs-npu
 msgid "Say so, and nothing more"
@@ -58076,7 +58076,7 @@ msgstr "استعادته في مكانه، أو إعادة التشغيل"
 
 #: os-xgs-npu
 msgid "The host asks the coprocessor's fast path every five seconds whether it is there, and takes it as stopped after 30 seconds without an answer. Every frame through the front ports goes through the fast path, so while it is stopped nothing passes. Either way it is written in the system log and, unless problem reporting is off, reported. Take it up again, the default: the driver stops reading the coprocessor, which restarts by itself or is restarted, and is brought up again with the host running - every port back in about four minutes, nothing of the host's lost; if that does not bring the fast path back, the appliance is restarted. A restart comes once the fast path has gone that long without answering, the report collected first, and never more than three times a day, so an appliance whose coprocessor does not come back stays up for somebody to look at. On the XGS 136, whose fast path does not answer the heartbeat message, the answer is the message being taken off the host's queue by the fast path."
-msgstr "يسأل المضيفُ المسارَ السريع في المعالج المساعد كل خمس ثوانٍ إن كان موجوداً، ويعدّه متوقفاً بعد 30 ثانية بلا رد. كل إطار يمر عبر المنافذ الأمامية يمر عبر المسار السريع، فلا يمر شيء ما دام متوقفاً. وفي الحالتين يُكتب ذلك في سجل النظام ويُبلَّغ عنه، ما لم تكن تقارير المشاكل متوقفة. والخيار الافتراضي هو الاستعادة في المكان: يكفّ المشغّل عن القراءة من المعالج المساعد، فيعيد تشغيل نفسه أو يُعاد تشغيله، ثم يُشغَّل من جديد والمضيف قائم - فتعود المنافذ كلها في نحو أربع دقائق دون أن يضيع شيء مما في المضيف؛ فإن لم يعد المسار السريع بذلك أُعيد تشغيل الجهاز. وإعادة التشغيل تأتي حين يمضي المسار السريع تلك المدة بلا رد، بعد جمع التقرير أولاً، ولا تتجاوز ثلاث مرات في اليوم، حتى يبقى الجهاز الذي لا يعود معالجه المساعد قائماً لمن يفحصه. وعلى XGS 136، الذي لا يجيب مساره السريع على رسالة النبض، تكون الإجابة أن يأخذ المسار السريع الرسالة من طابور المضيف."
+msgstr "يسأل المضيفُ المسارَ السريع في المعالج المساعد كل خمس ثوانٍ إن كان موجودًا، ويعدّه متوقفًا بعد 30 ثانية بلا رد. كل إطار يمر عبر المنافذ الأمامية يمر عبر المسار السريع، فلا يمر شيء ما دام متوقفًا. وفي الحالتين يُكتب ذلك في سجل النظام ويُبلَّغ عنه، ما لم تكن تقارير المشاكل متوقفة. والخيار الافتراضي هو الاستعادة في المكان: يكفّ المشغّل عن القراءة من المعالج المساعد، فيعيد تشغيل نفسه أو يُعاد تشغيله، ثم يُشغَّل من جديد والمضيف قائم - فتعود المنافذ كلها في نحو أربع دقائق دون أن يضيع شيء مما في المضيف؛ فإن لم يعد المسار السريع بذلك أُعيد تشغيل الجهاز. وإعادة التشغيل تأتي حين يمضي المسار السريع تلك المدة بلا رد، بعد جمع التقرير أولًا، ولا تتجاوز ثلاث مرات في اليوم، حتى يبقى الجهاز الذي لا يعود معالجه المساعد قائمًا لمن يفحصه. وعلى XGS 136، الذي لا يجيب مساره السريع على رسالة النبض، تكون الإجابة أن يأخذ المسار السريع الرسالة من طابور المضيف."
 
 #: os-xgs-npu
 msgid "Restart the appliance after 2 minutes"
@@ -58412,7 +58412,7 @@ msgstr "حجم جدول التدفقات (اتصالات)"
 
 #: os-xgs-npu
 msgid "How many connections the driver's flow table holds. 0 takes the figure the board states for itself - 2,000,000 on an XGS 3300, 1,500,000 on an XGS 136 - or what a sixteenth of this host's memory holds, if that is fewer. Set a number to hold less on a host with little memory, 1,024 at the least. Takes effect at the next reboot; the Overview shows what is in use."
-msgstr "كم اتصالاً يتسع له جدول التدفقات في المشغّل. القيمة 0 تأخذ الرقم الذي تعلنه اللوحة عن نفسها - 2,000,000 في XGS 3300 و1,500,000 في XGS 136 - أو ما يتسع له جزء من ستة عشر من ذاكرة هذا المضيف إن كان أقل. ضع رقماً ليتسع لأقل على مضيف ذاكرته قليلة، و1,024 على الأقل. يسري عند إعادة التشغيل التالية، وصفحة النظرة العامة تعرض المستخدَم."
+msgstr "كم اتصالًا يتسع له جدول التدفقات في المشغّل. القيمة 0 تأخذ الرقم الذي تعلنه اللوحة عن نفسها - 2,000,000 في XGS 3300 و1,500,000 في XGS 136 - أو ما يتسع له جزء من ستة عشر من ذاكرة هذا المضيف إن كان أقل. ضع رقمًا ليتسع لأقل على مضيف ذاكرته قليلة، و1,024 على الأقل. يسري عند إعادة التشغيل التالية، وصفحة النظرة العامة تعرض المستخدَم."
 
 #: os-xgs-npu
 msgid "How many of the coprocessor's transmit queues the host sends on. 0 lets the driver choose: as many as the host has CPUs, up to seven on an XGS 3300 and four on an XGS 136. 1 sends everything on one queue, as every build before 2026-10-18 did. Takes effect at the next reboot."
@@ -58500,7 +58500,7 @@ msgstr "يبقى المشغّل العامل كما هو، وسجل المثبِ
 
 #: os-xgs-npu
 msgid "Updating. The firewall keeps running meanwhile, and the new driver loads at the next boot."
-msgstr "جارٍ التحديث. يبقى جدار الحماية عاملاً في الأثناء، ويُحمَّل المشغّل الجديد في الإقلاع التالي."
+msgstr "جارٍ التحديث. يبقى جدار الحماية عاملًا في الأثناء، ويُحمَّل المشغّل الجديد في الإقلاع التالي."
 
 #: os-xgs-npu
 msgid "Nothing newer to install. What the newest release carries - all of it in what is installed:"
@@ -58516,7 +58516,7 @@ msgstr "تغيير(ات) بعده. لا يُرجَع شيء إلى الوراء�
 
 #: os-xgs-npu
 msgid "A commit, not a release: installed before this page followed releases, or by hand."
-msgstr "كوميت لا إصدار: ثُبِّت قبل أن تتبع هذه الصفحة الإصدارات، أو يدوياً."
+msgstr "كوميت لا إصدار: ثُبِّت قبل أن تتبع هذه الصفحة الإصدارات، أو يدويًا."
 
 #: os-xgs-npu
 msgid "The front panel"
@@ -59168,11 +59168,11 @@ msgstr "لا رد منذ"
 
 #: os-xgs-npu
 msgid "taken as stopped"
-msgstr "يُعدّ متوقفاً"
+msgstr "يُعدّ متوقفًا"
 
 #: os-xgs-npu
 msgid "times taken as stopped since boot"
-msgstr "مرات عُدّ فيها متوقفاً منذ الإقلاع"
+msgstr "مرات عُدّ فيها متوقفًا منذ الإقلاع"
 
 #: os-xgs-npu
 msgid "its fast path is not answering"
@@ -61449,11 +61449,11 @@ msgstr "الإدارة ووحدة التحكم"
 
 #: os-linkhealth
 msgid "The host's own gigabit NIC (igb0, printed MGMT) and the serial console; neither is a front port of the coprocessor, and the chassis table leaves igb0 with its interface name."
-msgstr "بطاقة الشبكة الجيجابت الخاصة بالمضيف (igb0، المطبوع عليها MGMT) ووحدة التحكم التسلسلية؛ ليس أيٌّ منهما منفذاً أمامياً للمعالج المساعد، وجدول الهيكل يترك igb0 باسم واجهته."
+msgstr "بطاقة الشبكة الجيجابت الخاصة بالمضيف (igb0، المطبوع عليها MGMT) ووحدة التحكم التسلسلية؛ ليس أيٌّ منهما منفذًا أماميًا للمعالج المساعد، وجدول الهيكل يترك igb0 باسم واجهته."
 
 #: os-linkhealth
 msgid "The host's own gigabit NIC, printed MGMT on the panel: not a front port of the coprocessor, and the one port the host drives itself."
-msgstr "بطاقة الشبكة الجيجابت الخاصة بالمضيف، المطبوع عليها MGMT على اللوحة: ليست منفذاً أمامياً للمعالج المساعد، وهي المنفذ الوحيد الذي يقوده المضيف بنفسه."
+msgstr "بطاقة الشبكة الجيجابت الخاصة بالمضيف، المطبوع عليها MGMT على اللوحة: ليست منفذًا أماميًا للمعالج المساعد، وهي المنفذ الوحيد الذي يقوده المضيف بنفسه."
 
 #: os-linkhealth
 msgid "Eight RJ45s on the switch chip. Link state and media come from the coprocessor's network agent; the counters are the driver's per port."
@@ -62933,7 +62933,7 @@ msgstr "القطع في العتاد"
 
 #: os-xgs-npu
 msgid "A connection that a watched block list or a listed TLS fingerprint cuts is dropped on the coprocessor at once, both ways, before its pf state is killed as always - and kept there while its sender goes on sending, so those frames never reach this firewall. For that, connections are made in hardware with the coprocessor asking each one's verdict for every frame, which was measured to cost nothing. Off, they are made to forward without asking, as before 2026-10-23: a cut takes the connection out of hardware and pf drops what follows here. Tunnel connections are made the second way either way. Applied when you save, to the connections made from then on, and at every boot."
-msgstr "الاتصال الذي تقطعه قائمة حظر مراقَبة أو بصمة TLS مُدرجة يُسقَط على المعالج المساعد فوراً، في الاتجاهين، قبل أن تُقتل حالته في pf كالمعتاد - ويبقى هناك ما دام مرسله يواصل الإرسال، فلا تصل تلك الإطارات إلى جدار الحماية هذا أبداً. ولذلك تُبنى الاتصالات في العتاد بحيث يسأل المعالج المساعد عن حكم كلٍّ منها في كل إطار، وقد قيس ذلك فلم تظهر له كلفة. عند الإيقاف تُبنى لتُمرَّر دون سؤال، كما كانت قبل 2026-10-23: يُخرج القطعُ الاتصالَ من العتاد ويُسقط pf ما يتبعه هنا. واتصالات الأنفاق تُبنى بالطريقة الثانية في الحالتين. يُطبَّق عند الحفظ، على الاتصالات التي تُبنى بعده، وعند كل إقلاع."
+msgstr "الاتصال الذي تقطعه قائمة حظر مراقَبة أو بصمة TLS مُدرجة يُسقَط على المعالج المساعد فورًا، في الاتجاهين، قبل أن تُقتل حالته في pf كالمعتاد - ويبقى هناك ما دام مرسله يواصل الإرسال، فلا تصل تلك الإطارات إلى جدار الحماية هذا أبدًا. ولذلك تُبنى الاتصالات في العتاد بحيث يسأل المعالج المساعد عن حكم كلٍّ منها في كل إطار، وقد قيس ذلك فلم تظهر له كلفة. عند الإيقاف تُبنى لتُمرَّر دون سؤال، كما كانت قبل 2026-10-23: يُخرج القطعُ الاتصالَ من العتاد ويُسقط pf ما يتبعه هنا. واتصالات الأنفاق تُبنى بالطريقة الثانية في الحالتين. يُطبَّق عند الحفظ، على الاتصالات التي تُبنى بعده، وعند كل إقلاع."
 
 # ---- os-xgs-npu: inspection, then hardware (discovery 4) - each new connection inspected by the
 # Intrusion Detection on oxips0 before the coprocessor carries the rest, set on XGS: Settings.
@@ -62944,13 +62944,13 @@ msgstr "الفحص ثم العتاد"
 
 #: os-xgs-npu
 msgid "Each new connection the coprocessor carries is inspected by the Intrusion Detection first: every frame of it goes to Suricata through oxips0, the coprocessor's inspector interface, until Suricata has let its first megabyte through - its own stream depth - and the rest then runs in hardware. What Suricata drops never reaches its destination. It needs the Intrusion Detection on in IPS mode (Services: Intrusion Detection: Administration), on any interface: oxips0 is added to the interfaces it inspects without being assigned, and Suricata takes up a connection whose first frames it did not see. It needs \"Cut in hardware\" on as well. Turned on, the coprocessor's inspector function is made at the next reboot; after that, a save applies it to the connections made from then on, and so does every boot. A connection's first frames, before it is in hardware, cross this firewall and are inspected only where the Intrusion Detection inspects the interface they arrive on. An experiment, measured on the XGS 3300 and the XGS 136."
-msgstr "يفحص كشفُ التسلل أولاً كلَّ اتصال جديد يحمله المعالج المساعد: يذهب كل إطار منه إلى Suricata عبر oxips0، واجهة الفاحص في المعالج المساعد، حتى يُمرّر Suricata أول ميغابايت منه - وهو عمق التدفق لديه - ثم يجري باقيه في العتاد. وما يُسقطه Suricata لا يصل إلى وجهته أبداً. يحتاج ذلك كشفَ التسلل مُفعَّلاً في وضع IPS (الخدمات: كشف التسلل: الإدارة)، على أي واجهة: تُضاف oxips0 إلى الواجهات التي يفحصها دون أن تُعيَّن، ويلتقط Suricata الاتصالَ الذي لم يرَ إطاراته الأولى. ويحتاج «القطع في العتاد» مُفعَّلاً كذلك. عند التفعيل تُبنى وظيفة الفاحص في المعالج المساعد عند إعادة التشغيل التالية؛ وبعدها يُطبِّقه الحفظ على الاتصالات التي تُبنى من حينه، وكذلك كل إقلاع. أما الإطارات الأولى للاتصال، قبل أن يدخل العتاد، فتعبر جدار الحماية هذا ولا تُفحص إلا حيث يفحص كشفُ التسلل الواجهةَ التي تصل منها. تجربة، قيست على XGS 3300 وXGS 136."
+msgstr "يفحص كشفُ التسلل أولًا كلَّ اتصال جديد يحمله المعالج المساعد: يذهب كل إطار منه إلى Suricata عبر oxips0، واجهة الفاحص في المعالج المساعد، حتى يُمرّر Suricata أول ميغابايت منه - وهو عمق التدفق لديه - ثم يجري باقيه في العتاد. وما يُسقطه Suricata لا يصل إلى وجهته أبدًا. يحتاج ذلك كشفَ التسلل مُفعَّلًا في وضع IPS (الخدمات: كشف التسلل: الإدارة)، على أي واجهة: تُضاف oxips0 إلى الواجهات التي يفحصها دون أن تُعيَّن، ويلتقط Suricata الاتصالَ الذي لم يرَ إطاراته الأولى. ويحتاج «القطع في العتاد» مُفعَّلًا كذلك. عند التفعيل تُبنى وظيفة الفاحص في المعالج المساعد عند إعادة التشغيل التالية؛ وبعدها يُطبِّقه الحفظ على الاتصالات التي تُبنى من حينه، وكذلك كل إقلاع. أما الإطارات الأولى للاتصال، قبل أن يدخل العتاد، فتعبر جدار الحماية هذا ولا تُفحص إلا حيث يفحص كشفُ التسلل الواجهةَ التي تصل منها. تجربة، قيست على XGS 3300 وXGS 136."
 
 # ---- os-xgs-npu: the inspected part a quarter past Suricata's depth, and "Let rejected TCP segments through" (issue 1148) - XGS: Settings.
 
 #: os-xgs-npu
 msgid "Each new connection the coprocessor carries is inspected by the Intrusion Detection first: every frame of it goes to Suricata through oxips0, the coprocessor's inspector interface, until Suricata has let a quarter more than its own stream depth through (1 MiB by default; a save sets the coprocessor's depth to it, so Suricata reaches its own and stops following the connection first), and the rest then runs in hardware. What Suricata drops never reaches its destination. It needs the Intrusion Detection on in IPS mode (Services: Intrusion Detection: Administration), on any interface: oxips0 is added to the interfaces it inspects without being assigned, and Suricata takes up a connection whose first frames it did not see. It needs \"Cut in hardware\" on as well. Turned on, the coprocessor's inspector function is made at the next reboot; after that, a save applies it to the connections made from then on, and so does every boot. A connection's first frames, before it is in hardware, cross this firewall and are inspected only where the Intrusion Detection inspects the interface they arrive on. An experiment, measured on the XGS 3300 and the XGS 136."
-msgstr "يفحص كشفُ التسلل أولاً كلَّ اتصال جديد يحمله المعالج المساعد: يذهب كل إطار منه إلى Suricata عبر oxips0، واجهة الفاحص في المعالج المساعد، حتى يُمرّر Suricata منه ما يزيد بمقدار الربع على عمق التدفق لديه (1 ميغابايت افتراضاً؛ ويضبط الحفظُ عمقَ المعالج المساعد على ذلك، فيبلغ Suricata عمقه ويتوقف عن متابعة الاتصال أولاً)، ثم يجري باقيه في العتاد. وما يُسقطه Suricata لا يصل إلى وجهته أبداً. يحتاج ذلك كشفَ التسلل مُفعَّلاً في وضع IPS (الخدمات: كشف التسلل: الإدارة)، على أي واجهة: تُضاف oxips0 إلى الواجهات التي يفحصها دون أن تُعيَّن، ويلتقط Suricata الاتصالَ الذي لم يرَ إطاراته الأولى. ويحتاج «القطع في العتاد» مُفعَّلاً كذلك. عند التفعيل تُبنى وظيفة الفاحص في المعالج المساعد عند إعادة التشغيل التالية؛ وبعدها يُطبِّقه الحفظ على الاتصالات التي تُبنى من حينه، وكذلك كل إقلاع. أما الإطارات الأولى للاتصال، قبل أن يدخل العتاد، فتعبر جدار الحماية هذا ولا تُفحص إلا حيث يفحص كشفُ التسلل الواجهةَ التي تصل منها. تجربة، قيست على XGS 3300 وXGS 136."
+msgstr "يفحص كشفُ التسلل أولًا كلَّ اتصال جديد يحمله المعالج المساعد: يذهب كل إطار منه إلى Suricata عبر oxips0، واجهة الفاحص في المعالج المساعد، حتى يُمرّر Suricata منه ما يزيد بمقدار الربع على عمق التدفق لديه (1 ميغابايت افتراضًا؛ ويضبط الحفظُ عمقَ المعالج المساعد على ذلك، فيبلغ Suricata عمقه ويتوقف عن متابعة الاتصال أولًا)، ثم يجري باقيه في العتاد. وما يُسقطه Suricata لا يصل إلى وجهته أبدًا. يحتاج ذلك كشفَ التسلل مُفعَّلًا في وضع IPS (الخدمات: كشف التسلل: الإدارة)، على أي واجهة: تُضاف oxips0 إلى الواجهات التي يفحصها دون أن تُعيَّن، ويلتقط Suricata الاتصالَ الذي لم يرَ إطاراته الأولى. ويحتاج «القطع في العتاد» مُفعَّلًا كذلك. عند التفعيل تُبنى وظيفة الفاحص في المعالج المساعد عند إعادة التشغيل التالية؛ وبعدها يُطبِّقه الحفظ على الاتصالات التي تُبنى من حينه، وكذلك كل إقلاع. أما الإطارات الأولى للاتصال، قبل أن يدخل العتاد، فتعبر جدار الحماية هذا ولا تُفحص إلا حيث يفحص كشفُ التسلل الواجهةَ التي تصل منها. تجربة، قيست على XGS 3300 وXGS 136."
 
 #: os-xgs-npu
 msgid "Let rejected TCP segments through"
@@ -62958,7 +62958,7 @@ msgstr "تمرير مقاطع TCP المرفوضة"
 
 #: os-xgs-npu
 msgid "With \"Inspect, then hardware\" on, a connection longer than the inspected part runs in hardware after it, and its last frames come back to this firewall with sequence numbers far past what Suricata saw. Suricata stops following a connection whose protocol it knows once it has inspected that much of it, and those frames then pass; but a connection whose protocol it never identifies it keeps following, rejects those frames as out of its window and drops them, and the connection hangs until it times out a few bytes short. On, Suricata drops no TCP segment its stream tracking rejects - out of window, acknowledging data it never saw, a wrong sequence number while closing, a changed handshake - on every interface it inspects, not only for these connections: it still raises its stream events, and rules that match them still alert or drop, but data in such a segment reaches its destination without Suricata having inspected it. Connections pf tracks itself still have their window checked there. It also decides the connections a port Suricata reads in IPS mode carries: on, they are put in hardware after the inspected part like any other; off, they stay inspected through oxips0 for their whole life, because their last frames would come back through Suricata on that port and be dropped. Off, as Suricata does by default. Only while \"Inspect, then hardware\" is on; a save restarts the Intrusion Detection to apply it."
-msgstr "حين يكون «الفحص ثم العتاد» مُفعَّلاً، يجري الاتصال الأطول من الجزء المفحوص في العتاد بعده، وتعود إطاراته الأخيرة إلى جدار الحماية هذا بأرقام تسلسل تتجاوز كثيراً ما رآه Suricata. ويتوقف Suricata عن متابعة الاتصال الذي يعرف بروتوكوله بعد أن يفحص منه هذا القدر، فتمرّ تلك الإطارات حينئذ؛ أما الاتصال الذي لا يتعرّف على بروتوكوله أبداً فيظل يتابعه، فيرفض تلك الإطارات لأنها خارج نافذته ويُسقطها، فيعلق الاتصال حتى تنتهي مهلته ناقصاً بضعة بايتات. عند التفعيل لا يُسقط Suricata أي مقطع TCP يرفضه تتبّعه للتيار - خارج النافذة، أو يُقرّ ببيانات لم يرها، أو برقم تسلسل خاطئ عند الإغلاق، أو بمصافحة تغيّرت - على كل واجهة يفحصها، لا لهذه الاتصالات وحدها: يظل يُطلق أحداث التيار، وتظل القواعد التي تطابقها تُنبّه أو تُسقط، لكن البيانات في مثل هذا المقطع تصل إلى وجهتها دون أن يفحصها Suricata. والاتصالات التي يتتبّعها pf بنفسه تظل نافذتها تُفحص هناك. ويحدّد أيضاً مصير الاتصالات التي يحملها منفذ يقرؤه Suricata في وضع IPS: عند التفعيل تُوضع في العتاد بعد الجزء المفحوص كأي اتصال آخر؛ وعند الإطفاء تبقى مفحوصة عبر oxips0 طوال عمرها، لأن إطاراتها الأخيرة ستعود عبر Suricata على ذلك المنفذ فتُسقط. مُطفأ، كما يفعل Suricata افتراضاً. لا يعمل إلا حين يكون «الفحص ثم العتاد» مُفعَّلاً؛ ويعيد الحفظ تشغيل كشف التسلل لتطبيقه."
+msgstr "حين يكون «الفحص ثم العتاد» مُفعَّلًا، يجري الاتصال الأطول من الجزء المفحوص في العتاد بعده، وتعود إطاراته الأخيرة إلى جدار الحماية هذا بأرقام تسلسل تتجاوز كثيرًا ما رآه Suricata. ويتوقف Suricata عن متابعة الاتصال الذي يعرف بروتوكوله بعد أن يفحص منه هذا القدر، فتمرّ تلك الإطارات حينئذ؛ أما الاتصال الذي لا يتعرّف على بروتوكوله أبدًا فيظل يتابعه، فيرفض تلك الإطارات لأنها خارج نافذته ويُسقطها، فيعلق الاتصال حتى تنتهي مهلته ناقصًا بضعة بايتات. عند التفعيل لا يُسقط Suricata أي مقطع TCP يرفضه تتبّعه للتيار - خارج النافذة، أو يُقرّ ببيانات لم يرها، أو برقم تسلسل خاطئ عند الإغلاق، أو بمصافحة تغيّرت - على كل واجهة يفحصها، لا لهذه الاتصالات وحدها: يظل يُطلق أحداث التيار، وتظل القواعد التي تطابقها تُنبّه أو تُسقط، لكن البيانات في مثل هذا المقطع تصل إلى وجهتها دون أن يفحصها Suricata. والاتصالات التي يتتبّعها pf بنفسه تظل نافذتها تُفحص هناك. ويحدّد أيضًا مصير الاتصالات التي يحملها منفذ يقرؤه Suricata في وضع IPS: عند التفعيل تُوضع في العتاد بعد الجزء المفحوص كأي اتصال آخر؛ وعند الإطفاء تبقى مفحوصة عبر oxips0 طوال عمرها، لأن إطاراتها الأخيرة ستعود عبر Suricata على ذلك المنفذ فتُسقط. مُطفأ، كما يفعل Suricata افتراضًا. لا يعمل إلا حين يكون «الفحص ثم العتاد» مُفعَّلًا؛ ويعيد الحفظ تشغيل كشف التسلل لتطبيقه."
 
 # ---- os-xgs-npu: copies for packet capture (discoveries 12 and 17) - the fast path's copy of every
 # frame it forwards, shown to the capture on the port it crossed, set on XGS: Settings.
@@ -62969,7 +62969,7 @@ msgstr "نسخ لالتقاط الحزم"
 
 #: os-xgs-npu
 msgid "The coprocessor sends this firewall a copy of every frame it forwards itself - one as it arrived at a port and one as it left the other - and each copy is shown to a packet capture on that port: tcpdump, or Interfaces: Diagnostics: Packet Capture. So a connection in hardware can be seen there both ways, as if this firewall had forwarded it. The copies go nowhere else: the firewall, its rules and its counters never see them, and forwarding was measured unchanged with them on. Every frame was copied on the XGS 136 and on an XGS 3300 whose coprocessor runs vendor version 23, at the rates measured, up to 1 Gbit/s; on one running vendor version 22 only part of them were, and which part changed from one boot to the next. Turn it on while you look and off after. Applied when you save, and at every boot."
-msgstr "يرسل المعالج المساعد إلى جدار الحماية هذا نسخة من كل إطار يمرّره بنفسه - واحدة كما وصل إلى منفذ وأخرى كما خرج من الآخر - وتُعرض كل نسخة على التقاط الحزم في ذلك المنفذ: tcpdump، أو الواجهات: التشخيص: التقاط الحزم. فيمكن أن يُرى هناك اتصال في العتاد في الاتجاهين، كأن جدار الحماية هذا هو من مرّره. ولا تذهب النسخ إلى أي مكان آخر: جدار الحماية وقواعده وعدّاداته لا تراها أبداً، وقد قيس التمرير وهي مفعّلة فلم يتغير. نُسخ كل إطار على XGS 136 وعلى XGS 3300 يعمل معالجه المساعد بالإصدار 23 من برنامج المورّد، بالسرعات التي قيست، حتى 1 جيجابت/ث؛ أما على جهاز يعمل بالإصدار 22 فلم يُنسخ إلا جزء منها، وتغيّر هذا الجزء من إقلاع إلى آخر. فعّله ما دمت تنظر وأطفئه بعدها. يُطبَّق عند الحفظ وعند كل إقلاع."
+msgstr "يرسل المعالج المساعد إلى جدار الحماية هذا نسخة من كل إطار يمرّره بنفسه - واحدة كما وصل إلى منفذ وأخرى كما خرج من الآخر - وتُعرض كل نسخة على التقاط الحزم في ذلك المنفذ: tcpdump، أو الواجهات: التشخيص: التقاط الحزم. فيمكن أن يُرى هناك اتصال في العتاد في الاتجاهين، كأن جدار الحماية هذا هو من مرّره. ولا تذهب النسخ إلى أي مكان آخر: جدار الحماية وقواعده وعدّاداته لا تراها أبدًا، وقد قيس التمرير وهي مفعّلة فلم يتغير. نُسخ كل إطار على XGS 136 وعلى XGS 3300 يعمل معالجه المساعد بالإصدار 23 من برنامج المورّد، بالسرعات التي قيست، حتى 1 جيجابت/ث؛ أما على جهاز يعمل بالإصدار 22 فلم يُنسخ إلا جزء منها، وتغيّر هذا الجزء من إقلاع إلى آخر. فعّله ما دمت تنظر وأطفئه بعدها. يُطبَّق عند الحفظ وعند كل إقلاع."
 
 # ---- os-xgs-npu: XGS: Updates, the Plugins tab - each plugin's update with its own progress bar and
 # steps, "Update all" one after the other, and the page carrying on while the web GUI restarts.
@@ -62996,7 +62996,7 @@ msgstr "حُدِّثت إلى %1 في %2."
 
 #: os-xgs-npu
 msgid "Already the latest release."
-msgstr "هي أحدث إصدار أصلاً."
+msgstr "هي أحدث إصدار أصلًا."
 
 #: os-xgs-npu
 msgid "%1 KB so far"
@@ -63167,7 +63167,7 @@ msgstr "النسخة الأخرى من نظامه: التي يكتبها الت�
 
 #: os-xgs-npu
 msgid "Its persistent partition, read-write: what is kept across its restarts"
-msgstr "قسمه الدائم، للقراءة والكتابة: ما يبقى محفوظاً عبر إعادات تشغيله"
+msgstr "قسمه الدائم، للقراءة والكتابة: ما يبقى محفوظًا عبر إعادات تشغيله"
 
 #: os-xgs-npu
 msgid "This host"
@@ -63307,7 +63307,7 @@ msgstr "ما يمكن فعله من هنا"
 
 #: os-xgs-npu
 msgid "Nothing on this tab changes the coprocessor: it reads, and that is all it does. The few things that could be changed are left alone on purpose. Which copy of its system it starts is set in its U-Boot environment, and a mistake there is a coprocessor that does not start, so nothing in this project writes it. Restarting the coprocessor on its own stops the host of an XGS 3300 until the host is restarted too (issue 768). And writing to its flash or its eMMC can leave it unable to start. What can safely be changed has a page of its own: power on the PoE ports on XGS: Ports, a port found by its light on the Link Health page."
-msgstr "لا شيء في هذا التبويب يغيّر المعالج المساعد: إنه يقرأ فقط. والأشياء القليلة التي يمكن تغييرها متروكة عمداً. فأي نسختَي نظامه يُقلع منها يُحدَّد في إعدادات U-Boot، والخطأ فيها يعني معالجاً مساعداً لا يُقلع، فلا شيء في هذا المشروع يكتبها. وإعادة تشغيل المعالج المساعد وحده توقف مضيف XGS 3300 حتى يُعاد تشغيل المضيف أيضاً (المشكلة 768). والكتابة في ذاكرته الوميضية أو في eMMC قد تتركه عاجزاً عن الإقلاع. أما ما يمكن تغييره بأمان فله صفحته: الطاقة على منافذ PoE في XGS: Ports، والعثور على منفذ بضوئه في صفحة Link Health."
+msgstr "لا شيء في هذا التبويب يغيّر المعالج المساعد: إنه يقرأ فقط. والأشياء القليلة التي يمكن تغييرها متروكة عمدًا. فأي نسختَي نظامه يُقلع منها يُحدَّد في إعدادات U-Boot، والخطأ فيها يعني معالجًا مساعدًا لا يُقلع، فلا شيء في هذا المشروع يكتبها. وإعادة تشغيل المعالج المساعد وحده توقف مضيف XGS 3300 حتى يُعاد تشغيل المضيف أيضًا (المشكلة 768). والكتابة في ذاكرته الوميضية أو في eMMC قد تتركه عاجزًا عن الإقلاع. أما ما يمكن تغييره بأمان فله صفحته: الطاقة على منافذ PoE في XGS: Ports، والعثور على منفذ بضوئه في صفحة Link Health."
 
 # ---- os-xgs-npu: XGS: Overview, the Coprocessor tab's summary cards (2026-10-25).
 
@@ -63361,7 +63361,7 @@ msgstr "القسم الدائم، للقراءة والكتابة: يبقى عب
 
 #: os-xgs-npu
 msgid "Board maker Linux, no vendor build: likely factory or recovery"
-msgstr "لينكس صانع اللوحة، بلا إصدار للمورّد: غالباً نظام المصنع أو الاسترداد"
+msgstr "لينكس صانع اللوحة، بلا إصدار للمورّد: غالبًا نظام المصنع أو الاسترداد"
 
 #: os-xgs-npu
 msgid "Switch"
@@ -64602,7 +64602,7 @@ msgstr "عزل الأجهزة التي تتصل بقائمة قيادة وتحك
 
 #: os-portguard
 msgid "When os-netreport records that a device of your networks tried to reach an address on a command-and-control list that os-blocklists blocks, the device is isolated by its MAC address: nothing it sends passes the firewall and nothing reaches it through the firewall, for the time below, and its open connections are cut. Checked every minute, for connections in the last 10 minutes. Never the firewall itself, its gateways, its HA peer, an address with a connection open to its web GUI or SSH, or an address this page was opened from in the last 7 days; and never a MAC address several devices share (a repeater, a router). A device os-netreport knows no MAC address of is found by its address in the ARP or NDP table. Isolation is at the firewall: devices on the same switch still reach each other. Separate from the list of blocked devices and from Enabled above. Off by default."
-msgstr "حين يسجّل os-netreport أن جهازاً من شبكاتك حاول الوصول إلى عنوان في قائمة قيادة وتحكم يحظرها os-blocklists، يُعزل الجهاز بعنوان MAC الخاص به: لا يمر شيء يرسله عبر جدار الحماية ولا يصل إليه شيء عبره، طوال المدة المحددة أدناه، وتُقطع اتصالاته المفتوحة. يُفحص ذلك كل دقيقة، للاتصالات في آخر 10 دقائق. لا يُعزل أبداً جدار الحماية نفسه ولا بواباته ولا نظيره في HA ولا عنوان له اتصال مفتوح بواجهة الويب أو SSH فيه ولا عنوان فُتحت منه هذه الصفحة في آخر 7 أيام؛ ولا عنوان MAC تشترك فيه أجهزة عدة (مكرر أو موجّه). والجهاز الذي لا يعرف os-netreport عنوان MAC له يُعثر عليه بعنوانه في جدول ARP أو NDP. والعزل عند جدار الحماية: الأجهزة على المبدّل نفسه يصل بعضها إلى بعض. وهذا منفصل عن قائمة الأجهزة المحظورة وعن خيار «مفعل» أعلاه. مطفأ افتراضياً."
+msgstr "حين يسجّل os-netreport أن جهازًا من شبكاتك حاول الوصول إلى عنوان في قائمة قيادة وتحكم يحظرها os-blocklists، يُعزل الجهاز بعنوان MAC الخاص به: لا يمر شيء يرسله عبر جدار الحماية ولا يصل إليه شيء عبره، طوال المدة المحددة أدناه، وتُقطع اتصالاته المفتوحة. يُفحص ذلك كل دقيقة، للاتصالات في آخر 10 دقائق. لا يُعزل أبدًا جدار الحماية نفسه ولا بواباته ولا نظيره في HA ولا عنوان له اتصال مفتوح بواجهة الويب أو SSH فيه ولا عنوان فُتحت منه هذه الصفحة في آخر 7 أيام؛ ولا عنوان MAC تشترك فيه أجهزة عدة (مكرر أو موجّه). والجهاز الذي لا يعرف os-netreport عنوان MAC له يُعثر عليه بعنوانه في جدول ARP أو NDP. والعزل عند جدار الحماية: الأجهزة على المبدّل نفسه يصل بعضها إلى بعض. وهذا منفصل عن قائمة الأجهزة المحظورة وعن خيار «مفعل» أعلاه. مطفأ افتراضيًا."
 
 #: os-portguard
 msgid "Isolation time (hours)"
@@ -64610,7 +64610,7 @@ msgstr "مدة العزل (بالساعات)"
 
 #: os-portguard
 msgid "How long a device stays isolated, from 1 to 720 hours; a shorter time set ends the isolations already running sooner. Undo on the Isolated devices tab lets a device go at once, and holds until its isolation would have ended."
-msgstr "المدة التي يبقى فيها الجهاز معزولاً، من 1 إلى 720 ساعة؛ وضبط مدة أقصر يُنهي العزل الجاري أبكر. زر «تراجع» في تبويب «الأجهزة المعزولة» يفك عزل الجهاز فوراً، ويبقى أثره حتى الموعد الذي كان سينتهي فيه عزله."
+msgstr "المدة التي يبقى فيها الجهاز معزولًا، من 1 إلى 720 ساعة؛ وضبط مدة أقصر يُنهي العزل الجاري أبكر. زر «تراجع» في تبويب «الأجهزة المعزولة» يفك عزل الجهاز فورًا، ويبقى أثره حتى الموعد الذي كان سينتهي فيه عزله."
 
 #: os-portguard
 msgid "From 1 to 720 hours."
@@ -64622,7 +64622,7 @@ msgstr "الأجهزة المعزولة"
 
 #: os-portguard
 msgid "A device os-netreport saw reaching a command-and-control list is isolated by its MAC address for the time set under Settings: nothing it sends passes the firewall and nothing reaches it through it. Never the firewall itself, its gateways, or an address this page was opened from."
-msgstr "الجهاز الذي رآه os-netreport يتصل بقائمة قيادة وتحكم يُعزل بعنوان MAC الخاص به طوال المدة المحددة في الإعدادات: لا يمر شيء يرسله عبر جدار الحماية ولا يصل إليه شيء عبره. لا يُعزل أبداً جدار الحماية نفسه ولا بواباته ولا عنوان فُتحت منه هذه الصفحة."
+msgstr "الجهاز الذي رآه os-netreport يتصل بقائمة قيادة وتحكم يُعزل بعنوان MAC الخاص به طوال المدة المحددة في الإعدادات: لا يمر شيء يرسله عبر جدار الحماية ولا يصل إليه شيء عبره. لا يُعزل أبدًا جدار الحماية نفسه ولا بواباته ولا عنوان فُتحت منه هذه الصفحة."
 
 #: os-portguard
 msgid "Automatic isolation is off; it is turned on under Settings."
@@ -64694,7 +64694,7 @@ msgstr "غير معزول: عنوان فُتحت منه هذه الصفحة"
 
 #: os-portguard
 msgid "not isolated again: undone, until its isolation would have ended and a newer connection"
-msgstr "لم يُعزل مجدداً: أُلغي عزله، حتى الموعد الذي كان سينتهي فيه عزله ويُسجَّل اتصال أحدث"
+msgstr "لم يُعزل مجددًا: أُلغي عزله، حتى الموعد الذي كان سينتهي فيه عزله ويُسجَّل اتصال أحدث"
 
 #: os-portguard
 msgid "Undo the isolation"
@@ -64702,7 +64702,7 @@ msgstr "إلغاء العزل"
 
 #: os-portguard
 msgid "The device is let through at once. It is not isolated again before its isolation would have ended, and after that only when os-netreport records a newer connection of it to a command-and-control list."
-msgstr "يُسمح بمرور الجهاز فوراً. ولا يُعزل مجدداً قبل الموعد الذي كان سينتهي فيه عزله، ثم لا يُعزل بعده إلا حين يسجّل os-netreport اتصالاً أحدث منه بقائمة قيادة وتحكم."
+msgstr "يُسمح بمرور الجهاز فورًا. ولا يُعزل مجددًا قبل الموعد الذي كان سينتهي فيه عزله، ثم لا يُعزل بعده إلا حين يسجّل os-netreport اتصالًا أحدث منه بقائمة قيادة وتحكم."
 
 #: os-portguard
 msgid "The isolation could not be undone."
@@ -64710,11 +64710,11 @@ msgstr "تعذّر إلغاء العزل."
 
 #: os-portguard
 msgid "When os-netreport records that a device of your networks tried to reach an address on a command-and-control list that os-blocklists blocks, the device is isolated by its MAC address for the time below: the firewall blocks the addresses it is seen with, both ways, and cuts their open connections; an address it takes later is blocked from the next check, within a minute. Checked every minute, for connections in the last 10 minutes. The device is the one the ARP or NDP table shows at the address that reached the list, or the one os-netreport names where they show none. Never the firewall itself, its gateways, its HA peer's addresses set under High Availability, an address logged in to its web GUI or SSH, or an address this page was opened from in the last 7 days. A MAC address the ARP table shows with more than one IPv4 address at the time is isolated by the addresses that reached the list only; a router that translates addresses shows one, and is isolated with every device behind it. Isolation is at the firewall: devices on the same switch still reach each other. Separate from the list of blocked devices and from Enabled above. Off by default."
-msgstr "حين يسجّل os-netreport أن جهازاً من شبكاتك حاول الوصول إلى عنوان في قائمة قيادة وتحكم يحظرها os-blocklists، يُعزل الجهاز بعنوان MAC الخاص به طوال المدة المحددة أدناه: يحظر جدار الحماية العناوين التي يُرى بها في الاتجاهين، ويقطع اتصالاتها المفتوحة؛ والعنوان الذي يأخذه لاحقاً يُحظر من الفحص التالي، خلال دقيقة. يُفحص ذلك كل دقيقة، للاتصالات في آخر 10 دقائق. والجهاز هو الذي يُظهره جدول ARP أو NDP عند العنوان الذي وصل إلى القائمة، أو الذي يسمّيه os-netreport حين لا يُظهران أحداً. لا يُعزل أبداً جدار الحماية نفسه ولا بواباته ولا عناوين نظيره في HA المضبوطة في التوفر العالي ولا عنوان مسجّل دخوله إلى واجهة الويب أو SSH فيه ولا عنوان فُتحت منه هذه الصفحة في آخر 7 أيام. وعنوان MAC الذي يُظهره جدول ARP بأكثر من عنوان IPv4 واحد في حينه يُعزل بالعناوين التي وصلت إلى القائمة وحدها؛ والموجّه الذي يترجم العناوين يُظهر عنواناً واحداً، فيُعزل مع كل جهاز خلفه. والعزل عند جدار الحماية: الأجهزة على المبدّل نفسه يصل بعضها إلى بعض. وهو منفصل عن قائمة الأجهزة المحظورة وعن «مفعل» أعلاه. معطّل افتراضياً."
+msgstr "حين يسجّل os-netreport أن جهازًا من شبكاتك حاول الوصول إلى عنوان في قائمة قيادة وتحكم يحظرها os-blocklists، يُعزل الجهاز بعنوان MAC الخاص به طوال المدة المحددة أدناه: يحظر جدار الحماية العناوين التي يُرى بها في الاتجاهين، ويقطع اتصالاتها المفتوحة؛ والعنوان الذي يأخذه لاحقًا يُحظر من الفحص التالي، خلال دقيقة. يُفحص ذلك كل دقيقة، للاتصالات في آخر 10 دقائق. والجهاز هو الذي يُظهره جدول ARP أو NDP عند العنوان الذي وصل إلى القائمة، أو الذي يسمّيه os-netreport حين لا يُظهران أحدًا. لا يُعزل أبدًا جدار الحماية نفسه ولا بواباته ولا عناوين نظيره في HA المضبوطة في التوفر العالي ولا عنوان مسجّل دخوله إلى واجهة الويب أو SSH فيه ولا عنوان فُتحت منه هذه الصفحة في آخر 7 أيام. وعنوان MAC الذي يُظهره جدول ARP بأكثر من عنوان IPv4 واحد في حينه يُعزل بالعناوين التي وصلت إلى القائمة وحدها؛ والموجّه الذي يترجم العناوين يُظهر عنوانًا واحدًا، فيُعزل مع كل جهاز خلفه. والعزل عند جدار الحماية: الأجهزة على المبدّل نفسه يصل بعضها إلى بعض. وهو منفصل عن قائمة الأجهزة المحظورة وعن «مفعل» أعلاه. معطّل افتراضيًا."
 
 #: os-portguard
 msgid "A device os-netreport saw reaching a command-and-control list is isolated by its MAC address for the time set under Settings: the firewall blocks the addresses it is seen with, both ways - an address it takes later from the next minute. Never the firewall itself, its gateways, its HA peer's addresses set under High Availability, an address logged in to its web GUI or SSH, or an address this page was opened from in the last 7 days."
-msgstr "الجهاز الذي رآه os-netreport يتصل بقائمة قيادة وتحكم يُعزل بعنوان MAC الخاص به طوال المدة المحددة في الإعدادات: يحظر جدار الحماية العناوين التي يُرى بها في الاتجاهين - والعنوان الذي يأخذه لاحقاً من الدقيقة التالية. لا يُعزل أبداً جدار الحماية نفسه ولا بواباته ولا عناوين نظيره في HA المضبوطة في التوفر العالي ولا عنوان مسجّل دخوله إلى واجهة الويب أو SSH فيه ولا عنوان فُتحت منه هذه الصفحة في آخر 7 أيام."
+msgstr "الجهاز الذي رآه os-netreport يتصل بقائمة قيادة وتحكم يُعزل بعنوان MAC الخاص به طوال المدة المحددة في الإعدادات: يحظر جدار الحماية العناوين التي يُرى بها في الاتجاهين - والعنوان الذي يأخذه لاحقًا من الدقيقة التالية. لا يُعزل أبدًا جدار الحماية نفسه ولا بواباته ولا عناوين نظيره في HA المضبوطة في التوفر العالي ولا عنوان مسجّل دخوله إلى واجهة الويب أو SSH فيه ولا عنوان فُتحت منه هذه الصفحة في آخر 7 أيام."
 
 #: os-portguard
 msgid "Its MAC address shows more than one IPv4 address: only the addresses that reached the list, and those it had alone, are held."
@@ -64960,7 +64960,7 @@ msgstr "كشف التسلل يقصّ الإطارات الكبيرة على هذ
 
 #: os-xgs-npu
 msgid "In IPS mode Suricata reads a port through netmap, and a frame larger than its adapter carries is cut; Suricata may not start at all."
-msgstr "في وضع IPS يقرأ Suricata المنفذ عبر netmap، فيُقصّ كل إطار أكبر مما يحمله محوّله، وقد لا يبدأ Suricata أصلاً."
+msgstr "في وضع IPS يقرأ Suricata المنفذ عبر netmap، فيُقصّ كل إطار أكبر مما يحمله محوّله، وقد لا يبدأ Suricata أصلًا."
 
 #: os-xgs-npu
 msgid "Set the MTU of the ports the Intrusion Detection inspects to 1500, or, on the XGS 136, use the native adapter: hw.npuep.netmap at 1 and dev.netmap.buf_size at 9216 in System: Settings: Tunables, then reboot."
@@ -65003,7 +65003,7 @@ msgstr "يبلّغ في سجل XGS عمّا لا يشبه يومًا عاديً�
 
 #: os-xgs-npu
 msgid "Each new connection the coprocessor carries is inspected by the Intrusion Detection first: every frame of it goes to Suricata through oxips0, the coprocessor's inspector interface, until Suricata has let a quarter more than its own stream depth through (1 MiB by default; a save sets the coprocessor's depth to it, so Suricata reaches its own and stops following the connection first), and the rest then runs in hardware. What Suricata drops never reaches its destination. It needs the Intrusion Detection on in IPS mode (Services: Intrusion Detection: Administration), on any interface: oxips0 is added to the interfaces it inspects without being assigned, and Suricata takes up a connection whose first frames it did not see. It does nothing while the Intrusion Detection is off or in IDS mode: connections then run in hardware as without it. On in a new install. It needs \"Cut in hardware\" on as well. Turned on, the coprocessor's inspector function is made at the next reboot; after that, a save applies it to the connections made from then on, and so does every boot. A connection's first frames, before it is in hardware, cross this firewall and are inspected only where the Intrusion Detection inspects the interface they arrive on. An experiment, measured on the XGS 3300 and the XGS 136."
-msgstr "يفحص كشفُ التسلل أولاً كلَّ اتصال جديد يحمله المعالج المساعد: يذهب كل إطار منه إلى Suricata عبر oxips0، واجهة الفاحص في المعالج المساعد، حتى يُمرّر Suricata منه ما يزيد بمقدار الربع على عمق التدفق لديه (1 ميغابايت افتراضاً؛ ويضبط الحفظُ عمقَ المعالج المساعد على ذلك، فيبلغ Suricata عمقه ويتوقف عن متابعة الاتصال أولاً)، ثم يجري باقيه في العتاد. وما يُسقطه Suricata لا يصل إلى وجهته أبداً. يحتاج ذلك كشفَ التسلل مُفعَّلاً في وضع IPS (الخدمات: كشف التسلل: الإدارة)، على أي واجهة: تُضاف oxips0 إلى الواجهات التي يفحصها دون أن تُعيَّن، ويلتقط Suricata الاتصالَ الذي لم يرَ إطاراته الأولى. ولا أثر له ما دام كشف التسلل معطّلًا أو في وضع IDS: تجري الاتصالات حينها في العتاد كما تجري بدونه. مفعّل في التثبيت الجديد. ويحتاج «القطع في العتاد» مُفعَّلاً كذلك. عند التفعيل تُبنى وظيفة الفاحص في المعالج المساعد عند إعادة التشغيل التالية؛ وبعدها يُطبِّقه الحفظ على الاتصالات التي تُبنى من حينه، وكذلك كل إقلاع. أما الإطارات الأولى للاتصال، قبل أن يدخل العتاد، فتعبر جدار الحماية هذا ولا تُفحص إلا حيث يفحص كشفُ التسلل الواجهةَ التي تصل منها. تجربة، قيست على XGS 3300 وXGS 136."
+msgstr "يفحص كشفُ التسلل أولًا كلَّ اتصال جديد يحمله المعالج المساعد: يذهب كل إطار منه إلى Suricata عبر oxips0، واجهة الفاحص في المعالج المساعد، حتى يُمرّر Suricata منه ما يزيد بمقدار الربع على عمق التدفق لديه (1 ميغابايت افتراضًا؛ ويضبط الحفظُ عمقَ المعالج المساعد على ذلك، فيبلغ Suricata عمقه ويتوقف عن متابعة الاتصال أولًا)، ثم يجري باقيه في العتاد. وما يُسقطه Suricata لا يصل إلى وجهته أبدًا. يحتاج ذلك كشفَ التسلل مُفعَّلًا في وضع IPS (الخدمات: كشف التسلل: الإدارة)، على أي واجهة: تُضاف oxips0 إلى الواجهات التي يفحصها دون أن تُعيَّن، ويلتقط Suricata الاتصالَ الذي لم يرَ إطاراته الأولى. ولا أثر له ما دام كشف التسلل معطّلًا أو في وضع IDS: تجري الاتصالات حينها في العتاد كما تجري بدونه. مفعّل في التثبيت الجديد. ويحتاج «القطع في العتاد» مُفعَّلًا كذلك. عند التفعيل تُبنى وظيفة الفاحص في المعالج المساعد عند إعادة التشغيل التالية؛ وبعدها يُطبِّقه الحفظ على الاتصالات التي تُبنى من حينه، وكذلك كل إقلاع. أما الإطارات الأولى للاتصال، قبل أن يدخل العتاد، فتعبر جدار الحماية هذا ولا تُفحص إلا حيث يفحص كشفُ التسلل الواجهةَ التي تصل منها. تجربة، قيست على XGS 3300 وXGS 136."
 
 #: os-xgs-npu
 msgid "the settings did not validate"
@@ -65199,7 +65199,7 @@ msgstr "مفتاح من %s بت: يأخذ المحرّك 128 و192 و256"
 
 #: os-xgs-npu
 msgid "not offered to a front port: the tunnel does not use one"
-msgstr "لم يُعرض على منفذ أمامي: النفق لا يستعمل منفذاً أمامياً"
+msgstr "لم يُعرض على منفذ أمامي: النفق لا يستعمل منفذًا أماميًا"
 
 #: os-xgs-npu
 msgid "extended sequence numbers inbound, left to the kernel"
@@ -65227,7 +65227,7 @@ msgstr "ليس في قائمة ما عُرض على المشغّل: جاء قب�
 
 #: os-xgs-npu
 msgid "its local address is on %s, not on a front port: the driver takes only an association whose address is on its port"
-msgstr "عنوانه المحلي على %s لا على منفذ أمامي: لا يأخذ المشغّل إلا اقتراناً عنوانه على منفذه نفسه"
+msgstr "عنوانه المحلي على %s لا على منفذ أمامي: لا يأخذ المشغّل إلا اقترانًا عنوانه على منفذه نفسه"
 
 #: os-xgs-npu
 msgid "depends on the peer"
@@ -65271,7 +65271,7 @@ msgstr "لم يُحفظ شيء بعد: تأتي القراءة الأولى خل
 
 #: os-xgs-npu
 msgid "Read every five minutes and kept for seven days. The same figures go to Reporting: Health, under System, while its collection is on (Reporting: Settings)."
-msgstr "تُقرأ كل خمس دقائق وتُحفظ سبعة أيام. وتذهب الأرقام نفسها إلى التقارير: الصحة، تحت النظام، ما دام جمعها مفعّلاً (التقارير: الإعدادات)."
+msgstr "تُقرأ كل خمس دقائق وتُحفظ سبعة أيام. وتذهب الأرقام نفسها إلى التقارير: الصحة، تحت النظام، ما دام جمعها مفعّلًا (التقارير: الإعدادات)."
 
 #: os-xgs-npu
 msgid "on %s cores"
@@ -65319,7 +65319,7 @@ msgstr "السبب، كما يقوله pf الآن"
 
 #: os-xgs-npu
 msgid "The drivers count why connections leave hardware but keep no record of each, so this page keeps one: a connection in its last reading and not in this one left between the two. A killed state leaves hardware within two seconds. The last 100 are kept; none are told while the table lists only part of what is in hardware."
-msgstr "يعدّ برنامجا التشغيل أسباب خروج الاتصالات من العتاد ولا يحفظان سجلاً لكل اتصال، فتحفظ هذه الصفحة سجلاً: الاتصال الذي كان في قراءتها السابقة وليس في هذه خرج بين القراءتين. والحالة التي تُنهى تخرج من العتاد خلال ثانيتين. يُحفظ آخر 100 اتصال، ولا يُذكر شيء ما دام الجدول لا يسرد إلا جزءاً مما في العتاد."
+msgstr "يعدّ برنامجا التشغيل أسباب خروج الاتصالات من العتاد ولا يحفظان سجلًا لكل اتصال، فتحفظ هذه الصفحة سجلًا: الاتصال الذي كان في قراءتها السابقة وليس في هذه خرج بين القراءتين. والحالة التي تُنهى تخرج من العتاد خلال ثانيتين. يُحفظ آخر 100 اتصال، ولا يُذكر شيء ما دام الجدول لا يسرد إلا جزءًا مما في العتاد."
 
 #: os-xgs-npu
 msgid "VLANs"
@@ -65371,7 +65371,7 @@ msgstr "تنبيه أخطاء الذاكرة"
 
 #: os-xgs-npu
 msgid "The coprocessor's memory corrects single-bit errors by itself (ECC) and counts them. When this many corrected errors have been counted since the last alert, or since the coprocessor started, an alert is written in the system log and handed to os-netreport to send. An error the memory could not correct always raises one. 0: no alert for corrected errors. Read every five minutes; XGS: Overview shows the counts. Only the XGS 3300 has these counters: on the XGS 136 nothing is read."
-msgstr "تصحّح ذاكرة المعالج المساعد أخطاء البت الواحد بنفسها (ECC) وتعدّها. حين يبلغ عدد الأخطاء المصحّحة هذا الرقم منذ آخر تنبيه، أو منذ بدء المعالج المساعد، يُكتب تنبيه في سجل النظام ويُسلَّم إلى os-netreport ليرسله. والخطأ الذي لم تستطع الذاكرة تصحيحه يرفع تنبيهاً دائماً. 0: لا تنبيه للأخطاء المصحّحة. تُقرأ كل خمس دقائق، وتعرض XGS: Overview الأعداد. هذه العدّادات في XGS 3300 وحده، ولا يُقرأ شيء على XGS 136."
+msgstr "تصحّح ذاكرة المعالج المساعد أخطاء البت الواحد بنفسها (ECC) وتعدّها. حين يبلغ عدد الأخطاء المصحّحة هذا الرقم منذ آخر تنبيه، أو منذ بدء المعالج المساعد، يُكتب تنبيه في سجل النظام ويُسلَّم إلى os-netreport ليرسله. والخطأ الذي لم تستطع الذاكرة تصحيحه يرفع تنبيهًا دائمًا. 0: لا تنبيه للأخطاء المصحّحة. تُقرأ كل خمس دقائق، وتعرض XGS: Overview الأعداد. هذه العدّادات في XGS 3300 وحده، ولا يُقرأ شيء على XGS 136."
 
 #: os-xgs-npu
 msgid "Memory errors (ECC)"
@@ -65459,11 +65459,11 @@ msgstr "تجري قراءة المعالج المساعد..."
 
 #: os-xgs-npu
 msgid "Read at every boot and on Read now, read-only. The expected U-Boot is the one built from the SDK of the system copy the coprocessor runs; a U-Boot that does not match, or a flash written since the coprocessor last booted, is also said in the system log. The coprocessor's software comes with its vendor install, not with this project's updates."
-msgstr "يُقرأ عند كل إقلاع وعند «اقرأ الآن»، للقراءة فقط. U-Boot المتوقع هو المبني من SDK نسخة النظام التي يشغّلها المعالج المساعد؛ وU-Boot غير المتطابق، أو ذاكرة وميضية كُتبت منذ آخر إقلاع للمعالج المساعد، يُذكر أيضاً في سجل النظام. برامج المعالج المساعد تأتي مع تثبيت المورّد، لا مع تحديثات هذا المشروع."
+msgstr "يُقرأ عند كل إقلاع وعند «اقرأ الآن»، للقراءة فقط. U-Boot المتوقع هو المبني من SDK نسخة النظام التي يشغّلها المعالج المساعد؛ وU-Boot غير المتطابق، أو ذاكرة وميضية كُتبت منذ آخر إقلاع للمعالج المساعد، يُذكر أيضًا في سجل النظام. برامج المعالج المساعد تأتي مع تثبيت المورّد، لا مع تحديثات هذا المشروع."
 
 #: os-xgs-npu
 msgid "Not an address or a host name."
-msgstr "ليس عنواناً ولا اسم مضيف."
+msgstr "ليس عنوانًا ولا اسم مضيف."
 
 #: os-xgs-npu
 msgid "A count is 1 to 10."
@@ -65483,7 +65483,7 @@ msgstr "تعذّر سؤال المعالج المساعد."
 
 #: os-xgs-npu
 msgid "The coprocessor printed nothing: the management link may be down."
-msgstr "لم يطبع المعالج المساعد شيئاً: قد تكون وصلة الإدارة متوقفة."
+msgstr "لم يطبع المعالج المساعد شيئًا: قد تكون وصلة الإدارة متوقفة."
 
 #: os-xgs-npu
 msgid "Ping from the coprocessor"
@@ -65503,11 +65503,11 @@ msgstr "قطع ما يُسقطه IPS"
 
 #: os-xgs-npu
 msgid "Suricata drops only the frames it sees. A connection the coprocessor already carries, or put in hardware after the inspector's depth, goes on there. On, every alert the Intrusion Detection logs as blocked for a TCP connection cuts it as a listed fingerprint does: its states are killed, and with Cut in hardware on it is dropped on the coprocessor first. Not UDP or ICMP, whose frames are easily forged with another's addresses, and not Suricata's own decoder, stream and application-layer event rules (signature ids 2200000 to 2299999): they drop the frame and let the connection go on. Only what is logged after it is turned on; read every two seconds. It acts only while the Intrusion Detection runs in IPS mode: in IDS mode nothing is logged as blocked. The XGS log says what was cut."
-msgstr "لا يُسقط Suricata إلا الإطارات التي يراها. والاتصال الذي يحمله المعالج المساعد أصلاً، أو الذي وُضع في العتاد بعد عمق الفاحص، يستمر هناك. عند التفعيل، كل تنبيه يسجّله كشف التسلل محجوباً لاتصال TCP يقطع ذلك الاتصال كما تفعل البصمة المدرجة: تُلغى حالاته، ومع تفعيل «القطع في العتاد» يُسقَط على المعالج المساعد أولاً. لا يُقطع UDP ولا ICMP، لأن إطاراتهما تُزوَّر بسهولة بعناوين غيرها، ولا تُقطع قواعد الأحداث الخاصة بـSuricata للمفكّك والتيار وطبقة التطبيقات (أرقام التوقيع من 2200000 إلى 2299999): فهي تُسقط الإطار وتترك الاتصال يستمر. ولا يُقطع إلا ما سُجّل بعد التفعيل؛ ويُقرأ كل ثانيتين. ولا يعمل إلا وكشف التسلل في وضع IPS: في وضع IDS لا يُسجَّل شيء محجوباً. ويذكر سجل XGS ما قُطع."
+msgstr "لا يُسقط Suricata إلا الإطارات التي يراها. والاتصال الذي يحمله المعالج المساعد أصلًا، أو الذي وُضع في العتاد بعد عمق الفاحص، يستمر هناك. عند التفعيل، كل تنبيه يسجّله كشف التسلل محجوبًا لاتصال TCP يقطع ذلك الاتصال كما تفعل البصمة المدرجة: تُلغى حالاته، ومع تفعيل «القطع في العتاد» يُسقَط على المعالج المساعد أولًا. لا يُقطع UDP ولا ICMP، لأن إطاراتهما تُزوَّر بسهولة بعناوين غيرها، ولا تُقطع قواعد الأحداث الخاصة بـSuricata للمفكّك والتيار وطبقة التطبيقات (أرقام التوقيع من 2200000 إلى 2299999): فهي تُسقط الإطار وتترك الاتصال يستمر. ولا يُقطع إلا ما سُجّل بعد التفعيل؛ ويُقرأ كل ثانيتين. ولا يعمل إلا وكشف التسلل في وضع IPS: في وضع IDS لا يُسجَّل شيء محجوبًا. ويذكر سجل XGS ما قُطع."
 
 #: os-xgs-npu
 msgid "Suricata drops only the frames it sees. A connection the coprocessor already carries, or put in hardware after the inspector's depth, goes on there. On, an alert the Intrusion Detection logs as blocked cuts its connection as a listed fingerprint does - its states are killed, and with Cut in hardware on it is dropped on the coprocessor first - when Suricata dropped the whole connection with the frame. Which a rule does is read from Suricata's own analysis of the rules it runs, made again at the lowest priority when they change, once ten minutes have passed since their last change and since Suricata started, and only while as much memory is free as Suricata holds: a rule on addresses alone, on the protocol or on application data (HTTP, DNS, TLS and the rest) drops the connection, TCP or UDP, and so does one on the content of a TCP stream that matched the stream; a rule on one frame, as most of Suricata's own decoder and stream event rules are, drops that frame and lets the connection go on, and is not cut; and a rule that names its scope (drop:flow, drop:packet) is taken at its word. ICMP is never cut. Until that analysis is first read, only TCP is cut, and not Suricata's own event rules (signature ids 2200000 to 2299999). Only what is logged after it is turned on; read every two seconds. It acts only while the Intrusion Detection runs in IPS mode: in IDS mode nothing is logged as blocked. The XGS log says what was cut."
-msgstr "لا يُسقط Suricata إلا الإطارات التي يراها. والاتصال الذي يحمله المعالج المساعد أصلاً، أو الذي وُضع في العتاد بعد عمق الفاحص، يستمر هناك. عند التفعيل، يقطع التنبيهُ الذي يسجّله كشف التسلل محجوباً اتصالَه كما تفعل البصمة المدرجة - تُلغى حالاته، ومع تفعيل «القطع في العتاد» يُسقَط على المعالج المساعد أولاً - متى أسقط Suricata الاتصال كله مع الإطار. وما تفعله كل قاعدة يُقرأ من تحليل Suricata نفسه للقواعد التي يعمل بها، ويُعاد بأدنى أولوية حين تتغيّر، بعد مضيّ عشر دقائق على آخر تغيير لها وعلى بدء Suricata، وما دام من الذاكرة الحرّة قدرُ ما يشغله Suricata: القاعدة على العناوين وحدها، أو على البروتوكول، أو على بيانات التطبيق (HTTP وDNS وTLS وغيرها) تُسقط الاتصال، TCP كان أو UDP، وكذلك القاعدة على محتوى تيار TCP إذا طابقت التيار؛ أما القاعدة على إطار واحد، كمعظم قواعد الأحداث الخاصة بـSuricata للمفكّك والتيار، فتُسقط ذلك الإطار وتترك الاتصال يستمر، فلا يُقطع؛ والقاعدة التي تسمّي نطاقها (drop:flow أو drop:packet) يؤخذ بما تقوله. ولا يُقطع ICMP أبداً. وإلى أن يُقرأ ذلك التحليل أول مرة، لا يُقطع إلا TCP، ولا تُقطع قواعد الأحداث الخاصة بـSuricata (أرقام التوقيع من 2200000 إلى 2299999). ولا يُقطع إلا ما سُجّل بعد التفعيل؛ ويُقرأ كل ثانيتين. ولا يعمل إلا وكشف التسلل في وضع IPS: في وضع IDS لا يُسجَّل شيء محجوباً. ويذكر سجل XGS ما قُطع."
+msgstr "لا يُسقط Suricata إلا الإطارات التي يراها. والاتصال الذي يحمله المعالج المساعد أصلًا، أو الذي وُضع في العتاد بعد عمق الفاحص، يستمر هناك. عند التفعيل، يقطع التنبيهُ الذي يسجّله كشف التسلل محجوبًا اتصالَه كما تفعل البصمة المدرجة - تُلغى حالاته، ومع تفعيل «القطع في العتاد» يُسقَط على المعالج المساعد أولًا - متى أسقط Suricata الاتصال كله مع الإطار. وما تفعله كل قاعدة يُقرأ من تحليل Suricata نفسه للقواعد التي يعمل بها، ويُعاد بأدنى أولوية حين تتغيّر، بعد مضيّ عشر دقائق على آخر تغيير لها وعلى بدء Suricata، وما دام من الذاكرة الحرّة قدرُ ما يشغله Suricata: القاعدة على العناوين وحدها، أو على البروتوكول، أو على بيانات التطبيق (HTTP وDNS وTLS وغيرها) تُسقط الاتصال، TCP كان أو UDP، وكذلك القاعدة على محتوى تيار TCP إذا طابقت التيار؛ أما القاعدة على إطار واحد، كمعظم قواعد الأحداث الخاصة بـSuricata للمفكّك والتيار، فتُسقط ذلك الإطار وتترك الاتصال يستمر، فلا يُقطع؛ والقاعدة التي تسمّي نطاقها (drop:flow أو drop:packet) يؤخذ بما تقوله. ولا يُقطع ICMP أبدًا. وإلى أن يُقرأ ذلك التحليل أول مرة، لا يُقطع إلا TCP، ولا تُقطع قواعد الأحداث الخاصة بـSuricata (أرقام التوقيع من 2200000 إلى 2299999). ولا يُقطع إلا ما سُجّل بعد التفعيل؛ ويُقرأ كل ثانيتين. ولا يعمل إلا وكشف التسلل في وضع IPS: في وضع IDS لا يُسجَّل شيء محجوبًا. ويذكر سجل XGS ما قُطع."
 
 # ---- os-fanctl: the default sensors taken from the model's fans (os-fanctl #57); the XGS appliances'
 # network coprocessor die is a group of its own on the page.
@@ -65552,7 +65552,7 @@ msgstr "العتاد يتبع الجهاز الرئيسي في CARP"
 
 #: os-xgs-npu
 msgid "With High Availability: an appliance that is no longer master of any virtual address stops putting connections in hardware and empties it, so it does not go on forwarding them without pf; one that becomes master puts them in hardware again, as Accelerate connections automatically asks. A connection's numbers reach the peer through pfsync either way. Off by default: in a planned failover measured with it on, a stream waited about 5 seconds for TCP to resend before the new master carried it."
-msgstr "مع التوفر العالي: الجهاز الذي لم يعد رئيسياً لأي عنوان افتراضي يتوقف عن وضع الاتصالات في العتاد ويفرغه، فلا يظل يمرّرها دون pf؛ والجهاز الذي يصير رئيسياً يعيدها إلى العتاد كما يطلب «تسريع الاتصالات تلقائيًا». وأرقام الاتصال تصل إلى النظير عبر pfsync في الحالين. مطفأ افتراضياً: في تجاوز فشل مخطط له قيس وهو مشغّل، انتظر تيار نحو 5 ثوانٍ حتى أعاد TCP الإرسال قبل أن يحمله الرئيسي الجديد."
+msgstr "مع التوفر العالي: الجهاز الذي لم يعد رئيسيًا لأي عنوان افتراضي يتوقف عن وضع الاتصالات في العتاد ويفرغه، فلا يظل يمرّرها دون pf؛ والجهاز الذي يصير رئيسيًا يعيدها إلى العتاد كما يطلب «تسريع الاتصالات تلقائيًا». وأرقام الاتصال تصل إلى النظير عبر pfsync في الحالين. مطفأ افتراضيًا: في تجاوز فشل مخطط له قيس وهو مشغّل، انتظر تيار نحو 5 ثوانٍ حتى أعاد TCP الإرسال قبل أن يحمله الرئيسي الجديد."
 
 # ---- os-xgs-npu: phase 3, package 3.1 - Suricata's threads in IPS mode: the netmap rings each port gets, one
 # thread a ring, and the receive queue as each frame's flow id. "Thread" is خيط, as OPNsense's own pages have it.
@@ -65563,11 +65563,11 @@ msgstr "خيوط الفحص لكل منفذ"
 
 #: os-xgs-npu
 msgid "How many threads the Intrusion Detection inspects each of its ports with in IPS mode (Netmap). Each port gets this many netmap rings and Suricata a thread for each, and the coprocessor's driver gives every frame it receives the number of the receive queue the coprocessor put it in, chosen by the connection, so each connection stays with one thread. The coprocessor has 8 receive queues on the XGS 3300 and 4 on the XGS 136: threads beyond those stay idle. Empty: one ring and one thread a port, as before. Saving restarts the Intrusion Detection when it runs in IPS mode, as a port's rings are made when Suricata opens it, and the number is kept for every boot under System: Settings: Tunables (dev.netmap.generic_rings). More threads use more processors and help where one thread was the limit; the inspector's interface, oxips0, keeps one busy thread whatever this says."
-msgstr "عدد الخيوط التي يفحص بها كشف التسلل كل منفذ من منافذه في وضع IPS (Netmap). يأخذ كل منفذ هذا العدد من حلقات netmap، ويأخذ Suricata خيطاً لكل حلقة، ويعطي مشغّل المعالج المساعد كل إطار يستقبله رقمَ طابور الاستقبال الذي وضعه فيه المعالج المساعد، وهو يختاره بحسب الاتصال، فيبقى كل اتصال مع خيط واحد. للمعالج المساعد 8 طوابير استقبال في XGS 3300 و4 في XGS 136، وما زاد عليها من الخيوط يبقى خاملاً. فارغ: حلقة واحدة وخيط واحد لكل منفذ، كما كان. والحفظ يعيد تشغيل كشف التسلل إذا كان يعمل في وضع IPS، لأن حلقات المنفذ تُصنع حين يفتحه Suricata، ويُحفظ العدد لكل إقلاع في النظام: الإعدادات: المتغيرات القابلة للضبط (dev.netmap.generic_rings). والخيوط الأكثر تستعمل معالجات أكثر، وتفيد حيث كان الخيط الواحد هو الحد؛ أما واجهة الفاحص oxips0 فيبقى فيها خيط واحد مشغول أياً كان هذا العدد."
+msgstr "عدد الخيوط التي يفحص بها كشف التسلل كل منفذ من منافذه في وضع IPS (Netmap). يأخذ كل منفذ هذا العدد من حلقات netmap، ويأخذ Suricata خيطًا لكل حلقة، ويعطي مشغّل المعالج المساعد كل إطار يستقبله رقمَ طابور الاستقبال الذي وضعه فيه المعالج المساعد، وهو يختاره بحسب الاتصال، فيبقى كل اتصال مع خيط واحد. للمعالج المساعد 8 طوابير استقبال في XGS 3300 و4 في XGS 136، وما زاد عليها من الخيوط يبقى خاملًا. فارغ: حلقة واحدة وخيط واحد لكل منفذ، كما كان. والحفظ يعيد تشغيل كشف التسلل إذا كان يعمل في وضع IPS، لأن حلقات المنفذ تُصنع حين يفتحه Suricata، ويُحفظ العدد لكل إقلاع في النظام: الإعدادات: المتغيرات القابلة للضبط (dev.netmap.generic_rings). والخيوط الأكثر تستعمل معالجات أكثر، وتفيد حيث كان الخيط الواحد هو الحد؛ أما واجهة الفاحص oxips0 فيبقى فيها خيط واحد مشغول أيًا كان هذا العدد."
 
 #: os-xgs-npu
 msgid "From 1 to 8, or empty for one."
-msgstr "من 1 إلى 8، أو فارغاً لواحد."
+msgstr "من 1 إلى 8، أو فارغًا لواحد."
 
 # ---- os-xgs-npu: phase 3, packages 3.2 to 3.9 - a rule's tag kept out of hardware, router advertisements
 # only from allowed senders, ready-made service aliases, IPsec rekey margin and IPComp, a daily PPPoE
@@ -65999,7 +65999,7 @@ msgstr "CS7 (56)"
 
 #: os-trafficpriority
 msgid "Choose at least one of Interfaces, Source, Destination, a port or Arriving with DSCP: a class without any of them would mark every connection."
-msgstr "اختر واحداً على الأقل من: الواجهات، أو المصدر، أو الوجهة، أو منفذ، أو «الواصل بقيمة DSCP»: الفئة الخالية منها كلها تَسِم كل اتصال."
+msgstr "اختر واحدًا على الأقل من: الواجهات، أو المصدر، أو الوجهة، أو منفذ، أو «الواصل بقيمة DSCP»: الفئة الخالية منها كلها تَسِم كل اتصال."
 
 #: os-trafficpriority
 msgid "Classes"
@@ -66051,7 +66051,7 @@ msgstr "IPv4 وIPv6"
 
 #: os-trafficpriority
 msgid "IPv4 by default. On an XGS appliance with os-xgs-npu, a marked IPv6 connection stays with the host - its fast path does not write an IPv6 traffic class - so that connection is not forwarded in hardware."
-msgstr "IPv4 افتراضياً. على جهاز XGS مع os-xgs-npu يبقى اتصال IPv6 الموسوم لدى المضيف - فالمسار السريع فيه لا يكتب فئة حركة IPv6 (traffic class) - فلا يُمرَّر ذلك الاتصال في العتاد."
+msgstr "IPv4 افتراضيًا. على جهاز XGS مع os-xgs-npu يبقى اتصال IPv6 الموسوم لدى المضيف - فالمسار السريع فيه لا يكتب فئة حركة IPv6 (traffic class) - فلا يُمرَّر ذلك الاتصال في العتاد."
 
 #: os-trafficpriority
 msgid "Mark connections of classes switched on with their DSCP. Off, their rules are gone at the next filter reload and connections opened after it are not marked; classes stay. Apply puts a change into the firewall."
@@ -66079,11 +66079,11 @@ msgstr "ليست في pf: فئة محفوظة لم تُطبَّق بعد، أو 
 
 #: os-trafficpriority
 msgid "Only connections whose first packet arrives with this DSCP - a phone or a game that marks its own traffic, say. Any: whatever they carry. Best Effort (0) cannot be told apart from Any in pf."
-msgstr "الاتصالات التي تصل أول حزمة منها بهذه القيمة وحدها - هاتف أو لعبة تَسِم حركتها بنفسها مثلاً. «أي»: أياً كان ما تحمله. ولا يميّز pf «أفضل جهد (0)» من «أي»."
+msgstr "الاتصالات التي تصل أول حزمة منها بهذه القيمة وحدها - هاتف أو لعبة تَسِم حركتها بنفسها مثلًا. «أي»: أيًا كان ما تحمله. ولا يميّز pf «أفضل جهد (0)» من «أي»."
 
 #: os-trafficpriority
 msgid "Port connections come from, mostly left empty: a number, a name, a range (10000-20000) or an alias of ports."
-msgstr "المنفذ الذي تأتي منه الاتصالات، ويُترك فارغاً غالباً: رقم، أو اسم، أو نطاق (10000-20000)، أو اسم مستعار لمنافذ."
+msgstr "المنفذ الذي تأتي منه الاتصالات، ويُترك فارغًا غالبًا: رقم، أو اسم، أو نطاق (10000-20000)، أو اسم مستعار لمنافذ."
 
 #: os-trafficpriority
 msgid "Port connections go to: a number, a name (sip, https), a range (10000-20000) or an alias of ports."
@@ -66115,7 +66115,7 @@ msgstr "أولوية حركة المرور"
 
 #: os-trafficpriority
 msgid "When two classes match one connection, the lower number sets its DSCP."
-msgstr "حين تطابق فئتان اتصالاً واحداً، يعيّن الرقمُ الأصغر قيمةَ DSCP له."
+msgstr "حين تطابق فئتان اتصالًا واحدًا، يعيّن الرقمُ الأصغر قيمةَ DSCP له."
 
 #: os-trafficpriority
 msgid "Where connections come from: an address or a network, aliases, interface networks. any: every source."
@@ -66203,7 +66203,7 @@ msgstr "بروتوكول غير معروف"
 
 #: os-trafficpriority
 msgid "this OPNsense writes no mark on a rule"
-msgstr "إصدار OPNsense هذا لا يكتب وسماً على القاعدة"
+msgstr "إصدار OPNsense هذا لا يكتب وسمًا على القاعدة"
 
 #: os-trafficpriority
 msgid "written, not loaded"
@@ -66211,7 +66211,7 @@ msgstr "مكتوبة، غير محمَّلة"
 
 #: os-trafficpriority
 msgid "Matched now, Matched since reload, packets and bytes: what pf counted for the rules of each class. Every filter reload, an Apply among them, starts them again from 0 - packets and bytes too, unless the firewall keeps counters - while connections keep their mark; and a connection two classes match is counted under both, keeping the mark of the lower sequence. Marked now, above, counts each connection pf holds with a mark set coming in, once, whenever it opened, while a class marks. pfctl shows that a mark is set, not which one, so a normalization rule of yours setting any mark on connections coming in is counted too."
-msgstr "«المطابَقة الآن» و«المطابَقة منذ إعادة التحميل» والحزم والبايتات: ما عدّه pf لقواعد كل فئة. وكل إعادة تحميل لجدار الحماية، ومنها «تطبيق»، تعيدها إلى 0 - والحزم والبايتات أيضاً، إلا إن كان جدار الحماية يحتفظ بالعدادات - بينما تحتفظ الاتصالات بوسمها؛ والاتصال الذي تطابقه فئتان يُعدّ تحت كلتيهما، ويبقى له وسم الفئة ذات التسلسل الأصغر. و«الموسومة الآن» أعلاه تعدّ مرةً واحدة كلَّ اتصال يحمله pf وُضع عليه وسمٌ عند دخوله، أياً كان وقت فتحه، ما دامت فئةٌ تَسِم. ويُظهر pfctl أن وسماً وُضع لا أيَّ وسم هو، فقاعدة تطبيع من عندك تضع أي وسم على الاتصالات الداخلة تُعدّ معها أيضاً."
+msgstr "«المطابَقة الآن» و«المطابَقة منذ إعادة التحميل» والحزم والبايتات: ما عدّه pf لقواعد كل فئة. وكل إعادة تحميل لجدار الحماية، ومنها «تطبيق»، تعيدها إلى 0 - والحزم والبايتات أيضًا، إلا إن كان جدار الحماية يحتفظ بالعدادات - بينما تحتفظ الاتصالات بوسمها؛ والاتصال الذي تطابقه فئتان يُعدّ تحت كلتيهما، ويبقى له وسم الفئة ذات التسلسل الأصغر. و«الموسومة الآن» أعلاه تعدّ مرةً واحدة كلَّ اتصال يحمله pf وُضع عليه وسمٌ عند دخوله، أيًا كان وقت فتحه، ما دامت فئةٌ تَسِم. ويُظهر pfctl أن وسمًا وُضع لا أيَّ وسم هو، فقاعدة تطبيع من عندك تضع أي وسم على الاتصالات الداخلة تُعدّ معها أيضًا."
 
 #: os-trafficpriority
 msgid "connections with a mark set coming in, each once"
@@ -66219,7 +66219,7 @@ msgstr "الاتصالات الموسومة عند دخولها، كلٌّ مر�
 
 #: os-trafficpriority
 msgid "os-xgs-npu is installed: it puts a marked IPv4 connection into hardware with its DSCP - measured with these rules on an XGS 3300 - and keeps a marked IPv6 connection with the host. A connection in hardware adds no more packets or bytes here."
-msgstr "os-xgs-npu مثبّت: يضع اتصال IPv4 الموسوم في العتاد بقيمة DSCP الخاصة به - وقد قيس ذلك بهذه القواعد على XGS 3300 - ويُبقي اتصال IPv6 الموسوم لدى المضيف. والاتصال الذي في العتاد لا يضيف هنا حزماً ولا بايتات بعد ذلك."
+msgstr "os-xgs-npu مثبّت: يضع اتصال IPv4 الموسوم في العتاد بقيمة DSCP الخاصة به - وقد قيس ذلك بهذه القواعد على XGS 3300 - ويُبقي اتصال IPv6 الموسوم لدى المضيف. والاتصال الذي في العتاد لا يضيف هنا حزمًا ولا بايتات بعد ذلك."
 
 #: os-appcontrol
 msgid "A table of its own for each application chosen, appcontrol_ and its name, holding servers it was seen with. Every nDPI category has a table without being chosen: appcontrol_cat_ and its name. The list is the installed nDPI's."
@@ -66695,7 +66695,7 @@ msgstr "نافذة قُطعت قبل تمامها: الاتصالات التي �
 
 #: os-useridentity
 msgid "0: no alert. An alert is a file in /var/db/os-useridentity/alerts, in os-xgs-npu's form, for os-netreport to send; the directory failing and an address newly shared are alerted too."
-msgstr "0: لا تنبيه. التنبيه ملف في /var/db/os-useridentity/alerts بصيغة os-xgs-npu، يرسله os-netreport؛ ويُنبَّه أيضاً حين يتعذر سؤال الدليل، وحين يصير عنوان مشتركاً."
+msgstr "0: لا تنبيه. التنبيه ملف في /var/db/os-useridentity/alerts بصيغة os-xgs-npu، يرسله os-netreport؛ ويُنبَّه أيضًا حين يتعذر سؤال الدليل، وحين يصير عنوان مشتركًا."
 
 #: os-useridentity
 msgid "A group's name or distinguished name, on one line."
@@ -66715,11 +66715,11 @@ msgstr "جدول لمستخدم"
 
 #: os-useridentity
 msgid "A table for each group: the addresses of its users, asked of the directory chosen in Settings when a user is first seen and again after 15 minutes. Each is an External alias in Firewall: Aliases, for a rule's source or destination. Changes here take effect with Apply."
-msgstr "جدول لكل مجموعة: عناوين مستخدميها، ويُسأل عنهم الدليل المختار في الإعدادات حين يُرى المستخدم أول مرة، ثم بعد 15 دقيقة. وكلٌّ منها اسم مستعار خارجي في جدار الحماية: الأسماء المستعارة، يصلح مصدراً لقاعدة أو وجهة لها. والتغييرات هنا تسري عند التطبيق."
+msgstr "جدول لكل مجموعة: عناوين مستخدميها، ويُسأل عنهم الدليل المختار في الإعدادات حين يُرى المستخدم أول مرة، ثم بعد 15 دقيقة. وكلٌّ منها اسم مستعار خارجي في جدار الحماية: الأسماء المستعارة، يصلح مصدرًا لقاعدة أو وجهة لها. والتغييرات هنا تسري عند التطبيق."
 
 #: os-useridentity
 msgid "A user in a group that is inside a chosen group counts as in it: Active Directory is asked by its in-chain rule, one question a group. A server that does not know the rule is asked memberOf alone."
-msgstr "المستخدم الذي في مجموعة داخل مجموعة مختارة يُعدّ فيها: يُسأل Active Directory بقاعدة السلسلة (in-chain)، سؤالاً واحداً لكل مجموعة. والخادم الذي لا يعرف هذه القاعدة يُسأل عن memberOf وحده."
+msgstr "المستخدم الذي في مجموعة داخل مجموعة مختارة يُعدّ فيها: يُسأل Active Directory بقاعدة السلسلة (in-chain)، سؤالًا واحدًا لكل مجموعة. والخادم الذي لا يعرف هذه القاعدة يُسأل عن memberOf وحده."
 
 #: os-useridentity
 msgid "A user's logon name, as the domain writes it."
@@ -66727,7 +66727,7 @@ msgstr "اسم دخول المستخدم كما يكتبه النطاق."
 
 #: os-useridentity
 msgid "Addresses and networks never mapped to a user: terminal servers, NAT inside the network, servers that log on to the domain controllers as a user. The firewall's own addresses and the domain controllers' never are."
-msgstr "عناوين وشبكات لا تُربط بمستخدم أبداً: خوادم الطرفيات، وترجمة العناوين داخل الشبكة، والخوادم التي تدخل إلى متحكمات النطاق باسم مستخدم. أما عناوين الجدار نفسه ومتحكمات النطاق فلا تُربط أبداً."
+msgstr "عناوين وشبكات لا تُربط بمستخدم أبدًا: خوادم الطرفيات، وترجمة العناوين داخل الشبكة، والخوادم التي تدخل إلى متحكمات النطاق باسم مستخدم. أما عناوين الجدار نفسه ومتحكمات النطاق فلا تُربط أبدًا."
 
 #: os-useridentity
 msgid "Addresses or networks, one each."
@@ -66743,7 +66743,7 @@ msgstr "السماح بالوصول إلى هوية المستخدم: العنا
 
 #: os-useridentity
 msgid "An event older than this when it arrives neither maps nor renews: NXLog CE sends again what it held while stopped. Counted as stale on Sources. The events' times are read in the firewall's time zone: the domain controllers must keep the same zone, and a close clock."
-msgstr "الحدث الذي يصل أقدم من هذا لا يربط ولا يجدّد، فـ NXLog CE يعيد إرسال ما احتفظ به وهو متوقف. ويُعدّ في المصادر قديماً. وتُقرأ أوقات الأحداث بالمنطقة الزمنية للجدار، فعلى متحكمات النطاق أن تكون في المنطقة نفسها، وبساعة قريبة."
+msgstr "الحدث الذي يصل أقدم من هذا لا يربط ولا يجدّد، فـ NXLog CE يعيد إرسال ما احتفظ به وهو متوقف. ويُعدّ في المصادر قديمًا. وتُقرأ أوقات الأحداث بالمنطقة الزمنية للجدار، فعلى متحكمات النطاق أن تكون في المنطقة نفسها، وبساعة قريبة."
 
 #: os-useridentity
 msgid "Another row gives this alias name."
@@ -66755,7 +66755,7 @@ msgstr "سؤال الدليل عن مستخدم"
 
 #: os-useridentity
 msgid "integer($EventTime) / 1000000 makes NXLog CE send the time of each event as seconds since 1970, in UTC, so the firewall reads it right whatever the time zone of the domain controller; without it the time is read in the zone of the firewall. delete($Message) leaves out the long text of each event, which nothing here reads, and keeps each line well under what one datagram to the collector can carry."
-msgstr "يجعل integer($EventTime) / 1000000 ‏NXLog CE يرسل وقت كل حدث ثوانيَ منذ 1970 بتوقيت UTC، فيقرؤه الجدار صحيحاً أيّاً كانت المنطقة الزمنية لمتحكم النطاق؛ ودونه يُقرأ الوقت بمنطقة الجدار. ويترك delete($Message) النص الطويل لكل حدث، ولا شيء هنا يقرؤه، فيبقى كل سطر دون ما تحمله حزمة بيانات واحدة إلى المُجمِّع بفارق واسع."
+msgstr "يجعل integer($EventTime) / 1000000 ‏NXLog CE يرسل وقت كل حدث ثوانيَ منذ 1970 بتوقيت UTC، فيقرؤه الجدار صحيحًا أيًّا كانت المنطقة الزمنية لمتحكم النطاق؛ ودونه يُقرأ الوقت بمنطقة الجدار. ويترك delete($Message) النص الطويل لكل حدث، ولا شيء هنا يقرؤه، فيبقى كل سطر دون ما تحمله حزمة بيانات واحدة إلى المُجمِّع بفارق واسع."
 
 #: os-useridentity
 msgid "Days, from 0 to 365."
@@ -66779,7 +66779,7 @@ msgstr "إسقاط الربط حين يتغير MAC العنوان"
 
 #: os-useridentity
 msgid "Each address with the user its domain controller last saw logging on from it. The latest logon wins: an address another user logged on from within the lifetime is shown as shared - a terminal server, or a runas on a client while someone sits at its screen. A domain controller says nothing at a logoff: a mapping ends at the end of its lifetime, when another device takes the address, or when forgotten here."
-msgstr "كل عنوان مع المستخدم الذي رآه متحكم النطاق آخر مرة يدخل منه. يفوز الدخول الأحدث: فالعنوان الذي دخل منه مستخدم آخر خلال مدة البقاء يُعرض مشتركاً - كخادم طرفيات، أو runas على جهاز عميل وأمام شاشته شخص آخر. ولا يقول متحكم النطاق شيئاً عند الخروج: فينتهي الربط بانتهاء مدة بقائه، أو حين يأخذ جهاز آخر العنوان، أو حين يُنسى هنا."
+msgstr "كل عنوان مع المستخدم الذي رآه متحكم النطاق آخر مرة يدخل منه. يفوز الدخول الأحدث: فالعنوان الذي دخل منه مستخدم آخر خلال مدة البقاء يُعرض مشتركًا - كخادم طرفيات، أو runas على جهاز عميل وأمام شاشته شخص آخر. ولا يقول متحكم النطاق شيئًا عند الخروج: فينتهي الربط بانتهاء مدة بقائه، أو حين يأخذ جهاز آخر العنوان، أو حين يُنسى هنا."
 
 #: os-useridentity
 msgid "Each mapping made, changed or ended, kept a file a day in /var/db/os-useridentity/history for this many days. 0: none is kept, only the live map."
@@ -66815,7 +66815,7 @@ msgstr "المجموعات من"
 
 #: os-useridentity
 msgid "How long an address stays mapped with no event about it. A domain controller says nothing when a user logs off or locks the screen, so this is what ends a mapping, besides another user's logon from the same address. An idle session renews itself: the network logons it makes keep coming."
-msgstr "المدة التي يبقى فيها العنوان مربوطاً دون أي حدث عنه. فمتحكم النطاق لا يقول شيئاً حين يخرج المستخدم أو يقفل الشاشة، ولذلك هي ما ينهي الربط، إلى جانب دخول مستخدم آخر من العنوان نفسه. والجلسة الخاملة تجدّد نفسها، فحالات الدخول الشبكي التي تُحدثها لا تنقطع."
+msgstr "المدة التي يبقى فيها العنوان مربوطًا دون أي حدث عنه. فمتحكم النطاق لا يقول شيئًا حين يخرج المستخدم أو يقفل الشاشة، ولذلك هي ما ينهي الربط، إلى جانب دخول مستخدم آخر من العنوان نفسه. والجلسة الخاملة تجدّد نفسها، فحالات الدخول الشبكي التي تُحدثها لا تنقطع."
 
 #: os-useridentity
 msgid "IPv4 addresses of domain controllers, one each."
@@ -66843,7 +66843,7 @@ msgstr "تسجيل أسماء المستخدمين"
 
 #: os-useridentity
 msgid "Map each address to its user from the domain controllers' logon events, and fill the tables of the group and user rows. Off by default: nothing is mapped until domain controllers and groups are named. Off, every mapping is forgotten and the plugin's aliases leave Firewall: Aliases - switched off instead where a rule or a setting still names one."
-msgstr "ربط كل عنوان بمستخدمه من أحداث الدخول في متحكمات النطاق، وملء جداول صفوف المجموعات والمستخدمين. مطفأ افتراضياً: لا يُربط شيء حتى تُسمّى متحكمات النطاق والمجموعات. وحين يُطفأ يُنسى كل ربط، وتخرج الأسماء المستعارة للمكوّن الإضافي من جدار الحماية: الأسماء المستعارة - وتُطفأ بدلاً من ذلك إن كانت قاعدة أو إعداد ما زال يذكرها."
+msgstr "ربط كل عنوان بمستخدمه من أحداث الدخول في متحكمات النطاق، وملء جداول صفوف المجموعات والمستخدمين. مطفأ افتراضيًا: لا يُربط شيء حتى تُسمّى متحكمات النطاق والمجموعات. وحين يُطفأ يُنسى كل ربط، وتخرج الأسماء المستعارة للمكوّن الإضافي من جدار الحماية: الأسماء المستعارة - وتُطفأ بدلًا من ذلك إن كانت قاعدة أو إعداد ما زال يذكرها."
 
 #: os-useridentity
 msgid "Mapped"
@@ -66887,7 +66887,7 @@ msgstr "المجموعات المتداخلة (Active Directory)"
 
 #: os-useridentity
 msgid "Never map"
-msgstr "لا تُربط أبداً"
+msgstr "لا تُربط أبدًا"
 
 #: os-useridentity
 msgid "Not receiving: syslog-ng's source is not written."
@@ -66911,7 +66911,7 @@ msgstr "منذ"
 
 #: os-useridentity
 msgid "Since the collector started: the lines each sender sent, the events taken - a ticket issued (4768) or a logon to the domain controller with an address (4624) - those that mapped an address or renewed one, those older than Stale after when they came, those refused and why, and the other events counted and set aside. Late: how long after it happened the last event came. Lines are counted, never kept."
-msgstr "منذ بدأ المُجمِّع: الأسطر التي أرسلها كل مرسِل، والأحداث المأخوذة - تذكرة صدرت (4768) أو دخول إلى متحكم النطاق بعنوان (4624) - وما ربط منها عنواناً أو جدّده، وما وصل أقدم من «قديم بعد»، وما رُفض ولماذا، والأحداث الأخرى معدودةً ومتروكة. التأخر: كم بعد وقوعه وصل آخر حدث. والأسطر تُعدّ ولا تُحفظ أبداً."
+msgstr "منذ بدأ المُجمِّع: الأسطر التي أرسلها كل مرسِل، والأحداث المأخوذة - تذكرة صدرت (4768) أو دخول إلى متحكم النطاق بعنوان (4624) - وما ربط منها عنوانًا أو جدّده، وما وصل أقدم من «قديم بعد»، وما رُفض ولماذا، والأحداث الأخرى معدودةً ومتروكة. التأخر: كم بعد وقوعه وصل آخر حدث. والأسطر تُعدّ ولا تُحفظ أبدًا."
 
 #: os-useridentity
 msgid "Stale after (minutes)"
@@ -66923,7 +66923,7 @@ msgstr "مأخوذة"
 
 #: os-useridentity
 msgid "The IPv4 addresses of the domain controllers that send their logon events, with NXLog CE (Sources shows its configuration). Only these are let in: pf redirects their port to syslog-ng on 127.0.0.1, and a line from any other address is never read."
-msgstr "عناوين IPv4 لمتحكمات النطاق التي ترسل أحداث الدخول عبر NXLog CE (تعرض المصادر إعداده). ولا يُسمح إلا لها: يعيد pf توجيه منفذها إلى syslog-ng على 127.0.0.1، ولا يُقرأ أبداً سطر من أي عنوان آخر."
+msgstr "عناوين IPv4 لمتحكمات النطاق التي ترسل أحداث الدخول عبر NXLog CE (تعرض المصادر إعداده). ولا يُسمح إلا لها: يعيد pf توجيه منفذها إلى syslog-ng على 127.0.0.1، ولا يُقرأ أبدًا سطر من أي عنوان آخر."
 
 #: os-useridentity
 msgid "The LDAP entry of System: Access: Servers asked which groups a user is in. Active Directory refuses a bind in the clear: StartTLS or SSL, with the domain's certificate authority in System: Trust and the domain controller named as its certificate names it."
@@ -66931,11 +66931,11 @@ msgstr "مدخل LDAP في النظام: الوصول: الخوادم الذي �
 
 #: os-useridentity
 msgid "The TCP port the domain controllers send to, on the firewall's addresses. Not one the firewall itself serves - SSH, DNS, the web GUI on 80, 443 or its own port: the domain controllers would no longer reach that service."
-msgstr "منفذ TCP الذي ترسل إليه متحكمات النطاق على عناوين الجدار. ولا يكون منفذاً يخدمه الجدار نفسه - SSH أو DNS أو واجهة الويب على 80 أو 443 أو منفذها الخاص: وإلا لم تعد متحكمات النطاق تصل إلى تلك الخدمة."
+msgstr "منفذ TCP الذي ترسل إليه متحكمات النطاق على عناوين الجدار. ولا يكون منفذًا يخدمه الجدار نفسه - SSH أو DNS أو واجهة الويب على 80 أو 443 أو منفذها الخاص: وإلا لم تعد متحكمات النطاق تصل إلى تلك الخدمة."
 
 #: os-useridentity
 msgid "The domain controllers keep their audit of Kerberos Authentication Service and of Logon for success, as Windows Server does by default. TLS from the domain controllers is not taken yet: the redirect, from their addresses alone, is what lets a line in."
-msgstr "تُبقي متحكمات النطاق تدقيقها لـ Kerberos Authentication Service ولـ Logon عند النجاح، كما يفعل Windows Server افتراضياً. ولا يُقبل TLS من متحكمات النطاق بعد: فإعادة التوجيه، من عناوينها وحدها، هي ما يُدخل السطر."
+msgstr "تُبقي متحكمات النطاق تدقيقها لـ Kerberos Authentication Service ولـ Logon عند النجاح، كما يفعل Windows Server افتراضيًا. ولا يُقبل TLS من متحكمات النطاق بعد: فإعادة التوجيه، من عناوينها وحدها، هي ما يُدخل السطر."
 
 #: os-useridentity
 msgid "The firewall itself serves this port (SSH, DNS or the web GUI): the domain controllers would no longer reach that service on it. Choose another, such as 514."
@@ -66951,15 +66951,15 @@ msgstr "منفذ مصدر syslog-ng على 127.0.0.1 الذي يُعاد توج�
 
 #: os-useridentity
 msgid "The system log says how many addresses were mapped, changed user or left. On, it names each address and its user, and so do the alerts."
-msgstr "يذكر سجل النظام كم عنواناً رُبط، أو تغيّر مستخدمه، أو خرج. وحين يُفعَّل يسمّي كل عنوان ومستخدمه، وكذلك التنبيهات."
+msgstr "يذكر سجل النظام كم عنوانًا رُبط، أو تغيّر مستخدمه، أو خرج. وحين يُفعَّل يسمّي كل عنوان ومستخدمه، وكذلك التنبيهات."
 
 #: os-useridentity
 msgid "The table's alias in Firewall: Aliases, for rules: uid_ and letters, digits or _, 31 characters at most. Left empty, one is made from the group's name when saved."
-msgstr "الاسم المستعار للجدول في جدار الحماية: الأسماء المستعارة، للقواعد: uid_ ثم حروف أو أرقام أو _، بحد أقصى 31 حرفاً. وإن تُرك فارغاً صُنع من اسم المجموعة عند الحفظ."
+msgstr "الاسم المستعار للجدول في جدار الحماية: الأسماء المستعارة، للقواعد: uid_ ثم حروف أو أرقام أو _، بحد أقصى 31 حرفًا. وإن تُرك فارغًا صُنع من اسم المجموعة عند الحفظ."
 
 #: os-useridentity
 msgid "The table's alias in Firewall: Aliases, for rules: uid_ and letters, digits or _, 31 characters at most. Left empty, one is made from the user's name when saved."
-msgstr "الاسم المستعار للجدول في جدار الحماية: الأسماء المستعارة، للقواعد: uid_ ثم حروف أو أرقام أو _، بحد أقصى 31 حرفاً. وإن تُرك فارغاً صُنع من اسم المستخدم عند الحفظ."
+msgstr "الاسم المستعار للجدول في جدار الحماية: الأسماء المستعارة، للقواعد: uid_ ثم حروف أو أرقام أو _، بحد أقصى 31 حرفًا. وإن تُرك فارغًا صُنع من اسم المستخدم عند الحفظ."
 
 #: os-useridentity
 msgid "The user's logon name, as the domain controller writes it. Its addresses have a table of their own."
@@ -66991,7 +66991,7 @@ msgstr "أسماء المستخدمين، كلٌّ منها على حدة، كم
 
 #: os-useridentity
 msgid "Users never mapped: service accounts, administrators logging on to servers."
-msgstr "مستخدمون لا يُربطون أبداً: حسابات الخدمات، والمسؤولون الذين يدخلون إلى الخوادم."
+msgstr "مستخدمون لا يُربطون أبدًا: حسابات الخدمات، والمسؤولون الذين يدخلون إلى الخوادم."
 
 #: os-useridentity
 msgid "Users present"
@@ -67003,7 +67003,7 @@ msgstr "حيث تدخل أحداث متحكمات النطاق."
 
 #: os-useridentity
 msgid "Without os-xgs-npu no open connection is cut: an address that joins a table keeps the connections it had, and the rules that name the table apply to its new ones."
-msgstr "دون os-xgs-npu لا يُقطع اتصال مفتوح: فالعنوان الذي يدخل جدولاً يحتفظ بما كان له من اتصالات، وتسري القواعد التي تذكر الجدول على اتصالاته الجديدة."
+msgstr "دون os-xgs-npu لا يُقطع اتصال مفتوح: فالعنوان الذي يدخل جدولًا يحتفظ بما كان له من اتصالات، وتسري القواعد التي تذكر الجدول على اتصالاته الجديدة."
 
 #: os-useridentity
 msgid "XGS: Settings cuts the open connections of an address that joins it"
@@ -67091,7 +67091,7 @@ msgstr "لا يستقبل"
 
 #: os-useridentity
 msgid "os-xgs-npu is installed: when an address joins one of these tables, XGS: Settings cuts the connections it already has open within a minute, in hardware first, so the rules that name the table apply to all of them. Leaving a table cuts nothing."
-msgstr "os-xgs-npu مثبت: حين يدخل عنوان أحد هذه الجداول، تقطع XGS: الإعدادات اتصالاته المفتوحة خلال دقيقة، في العتاد أولاً، فتسري القواعد التي تذكر الجدول عليها كلها. والخروج من جدول لا يقطع شيئاً."
+msgstr "os-xgs-npu مثبت: حين يدخل عنوان أحد هذه الجداول، تقطع XGS: الإعدادات اتصالاته المفتوحة خلال دقيقة، في العتاد أولًا، فتسري القواعد التي تذكر الجدول عليها كلها. والخروج من جدول لا يقطع شيئًا."
 
 #: os-useridentity
 msgid "receiving on port"
@@ -67147,7 +67147,7 @@ msgstr "تذكرة بلا مصادقة مسبقة"
 
 #: os-useridentity
 msgid "uid_ and letters, digits or _, 31 characters at most."
-msgstr "uid_ ثم حروف أو أرقام أو _، بحد أقصى 31 حرفاً."
+msgstr "uid_ ثم حروف أو أرقام أو _، بحد أقصى 31 حرفًا."
 
 #: os-blocklists
 msgid "%s (%s)"
@@ -68323,7 +68323,7 @@ msgstr "السماح بالوصول إلى هوية المستخدم: العنا
 
 #: os-useridentity
 msgid "Each address with the user a source last saw on it: a domain controller, RADIUS accounting or the captive portal. The latest logon wins: an address another user was seen on within the lifetime is shown as shared - a terminal server, or a runas on a client while someone sits at its screen - and as a clash when two sources gave it to two users. A RADIUS or portal session that lost its address to a later logon does not take it back; a clash that lasts - one account that many share on one source, each user's own on the other - ends with that account in Ignore users. A RADIUS Stop and the end of a portal session end a mapping at once, unless another session of the same user holds the address or it was renewed since; a domain controller says nothing at a logoff: its mappings end at the end of their lifetime, when another device takes the address, or when forgotten here."
-msgstr "كل عنوان مع آخر مستخدم رآه عليه مصدرٌ: متحكم نطاق، أو محاسبة RADIUS، أو بوابة الدخول. والدخول الأحدث هو الغالب: العنوان الذي رُئي عليه مستخدم آخر خلال مدة البقاء يظهر مشتركاً - كخادم طرفيات، أو أمر runas على جهاز يجلس أمام شاشته شخص آخر - ويظهر تعارضاً حين يعطيه مصدران لمستخدمَين. وجلسة RADIUS أو البوابة التي خسرت عنوانها لدخول أحدث لا تستعيده؛ والتعارض الذي يدوم - حساب واحد يتشاركه كثيرون في مصدر، ولكل مستخدم حسابه في المصدر الآخر - ينتهي بوضع ذلك الحساب في «تجاهل المستخدمين». وتنهي رسالة Stop من RADIUS ونهاية جلسة البوابة الربطَ فوراً، إلا إن كان العنوان في جلسة أخرى للمستخدم نفسه أو جُدّد بعدها؛ أما متحكم النطاق فلا يقول شيئاً عند الخروج: تنتهي روابطه بانتهاء مدة بقائها، أو حين يأخذ جهاز آخر العنوان، أو حين تُنسى هنا."
+msgstr "كل عنوان مع آخر مستخدم رآه عليه مصدرٌ: متحكم نطاق، أو محاسبة RADIUS، أو بوابة الدخول. والدخول الأحدث هو الغالب: العنوان الذي رُئي عليه مستخدم آخر خلال مدة البقاء يظهر مشتركًا - كخادم طرفيات، أو أمر runas على جهاز يجلس أمام شاشته شخص آخر - ويظهر تعارضًا حين يعطيه مصدران لمستخدمَين. وجلسة RADIUS أو البوابة التي خسرت عنوانها لدخول أحدث لا تستعيده؛ والتعارض الذي يدوم - حساب واحد يتشاركه كثيرون في مصدر، ولكل مستخدم حسابه في المصدر الآخر - ينتهي بوضع ذلك الحساب في «تجاهل المستخدمين». وتنهي رسالة Stop من RADIUS ونهاية جلسة البوابة الربطَ فورًا، إلا إن كان العنوان في جلسة أخرى للمستخدم نفسه أو جُدّد بعدها؛ أما متحكم النطاق فلا يقول شيئًا عند الخروج: تنتهي روابطه بانتهاء مدة بقائها، أو حين يأخذ جهاز آخر العنوان، أو حين تُنسى هنا."
 
 #: os-useridentity
 msgid "Ended"
@@ -68347,7 +68347,7 @@ msgstr "RADIUS"
 
 #: os-useridentity
 msgid "RADIUS: each client named in Settings, and any other of os-freeradius whose accounting was read and refused - its records, the addresses a Start or an Interim-Update mapped or renewed, those a Stop ended, those older than the mapping lifetime when read (stale), those refused and why; Accounting-On and Accounting-Off among the others, each ending the sessions of the NAS it names - os-freeradius names the one that sent it when the request names none. Captive Portal: each zone switched on - the sessions it held, the addresses they mapped and those their end took out, and those refused and why."
-msgstr "RADIUS: كل عميل مسمّى في «الإعدادات»، وكل عميل آخر لـ os-freeradius قُرئت محاسبته ورُفضت - سجلاته، والعناوين التي ربطتها أو جدّدتها رسالة Start أو Interim-Update، والتي أنهتها رسالة Stop، والتي كانت أقدم من مدة بقاء الربط حين قُرئت (قديمة)، والمرفوضة وسببها؛ وتُعدّ Accounting-On وAccounting-Off مع غيرها، وكلٌّ منهما ينهي جلسات جهاز NAS الذي تسمّيه - ويسمّي os-freeradius مرسلَها حين لا يسمّي الطلب أحداً. بوابة الدخول: كل منطقة مشغّلة - الجلسات التي حملتها، والعناوين التي ربطتها والتي أخرجتها نهايتها، والمرفوضة وسببها."
+msgstr "RADIUS: كل عميل مسمّى في «الإعدادات»، وكل عميل آخر لـ os-freeradius قُرئت محاسبته ورُفضت - سجلاته، والعناوين التي ربطتها أو جدّدتها رسالة Start أو Interim-Update، والتي أنهتها رسالة Stop، والتي كانت أقدم من مدة بقاء الربط حين قُرئت (قديمة)، والمرفوضة وسببها؛ وتُعدّ Accounting-On وAccounting-Off مع غيرها، وكلٌّ منهما ينهي جلسات جهاز NAS الذي تسمّيه - ويسمّي os-freeradius مرسلَها حين لا يسمّي الطلب أحدًا. بوابة الدخول: كل منطقة مشغّلة - الجلسات التي حملتها، والعناوين التي ربطتها والتي أخرجتها نهايتها، والمرفوضة وسببها."
 
 #: os-useridentity
 msgid "Sources heard"
@@ -68371,7 +68371,7 @@ msgstr "تعارضات بين المصادر"
 
 #: os-useridentity
 msgid "names no user"
-msgstr "لا يسمّي مستخدماً"
+msgstr "لا يسمّي مستخدمًا"
 
 #: os-useridentity
 msgid "no RADIUS accounting to read"
@@ -68407,15 +68407,15 @@ msgstr "جلسات بوابة الدخول"
 
 #: os-useridentity
 msgid "Map each address to its user - from the domain controllers' logon events, RADIUS accounting and the captive portal's sessions, as chosen here - and fill the tables of the group and user rows. Off by default: nothing is mapped until a source is chosen and groups or users are named. Off, every mapping is forgotten and the plugin's aliases leave Firewall: Aliases - switched off instead where a rule or a setting still names one."
-msgstr "ربط كل عنوان بمستخدمه - من أحداث الدخول في متحكمات النطاق، ومحاسبة RADIUS، وجلسات بوابة الدخول، كما يُختار هنا - وملء جداول صفوف المجموعات والمستخدمين. مطفأ افتراضياً: لا يُربط شيء حتى يُختار مصدر وتُسمّى مجموعات أو مستخدمون. وعند الإطفاء يُنسى كل ربط، وتخرج الأسماء المستعارة للمكوّن الإضافي من «جدار الحماية: الأسماء المستعارة» - أو تُطفأ بدل ذلك حيث ما زالت قاعدة أو إعداد يسمّي أحدها."
+msgstr "ربط كل عنوان بمستخدمه - من أحداث الدخول في متحكمات النطاق، ومحاسبة RADIUS، وجلسات بوابة الدخول، كما يُختار هنا - وملء جداول صفوف المجموعات والمستخدمين. مطفأ افتراضيًا: لا يُربط شيء حتى يُختار مصدر وتُسمّى مجموعات أو مستخدمون. وعند الإطفاء يُنسى كل ربط، وتخرج الأسماء المستعارة للمكوّن الإضافي من «جدار الحماية: الأسماء المستعارة» - أو تُطفأ بدل ذلك حيث ما زالت قاعدة أو إعداد يسمّي أحدها."
 
 #: os-useridentity
 msgid "Map the address of each RADIUS session to its user, from the accounting os-freeradius writes as each request comes, for the RADIUS clients named below alone: a Start maps its Framed-IP-Address, an Interim-Update renews it, a Stop takes it out. A NAS - or another RADIUS server that forwards its accounting - must be a client of Services: FreeRADIUS. A NAS that sends no Interim-Update leaves the mapping to the end of its lifetime, even while the session goes on. With a directory chosen in Groups from, a name written with a realm or a domain that is not the directory's maps nothing: its groups would be another user's."
-msgstr "ربط عنوان كل جلسة RADIUS بمستخدمها، من المحاسبة التي يكتبها os-freeradius عند وصول كل طلب، لعملاء RADIUS المسمّين أدناه وحدهم: رسالة Start تربط عنوانها Framed-IP-Address، ورسالة Interim-Update تجدّده، ورسالة Stop تخرجه. ويجب أن يكون جهاز NAS - أو خادم RADIUS آخر يمرّر محاسبته - عميلاً في «الخدمات: FreeRADIUS». والجهاز الذي لا يرسل Interim-Update يترك الربط حتى نهاية مدة بقائه، ولو استمرت الجلسة. ومع دليل مختار في «المجموعات من»، لا يربط شيئاً اسمٌ مكتوب بنطاق (realm) أو مجال ليس للدليل: فمجموعاته ستكون لمستخدم آخر."
+msgstr "ربط عنوان كل جلسة RADIUS بمستخدمها، من المحاسبة التي يكتبها os-freeradius عند وصول كل طلب، لعملاء RADIUS المسمّين أدناه وحدهم: رسالة Start تربط عنوانها Framed-IP-Address، ورسالة Interim-Update تجدّده، ورسالة Stop تخرجه. ويجب أن يكون جهاز NAS - أو خادم RADIUS آخر يمرّر محاسبته - عميلًا في «الخدمات: FreeRADIUS». والجهاز الذي لا يرسل Interim-Update يترك الربط حتى نهاية مدة بقائه، ولو استمرت الجلسة. ومع دليل مختار في «المجموعات من»، لا يربط شيئًا اسمٌ مكتوب بنطاق (realm) أو مجال ليس للدليل: فمجموعاته ستكون لمستخدم آخر."
 
 #: os-useridentity
 msgid "Map the address of each session of the captive portal to the user that logged on, from the logon to the logout or the portal's own timeout - read every two seconds from the portal's database. The sessions of allowed addresses, of vouchers and of zones with no login map nothing; with a directory chosen in Groups from, neither do those another server let in - the Local Database among them: their users' groups would be those of a user of the same name in the directory."
-msgstr "ربط عنوان كل جلسة لبوابة الدخول بالمستخدم الذي دخل، من الدخول حتى الخروج أو انتهاء مهلة البوابة نفسها - تُقرأ كل ثانيتين من قاعدة بيانات البوابة. ولا تربط شيئاً جلساتُ العناوين المسموح بها، ولا القسائم، ولا المناطق التي بلا دخول؛ ومع دليل مختار في «المجموعات من»، لا تربط كذلك الجلساتُ التي أدخلها خادم آخر - ومنها «قاعدة البيانات المحلية»: فمجموعات مستخدميها ستكون مجموعات مستخدم بالاسم نفسه في الدليل."
+msgstr "ربط عنوان كل جلسة لبوابة الدخول بالمستخدم الذي دخل، من الدخول حتى الخروج أو انتهاء مهلة البوابة نفسها - تُقرأ كل ثانيتين من قاعدة بيانات البوابة. ولا تربط شيئًا جلساتُ العناوين المسموح بها، ولا القسائم، ولا المناطق التي بلا دخول؛ ومع دليل مختار في «المجموعات من»، لا تربط كذلك الجلساتُ التي أدخلها خادم آخر - ومنها «قاعدة البيانات المحلية»: فمجموعات مستخدميها ستكون مجموعات مستخدم بالاسم نفسه في الدليل."
 
 #: os-useridentity
 msgid "RADIUS accounting"
@@ -68427,7 +68427,7 @@ msgstr "عملاء RADIUS"
 
 #: os-useridentity
 msgid "The RADIUS clients whose accounting may map, each by its address as Services: FreeRADIUS sees it - a NAS, or a RADIUS server that forwards its accounting. A record from any other is refused; none named, none maps. Name only a client whose User-Name is the name FreeRADIUS authenticated: with EAP - PEAP, TTLS or TLS, most 802.1X - a NAS reports the outer name the device itself gives, which its user may set to anyone's, unless FreeRADIUS checks it against the name it authenticated or returns that one to the NAS in the Access-Accept; os-freeradius as installed does neither. A client taken out of this list: what it mapped ends at the next minute."
-msgstr "عملاء RADIUS الذين يجوز أن تربط محاسبتهم، كلٌّ بعنوانه كما يراه «الخدمات: FreeRADIUS» - جهاز NAS، أو خادم RADIUS يمرّر محاسبته. ويُرفض السجل من أي عميل غيرهم؛ وإن لم يُسمَّ أحد فلا يربط أحد. ولا تسمِّ إلا عميلاً يكون User-Name عنده هو الاسم الذي صادق عليه FreeRADIUS: فمع EAP - أي PEAP أو TTLS أو TLS، وهي أغلب 802.1X - ينقل جهاز NAS الاسم الخارجي الذي يعطيه الجهاز نفسه، ويستطيع مستخدمه أن يجعله اسم أي أحد، ما لم يتحقق FreeRADIUS منه مقابل الاسم الذي صادق عليه أو يُعِد ذلك الاسم إلى NAS في Access-Accept؛ وos-freeradius كما يُثبَّت لا يفعل هذا ولا ذاك. والعميل الذي يُخرج من هذه القائمة ينتهي ما ربطه في الدقيقة التالية."
+msgstr "عملاء RADIUS الذين يجوز أن تربط محاسبتهم، كلٌّ بعنوانه كما يراه «الخدمات: FreeRADIUS» - جهاز NAS، أو خادم RADIUS يمرّر محاسبته. ويُرفض السجل من أي عميل غيرهم؛ وإن لم يُسمَّ أحد فلا يربط أحد. ولا تسمِّ إلا عميلًا يكون User-Name عنده هو الاسم الذي صادق عليه FreeRADIUS: فمع EAP - أي PEAP أو TTLS أو TLS، وهي أغلب 802.1X - ينقل جهاز NAS الاسم الخارجي الذي يعطيه الجهاز نفسه، ويستطيع مستخدمه أن يجعله اسم أي أحد، ما لم يتحقق FreeRADIUS منه مقابل الاسم الذي صادق عليه أو يُعِد ذلك الاسم إلى NAS في Access-Accept؛ وos-freeradius كما يُثبَّت لا يفعل هذا ولا ذاك. والعميل الذي يُخرج من هذه القائمة ينتهي ما ربطه في الدقيقة التالية."
 
 #: os-quota
 msgid "A cycle of this length holds %d minutes at most."
@@ -68907,7 +68907,7 @@ msgstr "اختر تطبيقات يحفظ لها التحكم في التطبيق
 
 #: os-trafficpriority
 msgid "Choose at least one of Interfaces, Source, Groups and users, Destination, Applications, Application categories, a port or Arriving with DSCP: a class without any of them would mark every connection."
-msgstr "اختر واحداً على الأقل من: الواجهات، أو المصدر، أو «المجموعات والمستخدمون»، أو الوجهة، أو التطبيقات، أو «فئات التطبيقات»، أو منفذ، أو «الواصل بقيمة DSCP»: الفئة الخالية منها كلها تَسِم كل اتصال."
+msgstr "اختر واحدًا على الأقل من: الواجهات، أو المصدر، أو «المجموعات والمستخدمون»، أو الوجهة، أو التطبيقات، أو «فئات التطبيقات»، أو منفذ، أو «الواصل بقيمة DSCP»: الفئة الخالية منها كلها تَسِم كل اتصال."
 
 #: os-trafficpriority
 msgid "Choose categories Application Control keeps a table for, or none."
@@ -69559,7 +69559,7 @@ msgstr "المقطوع حسب الاسم"
 
 #: os-blocklists
 msgid "Each policy blocks its groups and users of User Identity from its web categories: by DNS, at the addresses User Identity maps to them now, and by cutting their TLS connections to a name of those categories, read from the TLS log of the Intrusion Detection. An address User Identity maps to one user is held as that user, with all that reaches the firewall from it - the devices behind a router or NAT inside the network, the clients of a proxy or of a DNS forwarder: put such machines in Never map of User Identity. Never held: an address it marks shared, an address of the firewall itself, and its gateways, DNS servers and VPN peers. The exceptions of the Web categories tab apply here too."
-msgstr "تحظر كل سياسة فئاتِ الويب الخاصة بها على مجموعاتها ومستخدميها من هوية المستخدم: عبر DNS، على العناوين التي تربطها بهم هوية المستخدم الآن، وبقطع اتصالات TLS التي يفتحونها إلى اسم من تلك الفئات، يُقرأ من سجل TLS في كشف التسلل. والعنوان الذي تربطه هوية المستخدم بمستخدم واحد يُعامَل على أنه ذلك المستخدم، مع كل ما يصل منه إلى جدار الحماية - الأجهزة خلف موجّه أو NAT داخل الشبكة، وعملاء الوكيل أو معيد توجيه DNS: ضع هذه الأجهزة في «لا تُربط أبداً» في هوية المستخدم. ولا تشمل السياسات أبدًا: عنوانًا تَسِمه هوية المستخدم بأنه مشترك، ولا عنوانًا لجدار الحماية نفسه، ولا بواباته وخوادم DNS ونظراء VPN لديه. واستثناءات تبويب «فئات الويب» تسري هنا أيضًا."
+msgstr "تحظر كل سياسة فئاتِ الويب الخاصة بها على مجموعاتها ومستخدميها من هوية المستخدم: عبر DNS، على العناوين التي تربطها بهم هوية المستخدم الآن، وبقطع اتصالات TLS التي يفتحونها إلى اسم من تلك الفئات، يُقرأ من سجل TLS في كشف التسلل. والعنوان الذي تربطه هوية المستخدم بمستخدم واحد يُعامَل على أنه ذلك المستخدم، مع كل ما يصل منه إلى جدار الحماية - الأجهزة خلف موجّه أو NAT داخل الشبكة، وعملاء الوكيل أو معيد توجيه DNS: ضع هذه الأجهزة في «لا تُربط أبدًا» في هوية المستخدم. ولا تشمل السياسات أبدًا: عنوانًا تَسِمه هوية المستخدم بأنه مشترك، ولا عنوانًا لجدار الحماية نفسه، ولا بواباته وخوادم DNS ونظراء VPN لديه. واستثناءات تبويب «فئات الويب» تسري هنا أيضًا."
 
 #: os-blocklists
 msgid "Edit a web policy"
@@ -69683,7 +69683,7 @@ msgstr "سياسات الويب حسب المستخدم"
 
 #: os-blocklists
 msgid "Block the users of each policy below from its web categories, by who they are rather than by their address: their addresses are those User Identity (os-useridentity) maps to them now, from the logons its domain controllers saw. By DNS, through the Unbound blocklist of OPNsense itself - a policy of this plugin's for their addresses, ahead of the policy for every client, which holds only a client that asks Unbound itself: a domain member that asks its domain controllers for DNS is not filtered by it (the line under By DNS says what to do) - and by the server name their TLS clients ask for, read from the TLS log of the Intrusion Detection: a connection to a name of a category blocked for its user is cut within seconds. An address User Identity maps to a single user now, through a group or a user switched on there, is held as that user's, with all that reaches the firewall from it - the devices behind a router or NAT inside the network, the clients of a proxy or of a DNS forwarder: put such machines in Never map of User Identity. Never one it marks shared, nor the firewall's own or one it depends on: its gateways, DNS servers and VPN peers. The exceptions of the Web categories tab apply here too. Off by default; off, or Block Lists off, nothing of it applies."
-msgstr "حظر فئات الويب الخاصة بكل سياسة أدناه على مستخدميها، بحسب هويتهم لا بحسب عناوينهم: فعناوينهم هي التي تربطها بهم هوية المستخدم (os-useridentity) الآن، من حالات الدخول التي رأتها متحكمات النطاق لديها. عبر DNS، من خلال قائمة حظر Unbound في OPNsense نفسه - سياسة خاصة بهذا المكوّن الإضافي لعناوينهم، تسبق السياسة الخاصة بكل العملاء، ولا تشمل إلا عميلًا يسأل Unbound نفسه: فالجهاز العضو في النطاق الذي يسأل متحكمات نطاقه عن DNS لا تشمله تصفيتها (ويبيّن السطر تحت «عبر DNS» ما العمل) - وحسب اسم الخادم الذي يطلبه عملاء TLS لديهم، يُقرأ من سجل TLS في كشف التسلل: يُقطع خلال ثوانٍ كل اتصال إلى اسم من فئة محظورة على مستخدمه. والعنوان الذي تربطه هوية المستخدم الآن بمستخدم واحد، عبر مجموعة أو مستخدم مفعّل فيها، يُعدّ عنوانَ ذلك المستخدم، مع كل ما يصل منه إلى جدار الحماية - الأجهزة خلف موجّه أو NAT داخل الشبكة، وعملاء الوكيل أو معيد توجيه DNS: ضع هذه الأجهزة في «لا تُربط أبداً» في هوية المستخدم. ولا يُعدّ كذلك أبدًا عنوانٌ تَسِمه هوية المستخدم بأنه مشترك، ولا عنوان لجدار الحماية نفسه أو عنوان يعتمد عليه: بواباته وخوادم DNS ونظراء VPN لديه. واستثناءات تبويب «فئات الويب» تسري هنا أيضًا. مُطفأ افتراضيًا؛ وحين يكون مُطفأً، أو تكون قوائم الحظر مُطفأة، لا يسري منه شيء."
+msgstr "حظر فئات الويب الخاصة بكل سياسة أدناه على مستخدميها، بحسب هويتهم لا بحسب عناوينهم: فعناوينهم هي التي تربطها بهم هوية المستخدم (os-useridentity) الآن، من حالات الدخول التي رأتها متحكمات النطاق لديها. عبر DNS، من خلال قائمة حظر Unbound في OPNsense نفسه - سياسة خاصة بهذا المكوّن الإضافي لعناوينهم، تسبق السياسة الخاصة بكل العملاء، ولا تشمل إلا عميلًا يسأل Unbound نفسه: فالجهاز العضو في النطاق الذي يسأل متحكمات نطاقه عن DNS لا تشمله تصفيتها (ويبيّن السطر تحت «عبر DNS» ما العمل) - وحسب اسم الخادم الذي يطلبه عملاء TLS لديهم، يُقرأ من سجل TLS في كشف التسلل: يُقطع خلال ثوانٍ كل اتصال إلى اسم من فئة محظورة على مستخدمه. والعنوان الذي تربطه هوية المستخدم الآن بمستخدم واحد، عبر مجموعة أو مستخدم مفعّل فيها، يُعدّ عنوانَ ذلك المستخدم، مع كل ما يصل منه إلى جدار الحماية - الأجهزة خلف موجّه أو NAT داخل الشبكة، وعملاء الوكيل أو معيد توجيه DNS: ضع هذه الأجهزة في «لا تُربط أبدًا» في هوية المستخدم. ولا يُعدّ كذلك أبدًا عنوانٌ تَسِمه هوية المستخدم بأنه مشترك، ولا عنوان لجدار الحماية نفسه أو عنوان يعتمد عليه: بواباته وخوادم DNS ونظراء VPN لديه. واستثناءات تبويب «فئات الويب» تسري هنا أيضًا. مُطفأ افتراضيًا؛ وحين يكون مُطفأً، أو تكون قوائم الحظر مُطفأة، لا يسري منه شيء."
 
 #: os-blocklists
 msgid "Apply this policy while Web policies by user is on. Off, it holds no one, and its categories are fetched only where another policy or the Web categories tab chooses them."
@@ -69763,15 +69763,15 @@ msgstr "جار ثابت"
 
 #: os-portguard
 msgid "The device is let through at once. Neither automatic isolation nor a call by API isolates it again before its isolation would have ended."
-msgstr "يُسمح للجهاز بالمرور فوراً، ولا يعزله العزل التلقائي ولا طلب عبر API مرة أخرى قبل الموعد الذي كان سينتهي فيه عزله."
+msgstr "يُسمح للجهاز بالمرور فورًا، ولا يعزله العزل التلقائي ولا طلب عبر API مرة أخرى قبل الموعد الذي كان سينتهي فيه عزله."
 
 #: os-portguard
 msgid "With Isolate devices by API on under Settings, a caller holding the privilege Firewall: Port Guard: isolate by API - Wazuh's active response, say - isolates a device the same way, for the time it gives; its reason is shown after its name. Never the addresses above, nor the address the call comes from."
-msgstr "مع تشغيل «عزل الأجهزة عبر API» في «الإعدادات»، يعزل الجهازَ بالطريقة نفسها مَن يحمل صلاحية «جدار الحماية: حارس المنافذ: العزل عبر API» - كالاستجابة النشطة في Wazuh مثلاً - للمدة التي يحددها، ويظهر سببه بعد اسمه. ولا يعزل أبداً العناوين أعلاه، ولا العنوان الذي يأتي منه الطلب."
+msgstr "مع تشغيل «عزل الأجهزة عبر API» في «الإعدادات»، يعزل الجهازَ بالطريقة نفسها مَن يحمل صلاحية «جدار الحماية: حارس المنافذ: العزل عبر API» - كالاستجابة النشطة في Wazuh مثلًا - للمدة التي يحددها، ويظهر سببه بعد اسمه. ولا يعزل أبدًا العناوين أعلاه، ولا العنوان الذي يأتي منه الطلب."
 
 #: os-portguard
 msgid "How long a device stays isolated by automatic isolation, from 1 to 720 hours; a shorter time set ends the isolations already running sooner. A device isolated by API stays for the minutes its call gives. Undo on the Isolated devices tab lets a device go at once, and holds until its isolation would have ended."
-msgstr "المدة التي يبقى فيها الجهاز معزولاً بالعزل التلقائي، من 1 إلى 720 ساعة؛ وضبط مدة أقصر يُنهي العزل الجاري أبكر. أما الجهاز المعزول عبر API فيبقى الدقائق التي يحددها طلبه. زر «تراجع» في تبويب «الأجهزة المعزولة» يفك عزل الجهاز فوراً، ويبقى أثره حتى الموعد الذي كان سينتهي فيه عزله."
+msgstr "المدة التي يبقى فيها الجهاز معزولًا بالعزل التلقائي، من 1 إلى 720 ساعة؛ وضبط مدة أقصر يُنهي العزل الجاري أبكر. أما الجهاز المعزول عبر API فيبقى الدقائق التي يحددها طلبه. زر «تراجع» في تبويب «الأجهزة المعزولة» يفك عزل الجهاز فورًا، ويبقى أثره حتى الموعد الذي كان سينتهي فيه عزله."
 
 #: os-portguard
 msgid "Isolate devices by API"
@@ -69779,7 +69779,7 @@ msgstr "عزل الأجهزة عبر API"
 
 #: os-portguard
 msgid "Lets a caller isolate a device through the API, and let it go - POST /api/portguard/service/isolate and /api/portguard/service/release, with the device's IP address or MAC address, a reason, and a time from 1 to 43200 minutes - as Wazuh's active response does (see the plugin's README). Its key is that of a user made under System: Access: Users holding the privilege Firewall: Port Guard: isolate by API alone, which reaches those two calls and nothing else. An IP address is taken to the MAC address the ARP or NDP table shows at it at the time of the call: a device behind another router, and one not in those tables, is refused, and so is everything automatic isolation never isolates, the address the call comes from, and an address the same caller isolated a device for that another device has now. The device is isolated as above, shown on the Isolated devices tab with the caller's name and reason, and let go when its time ends, when its caller lets it go, or by Undo. The caller is told only whether it was done and a short reason; every call refused is written to the system log. Turned off, every device isolated by API is let go. Off by default."
-msgstr "يسمح لطالبٍ أن يعزل جهازاً عبر API وأن يفك عزله - POST إلى /api/portguard/service/isolate و/api/portguard/service/release، بعنوان IP للجهاز أو عنوان MAC، وسبب، ومدة من 1 إلى 43200 دقيقة - كما تفعل الاستجابة النشطة في Wazuh (انظر README المكوّن الإضافي). ومفتاحه مفتاح مستخدم يُنشأ في «النظام: الوصول: المستخدمون» ولا يحمل إلا صلاحية «جدار الحماية: حارس المنافذ: العزل عبر API»، فلا يصل إلا إلى هذين الطلبين. ويُترجم عنوان IP إلى عنوان MAC الذي يظهره له جدول ARP أو NDP وقت الطلب: فيُرفض الجهاز الذي خلف موجّه آخر، والجهاز الذي ليس في هذين الجدولين، ويُرفض كذلك كل ما لا يعزله العزل التلقائي أبداً، والعنوان الذي يأتي منه الطلب، وعنوانٌ عزل الطالب نفسه جهازاً عليه ثم صار لجهاز آخر. ويُعزل الجهاز كما سبق، ويظهر في تبويب «الأجهزة المعزولة» باسم الطالب وسببه، ويُفك عزله حين تنتهي مدته، أو حين يفكه طالبه، أو بزر «تراجع». ولا يُخبَر الطالب إلا هل نُفّذ طلبه، مع سبب قصير؛ ويُكتب كل طلب مرفوض في سجل النظام. وعند الإطفاء يُفك عزل كل جهاز عُزل عبر API. مطفأ افتراضياً."
+msgstr "يسمح لطالبٍ أن يعزل جهازًا عبر API وأن يفك عزله - POST إلى /api/portguard/service/isolate و/api/portguard/service/release، بعنوان IP للجهاز أو عنوان MAC، وسبب، ومدة من 1 إلى 43200 دقيقة - كما تفعل الاستجابة النشطة في Wazuh (انظر README المكوّن الإضافي). ومفتاحه مفتاح مستخدم يُنشأ في «النظام: الوصول: المستخدمون» ولا يحمل إلا صلاحية «جدار الحماية: حارس المنافذ: العزل عبر API»، فلا يصل إلا إلى هذين الطلبين. ويُترجم عنوان IP إلى عنوان MAC الذي يظهره له جدول ARP أو NDP وقت الطلب: فيُرفض الجهاز الذي خلف موجّه آخر، والجهاز الذي ليس في هذين الجدولين، ويُرفض كذلك كل ما لا يعزله العزل التلقائي أبدًا، والعنوان الذي يأتي منه الطلب، وعنوانٌ عزل الطالب نفسه جهازًا عليه ثم صار لجهاز آخر. ويُعزل الجهاز كما سبق، ويظهر في تبويب «الأجهزة المعزولة» باسم الطالب وسببه، ويُفك عزله حين تنتهي مدته، أو حين يفكه طالبه، أو بزر «تراجع». ولا يُخبَر الطالب إلا هل نُفّذ طلبه، مع سبب قصير؛ ويُكتب كل طلب مرفوض في سجل النظام. وعند الإطفاء يُفك عزل كل جهاز عُزل عبر API. مطفأ افتراضيًا."
 
 #: os-portguard
 msgid "Devices isolated by API at most"
@@ -69787,7 +69787,7 @@ msgstr "أقصى عدد للأجهزة المعزولة عبر API"
 
 #: os-portguard
 msgid "How many devices isolation by API keeps isolated at once, from 1 to 100: a call that would isolate one more is refused, and written to the system log. A device its caller isolated already is not counted twice."
-msgstr "كم جهازاً يبقيه العزل عبر API معزولاً في وقت واحد، من 1 إلى 100: يُرفض الطلب الذي يزيد جهازاً فوق ذلك، ويُكتب في سجل النظام. والجهاز الذي عزله طالبه من قبل لا يُعدّ مرتين."
+msgstr "كم جهازًا يبقيه العزل عبر API معزولًا في وقت واحد، من 1 إلى 100: يُرفض الطلب الذي يزيد جهازًا فوق ذلك، ويُكتب في سجل النظام. والجهاز الذي عزله طالبه من قبل لا يُعدّ مرتين."
 
 #: os-portguard
 msgid "From 1 to 100 devices."
@@ -69954,7 +69954,7 @@ msgstr "الجدول يحوي أجهزة وهو الوجهة: هناك يطاب�
 
 #: os-useridentity
 msgid "A table for each group: the addresses of its users, for a rule's source or destination."
-msgstr "جدول لكل مجموعة: عناوين مستخدميها، يصلح مصدراً لقاعدة أو وجهة لها."
+msgstr "جدول لكل مجموعة: عناوين مستخدميها، يصلح مصدرًا لقاعدة أو وجهة لها."
 
 #: os-useridentity
 msgid "Each address with the user a source last saw on it."
@@ -69978,19 +69978,19 @@ msgstr "لم يُختر مصدر: أدخل متحكمات النطاق، أو ف
 
 #: os-useridentity
 msgid "No table for a group yet: add one with the + button, then Apply."
-msgstr "لا جدول لمجموعة بعد: أضف واحداً بالزر +، ثم «تطبيق»."
+msgstr "لا جدول لمجموعة بعد: أضف واحدًا بالزر +، ثم «تطبيق»."
 
 #: os-useridentity
 msgid "No table for a user yet: add one with the + button, then Apply."
-msgstr "لا جدول لمستخدم بعد: أضف واحداً بالزر +، ثم «تطبيق»."
+msgstr "لا جدول لمستخدم بعد: أضف واحدًا بالزر +، ثم «تطبيق»."
 
 #: os-useridentity
 msgid "Nothing heard yet: no source has sent anything since the collector started."
-msgstr "لم يُسمع شيء بعد: لم يرسل أي مصدر شيئاً منذ بدأ المُجمِّع."
+msgstr "لم يُسمع شيء بعد: لم يرسل أي مصدر شيئًا منذ بدأ المُجمِّع."
 
 #: os-useridentity
 msgid "The IPv4 addresses of the domain controllers that send their logon events, with NXLog CE (NXLog configuration on Sources gives its configuration). Only these are let in: pf redirects their port to syslog-ng on 127.0.0.1, and a line from any other address is never read."
-msgstr "عناوين IPv4 لمتحكمات النطاق التي ترسل أحداث الدخول عبر NXLog CE (يعطي «إعداد NXLog» في المصادر إعداده). ولا يُسمح إلا لها: يعيد pf توجيه منفذها إلى syslog-ng على 127.0.0.1، ولا يُقرأ أبداً سطر من أي عنوان آخر."
+msgstr "عناوين IPv4 لمتحكمات النطاق التي ترسل أحداث الدخول عبر NXLog CE (يعطي «إعداد NXLog» في المصادر إعداده). ولا يُسمح إلا لها: يعيد pf توجيه منفذها إلى syslog-ng على 127.0.0.1، ولا يُقرأ أبدًا سطر من أي عنوان آخر."
 
 #: os-useridentity
 msgid "User Identity is off: turn it on in Settings."
@@ -73158,7 +73158,7 @@ msgstr "قواعد الحظر"
 
 #: os-blocklists
 msgid "Something Block Lists relies on in OPNsense changed, found by its check at boot or after an update. Switched off until a later check passes: %s. Traffic still passes, and the rest of Block Lists works."
-msgstr "وجد فحص قوائم الحظر عند الإقلاع أو بعد تحديث أن شيئاً تعتمد عليه في OPNsense قد تغيّر. أُطفئ حتى ينجح فحص لاحق: %s. الحركة ما زالت تمر، وبقية قوائم الحظر تعمل."
+msgstr "وجد فحص قوائم الحظر عند الإقلاع أو بعد تحديث أن شيئًا تعتمد عليه في OPNsense قد تغيّر. أُطفئ حتى ينجح فحص لاحق: %s. الحركة ما زالت تمر، وبقية قوائم الحظر تعمل."
 
 #: os-blocklists
 msgid "switched off by the self-check: something it relies on in OPNsense changed. It is switched on again when a later check passes: every hour, and at the next boot or update."
@@ -73169,7 +73169,7 @@ msgstr "أطفأه الفحص الذاتي: تغيّر شيء يعتمد علي�
 
 #: os-appcontrol os-clientless os-configaudit os-fallbackcrypto os-fanctl os-filetypes os-frontpanel os-hotspotpolicy os-kernelfollow os-linkhealth os-modsecurity os-netreport os-openwisp os-pimd os-portguard os-quota os-sflow os-trafficpriority os-useridentity os-watchdog os-whoisonline
 msgid "Something %1$s relies on in OPNsense changed, found by its check at boot or after an update. Switched off until a later check passes: %2$s. The rest of %1$s works."
-msgstr "وجد فحص %1$s عند الإقلاع أو بعد تحديث أن شيئاً يعتمد عليه في OPNsense قد تغيّر. أُطفئ حتى ينجح فحص لاحق: %2$s. وبقية %1$s تعمل."
+msgstr "وجد فحص %1$s عند الإقلاع أو بعد تحديث أن شيئًا يعتمد عليه في OPNsense قد تغيّر. أُطفئ حتى ينجح فحص لاحق: %2$s. وبقية %1$s تعمل."
 
 #: os-quota
 msgid "Quota blocks"
@@ -73317,7 +73317,7 @@ msgstr "يُحفظ"
 
 #: os-xgs-npu
 msgid "{b} boots, {d} days, {m} MB; a failed boot until deleted"
-msgstr "{b} إقلاعات، {d} يوماً، {m} MB؛ والإقلاع الفاشل حتى يُحذف"
+msgstr "{b} إقلاعات، {d} يومًا، {m} MB؛ والإقلاع الفاشل حتى يُحذف"
 
 #: os-xgs-npu
 msgid "No kept boot failed."
@@ -73365,7 +73365,7 @@ msgstr "ابحث في الأسطر"
 
 #: os-xgs-npu
 msgid "{n} lines found"
-msgstr "وُجد {n} سطراً"
+msgstr "وُجد {n} سطرًا"
 
 #: os-xgs-npu
 msgid "Only the last 400 000 characters are shown."
