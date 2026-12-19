@@ -57342,7 +57342,7 @@ msgstr "XGS 136 فقط. يقرع المعالج المساعد جرسًا حين
 
 #: os-xgs-npu
 msgid "Switch chip"
-msgstr "رقاقة المبدّل"
+msgstr "شريحة المبدّل"
 
 #: os-xgs-npu
 msgid "Jumbo frames on the switch ports"
@@ -57350,7 +57350,7 @@ msgstr "الإطارات الكبيرة (Jumbo) على منافذ المبدّل
 
 #: os-xgs-npu
 msgid "Port1 to Port8 and the two cages beside them take their frame limit from the switch chip, which the coprocessor leaves at 2,048 bytes at every boot. On, each port is set to 10,240 bytes at the end of every boot, so an MTU above 2,000 on those ports works. Off, the next boot leaves them at 2,048."
-msgstr "تأخذ Port1 إلى Port8 والفتحتان المجاورتان لها حدّ حجم الإطار من رقاقة المبدّل، التي يتركها المعالج المساعد على 2,048 بايت عند كل إقلاع. عند التفعيل يُضبط كل منفذ على 10,240 بايت في نهاية كل إقلاع، فيعمل MTU أكبر من 2,000 على تلك المنافذ. عند التعطيل يتركها الإقلاع التالي على 2,048."
+msgstr "تأخذ Port1 إلى Port8 والفتحتان المجاورتان لها حدّ حجم الإطار من شريحة المبدّل، التي يتركها المعالج المساعد على 2,048 بايت عند كل إقلاع. عند التفعيل يُضبط كل منفذ على 10,240 بايت في نهاية كل إقلاع، فيعمل MTU أكبر من 2,000 على تلك المنافذ. عند التعطيل يتركها الإقلاع التالي على 2,048."
 
 #: os-xgs-npu
 msgid "XGS: Settings"
@@ -59336,7 +59336,7 @@ msgstr "التحكم"
 
 #: os-fanctl
 msgid "Watch only never writes to the chip at all: the fans stay under whatever law the firmware left them under, and this page fills with real readings. It is what a fresh installation runs, and on hardware nobody has measured it is all this plugin will do. The other two write a duty, and neither of them writes anything until the whole safety contract on the Fans tab is satisfied."
-msgstr "«مراقَبة فقط» لا يكتب إلى الرقاقة أبدًا: تبقى المراوح على القانون الذي تركها البرنامج الثابت عليه، وتمتلئ هذه الصفحة بقراءات حقيقية. هو ما يعمل في كل تثبيت جديد، وعلى عتاد لم يقسه أحد هو كل ما سيفعله هذا المكوّن الإضافي. الوضعان الآخران يكتبان نسبة تشغيل، ولا يكتب أيّ منهما شيئًا حتى يتحقق عقد الأمان كله في تبويب المراوح."
+msgstr "«مراقَبة فقط» لا يكتب إلى الشريحة أبدًا: تبقى المراوح على القانون الذي تركها البرنامج الثابت عليه، وتمتلئ هذه الصفحة بقراءات حقيقية. هو ما يعمل في كل تثبيت جديد، وعلى عتاد لم يقسه أحد هو كل ما سيفعله هذا المكوّن الإضافي. الوضعان الآخران يكتبان نسبة تشغيل، ولا يكتب أيّ منهما شيئًا حتى يتحقق عقد الأمان كله في تبويب المراوح."
 
 #: os-fanctl
 msgid "Fans to control"
@@ -59344,7 +59344,7 @@ msgstr "المراوح الخاضعة للتحكم"
 
 #: os-fanctl
 msgid "Which channels the plugin may drive, named as the chip names them. Empty means none, which is the default: a list that filled itself in from the probe would drive a header with nothing on it. The Hardware tab lists what this chip reports and which of those show a fan that is actually turning - a channel reading zero may have no fan on it, or a fan with no tachometer wire, and nothing in software can tell those apart, so those are never offered as fans to control."
-msgstr "القنوات التي يجوز للمكوّن الإضافي قيادتها، بأسمائها كما تسمّيها الرقاقة. الفراغ يعني لا شيء، وهو الافتراضي: قائمة تملأ نفسها من الفحص قد تقود موصلًا لا شيء عليه. تبويب العتاد يسرد ما تُبلّغ عنه هذه الرقاقة وأيّها تُظهر مروحة تدور فعلًا - القناة التي تقرأ صفرًا قد لا تكون عليها مروحة، أو عليها مروحة بلا سلك مقياس دوران، ولا شيء في البرمجيات يميّز بينهما، فلا تُعرض أبدًا كمراوح للتحكم."
+msgstr "القنوات التي يجوز للمكوّن الإضافي قيادتها، بأسمائها كما تسمّيها الشريحة. الفراغ يعني لا شيء، وهو الافتراضي: قائمة تملأ نفسها من الفحص قد تقود موصلًا لا شيء عليه. تبويب العتاد يسرد ما تُبلّغ عنه هذه الشريحة وأيّها تُظهر مروحة تدور فعلًا - القناة التي تقرأ صفرًا قد لا تكون عليها مروحة، أو عليها مروحة بلا سلك مقياس دوران، ولا شيء في البرمجيات يميّز بينهما، فلا تُعرض أبدًا كمراوح للتحكم."
 
 #: os-fanctl
 msgid "Temperatures to follow"
@@ -59360,7 +59360,7 @@ msgstr "القرار كل (ثانية)"
 
 #: os-fanctl
 msgid "How often the temperatures are read and a duty decided. Ten seconds is unhurried on purpose: a tachometer on this class of chip is itself averaged over a window, so a faster loop reads the same number twice, and every write is a moment of exposure to the kernel driver that reads the same chip without taking a lock."
-msgstr "كم مرة تُقرأ درجات الحرارة وتُقرَّر نسبة التشغيل. عشر ثوانٍ تمهّل مقصود: مقياس الدوران في هذا الصنف من الرقاقات متوسَّط هو نفسه على نافذة زمنية، فالحلقة الأسرع تقرأ الرقم نفسه مرتين، وكل كتابة لحظة تعرّض لبرنامج تشغيل النواة الذي يقرأ الرقاقة نفسها دون قفل."
+msgstr "كم مرة تُقرأ درجات الحرارة وتُقرَّر نسبة التشغيل. عشر ثوانٍ تمهّل مقصود: مقياس الدوران في هذا الصنف من الشرائح متوسَّط هو نفسه على نافذة زمنية، فالحلقة الأسرع تقرأ الرقم نفسه مرتين، وكل كتابة لحظة تعرّض لبرنامج تشغيل النواة الذي يقرأ الشريحة نفسها دون قفل."
 
 #: os-fanctl
 msgid "The floor"
@@ -59408,7 +59408,7 @@ msgstr "نقطة الطوارئ (C)"
 
 #: os-fanctl
 msgid "And above this the plugin stops being in the way: it hands every fan back to the hardware and the daemon exits, leaving a line in the log saying why. A machine still climbing at full duty has demonstrated that this plugin is not what is keeping it cool, and the most useful thing it can then do is return the chip to a control law written by whoever built the board."
-msgstr "وفوق هذه يتنحّى المكوّن الإضافي: يعيد كل مروحة إلى العتاد وتخرج العملية الخلفية، تاركةً سطرًا في السجل يقول لماذا. جهاز ما زال يسخن بنسبة تشغيل كاملة أثبت أن هذا المكوّن الإضافي ليس ما يبقيه باردًا، وأنفع ما يفعله حينها أن يعيد الرقاقة إلى قانون تحكم كتبه صانع اللوحة."
+msgstr "وفوق هذه يتنحّى المكوّن الإضافي: يعيد كل مروحة إلى العتاد وتخرج العملية الخلفية، تاركةً سطرًا في السجل يقول لماذا. جهاز ما زال يسخن بنسبة تشغيل كاملة أثبت أن هذا المكوّن الإضافي ليس ما يبقيه باردًا، وأنفع ما يفعله حينها أن يعيد الشريحة إلى قانون تحكم كتبه صانع اللوحة."
 
 #: os-fanctl
 msgid "Steadiness"
@@ -59436,7 +59436,7 @@ msgstr "التقريب إلى (%)"
 
 #: os-fanctl
 msgid "The duty is rounded up to a multiple of this, so that a temperature wobbling by a degree does not become a write to the chip every cycle for ever. Up rather than to the nearest, deliberately: the fan is allowed to be louder than the curve asked for and is never allowed to be quieter. Fewer writes is also the only mitigation this plugin has against the kernel driver that reads the same chip without taking a lock, so a larger step is quieter in both senses."
-msgstr "تُقرَّب نسبة التشغيل صعودًا إلى مضاعف هذه القيمة، حتى لا يصير تذبذب الحرارة بدرجة واحدة كتابةً إلى الرقاقة في كل دورة إلى الأبد. صعودًا لا إلى الأقرب، عن قصد: يُسمح للمروحة أن تكون أعلى صوتًا مما طلبه المنحنى ولا يُسمح لها أبدًا أن تكون أهدأ. وقلّة الكتابات هي أيضًا الوقاية الوحيدة لدى هذا المكوّن الإضافي من برنامج تشغيل النواة الذي يقرأ الرقاقة نفسها دون قفل، فالخطوة الأكبر أهدأ بالمعنيين."
+msgstr "تُقرَّب نسبة التشغيل صعودًا إلى مضاعف هذه القيمة، حتى لا يصير تذبذب الحرارة بدرجة واحدة كتابةً إلى الشريحة في كل دورة إلى الأبد. صعودًا لا إلى الأقرب، عن قصد: يُسمح للمروحة أن تكون أعلى صوتًا مما طلبه المنحنى ولا يُسمح لها أبدًا أن تكون أهدأ. وقلّة الكتابات هي أيضًا الوقاية الوحيدة لدى هذا المكوّن الإضافي من برنامج تشغيل النواة الذي يقرأ الشريحة نفسها دون قفل، فالخطوة الأكبر أهدأ بالمعنيين."
 
 #: os-fanctl
 msgid "Hardware nobody has measured"
@@ -59476,7 +59476,7 @@ msgstr "آخر ساعة"
 
 #: os-fanctl
 msgid "The chip is the one the table describes"
-msgstr "الرقاقة هي التي يصفها الجدول"
+msgstr "الشريحة هي التي يصفها الجدول"
 
 #: os-fanctl
 msgid "This model may be controlled"
@@ -59516,7 +59516,7 @@ msgstr "غير مقروء"
 
 #: os-fanctl
 msgid "This channel reports no fan. It may have no fan on it, a fan with no tachometer wire, or a fan on a header this chip does not sample - nothing here can tell those apart, so it is never driven and is not reported as a fault."
-msgstr "هذه القناة لا تُبلّغ عن مروحة. قد لا تكون عليها مروحة، أو عليها مروحة بلا سلك مقياس دوران، أو مروحة على موصل لا تأخذ هذه الرقاقة عيّناته - لا شيء هنا يميّز بين ذلك، فلا تُقاد أبدًا ولا يُبلّغ عنها كعطل."
+msgstr "هذه القناة لا تُبلّغ عن مروحة. قد لا تكون عليها مروحة، أو عليها مروحة بلا سلك مقياس دوران، أو مروحة على موصل لا تأخذ هذه الشريحة عيّناته - لا شيء هنا يميّز بين ذلك، فلا تُقاد أبدًا ولا يُبلّغ عنها كعطل."
 
 #: os-fanctl
 msgid "The table says a fan should be turning here and it is not. Look at the machine."
@@ -59585,7 +59585,7 @@ msgstr "وضع المكوّن الإضافي: {mode}"
 
 #: os-fanctl
 msgid "the chip calls this mode: {mode}"
-msgstr "تسمّي الرقاقة هذا الوضع: {mode}"
+msgstr "تسمّي الشريحة هذا الوضع: {mode}"
 
 #: os-fanctl
 msgid "how much of that day was watched is not recorded"
@@ -59637,7 +59637,7 @@ msgstr "معرّف الجهاز"
 
 #: os-fanctl
 msgid "Where the chip is"
-msgstr "موضع الرقاقة"
+msgstr "موضع الشريحة"
 
 #: os-fanctl
 msgid "Read through"
@@ -59689,7 +59689,7 @@ msgstr "لا يسمح الجدول بالتحكم على هذا الطراز"
 
 #: os-fanctl
 msgid "The chip in this machine does not match the table entry it was matched to, so nothing will be driven:"
-msgstr "الرقاقة في هذا الجهاز لا تطابق إدخال الجدول الذي طوبق عليه، فلن يُقاد شيء:"
+msgstr "الشريحة في هذا الجهاز لا تطابق إدخال الجدول الذي طوبق عليه، فلن يُقاد شيء:"
 
 #: os-fanctl
 msgid "{n} notes about this model"
@@ -59753,7 +59753,7 @@ msgstr "التحكم بالمراوح معطّل، فكل مروحة تحت ال
 
 #: os-fanctl
 msgid "These readings were taken by this page. While the service runs, what is shown here is the record the controller itself kept of what it decided, because two processes reading one chip through the same two ports is the thing this plugin avoids."
-msgstr "أخذت هذه الصفحة هذه القراءات. ما دامت الخدمة تعمل، فما يظهر هنا هو السجل الذي احتفظت به وحدة التحكم نفسها لما قرّرته، لأن قراءة عمليتين لرقاقة واحدة عبر المنفذين نفسيهما هي ما يتجنّبه هذا المكوّن الإضافي."
+msgstr "أخذت هذه الصفحة هذه القراءات. ما دامت الخدمة تعمل، فما يظهر هنا هو السجل الذي احتفظت به وحدة التحكم نفسها لما قرّرته، لأن قراءة عمليتين لشريحة واحدة عبر المنفذين نفسيهما هي ما يتجنّبه هذا المكوّن الإضافي."
 
 #: os-fanctl
 msgid "core {n}"
@@ -59761,7 +59761,7 @@ msgstr "النواة {n}"
 
 #: os-fanctl
 msgid "chipset"
-msgstr "طقم الرقاقات"
+msgstr "مجموعة الشرائح"
 
 #: os-fanctl
 msgid "board zone {n}"
@@ -59925,7 +59925,7 @@ msgstr "شرائح PHY للمنافذ"
 
 #: os-fanctl
 msgid "coprocessor dies"
-msgstr "رقاقات المعالج المساعد"
+msgstr "شرائح المعالج المساعد"
 
 #: os-fanctl
 msgid "board inputs"
@@ -60093,7 +60093,7 @@ msgstr "ما وُجد في هذا الجهاز، وما يقوله الجدول 
 
 #: os-fanctl
 msgid "The chip"
-msgstr "الرقاقة"
+msgstr "الشريحة"
 
 #: os-fanctl
 msgid "This appliance"
@@ -60181,11 +60181,11 @@ msgstr "خط الأساس لكل قناة"
 
 #: os-fanctl
 msgid "The service is running and owns the chip, so nothing here can be used - stop it first."
-msgstr "الخدمة تعمل وتمسك بالرقاقة، فلا يمكن استخدام شيء هنا - أوقفها أولًا."
+msgstr "الخدمة تعمل وتمسك بالشريحة، فلا يمكن استخدام شيء هنا - أوقفها أولًا."
 
 #: os-fanctl
 msgid "Two writers on the same two ports, with nothing to serialise either of them against the kernel driver that reads the same chip without a lock, is exactly the race this plugin is arranged to avoid."
-msgstr "كاتبان على المنفذين نفسيهما، ولا شيء ينظّم أيًّا منهما مع برنامج تشغيل النواة الذي يقرأ الرقاقة نفسها دون قفل، هو بالضبط السباق الذي رُتّب هذا المكوّن الإضافي لتجنّبه."
+msgstr "كاتبان على المنفذين نفسيهما، ولا شيء ينظّم أيًّا منهما مع برنامج تشغيل النواة الذي يقرأ الشريحة نفسها دون قفل، هو بالضبط السباق الذي رُتّب هذا المكوّن الإضافي لتجنّبه."
 
 #: os-fanctl
 msgid "lowest"
@@ -60221,7 +60221,7 @@ msgstr "المنحنى الهادئ"
 
 #: os-fanctl
 msgid "This board drives its fans itself: only Enabled and Board fan curve apply to it. Everything else on this tab is for a fan on a chip this plugin can drive."
-msgstr "هذه اللوحة تقود مراوحها بنفسها: لا يسري عليها من هذا التبويب إلا «مفعل» و«منحنى مراوح اللوحة»، وكل ما سواهما فيه لمروحة على رقاقة يستطيع هذا المكوّن الإضافي قيادتها."
+msgstr "هذه اللوحة تقود مراوحها بنفسها: لا يسري عليها من هذا التبويب إلا «مفعل» و«منحنى مراوح اللوحة»، وكل ما سواهما فيه لمروحة على شريحة يستطيع هذا المكوّن الإضافي قيادتها."
 
 #: os-fanctl
 msgid "This board drives its fans itself, so there is no duty here for a floor to be measured against."
@@ -60245,11 +60245,11 @@ msgstr "السرعة القصوى {rpm} rpm، مقيسة"
 
 #: os-fanctl
 msgid "The hottest reading among the groups chosen is what the curve is fed - never an average of them, because one core at 85 C and three at 40 C averages to a number a curve is happy with while the machine still has a core at 85 C. A group chosen here that this machine does not report is not ignored: the fans go back to the hardware, because a decision made from a sensor that is not answering is a guess. Memory modules, port PHYs and network controllers are offered only where this machine reports them, and followed only when chosen here."
-msgstr "أعلى قراءة بين المجموعات المختارة هي ما يُغذّى به المنحنى - لا متوسطها أبدًا، لأن نواة عند 85 C وثلاثًا عند 40 C متوسطها رقم يرضى به المنحنى بينما في الجهاز نواة عند 85 C. المجموعة المختارة هنا ولا يُبلّغ عنها هذا الجهاز لا تُتجاهل: تعود المراوح إلى العتاد، لأن القرار المبني على حسّاس لا يجيب تخمين. وتُعرض وحدات الذاكرة ورقاقات PHY للمنافذ ومتحكمات الشبكة فقط حيث يُبلّغ عنها هذا الجهاز، ولا تُتبع إلا حين تُختار هنا."
+msgstr "أعلى قراءة بين المجموعات المختارة هي ما يُغذّى به المنحنى - لا متوسطها أبدًا، لأن نواة عند 85 C وثلاثًا عند 40 C متوسطها رقم يرضى به المنحنى بينما في الجهاز نواة عند 85 C. المجموعة المختارة هنا ولا يُبلّغ عنها هذا الجهاز لا تُتجاهل: تعود المراوح إلى العتاد، لأن القرار المبني على حسّاس لا يجيب تخمين. وتُعرض وحدات الذاكرة وشرائح PHY للمنافذ ومتحكمات الشبكة فقط حيث يُبلّغ عنها هذا الجهاز، ولا تُتبع إلا حين تُختار هنا."
 
 #: os-fanctl
 msgid "hottest of {n} port PHYs"
-msgstr "الأسخن بين {n} من رقاقات PHY للمنافذ"
+msgstr "الأسخن بين {n} من شرائح PHY للمنافذ"
 
 #: os-fanctl
 msgid "hottest of {n} memory modules"
@@ -60257,7 +60257,7 @@ msgstr "الأسخن بين {n} من وحدات الذاكرة"
 
 #: os-fanctl
 msgid "port PHYs and network controllers"
-msgstr "رقاقات PHY للمنافذ ومتحكمات الشبكة"
+msgstr "شرائح PHY للمنافذ ومتحكمات الشبكة"
 
 #: os-fanctl
 msgid "memory modules"
@@ -60265,7 +60265,7 @@ msgstr "وحدات الذاكرة"
 
 #: os-fanctl
 msgid "Only on a board that drives its fans itself and has two curves to choose from - today the AMDA0202 board of the XGS 2100, 2300, 3100 and 3300 - and only while Enabled is on; anywhere else it does nothing. On that board the fans follow the CPU's temperature with no duty anybody can write: measured on an XGS 3300, about 7,200 rpm at rest and 13,500 under full load. Quiet selects the lower curve the vendor uses on the 2100 and 2300, through the coprocessor's GPIO 48: about 5,400 rpm at rest, and still rising with heat. It is set again within a minute whenever the coprocessor restarts. The standard curve comes back while the coprocessor reads 85 C or more, its memory 80 C or more or a port PHY 95 C or more, until each is below 78, 75 and 88 C. A reading that cannot be taken changes nothing: it neither brings the standard curve back nor ends it. Standard leaves the board's own choice alone. On the 2100 and 2300 that choice is the lower curve - their coprocessor drives the line low itself - and neither Standard nor a hot reading changes it there."
-msgstr "على لوحة تقود مراوحها بنفسها ولها منحنيان يُختار بينهما فقط - اليوم لوحة AMDA0202 في XGS 2100 و2300 و3100 و3300 - وفقط ما دام «مفعل» قيد التشغيل؛ وفي أي مكان آخر لا يفعل شيئًا. على تلك اللوحة تتبع المراوح حرارة المعالج دون نسبة تشغيل يستطيع أحد كتابتها: قيست على XGS 3300 بنحو 7,200 دورة في الدقيقة في السكون و13,500 تحت الحمل الكامل. يختار Quiet المنحنى الأدنى الذي يستعمله المورّد على 2100 و2300، عبر المنفذ GPIO 48 في المعالج المساعد: نحو 5,400 دورة في الدقيقة في السكون، ويبقى يرتفع مع الحرارة. ويُعاد ضبطه خلال دقيقة كلما أُعيد تشغيل المعالج المساعد. ويعود المنحنى العادي ما دام المعالج المساعد يقرأ 85 درجة أو أكثر، أو ذاكرته 80 درجة أو أكثر، أو رقاقة PHY لمنفذ 95 درجة أو أكثر، حتى تنزل كلٌّ منها تحت 78 و75 و88 درجة. والقراءة التي لا تُؤخذ لا تغيّر شيئًا: لا تعيد المنحنى العادي ولا تنهيه. أما Standard فيترك اختيار اللوحة نفسها على حاله. وعلى 2100 و2300 ذلك الاختيار هو المنحنى الأدنى - إذ يُبقي معالجهما المساعد الخط منخفضًا بنفسه - فلا يغيّره هناك Standard ولا قراءة ساخنة."
+msgstr "على لوحة تقود مراوحها بنفسها ولها منحنيان يُختار بينهما فقط - اليوم لوحة AMDA0202 في XGS 2100 و2300 و3100 و3300 - وفقط ما دام «مفعل» قيد التشغيل؛ وفي أي مكان آخر لا يفعل شيئًا. على تلك اللوحة تتبع المراوح حرارة المعالج دون نسبة تشغيل يستطيع أحد كتابتها: قيست على XGS 3300 بنحو 7,200 دورة في الدقيقة في السكون و13,500 تحت الحمل الكامل. يختار Quiet المنحنى الأدنى الذي يستعمله المورّد على 2100 و2300، عبر المنفذ GPIO 48 في المعالج المساعد: نحو 5,400 دورة في الدقيقة في السكون، ويبقى يرتفع مع الحرارة. ويُعاد ضبطه خلال دقيقة كلما أُعيد تشغيل المعالج المساعد. ويعود المنحنى العادي ما دام المعالج المساعد يقرأ 85 درجة أو أكثر، أو ذاكرته 80 درجة أو أكثر، أو شريحة PHY لمنفذ 95 درجة أو أكثر، حتى تنزل كلٌّ منها تحت 78 و75 و88 درجة. والقراءة التي لا تُؤخذ لا تغيّر شيئًا: لا تعيد المنحنى العادي ولا تنهيه. أما Standard فيترك اختيار اللوحة نفسها على حاله. وعلى 2100 و2300 ذلك الاختيار هو المنحنى الأدنى - إذ يُبقي معالجهما المساعد الخط منخفضًا بنفسه - فلا يغيّره هناك Standard ولا قراءة ساخنة."
 
 #: os-fanctl
 msgid "standard curve"
@@ -60281,7 +60281,7 @@ msgstr "المنحنى العادي، مُبقى: ذاكرة المعالج ال
 
 #: os-fanctl
 msgid "standard curve, held: port PHY hot"
-msgstr "المنحنى العادي، مُبقى: رقاقة PHY لمنفذ ساخنة"
+msgstr "المنحنى العادي، مُبقى: شريحة PHY لمنفذ ساخنة"
 
 #: os-fanctl
 msgid "standard curve, held: not yet below its cool figure"
@@ -60297,7 +60297,7 @@ msgstr "المنحنى الهادئ"
 
 #: os-fanctl
 msgid "hottest of %s port PHYs"
-msgstr "الأسخن بين %s من رقاقات PHY للمنافذ"
+msgstr "الأسخن بين %s من شرائح PHY للمنافذ"
 
 #: os-fanctl
 msgid "hottest of %s memory modules"
@@ -61423,7 +61423,7 @@ msgstr "الواجهة الأمامية، منافذ نحاسية 1G خلف ال
 
 #: os-linkhealth
 msgid "Eight RJ45s on the switch chip. Link state is the switch's; the counters are the driver's per port."
-msgstr "ثمانية منافذ RJ45 على رقاقة المبدّل. حالة الارتباط من المبدّل، والعدّادات من التعريف لكل منفذ."
+msgstr "ثمانية منافذ RJ45 على شريحة المبدّل. حالة الارتباط من المبدّل، والعدّادات من التعريف لكل منفذ."
 
 #: os-linkhealth
 msgid "The panel LEDs are driven by the switch from the coprocessor; the host has no path to them."
@@ -61443,11 +61443,11 @@ msgstr "المقابس وملصقاتها وفتحاتها مقيسة: كل من
 
 #: os-linkhealth
 msgid "Eight RJ45 in a block of two rows of four, Port1 above Port2 and so on across; the switch chip drives their LEDs from the coprocessor, so the host cannot blink them."
-msgstr "ثمانية منافذ RJ45 في كتلة من صفّين بأربعة في كل صف، Port1 فوق Port2 وهكذا بالعرض؛ رقاقة المبدّل تقود أضواءها من المعالج المساعد، فلا يستطيع المضيف إيماضها."
+msgstr "ثمانية منافذ RJ45 في كتلة من صفّين بأربعة في كل صف، Port1 فوق Port2 وهكذا بالعرض؛ شريحة المبدّل تقود أضواءها من المعالج المساعد، فلا يستطيع المضيف إيماضها."
 
 #: os-linkhealth
 msgid "Two 1G SFP cages on the same switch chip (F3, F4). No transceiver data from the host: the cage EEPROMs are on the coprocessor's I2C."
-msgstr "قفصا SFP بسرعة 1G على رقاقة المبدّل نفسها (F3، F4). لا بيانات لوحدة الإرسال والاستقبال من المضيف: ذواكر EEPROM للقفصين على I2C المعالج المساعد."
+msgstr "قفصا SFP بسرعة 1G على شريحة المبدّل نفسها (F3، F4). لا بيانات لوحدة الإرسال والاستقبال من المضيف: ذواكر EEPROM للقفصين على I2C المعالج المساعد."
 
 #: os-linkhealth
 msgid "Two 10G SFP+ cages on the coprocessor's own MAC through one 88X5113 PHY (F1, F2). Their lights are the PHY's."
@@ -61467,7 +61467,7 @@ msgstr "بطاقة الشبكة الجيجابت الخاصة بالمضيف، �
 
 #: os-linkhealth
 msgid "Eight RJ45s on the switch chip. Link state and media come from the coprocessor's network agent; the counters are the driver's per port."
-msgstr "ثمانية مقابس RJ45 على رقاقة المبدّل. حالة الارتباط والوسط تأتيان من وكيل الشبكة في المعالج المساعد، والعدّادات عدّادات التعريف لكل منفذ."
+msgstr "ثمانية مقابس RJ45 على شريحة المبدّل. حالة الارتباط والوسط تأتيان من وكيل الشبكة في المعالج المساعد، والعدّادات عدّادات التعريف لكل منفذ."
 
 #: os-linkhealth
 msgid "faceplate, 1G copper on the coprocessor's own MACs"
@@ -61495,7 +61495,7 @@ msgstr "المقابس وتسمياتها ومواضعها مأخوذة من ج�
 
 #: os-linkhealth
 msgid "Eight RJ45 on the switch chip, labels 1 to 8; the switch drives their LEDs from the coprocessor, so the host cannot blink them."
-msgstr "ثمانية مقابس RJ45 على رقاقة المبدّل، التسميات 1 إلى 8؛ المبدّل يقود مؤشراتها من المعالج المساعد، فلا يستطيع المضيف إيماضها."
+msgstr "ثمانية مقابس RJ45 على شريحة المبدّل، التسميات 1 إلى 8؛ المبدّل يقود مؤشراتها من المعالج المساعد، فلا يستطيع المضيف إيماضها."
 
 #: os-linkhealth
 msgid "faceplate, copper on the coprocessor"
@@ -61507,7 +61507,7 @@ msgstr "التسميتان 9 و10 على وحدتي الجيجابت الخاص�
 
 #: os-linkhealth
 msgid "Two 1G SFP cages on the switch chip (F1, F2). No transceiver data from the host: the cage EEPROMs are on the coprocessor's I2C."
-msgstr "فتحتا SFP بسرعة 1G على رقاقة المبدّل (F1 وF2). لا بيانات مرسِل من المضيف: ذاكرات EEPROM للفتحتين على ناقل I2C في المعالج المساعد."
+msgstr "فتحتا SFP بسرعة 1G على شريحة المبدّل (F1 وF2). لا بيانات مرسِل من المضيف: ذاكرات EEPROM للفتحتين على ناقل I2C في المعالج المساعد."
 
 #: os-linkhealth
 msgid "console"
@@ -61695,7 +61695,7 @@ msgstr "مصابيح اللوحة تابعة للمبدّل ويقودها ال�
 
 #: os-linkhealth
 msgid "Eight RJ45 in a block of two rows of four, Port1 above Port2 and so on across; the switch chip drives their LEDs from the coprocessor, and identify blinks one through the coprocessor's own tool."
-msgstr "ثمانية منافذ RJ45 في كتلة من صفّين بأربعة في كل صف، Port1 فوق Port2 وهكذا بالعرض؛ رقاقة المبدّل تقود أضواءها من المعالج المساعد، والتعريف يومض أحدها عبر أداة المعالج المساعد نفسه."
+msgstr "ثمانية منافذ RJ45 في كتلة من صفّين بأربعة في كل صف، Port1 فوق Port2 وهكذا بالعرض؛ شريحة المبدّل تقود أضواءها من المعالج المساعد، والتعريف يومض أحدها عبر أداة المعالج المساعد نفسه."
 
 #: os-linkhealth
 msgid "Two 10G SFP+ cages on the coprocessor's own MAC through one 88X5113 PHY (F1, F2). Their lights are the PHY's, blinked for identify through the coprocessor's own tool."
@@ -61703,7 +61703,7 @@ msgstr "قفصا SFP+ بسرعة 10G على MAC المعالج المساعد ن
 
 #: os-linkhealth
 msgid "Eight RJ45 on the switch chip, labels 1 to 8; the switch drives their LEDs from the coprocessor, and identify blinks one through the coprocessor's own tool."
-msgstr "ثمانية مقابس RJ45 على رقاقة المبدّل، التسميات 1 إلى 8؛ المبدّل يقود مؤشراتها من المعالج المساعد، والتعريف يومض أحدها عبر أداة المعالج المساعد نفسه."
+msgstr "ثمانية مقابس RJ45 على شريحة المبدّل، التسميات 1 إلى 8؛ المبدّل يقود مؤشراتها من المعالج المساعد، والتعريف يومض أحدها عبر أداة المعالج المساعد نفسه."
 
 #: os-linkhealth
 msgid "link up, too little traffic to judge"
@@ -63162,7 +63162,7 @@ msgstr "يتبع MTU المنفذ"
 
 #: os-xgs-npu
 msgid "Port1 to Port8 and the two cages beside them take their frame limit from the switch chip, which the coprocessor leaves at 2,048 bytes at every boot. On, each port is set to 10,240 bytes at the end of every boot, so an MTU above 2,000 on those ports works. Off, the next boot leaves them at 2,048. On the XGS 136 the network agent sets each port's limit from its MTU instead, and this has no effect there."
-msgstr "تأخذ Port1 إلى Port8 والفتحتان المجاورتان لها حدّ حجم الإطار من رقاقة المبدّل، التي يتركها المعالج المساعد على 2,048 بايت عند كل إقلاع. عند التفعيل يُضبط كل منفذ على 10,240 بايت في نهاية كل إقلاع، فيعمل MTU أكبر من 2,000 على تلك المنافذ. عند التعطيل يتركها الإقلاع التالي على 2,048. على XGS 136 يضبط وكيل الشبكة حدّ كل منفذ من MTU الخاص به بدلًا من ذلك، فلا أثر لهذا الإعداد هناك."
+msgstr "تأخذ Port1 إلى Port8 والفتحتان المجاورتان لها حدّ حجم الإطار من شريحة المبدّل، التي يتركها المعالج المساعد على 2,048 بايت عند كل إقلاع. عند التفعيل يُضبط كل منفذ على 10,240 بايت في نهاية كل إقلاع، فيعمل MTU أكبر من 2,000 على تلك المنافذ. عند التعطيل يتركها الإقلاع التالي على 2,048. على XGS 136 يضبط وكيل الشبكة حدّ كل منفذ من MTU الخاص به بدلًا من ذلك، فلا أثر لهذا الإعداد هناك."
 
 # ---- os-xgs-npu: XGS: Overview, the Coprocessor tab - the coprocessor's software and versions, its
 # chips, its flash and its eMMC with what each partition holds, read-only (2026-10-25).
