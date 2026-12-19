@@ -4,7 +4,7 @@
   "Formal but unhurried; no exclamation marks that are not in the English; no marketing tone.",
   "Say 'could not' with تعذّر, as he does: 'The test message could not be sent.' -> تعذّر إرسال الرسالة التجريبية.",
   "Passive/impersonal for things the plugin did: أُرسل، تُخزَّن، لم يُرسل - as in his os-netreport strings.",
-  "Enable = تفعيل, never تمكين (his deliberate decision, 560+ places).",
+  "Enable = تفعيل, never تمكين (his deliberate decision; تفعيل is in 665 strings and تمكين in none).",
   "Threshold = العتبة; الحد is kept for 'limit' only (his rules.py).",
   "Plugin = المكوّن الإضافي; switch (the device) = المبدّل; entry = الإدخال (his rules.py).",
   "Latin script and Latin digits stay as they are: numbers, ppm, dBm, mA, igb0, crc_errs, 10GBASE-SR, SFP+, RJ45, LLDP, CRC, MAC, PCI, SMBIOS, led(4), OPNsense, Monit, node_exporter, LCDproc, PortA1, Port9.",
@@ -21,11 +21,11 @@
   "/var/tmp/node_exporter/linkhealth.prom, faceplates.json and every other path or filename"
  ],
  "_conflicts": [
-  "firewall: his OPNsense translation says جدار الحماية (135 places, including the top-level menu); his os-netreport says الجدار الناري (4 places, which are the netreport strings merged into the .po). The GUI around this plugin shows جدار الحماية - use that.",
+  "firewall: جدار الحماية, as the top-level menu says it; os-netreport once said الجدار الناري, and since the review of 2026-12-19 no string does. Use جدار الحماية.",
   "link: his catalogue says الارتباط wherever link means the Ethernet link itself (Link State, Link Type, Link Parameters, Link MTU, link speed) and الرابط/رابط where it means a PPP or logical link. This plugin only ever means the first - use الارتباط.",
   "vendor: OPNsense 'Vendor' -> المُصنّع; os-netreport 'vendor' (a device's OUI maker) -> الشركة المصنّعة; OPNsense 'Manufacturer' -> الشركة المصنعة. For the transceiver's Vendor field use المُصنّع, which is what his GUI prints under that exact label.",
   "packet loss: his catalogue carries both فقد الحزم and فقدان الحزم. The gateway column his GUI actually shows is فقد الحزم - use that.",
-  "driver: 'Driver' -> برنامج التشغيل everywhere except one dashboard string that says مشغّل Netclient. Use برنامج التشغيل.",
+  "driver: 'Driver' -> المشغّل everywhere since the review of 2026-12-19 (it was برنامج التشغيل, and التعريف in a few strings). Use المشغّل; أداة التعريف stays where the English means identification.",
   "total: OPNsense 'Total' -> الإجمالي; os-netreport 'total' -> المجموع. This is a GUI string, so use الإجمالي.",
   "physical: 'Physical'/'physical' -> فعلي (the physical interface = الواجهة الفعلية), but 'the physical device' -> الجهاز المادي. Use فعلي for ports and interfaces, مادي only where the English means 'in the metal'.",
   "Enabled: the bare string 'Enabled' is مفعل in his catalogue while every other occurrence is مفعّل (قاعدة مفعّلة، معلومات / مفعّل). The shadda is almost certainly missing by accident - write مفعّل."
@@ -457,7 +457,7 @@
   "src": "OPNsense ar_SA 'Plugin details' -> تفاصيل المكوّن الإضافي"
  },
  "driver": {
-  "ar": "برنامج التشغيل",
+  "ar": "المشغّل",
   "src": "OPNsense ar_SA 'Driver'",
   "note": "See _conflicts."
  },
