@@ -435,8 +435,7 @@ msgid ""
 "you're doing advanced queueing in certain situations. Please check the "
 "documentation."
 msgstr ""
-"%sبلا%s: عدم استخدام آليات الحالة للتتبّع. هذا مفيد فقط عند استخدام قوائم "
-"انتظار متقدمة في حالات معيّنة. يرجى مراجعة التوثيق."
+"%sبلا%s: عدم استخدام آليات الحالة للتتبّع. هذا مفيد فقط عند استخدام طوابير متقدمة في حالات معيّنة. يرجى مراجعة التوثيق."
 
 msgid ""
 "%sPublic Services:%s The HAProxy frontend. The Public Service listens for "
@@ -11537,7 +11536,7 @@ msgid "Setup/Test %s"
 msgstr "إعداد/اختبار %s"
 
 msgid "Shape packets using the selected pipe or queue."
-msgstr "تشكيل الحزم باستخدام الأنبوب أو قائمة الانتظار المحددة."
+msgstr "تشكيل الحزم باستخدام الأنبوب أو الطابور المحدد."
 
 msgid "Shared Key"
 msgstr "المفتاح المشترك"
@@ -22707,7 +22706,7 @@ msgid "Description to identify this pipe."
 msgstr "وصف لتمييز هذا الأنبوب."
 
 msgid "Description to identify this queue."
-msgstr "وصف لتمييز قائمة الانتظار هذه."
+msgstr "وصف لتمييز هذا الطابور."
 
 msgid "Description to identify this rule."
 msgstr "وصف لتمييز هذه القاعدة."
@@ -23391,7 +23390,7 @@ msgid "Enable CoDel"
 msgstr "تفعيل CoDel"
 
 msgid "Enable CoDel active queue management"
-msgstr "تفعيل إدارة قوائم الانتظار النشطة CoDel"
+msgstr "تفعيل الإدارة النشطة للطوابير CoDel"
 
 msgid "Enable DHCPv4 server."
 msgstr "تفعيل خادم DHCPv4."
@@ -23635,7 +23634,7 @@ msgid "Enable PIE"
 msgstr "تفعيل PIE"
 
 msgid "Enable PIE active queue management"
-msgstr "تفعيل إدارة قوائم الانتظار النشطة PIE"
+msgstr "تفعيل الإدارة النشطة للطوابير PIE"
 
 msgid "Enable PSK based encryption for communicating with the Zabbix server"
 msgstr "تفعيل التشفير المعتمد على PSK للاتصال بخادم Zabbix"
@@ -24670,13 +24669,13 @@ msgid ""
 msgstr "تفعيل هذا النظير ليعمل كموجّه لمسارات الخادم المستلمة من الإدارة"
 
 msgid "Enable this pipe and its related queues and rules"
-msgstr "تفعيل هذا الأنبوب وقوائم الانتظار والقواعد المرتبطة به"
+msgstr "تفعيل هذا الأنبوب والطوابير والقواعد المرتبطة به"
 
 msgid "Enable this policy."
 msgstr "تفعيل هذه السياسة."
 
 msgid "Enable this queue and its related rules"
-msgstr "تفعيل قائمة الانتظار هذه والقواعد المرتبطة بها"
+msgstr "تفعيل هذا الطابور والقواعد المرتبطة به"
 
 msgid "Enable this realm"
 msgstr "تفعيل هذا نطاق المصادقة (realm)"
@@ -29894,7 +29893,7 @@ msgid "Maximum Memory"
 msgstr "الحد الأقصى للذاكرة"
 
 msgid "Maximum Memory In Queues (MB)"
-msgstr "الحد الأقصى للذاكرة في قوائم الانتظار (MB)"
+msgstr "الحد الأقصى للذاكرة في الطوابير (MB)"
 
 msgid "Maximum Memory Policy"
 msgstr "سياسة الحد الأقصى للذاكرة"
@@ -30166,7 +30165,7 @@ msgstr "أدنى TTL للإدخالات المخزّنة مؤقتًا بشكل �
 msgid ""
 "Minimum acceptable persistent queue delay (in ms), leave empty for default"
 msgstr ""
-"أدنى تأخير مقبول لقائمة الانتظار الدائمة (بالميلي ثانية)، اتركه فارغًا "
+"أدنى تأخير مقبول للطابور الدائم (بالميلي ثانية)، اتركه فارغًا "
 "للافتراضي"
 
 msgid "Minutes"
@@ -35620,12 +35619,12 @@ msgid ""
 "Shape packets using the selected pipe or queue in the reverse rule "
 "direction."
 msgstr ""
-"تشكيل الحزم باستخدام الأنبوب أو قائمة الانتظار المحددة في الاتجاه العكسي "
+"تشكيل الحزم باستخدام الأنبوب أو الطابور المحدد في الاتجاه العكسي "
 "للقاعدة."
 
 msgid "Shape packets using the selected pipe or queue in the rule direction."
 msgstr ""
-"تشكيل الحزم باستخدام الأنبوب أو قائمة الانتظار المحددة في اتجاه القاعدة."
+"تشكيل الحزم باستخدام الأنبوب أو الطابور المحدد في اتجاه القاعدة."
 
 msgid "Shards"
 msgstr "الأجزاء (Shards)"
@@ -36045,7 +36044,7 @@ msgid ""
 "Specifies the size of the hash table used for storing the various dynamic "
 "queues configured with the mask setting"
 msgstr ""
-"يحدد حجم جدول التجزئة المستخدم لتخزين قوائم الانتظار الديناميكية المختلفة "
+"يحدد حجم جدول التجزئة المستخدم لتخزين الطوابير الديناميكية المختلفة "
 "المُعدّة بإعداد القناع"
 
 msgid ""
@@ -37381,7 +37380,7 @@ msgid ""
 "The hard size limit of all queues managed by this instance, leave empty for "
 "defaults"
 msgstr ""
-"الحد الصارم لحجم كل قوائم الانتظار التي يديرها هذا المثيل، اتركه فارغًا "
+"الحد الصارم لحجم كل الطوابير التي يديرها هذا المثيل، اتركه فارغًا "
 "للافتراضيات"
 
 msgid ""
@@ -37643,8 +37642,7 @@ msgid ""
 "The number of bytes a queue can serve before being moved to the tail of old "
 "queues list (bytes), leave empty for defaults"
 msgstr ""
-"عدد البايتات التي يمكن أن تخدمها قائمة الانتظار قبل نقلها إلى نهاية قائمة "
-"قوائم الانتظار القديمة (بايت)، اتركه فارغًا للافتراضيات"
+"عدد البايتات التي يمكن أن يخدمها الطابور قبل نقله إلى نهاية قائمة الطوابير القديمة (بايت)، اتركه فارغًا للافتراضيات"
 
 msgid ""
 "The number of consecutive successful health checks before a server is "
@@ -37668,7 +37666,7 @@ msgstr "عدد خانات قائمة الأحداث."
 msgid ""
 "The number of flow queues that are created and managed, leave empty for "
 "defaults"
-msgstr "عدد قوائم انتظار التدفقات التي تُنشأ وتُدار، اتركه فارغًا للافتراضيات"
+msgstr "عدد طوابير التدفقات التي تُنشأ وتُدار، اتركه فارغًا للافتراضيات"
 
 msgid ""
 "The number of seconds for which the client should disable DHCPv4. The "
@@ -40150,7 +40148,7 @@ msgid ""
 "Weight of this queue (1..100), used to prioritize within a pipe. (1 is low, "
 "100 is high)"
 msgstr ""
-"وزن قائمة الانتظار هذه (1..100)، ويُستخدم لتحديد الأولوية داخل الأنبوب. (1 "
+"وزن هذا الطابور (1..100)، ويُستخدم لتحديد الأولوية داخل الأنبوب. (1 "
 "منخفض، 100 مرتفع)"
 
 msgid "What Postfix will do when Rspamd becomes temporarily unavailable."
@@ -40821,7 +40819,7 @@ msgid "chroot service"
 msgstr "خدمة chroot"
 
 msgid "connected pipe for this queue"
-msgstr "الأنبوب المتصل بقائمة الانتظار هذه"
+msgstr "الأنبوب المتصل بهذا الطابور"
 
 msgid "cyon"
 msgstr "cyon"
@@ -41131,7 +41129,7 @@ msgid "nsupdate"
 msgstr "nsupdate"
 
 msgid "number of dynamic queues, leave empty for default"
-msgstr "عدد قوائم الانتظار الديناميكية، اتركه فارغًا للافتراضي"
+msgstr "عدد الطوابير الديناميكية، اتركه فارغًا للافتراضي"
 
 msgid ""
 "number of status checks in a row that the home server needs to respond to "
@@ -41248,7 +41246,7 @@ msgid "ssl ignore cert"
 msgstr "تجاهل شهادة SSL"
 
 msgid "target pipe or queue"
-msgstr "الأنبوب أو قائمة الانتظار الهدف"
+msgstr "الأنبوب أو الطابور الهدف"
 
 msgid "timeout"
 msgstr "المهلة"
@@ -46135,7 +46133,7 @@ msgid "Query Forwarding"
 msgstr "تحويل الاستعلامات"
 
 msgid "Queue number must be between 1...65535"
-msgstr "يجب أن يكون رقم قائمة الانتظار بين 1 و65535"
+msgstr "يجب أن يكون رقم الطابور بين 1 و65535"
 
 msgid "Queues"
 msgstr "الطوابير"
@@ -46360,7 +46358,7 @@ msgid "Related pipe not found"
 msgstr "الأنبوب المرتبط غير موجود"
 
 msgid "Related pipe or queue not found"
-msgstr "الأنبوب أو قائمة الانتظار المرتبط غير موجود"
+msgstr "الأنبوب أو الطابور المرتبط غير موجود"
 
 msgid "Related resolver not found"
 msgstr "المحلّل المرتبط غير موجود"
@@ -48161,7 +48159,7 @@ msgid "Weight must be between 1...100"
 msgstr "يجب أن يكون الوزن بين 1 و100"
 
 msgid "Weighted Fair Queueing"
-msgstr "قوائم الانتظار العادلة الموزونة"
+msgstr "الطوابير العادلة الموزونة"
 
 msgid "Weighted Round Robin"
 msgstr "Round Robin موزون"
@@ -49512,7 +49510,7 @@ msgid "push register-dns"
 msgstr "push register-dns"
 
 msgid "queue size should be between 2...100"
-msgstr "يجب أن يكون حجم قائمة الانتظار بين 2 و100"
+msgstr "يجب أن يكون حجم الطابور بين 2 و100"
 
 msgid "ra-advrouter"
 msgstr "ra-advrouter"
@@ -50898,7 +50896,7 @@ msgstr ""
 
 #: usr/local/opnsense/mvc/app/models/OPNsense/TrafficShaper/TrafficShaper.xml
 msgid "Queue size should be between 2 and 100."
-msgstr "يجب أن يكون حجم قائمة الانتظار بين 2 و100."
+msgstr "يجب أن يكون حجم الطابور بين 2 و100."
 
 #: usr/local/opnsense/mvc/app/models/OPNsense/TrafficShaper/TrafficShaper.xml
 msgid "Bucket size should be between 1 and 65535."
@@ -50910,7 +50908,7 @@ msgstr "يرجى اختيار قيمة بين 1 و3000."
 
 #: usr/local/opnsense/mvc/app/models/OPNsense/TrafficShaper/TrafficShaper.xml
 msgid "Queue number must be between 1 and 65535."
-msgstr "يجب أن يكون رقم قائمة الانتظار بين 1 و65535."
+msgstr "يجب أن يكون رقم الطابور بين 1 و65535."
 
 #: usr/local/opnsense/mvc/app/models/OPNsense/TrafficShaper/TrafficShaper.xml
 msgid "Related pipe not found."
@@ -50930,7 +50928,7 @@ msgstr "الحد المطلق لحجم الحزمة 64K ‏(65535 بايت)."
 
 #: usr/local/opnsense/mvc/app/models/OPNsense/TrafficShaper/TrafficShaper.xml
 msgid "Related pipe or queue not found."
-msgstr "الأنبوب أو قائمة الانتظار المرتبطة غير موجودة."
+msgstr "الأنبوب أو الطابور المرتبط غير موجود."
 
 #: usr/local/opnsense/mvc/app/models/OPNsense/TrafficShaper/ACL/ACL.xml
 msgid "Firewall: Shaper"
@@ -53021,7 +53019,7 @@ msgid ""
 "        <li>Leave this value empty if you want to specify multiple queues with different weights.</li>\n"
 "        "
 msgstr ""
-"إنشاء قوائم انتظار ديناميكية حسب عنوان المصدر أو الوجهة.<li>اختر الوجهة لتقسيم عرض النطاق الترددي المحدد بالتساوي على كل عنوان IP في حقل الوجهة للقواعد. فأنبوب بسعة 1Mbit مثلًا يمنح 4 عملاء 250Kbit لكل منهم. يُستخدم هذا عادةً لقوائم انتظار التنزيل.</li><li>اختر المصدر لتقسيم عرض النطاق الترددي المحدد بالتساوي على كل عنوان IP في حقل المصدر للقواعد. يُستخدم هذا عادةً لقوائم انتظار الرفع.</li><li>اترك هذه القيمة فارغة إذا أردت تحديد عدة قوائم انتظار بأوزان مختلفة.</li>\n"
+"إنشاء طوابير ديناميكية حسب عنوان المصدر أو الوجهة.<li>اختر الوجهة لتقسيم عرض النطاق الترددي المحدد بالتساوي على كل عنوان IP في حقل الوجهة للقواعد. فأنبوب بسعة 1Mbit مثلًا يمنح 4 عملاء 250Kbit لكل منهم. يُستخدم هذا عادةً لطوابير التنزيل.</li><li>اختر المصدر لتقسيم عرض النطاق الترددي المحدد بالتساوي على كل عنوان IP في حقل المصدر للقواعد. يُستخدم هذا عادةً لطوابير الرفع.</li><li>اترك هذه القيمة فارغة إذا أردت تحديد عدة طوابير بأوزان مختلفة.</li>\n"
 "        "
 
 #: usr/local/opnsense/mvc/app/controllers/OPNsense/Syslog/forms/dialogDestination.xml
