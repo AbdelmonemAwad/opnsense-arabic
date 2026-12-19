@@ -61453,11 +61453,11 @@ msgstr "قفصا SFP+ بسرعة 10G على MAC المعالج المساعد ن
 
 #: os-linkhealth
 msgid "management and console"
-msgstr "الإدارة والكونسول"
+msgstr "الإدارة ووحدة التحكم"
 
 #: os-linkhealth
 msgid "The host's own gigabit NIC (igb0, printed MGMT) and the serial console; neither is a front port of the coprocessor, and the chassis table leaves igb0 with its interface name."
-msgstr "بطاقة الشبكة الجيجابت الخاصة بالمضيف (igb0، المطبوع عليها MGMT) والكونسول التسلسلي؛ ليس أيٌّ منهما منفذاً أمامياً للمعالج المساعد، وجدول الهيكل يترك igb0 باسم واجهته."
+msgstr "بطاقة الشبكة الجيجابت الخاصة بالمضيف (igb0، المطبوع عليها MGMT) ووحدة التحكم التسلسلية؛ ليس أيٌّ منهما منفذاً أمامياً للمعالج المساعد، وجدول الهيكل يترك igb0 باسم واجهته."
 
 #: os-linkhealth
 msgid "The host's own gigabit NIC, printed MGMT on the panel: not a front port of the coprocessor, and the one port the host drives itself."
@@ -61509,11 +61509,11 @@ msgstr "فتحتا SFP بسرعة 1G على شريحة المبدّل (F1 وF2).
 
 #: os-linkhealth
 msgid "console"
-msgstr "الطرفية"
+msgstr "وحدة التحكم"
 
 #: os-linkhealth
 msgid "The serial console at the back. There is no management port: the USB network adapter some benches add keeps its interface name."
-msgstr "الطرفية التسلسلية في الخلف. لا يوجد منفذ إدارة: محوّل الشبكة USB الذي تضيفه بعض طاولات العمل يحتفظ باسم واجهته."
+msgstr "وحدة التحكم التسلسلية في الخلف. لا يوجد منفذ إدارة: محوّل الشبكة USB الذي تضيفه بعض طاولات العمل يحتفظ باسم واجهته."
 
 #: os-linkhealth
 msgid "faceplate, copper on the AQR412C quad PHY, rate-capped at 1G"
@@ -61609,11 +61609,11 @@ msgstr "يُضاء المصباح بأداة التعريف الخاصة بال�
 
 #: os-linkhealth
 msgid "The light is lit by the coprocessor's identify tool, reached over its console through os-xgs-npu, by the printed label; not yet confirmed by eye."
-msgstr "يُضاء المصباح بأداة التعريف الخاصة بالمعالج المساعد، التي يُوصَل إليها عبر طرفيته من خلال os-xgs-npu، بالتسمية المطبوعة؛ لم يُؤكَّد بالعين بعد."
+msgstr "يُضاء المصباح بأداة التعريف الخاصة بالمعالج المساعد، التي يُوصَل إليها عبر وحدة التحكم الخاصة به من خلال os-xgs-npu، بالتسمية المطبوعة؛ لم يُؤكَّد بالعين بعد."
 
 #: os-linkhealth
 msgid "The panel lights are the switch's, driven from the coprocessor; the host asks the coprocessor's own identify tool over its console, through os-xgs-npu, by the printed label. Not yet confirmed by eye."
-msgstr "مصابيح اللوحة تابعة للمبدّل ويقودها المعالج المساعد؛ المضيف يطلب من أداة التعريف الخاصة بالمعالج المساعد عبر طرفيته، من خلال os-xgs-npu، بالتسمية المطبوعة. لم يُؤكَّد بالعين بعد."
+msgstr "مصابيح اللوحة تابعة للمبدّل ويقودها المعالج المساعد؛ المضيف يطلب من أداة التعريف الخاصة بالمعالج المساعد عبر وحدة التحكم الخاصة به، من خلال os-xgs-npu، بالتسمية المطبوعة. لم يُؤكَّد بالعين بعد."
 
 #: os-linkhealth
 msgid "How often the counters are read. The collector wakes every minute, so the interval is used in whole minutes. Every verdict is the difference between two readings, never the total since boot, which is also why this is the span a rate is measured over: a port that had a bad hour last month reads clean today."
@@ -61681,7 +61681,7 @@ msgstr "تعذّرت قراءة حالة سلامة الارتباط."
 
 #: os-linkhealth
 msgid "The light is lit by the coprocessor's identify tool, reached over its console through os-xgs-npu, by the printed label; confirmed by eye on an XGS 3300 on 2026-10-17."
-msgstr "يُضاء المصباح بأداة التعريف الخاصة بالمعالج المساعد، التي يُوصَل إليها عبر طرفيته من خلال os-xgs-npu، بالتسمية المطبوعة؛ أُكِّد بالعين على XGS 3300 في 2026-10-17."
+msgstr "يُضاء المصباح بأداة التعريف الخاصة بالمعالج المساعد، التي يُوصَل إليها عبر وحدة التحكم الخاصة به من خلال os-xgs-npu، بالتسمية المطبوعة؛ أُكِّد بالعين على XGS 3300 في 2026-10-17."
 
 #: os-linkhealth
 msgid "An expansion module's lights are lit by the same identify tool, by the name the coprocessor's board file gives the port; not yet confirmed by eye."
@@ -61689,7 +61689,7 @@ msgstr "مصابيح بطاقة التوسعة تُضاء بأداة التعر�
 
 #: os-linkhealth
 msgid "The panel lights are the switch's, driven from the coprocessor; the host asks the coprocessor's own identify tool over its console, through os-xgs-npu, by the printed label. Confirmed by eye on an XGS 3300 on 2026-10-17."
-msgstr "مصابيح اللوحة تابعة للمبدّل ويقودها المعالج المساعد؛ المضيف يطلب من أداة التعريف الخاصة بالمعالج المساعد عبر طرفيته، من خلال os-xgs-npu، بالتسمية المطبوعة. أُكِّد بالعين على XGS 3300 في 2026-10-17."
+msgstr "مصابيح اللوحة تابعة للمبدّل ويقودها المعالج المساعد؛ المضيف يطلب من أداة التعريف الخاصة بالمعالج المساعد عبر وحدة التحكم الخاصة به، من خلال os-xgs-npu، بالتسمية المطبوعة. أُكِّد بالعين على XGS 3300 في 2026-10-17."
 
 #: os-linkhealth
 msgid "Eight RJ45 in a block of two rows of four, Port1 above Port2 and so on across; the switch chip drives their LEDs from the coprocessor, and identify blinks one through the coprocessor's own tool."
