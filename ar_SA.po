@@ -9281,7 +9281,7 @@ msgid "Peers Detail"
 msgstr "تفاصيل النظراء"
 
 msgid "Pending"
-msgstr "معلق"
+msgstr "معلّق"
 
 msgid ""
 "Percentage by which margintime is randomly increased (may exceed 100%). "
@@ -9709,7 +9709,7 @@ msgid "Prevent DNS leaks"
 msgstr "منع تسرّب DNS"
 
 msgid "Prevent interface removal"
-msgstr "منع حذف الواجهة"
+msgstr "منع إزالة الواجهة"
 
 msgid "Prevent release"
 msgstr "منع التحرير"
@@ -10100,7 +10100,7 @@ msgid "Recursive replies"
 msgstr "الردود التكرارية"
 
 msgid "Redirect Gateway"
-msgstr "بوابة إعادة التوجيه"
+msgstr "إعادة توجيه البوابة"
 
 msgid "Redirect target IP"
 msgstr "عنوان IP لهدف إعادة التوجيه"
@@ -16137,7 +16137,7 @@ msgid "action"
 msgstr "الإجراء"
 
 msgid "adaptive"
-msgstr "تكيّفي"
+msgstr "تكيفي"
 
 msgid "add phase 1 entry"
 msgstr "إضافة إدخال المرحلة 1"
@@ -28521,7 +28521,7 @@ msgid "Language"
 msgstr "اللغة"
 
 msgid "Last Hour"
-msgstr "الساعة الأخيرة"
+msgstr "آخر ساعة"
 
 msgid "Last updated"
 msgstr "آخر تحديث"
@@ -39950,10 +39950,10 @@ msgid "Valid hold time"
 msgstr "وقت الاحتفاظ بالصالح"
 
 msgid "Valid lifetime"
-msgstr "العمر الصالح"
+msgstr "مدة الصلاحية"
 
 msgid "Valid time"
-msgstr "الوقت الصالح"
+msgstr "وقت الصلاحية"
 
 msgid "Valid to"
 msgstr "صالح حتى"
@@ -48376,7 +48376,7 @@ msgid "active [default]"
 msgstr "نشط [افتراضي]"
 
 msgid "adult"
-msgstr "محتوى للبالغين"
+msgstr "محتوى البالغين"
 
 msgid "advertisements"
 msgstr "الإعلانات"
@@ -48433,7 +48433,7 @@ msgid "as-path"
 msgstr "as-path"
 
 msgid "astrology"
-msgstr "علم التنجيم"
+msgstr "التنجيم"
 
 msgid "audio-video"
 msgstr "صوت وفيديو"
@@ -48583,7 +48583,7 @@ msgid "crypt (Encrypt and authenticate all control channel packets)"
 msgstr "crypt (تشفير كل حزم قناة التحكم ومصادقتها)"
 
 msgid "cryptojacking"
-msgstr "التعدين الخفي"
+msgstr "التعدين الخفي للعملات المشفرة"
 
 msgid "cwr"
 msgstr "cwr"
@@ -48748,7 +48748,7 @@ msgid "fin"
 msgstr "fin"
 
 msgid "financial"
-msgstr "المالية"
+msgstr "الشؤون المالية"
 
 msgid "fingerprint"
 msgstr "البصمة"
@@ -49261,7 +49261,7 @@ msgid "manga"
 msgstr "المانغا"
 
 msgid "marketingware"
-msgstr "برمجيات التسويق"
+msgstr "البرمجيات التسويقية"
 
 msgid "max size needs to be an integer value between 1 and 65535"
 msgstr "يجب أن يكون الحجم الأقصى عددًا صحيحًا بين 1 و65535"
@@ -49444,7 +49444,7 @@ msgid "persist-remote-ip"
 msgstr "persist-remote-ip"
 
 msgid "phishing"
-msgstr "التصيّد"
+msgstr "التصيّد الاحتيالي"
 
 msgid "plain"
 msgstr "نص عادي"
@@ -49691,7 +49691,7 @@ msgid "sports"
 msgstr "الرياضة"
 
 msgid "stalkerware"
-msgstr "برمجيات التجسس (Stalkerware)"
+msgstr "برمجيات الملاحقة"
 
 msgid "standalone"
 msgstr "مستقل"
@@ -49930,7 +49930,7 @@ msgid "vpn"
 msgstr "vpn"
 
 msgid "warez"
-msgstr "البرامج المقرصنة"
+msgstr "البرمجيات المقرصنة"
 
 msgid "warn"
 msgstr "تحذير"
@@ -50057,7 +50057,7 @@ msgstr "عدد النطاقات"
 
 #: usr/local/opnsense/mvc/app/views/OPNsense/Unbound/overview.volt
 msgid "Reset DNS Data"
-msgstr "إعادة تعيين بيانات DNS"
+msgstr "إعادة ضبط بيانات DNS"
 
 #: usr/local/opnsense/mvc/app/views/OPNsense/Routing/groups.volt
 msgid "stddev"
@@ -50486,7 +50486,7 @@ msgstr "إظهار التقارير المجمّعة"
 
 #: usr/local/opnsense/mvc/app/views/OPNsense/Diagnostics/health.volt
 msgid "Reset RRD data"
-msgstr "إعادة تعيين بيانات RRD"
+msgstr "إعادة ضبط بيانات RRD"
 
 #: usr/local/opnsense/mvc/app/views/OPNsense/Diagnostics/traffic.volt
 msgid "Milliseconds"
@@ -54781,7 +54781,7 @@ msgstr ""
 
 #: usr/local/opnsense/mvc/app/controllers/OPNsense/Interfaces/forms/dialogSettings.xml
 msgid "Debug logging"
-msgstr "سجلات التصحيح"
+msgstr "تسجيل التصحيح"
 
 #: usr/local/opnsense/mvc/app/controllers/OPNsense/Interfaces/forms/dialogSettings.xml
 msgid "Modify logging for IPv6 clients to give full diagnostics."
@@ -58052,7 +58052,7 @@ msgstr "غير معروف"
 
 #: os-xgs-npu
 msgid "Hardware watchdog"
-msgstr "المراقب العتادي (watchdog)"
+msgstr "المراقب العتادي"
 
 #: os-xgs-npu
 msgid "Arm the host's own watchdog timer at every boot. If the host stops working for more than two minutes - a hang nothing else can recover from - the timer resets the appliance by itself instead of waiting for somebody to pull the power. It is disarmed at every shutdown, so turning the appliance off stays off."
@@ -59899,7 +59899,7 @@ msgstr "المعالج"
 
 #: os-fanctl
 msgid "inlet air"
-msgstr "هواء الدخول"
+msgstr "هواء المدخل"
 
 #: os-fanctl
 msgid "the coprocessor"
@@ -67603,7 +67603,7 @@ msgstr "مواقع تحديث البرمجيات والأنظمة."
 
 #: os-blocklists
 msgid "Warez"
-msgstr "القرصنة"
+msgstr "البرمجيات المقرصنة"
 
 #: os-blocklists
 msgid "Web categories"
@@ -67623,7 +67623,7 @@ msgstr "استضافة المواقع"
 
 #: os-blocklists
 msgid "Webmail"
-msgstr "البريد عبر الويب"
+msgstr "بريد الويب"
 
 #: os-blocklists
 msgid "Where a name or an address is held: the pf tables of the lists of this page, the web categories applied, and the blocklist data of Unbound DNS - its own policies and the web categories. Nothing is changed."
@@ -73067,11 +73067,11 @@ msgstr "تخطيط من اليمين لليسار"
 
 #: os-xgs-npu
 msgid "fan control"
-msgstr "تحكم بالمراوح"
+msgstr "التحكم بالمراوح"
 
 #: os-xgs-npu
 msgid "front panel"
-msgstr "لوحة أمامية"
+msgstr "اللوحة الأمامية"
 
 #: os-xgs-npu
 msgid "link health"
@@ -73095,7 +73095,7 @@ msgstr "حارس المنافذ"
 
 #: os-xgs-npu
 msgid "fallback crypto"
-msgstr "تشفير احتياطي"
+msgstr "التشفير الاحتياطي"
 
 #: os-xgs-npu
 msgid "traffic priority"
@@ -73103,7 +73103,7 @@ msgstr "أولوية حركة المرور"
 
 #: os-xgs-npu
 msgid "application control"
-msgstr "تحكم بالتطبيقات"
+msgstr "التحكم في التطبيقات"
 
 #: os-xgs-npu
 msgid "user identity"
@@ -73111,7 +73111,7 @@ msgstr "هوية المستخدم"
 
 #: os-xgs-npu
 msgid "quotas"
-msgstr "حصص"
+msgstr "الحصص"
 
 #: os-xgs-npu
 msgid "web application firewall"
@@ -73123,7 +73123,7 @@ msgstr "تدقيق الإعدادات"
 
 #: os-xgs-npu
 msgid "who is online"
-msgstr "متصلون الآن"
+msgstr "المتصلون الآن"
 
 #: os-xgs-npu
 msgid "file types"
@@ -73143,7 +73143,7 @@ msgstr "تصدير sFlow"
 
 #: os-xgs-npu
 msgid "clientless access"
-msgstr "وصول دون عميل"
+msgstr "الوصول دون عميل"
 
 #: os-xgs-npu
 msgid "OpenWISP connector"
