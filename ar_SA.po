@@ -977,8 +977,7 @@ msgid ""
 "needed under System: Settings: Administration."
 msgstr ""
 "تم اكتشاف %sهجوم DNS Rebind%s محتمل.%sحاول الوصول إلى الموجّه عبر عنوان IP "
-"بدلًا من اسم المضيف. يمكنك تعطيل هذا الفحص عند الحاجة من System: Settings: "
-"Administration."
+"بدلًا من اسم المضيف. يمكنك تعطيل هذا الفحص عند الحاجة من «النظام: الإعدادات: الإدارة»."
 
 msgid "A prefix longer than 28 cannot be used with a net30 topology."
 msgstr "لا يمكن استخدام بادئة أطول من 28 مع مخطط net30."
@@ -2854,8 +2853,7 @@ msgid ""
 "consider the 'Respond only' option here (wait for the other side to "
 "connect)."
 msgstr ""
-"اختر سلوك الاتصال هنا؛ عند استخدام CARP قد ترغب في التفكير في خيار 'Respond "
-"only' هنا (انتظار اتصال الطرف الآخر)."
+"اختر سلوك الاتصال هنا؛ عند استخدام CARP قد ترغب في التفكير في خيار «الرد فقط» هنا (انتظار اتصال الطرف الآخر)."
 
 msgid "Choose the dynamic DNS domain key algorithm."
 msgstr "اختر خوارزمية مفتاح نطاق DNS الديناميكي."
@@ -7702,10 +7700,10 @@ msgid "Log packets"
 msgstr "تسجيل الحزم"
 
 msgid "Log packets blocked by 'Block Bogon Networks' rules"
-msgstr "تسجيل الحزم المحظورة بقواعد 'Block Bogon Networks'"
+msgstr "تسجيل الحزم المحظورة بقواعد «حظر الشبكات الوهمية (bogon)»"
 
 msgid "Log packets blocked by 'Block Private Networks' rules"
-msgstr "تسجيل الحزم المحظورة بقواعد 'Block Private Networks'"
+msgstr "تسجيل الحزم المحظورة بقواعد «حظر الشبكات الخاصة»"
 
 msgid "Log packets handled by service rules?"
 msgstr "تسجيل الحزم التي تعالجها قواعد الخدمة؟"
@@ -8436,15 +8434,13 @@ msgid ""
 "If the plugin is not installed and enabled, mails cannot be scanned for "
 "malware."
 msgstr ""
-"لم يُعثر على المكوّن الإضافي ClamAV، يرجى تثبيته عبر %sSystem > Firmware > "
-"Plugins%s. إذا لم يكن المكوّن الإضافي مثبّتًا ومفعلًا فلا يمكن فحص الرسائل "
+"لم يُعثر على المكوّن الإضافي ClamAV، يرجى تثبيته عبر %sالنظام: البرنامج الثابت: المكونات الإضافية%s. إذا لم يكن المكوّن الإضافي مثبّتًا ومفعلًا فلا يمكن فحص الرسائل "
 "بحثًا عن البرمجيات الخبيثة."
 
 msgid ""
 "No ClamAV plugin found, please install via System > Firmware > Plugins."
 msgstr ""
-"لم يُعثر على المكوّن الإضافي ClamAV، يرجى تثبيته عبر System > Firmware > "
-"Plugins."
+"لم يُعثر على المكوّن الإضافي ClamAV، يرجى تثبيته عبر «النظام: البرنامج الثابت: المكونات الإضافية»."
 
 msgid "No Delay"
 msgstr "بدون تأخير"
@@ -8459,8 +8455,7 @@ msgid ""
 "No Redis plugin found, please install via System > Firmware > Plugins and "
 "enable the service."
 msgstr ""
-"لم يُعثر على المكوّن الإضافي Redis، يرجى تثبيته عبر System > Firmware > "
-"Plugins وتفعيل الخدمة."
+"لم يُعثر على المكوّن الإضافي Redis، يرجى تثبيته عبر «النظام: البرنامج الثابت: المكونات الإضافية» وتفعيل الخدمة."
 
 msgid "No Rspamd plugin found, please install and come back."
 msgstr "لم يُعثر على المكوّن الإضافي Rspamd، يرجى تثبيته ثم العودة."
@@ -8721,7 +8716,7 @@ msgid ""
 "to be hung after clicking \"Reset\". Simply refresh the page to continue."
 msgstr ""
 "ملاحظة: إذا أعدت تعيين جدول حالات جدار الحماية، فقد تبدو جلسة المتصفح متوقفة"
-" بعد النقر على \"Reset\". ما عليك سوى تحديث الصفحة للمتابعة."
+" بعد النقر على «إعادة تعيين». ما عليك سوى تحديث الصفحة للمتابعة."
 
 msgid "Note: Leave blank to disable dynamic DNS registration."
 msgstr "ملاحظة: اتركه فارغًا لتعطيل تسجيل DNS الديناميكي."
@@ -9413,7 +9408,7 @@ msgid "Please choose a Link Type."
 msgstr "يرجى اختيار نوع الرابط."
 
 msgid "Please click the \"Calculate\" to get a result."
-msgstr "يرجى النقر على \"Calculate\" للحصول على نتيجة."
+msgstr "يرجى النقر على «حساب» للحصول على نتيجة."
 
 #, php-format
 msgid ""
@@ -9558,7 +9553,7 @@ msgid ""
 "Please use \"Download & Update Rules\" to fetch your initial ruleset, "
 "automatic updating can be scheduled after the first download."
 msgstr ""
-"يرجى استخدام \"Download & Update Rules\" لجلب مجموعة القواعد الأولية، ويمكن "
+"يرجى استخدام «تنزيل القواعد وتحديثها» لجلب مجموعة القواعد الأولية، ويمكن "
 "جدولة التحديث التلقائي بعد التنزيل الأول."
 
 msgid ""
@@ -12623,7 +12618,7 @@ msgid ""
 "disable this check if needed under System: Settings: Administration."
 msgstr ""
 "قيمة HTTP_REFERER ‏\"%s\" لا تطابق الإعدادات المحددة مسبقًا. يمكنك تعطيل هذا"
-" الفحص عند الحاجة من System: Settings: Administration."
+" الفحص عند الحاجة من «النظام: الإعدادات: الإدارة»."
 
 #, php-format
 msgid "The IP address must lie in the %s subnet."
@@ -12684,7 +12679,7 @@ msgid ""
 "install it via %sSystem > Firmware > Plugins%s."
 msgstr ""
 "المكوّن الإضافي Redis مُعدّ للاستخدام لكنه غير مثبّت. يرجى تثبيته عبر "
-"%sSystem > Firmware > Plugins%s."
+"%sالنظام: البرنامج الثابت: المكونات الإضافية%s."
 
 msgid ""
 "The Redis service is not active, make sure to configure it via : %s Services"
@@ -12916,7 +12911,7 @@ msgid "The field '%s' must contain a valid port, ranging from 0 to 65535."
 msgstr "يجب أن يحتوي الحقل '%s' على منفذ صالح بين 0 و65535."
 
 msgid "The field 'Concurrent connections' must be numeric."
-msgstr "يجب أن يكون الحقل 'Concurrent connections' رقميًا."
+msgstr "يجب أن يكون الحقل «الاتصالات المتزامنة» رقميًا."
 
 msgid "The field 'DNS Domain search list' may contain max 10 entries"
 msgstr "يمكن أن يحتوي الحقل 'DNS Domain search list' على 10 إدخالات كحد أقصى"
@@ -12938,7 +12933,7 @@ msgstr "يجب أن يحتوي الحقل 'DNS Server #4' على عنوان IP �
 
 msgid ""
 "The field 'Local port' must contain a valid port, ranging from 0 to 65535."
-msgstr "يجب أن يحتوي الحقل 'Local port' على منفذ صالح بين 0 و65535."
+msgstr "يجب أن يحتوي الحقل «المنفذ المحلي» على منفذ صالح بين 0 و65535."
 
 msgid "The field 'NTP Server #1' must contain a valid IP address"
 msgstr "يجب أن يحتوي الحقل 'NTP Server #1' على عنوان IP صالح"
@@ -13370,7 +13365,7 @@ msgid "The subnet range cannot overlap with virtual IPv6 address %s."
 msgstr "لا يمكن أن يتداخل نطاق الشبكة الفرعية مع عنوان IPv6 الافتراضي %s."
 
 msgid "The supplied 'Password' and 'Confirm' field values must match."
-msgstr "يجب أن تتطابق قيمتا حقلي 'Password' و'Confirm'."
+msgstr "يجب أن تتطابق قيمتا حقلي «كلمة المرور» و«تأكيد»."
 
 msgid ""
 "The system does not check the validity of your entry against the selected "
@@ -14023,7 +14018,7 @@ msgstr ""
 " مرغوبًا في بعض الحالات التي تتصل فيها عدة شبكات فرعية بالواجهة نفسها."
 
 msgid "This option requires checking the \"Enable WPA box\"."
-msgstr "يتطلب هذا الخيار تحديد مربع \"Enable WPA\"."
+msgstr "يتطلب هذا الخيار تحديد مربع «تفعيل WPA»."
 
 msgid ""
 "This option specifies the MTU to use on this interface. The minimum legal "
@@ -21082,8 +21077,7 @@ msgid ""
 "connections and offers a self signed certificate. Adding that certificate "
 "here will allow for the encrypted connection to succeed."
 msgstr ""
-"اختر CA أو شهادة موقّعة ذاتيًا للثقة بها من \"System - Trust - "
-"Authorities\". مفيد إذا كانت وجهة الخادم الأعلى تقبل اتصالات TLS فقط وتقدّم "
+"اختر CA أو شهادة موقّعة ذاتيًا للثقة بها من «النظام: الثقة: المراجع المصدقة». مفيد إذا كانت وجهة الخادم الأعلى تقبل اتصالات TLS فقط وتقدّم "
 "شهادة موقّعة ذاتيًا. إضافة تلك الشهادة هنا ستسمح بنجاح الاتصال المشفّر."
 
 msgid "Choose a Firewall Alias for trusted proxies."
@@ -21265,8 +21259,7 @@ msgid ""
 "for each device, and unset them to block access. Though keep in mind that if"
 " no certificate is left in this field, Client Auth will be deactivated."
 msgstr ""
-"اختر عدة مراجع مصدقة أو شهادات موقّعة ذاتيًا من \"System - Trust - "
-"Authorities\". تُفعَّل مصادقة العميل بمجرد اختيار شهادة واحدة على الأقل. "
+"اختر عدة مراجع مصدقة أو شهادات موقّعة ذاتيًا من «النظام: الثقة: المراجع المصدقة». تُفعَّل مصادقة العميل بمجرد اختيار شهادة واحدة على الأقل. "
 "مهم: قوائم إبطال الشهادات لا تُقيَّم. إذا احتجت إلى تحكم دقيق، فوفّر شهادات "
 "موقّعة ذاتيًا منفردة لكل جهاز، وألغِ تعيينها لحظر الوصول. لكن تذكّر أنه إذا "
 "لم تبقَ أي شهادة في هذا الحقل، فستُعطَّل مصادقة العميل."
@@ -57967,7 +57960,7 @@ msgstr "سجل المثبّت"
 
 #: os-xgs-npu
 msgid "GitHub: the newest version whose checks passed. System: Firmware does not list this plugin, and nothing here reboots on its own."
-msgstr "GitHub: أحدث نسخة نجحت فحوصها. صفحة System: Firmware لا تعرض هذا المكوّن الإضافي، ولا شيء هنا يعيد التشغيل من تلقاء نفسه."
+msgstr "GitHub: أحدث نسخة نجحت فحوصها. صفحة «النظام: البرنامج الثابت» لا تعرض هذا المكوّن الإضافي، ولا شيء هنا يعيد التشغيل من تلقاء نفسه."
 
 #: os-xgs-npu
 msgid "Last update"
@@ -58007,7 +58000,7 @@ msgstr "عروض رفضها المحرك"
 
 #: os-xgs-npu
 msgid "in Interfaces: Assignments"
-msgstr "في Interfaces: Assignments"
+msgstr "في «الواجهات: التعيينات»"
 
 #: os-xgs-npu
 msgid "to the project on GitHub"
@@ -58443,7 +58436,7 @@ msgstr "النسخة المثبَّتة ليست على GitHub - بناء من �
 
 #: os-xgs-npu
 msgid "GitHub: the newest release. A release is made when a fix is ready, or when improvements have been gathered - not for every change. System: Firmware does not list this plugin, and nothing here reboots on its own."
-msgstr "GitHub: أحدث إصدار. يصدر الإصدار عند جاهزية إصلاح، أو عند تجمّع التحسينات - لا مع كل تغيير. صفحة النظام: البرامج الثابتة لا تعرض هذا المكوّن الإضافي، ولا شيء هنا يعيد التشغيل من تلقاء نفسه."
+msgstr "GitHub: أحدث إصدار. يصدر الإصدار عند جاهزية إصلاح، أو عند تجمّع التحسينات - لا مع كل تغيير. صفحة «النظام: البرنامج الثابت» لا تعرض هذا المكوّن الإضافي، ولا شيء هنا يعيد التشغيل من تلقاء نفسه."
 
 #: os-xgs-npu
 msgid "Release"
