@@ -58334,8 +58334,12 @@ msgid "Not answered"
 msgstr "بلا إجابة"
 
 #: os-xgs-npu
-msgid "Sent to the relay exactly as it stands here. The relay adds it as one comment on the Owner survey issue of os-xgs-npu, with a line before it that names the appliance and its model, and, when a GitHub name is given, a line after it that mentions that name, and takes out the link-local IPv6 addresses the appliance leaves in, as it does for every report. The contact address goes to the relay only."
-msgstr "يُرسل إلى الوسيط كما هو هنا بالضبط. ويضيفه الوسيط تعليقًا واحدًا على الـIssue «Owner survey» في os-xgs-npu، يسبقه سطر يسمّي الجهاز وطرازه، ويليه، إن أُعطي اسم على GitHub، سطر يشير إلى ذلك الاسم، ويحذف منه عناوين IPv6 للارتباط المحلي التي يتركها الجهاز، كما يفعل مع كل تقرير. عنوان التواصل يذهب إلى الوسيط وحده."
+msgid "Sent to the relay exactly as it stands here. The relay adds it as one comment on the Owner survey issue of os-xgs-npu, with a line before it that names the appliance and its model, and, when a GitHub name is given, a line after it that mentions that name, and takes out the link-local IPv6 addresses the appliance leaves in, as it does for every report."
+msgstr "يُرسل إلى الوسيط كما هو هنا بالضبط. ويضيفه الوسيط تعليقًا واحدًا على الـIssue «Owner survey» في os-xgs-npu، يسبقه سطر يسمّي الجهاز وطرازه، ويليه، إن أُعطي اسم على GitHub، سطر يشير إلى ذلك الاسم، ويحذف منه عناوين IPv6 للارتباط المحلي التي يتركها الجهاز، كما يفعل مع كل تقرير."
+
+#: os-xgs-npu
+msgid "The e-mail address written in the survey goes to the relay only, never into the comment."
+msgstr "عنوان البريد الإلكتروني المكتوب في الاستبيان يذهب إلى الوسيط وحده، ولا يُكتب في التعليق أبدًا."
 
 #: os-xgs-npu
 msgid "GitHub name to mention"
@@ -58390,6 +58394,14 @@ msgid "GitHub then tells you of a reply. Left empty, the answer names nobody."
 msgstr "فيُعلمك GitHub عندئذٍ بأي رد. وإن تُرك فارغًا، فلا تسمّي الإجابة أحدًا."
 
 #: os-xgs-npu
+msgid "Your e-mail address, for a reply from the project (optional)"
+msgstr "عنوان بريدك الإلكتروني، ليردّ عليك المشروع (اختياري)"
+
+#: os-xgs-npu
+msgid "It goes to the relay only, never into the comment, which anybody can read. The contact address saved for problem reports is not sent with an answer: left empty, the answer carries none."
+msgstr "يذهب إلى الوسيط وحده، ولا يُكتب أبدًا في التعليق الذي يستطيع أي أحد قراءته. ولا يُرسل عنوان التواصل المحفوظ لتقارير المشاكل مع الإجابة: فإن تُرك هذا الحقل فارغًا، فلا تحمل الإجابة أي عنوان."
+
+#: os-xgs-npu
 msgid "Want to contribute? Small tasks that need no appliance are listed here:"
 msgstr "هل تريد أن تساهم؟ مهام صغيرة لا تحتاج إلى جهاز مدرجة هنا:"
 
@@ -58416,6 +58428,10 @@ msgstr "حُذف اسم GitHub: ليس اسمًا يسمح به GitHub."
 #: os-xgs-npu
 msgid "The GitHub name is left out: it is one of this appliance's own names, which no report sends."
 msgstr "حُذف اسم GitHub: إنه أحد أسماء هذا الجهاز نفسه، التي لا يرسلها أي تقرير."
+
+#: os-xgs-npu
+msgid "The e-mail address is left out: it is not a valid address."
+msgstr "حُذف عنوان البريد الإلكتروني: ليس عنوانًا صالحًا."
 
 #: os-xgs-npu
 msgid "What would be sent changed since the preview: preview it again."
@@ -73491,6 +73507,10 @@ msgstr "سرّ RADIUS"
 #: os-openwisp
 msgid "RADIUS: %s access points are clients of Services: FreeRADIUS."
 msgstr "RADIUS: %s من نقاط الوصول عملاء في «الخدمات: FreeRADIUS»."
+
+#: os-openwisp
+msgid "RADIUS: %s access points stay clients of Services: FreeRADIUS, which the self-check leaves as it is until a later check passes; they are taken out within the hour after that."
+msgstr "RADIUS: يبقى %s من نقاط الوصول عملاء في «الخدمات: FreeRADIUS»، ويترك الفحص الذاتي FreeRADIUS كما هو حتى ينجح فحص لاحق؛ وتُزال خلال الساعة التي تلي ذلك."
 
 #: os-openwisp
 msgid "RADIUS: the access points are made clients of Services: FreeRADIUS after the first read."
