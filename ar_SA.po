@@ -73172,6 +73172,10 @@ msgid "Test saves Server, API token and Timeout, then tries them; while OpenWISP
 msgstr "يحفظ «اختبار» «الخادم» و«رمز API» و«المهلة»، ثم يجرّبها؛ وما دام OpenWISP مفعّلًا، تُقرأ من الدقيقة التالية. أما «تفعيل» و«عملاء RADIUS» فيجعلهما «تطبيق» ساريين."
 
 #: os-openwisp
+msgid "The check looks again within the hour; each look, and what it found, is in the system log under os-openwisp."
+msgstr "يُعاد الفحص خلال الساعة؛ ويُكتب كل فحص وما وجده في سجل النظام تحت os-openwisp."
+
+#: os-openwisp
 msgid "The server's last answer would take out %s of them, more than half: none is taken out until Apply."
 msgstr "ستُزيل آخر إجابة للخادم %s منهم، أي أكثر من النصف: فلا يُزال أي منهم حتى «تطبيق»."
 
