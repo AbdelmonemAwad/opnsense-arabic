@@ -58030,6 +58030,10 @@ msgid "A title and a description are needed."
 msgstr "يلزم عنوان ووصف."
 
 #: os-xgs-npu
+msgid "Preview the answer before sending it."
+msgstr "عاين الإجابة قبل إرسالها."
+
+#: os-xgs-npu
 msgid "Sending"
 msgstr "الإرسال"
 
@@ -58138,6 +58142,10 @@ msgid "written by hand"
 msgstr "مكتوب يدويًا"
 
 #: os-xgs-npu
+msgid "owner survey"
+msgstr "استبيان المالكين"
+
+#: os-xgs-npu
 msgid "seen again"
 msgstr "تكرر"
 
@@ -58224,6 +58232,206 @@ msgstr "البصمة"
 #: os-xgs-npu
 msgid "Look now"
 msgstr "ابحث الآن"
+
+#: os-xgs-npu
+msgid "At home"
+msgstr "في المنزل"
+
+#: os-xgs-npu
+msgid "A small office or business"
+msgstr "مكتب صغير أو عمل تجاري"
+
+#: os-xgs-npu
+msgid "A lab, for learning or testing"
+msgstr "مختبر، للتعلّم أو التجربة"
+
+#: os-xgs-npu
+msgid "A larger network"
+msgstr "شبكة أكبر"
+
+#: os-xgs-npu
+msgid "Somewhere else"
+msgstr "مكان آخر"
+
+#: os-xgs-npu
+msgid "Less than a week"
+msgstr "أقل من أسبوع"
+
+#: os-xgs-npu
+msgid "A week to a month"
+msgstr "من أسبوع إلى شهر"
+
+#: os-xgs-npu
+msgid "One to six months"
+msgstr "من شهر إلى ستة أشهر"
+
+#: os-xgs-npu
+msgid "More than six months"
+msgstr "أكثر من ستة أشهر"
+
+#: os-xgs-npu
+msgid "Front panel and display"
+msgstr "اللوحة الأمامية والشاشة"
+
+#: os-xgs-npu
+msgid "Offload to the coprocessor"
+msgstr "التفريغ إلى المعالج المساعد"
+
+#: os-xgs-npu
+msgid "IPsec in the coprocessor"
+msgstr "IPsec في المعالج المساعد"
+
+#: os-xgs-npu
+msgid "Works"
+msgstr "يعمل"
+
+#: os-xgs-npu
+msgid "Does not work"
+msgstr "لا يعمل"
+
+#: os-xgs-npu
+msgid "Not tried"
+msgstr "لم يُجرَّب"
+
+#: os-xgs-npu
+msgid "Not on this model"
+msgstr "غير موجود في هذا الطراز"
+
+#: os-xgs-npu
+msgid "Support for more models"
+msgstr "دعم طرازات أكثر"
+
+#: os-xgs-npu
+msgid "Every expansion module"
+msgstr "كل بطاقات التوسعة"
+
+#: os-xgs-npu
+msgid "Inspection (IDS/IPS) at full speed"
+msgstr "الفحص (IDS/IPS) بالسرعة الكاملة"
+
+#: os-xgs-npu
+msgid "High availability (CARP, pfsync)"
+msgstr "التوفر العالي (CARP وpfsync)"
+
+#: os-xgs-npu
+msgid "A pfSense version"
+msgstr "نسخة لـpfSense"
+
+#: os-xgs-npu
+msgid "Clearer documentation"
+msgstr "توثيق أوضح"
+
+#: os-xgs-npu
+msgid "More languages"
+msgstr "لغات أكثر"
+
+#: os-xgs-npu
+msgid "Something else"
+msgstr "شيء آخر"
+
+#: os-xgs-npu
+msgid "Not answered"
+msgstr "بلا إجابة"
+
+#: os-xgs-npu
+msgid "Sent to the relay exactly as it stands here. The relay adds it as one comment on the Owner survey issue of os-xgs-npu, with a line before it that names the appliance and its model, and, when a GitHub name is given, a line after it that mentions that name. The contact address goes to the relay only."
+msgstr "يُرسل إلى الوسيط كما هو هنا بالضبط. ويضيفه الوسيط تعليقًا واحدًا على الـIssue «Owner survey» في os-xgs-npu، يسبقه سطر يسمّي الجهاز وطرازه، ويليه، إن أُعطي اسم على GitHub، سطر يشير إلى ذلك الاسم. عنوان التواصل يذهب إلى الوسيط وحده."
+
+#: os-xgs-npu
+msgid "GitHub name to mention"
+msgstr "اسم GitHub للإشارة إليه"
+
+#: os-xgs-npu
+msgid "What else?"
+msgstr "ماذا أيضًا؟"
+
+#: os-xgs-npu
+msgid "Optional: tell the project how this appliance does and what you would like next. Any question may be left empty."
+msgstr "اختياري: أخبر المشروع كيف يعمل هذا الجهاز، وما تودّ أن تراه بعد ذلك. يمكن ترك أي سؤال فارغًا."
+
+#: os-xgs-npu
+msgid "Say what this appliance is: its model, board, coprocessor software and releases, as every report does"
+msgstr "اذكر ما هذا الجهاز: طرازه ولوحته وبرمجيات المعالج المساعد والإصدارات، كما يفعل كل تقرير"
+
+#: os-xgs-npu
+msgid "Where does this firewall run?"
+msgstr "أين يعمل جدار الحماية هذا؟"
+
+#: os-xgs-npu
+msgid "How long has it run os-xgs-npu?"
+msgstr "منذ متى يشغّل os-xgs-npu؟"
+
+#: os-xgs-npu
+msgid "What works, and what does not?"
+msgstr "ما الذي يعمل، وما الذي لا يعمل؟"
+
+#: os-xgs-npu
+msgid "What would you like next?"
+msgstr "ما الذي تودّ أن تراه بعد ذلك؟"
+
+#: os-xgs-npu
+msgid "Anything else you want to tell the project"
+msgstr "أي شيء آخر تريد أن تقوله للمشروع"
+
+#: os-xgs-npu
+msgid "I can test new releases on this appliance"
+msgstr "أستطيع تجربة الإصدارات الجديدة على هذا الجهاز"
+
+#: os-xgs-npu
+msgid "Your GitHub name, to be mentioned under your answer (optional)"
+msgstr "اسمك على GitHub، ليُشار إليه تحت إجابتك (اختياري)"
+
+#: os-xgs-npu
+msgid "GitHub then tells you of a reply. Left empty, the answer names nobody."
+msgstr "فيُعلمك GitHub عندئذٍ بأي رد. وإن تُرك فارغًا، فلا تسمّي الإجابة أحدًا."
+
+#: os-xgs-npu
+msgid "Want to contribute? Small tasks that need no appliance are listed here:"
+msgstr "هل تريد أن تساهم؟ مهام صغيرة لا تحتاج إلى جهاز مدرجة هنا:"
+
+#: os-xgs-npu
+msgid "Small tasks for contributors"
+msgstr "مهام صغيرة للمساهمين"
+
+#: os-xgs-npu
+msgid "Addresses, MACs, serial numbers and names are taken out of it, as out of every report. Preview shows exactly what is sent, and nothing leaves this appliance before you press Send there. It goes through the relay as one comment on the Owner survey issue of the project: no GitHub account is needed."
+msgstr "تُحذف منه العناوين وعناوين MAC والأرقام التسلسلية والأسماء، كما تُحذف من كل تقرير. تعرض «معاينة» ما يُرسل بالضبط، ولا يخرج شيء من هذا الجهاز قبل أن تضغط «إرسال» هناك. ويذهب عبر الوسيط تعليقًا واحدًا على الـIssue «Owner survey» في المشروع: لا يلزم حساب على GitHub."
+
+#: os-xgs-npu
+msgid "Owner survey"
+msgstr "استبيان المالكين"
+
+#: os-xgs-npu
+msgid "This answer was sent already."
+msgstr "أُرسلت هذه الإجابة من قبل."
+
+#: os-xgs-npu
+msgid "The GitHub name is left out: it is not a name GitHub allows."
+msgstr "حُذف اسم GitHub: ليس اسمًا يسمح به GitHub."
+
+#: os-xgs-npu
+msgid "The GitHub name is left out: it is one of this appliance's own names, which no report sends."
+msgstr "حُذف اسم GitHub: إنه أحد أسماء هذا الجهاز نفسه، التي لا يرسلها أي تقرير."
+
+#: os-xgs-npu
+msgid "What would be sent changed since the preview: preview it again."
+msgstr "تغيّر ما سيُرسل منذ المعاينة: عاينه مرة أخرى."
+
+#: os-xgs-npu
+msgid "Thank you: your answer is on the Owner survey issue."
+msgstr "شكرًا لك: إجابتك على الـIssue «Owner survey»."
+
+#: os-xgs-npu
+msgid "The answer was not sent:"
+msgstr "لم تُرسل الإجابة:"
+
+#: os-xgs-npu
+msgid "It is kept in the list below, to send again from there."
+msgstr "وهي محفوظة في القائمة أدناه، لإرسالها مرة أخرى من هناك."
+
+#: os-xgs-npu
+msgid "Take the survey"
+msgstr "شارك في الاستبيان"
 
 #: os-xgs-npu
 msgid "Nothing to list: the installed version is the newest, or no check has run."
