@@ -58849,6 +58849,10 @@ msgstr "زر الطاقة"
 msgid "a reboot"
 msgstr "إعادة تشغيل عادية"
 
+#: os-watchdog
+msgid "a restart without an orderly shutdown"
+msgstr "إعادة تشغيل دون إيقاف منظّم"
+
 #: os-xgs-npu
 msgid "a sleep state"
 msgstr "حالة سكون"
@@ -64279,8 +64283,16 @@ msgid "not available"
 msgstr "غير متاح"
 
 #: os-watchdog
+msgid "cause not readable on this CPU"
+msgstr "السبب غير مقروء على هذا المعالج"
+
+#: os-watchdog
 msgid "Not available on this host."
 msgstr "غير متاح على هذا المضيف."
+
+#: os-watchdog
+msgid "The cause is not readable on this CPU: this plugin reads the record of the chipset only on AMD processors of family 17h or later."
+msgstr "السبب غير مقروء على هذا المعالج: لا يقرأ هذا المكوّن الإضافي سجل الشريحة إلا على معالجات AMD من العائلة 17h وما بعدها."
 
 #: os-watchdog
 msgid "os-xgs-npu arms the watchdog of this host, by its own setting in XGS: Settings. While its watchdog script is installed this plugin leaves the timer to it and only shows it; the settings below take over once that script is removed."
