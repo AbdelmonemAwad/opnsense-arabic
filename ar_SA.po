@@ -64071,6 +64071,26 @@ msgid "raised"
 msgstr "مرفوع"
 
 #: os-xgs-npu
+msgid "Status light"
+msgstr "ضوء الحالة"
+
+#: os-xgs-npu
+msgid "lit green"
+msgstr "مضاء بالأخضر"
+
+#: os-xgs-npu
+msgid "blinking green"
+msgstr "يومض بالأخضر"
+
+#: os-xgs-npu
+msgid "lit red"
+msgstr "مضاء بالأحمر"
+
+#: os-xgs-npu
+msgid "blinking red"
+msgstr "يومض بالأحمر"
+
+#: os-xgs-npu
 msgid "U-Boot built"
 msgstr "تاريخ بناء U-Boot"
 
