@@ -57602,6 +57602,298 @@ msgid "Flows"
 msgstr "التدفقات"
 
 #: os-xgs-npu
+msgid "packets left to the kernel cipher: their association is not in the engine"
+msgstr "حزم تُركت لخوارزمية التشفير في النواة: ارتباطها ليس في المحرّك"
+
+#: os-xgs-npu
+msgid "IPv4 packets of this host too big for the tunnel with DF set, fragmented all the same"
+msgstr "حزم IPv4 من هذا المضيف أكبر مما يتسع له النفق مع تعيين DF، جُزّئت رغم ذلك"
+
+#: os-xgs-npu
+msgid "IPv6 packets of this host too big for the tunnel, dropped"
+msgstr "حزم IPv6 من هذا المضيف أكبر مما يتسع له النفق، أُسقطت"
+
+#: os-xgs-npu
+msgid "packets dropped: no next hop yet for the far end of the tunnel"
+msgstr "حزم أُسقطت: لا قفزة تالية بعد للطرف الآخر من النفق"
+
+#: os-xgs-npu
+msgid "packets too big for the tunnel with DF set: answered with ICMP and dropped"
+msgstr "حزم أكبر مما يتسع له النفق مع تعيين DF: رُدّ عليها بـICMP وأُسقطت"
+
+#: os-xgs-npu
+msgid "packets too big for the tunnel without DF: fragmented before encryption"
+msgstr "حزم أكبر مما يتسع له النفق دون DF: جُزّئت قبل التشفير"
+
+#: os-xgs-npu
+msgid "setting: 1 accepts the associations the kernel offers, 0 declines them all"
+msgstr "إعداد: 1 يقبل الارتباطات التي تعرضها النواة، و0 يرفضها كلها"
+
+#: os-xgs-npu
+msgid "setting: what of a tunnelled connection the coprocessor forwards: 0 none, 1 outbound, 2 both"
+msgstr "إعداد: ما يمرّره المعالج المساعد من اتصال عبر نفق: 0 لا شيء، 1 الصادر، 2 الاتجاهان"
+
+#: os-xgs-npu
+msgid "setting: 1 takes inbound associations with extended sequence numbers, 0 does not"
+msgstr "إعداد: 1 يأخذ الارتباطات الواردة بأرقام تسلسل ممتدة، و0 لا يأخذها"
+
+#: os-xgs-npu
+msgid "setting: 1 puts decrypt associations in the engine"
+msgstr "إعداد: 1 يضع ارتباطات فك التشفير في المحرّك"
+
+#: os-xgs-npu
+msgid "setting: 1 puts encrypt associations in the engine"
+msgstr "إعداد: 1 يضع ارتباطات التشفير في المحرّك"
+
+#: os-xgs-npu
+msgid "setting, a test aid: each offer handed to the engine and taken straight back"
+msgstr "إعداد، وسيلة اختبار: يُسلَّم كل عرض إلى المحرّك ثم يُسحب منه فورًا"
+
+#: os-xgs-npu
+msgid "1 once an association runs through the driver: it stays loaded until a restart"
+msgstr "1 بعد أن يجري ارتباط عبر المشغّل: يبقى محمّلًا حتى إعادة التشغيل"
+
+#: os-xgs-npu
+msgid "the association word of the last decrypted frame"
+msgstr "كلمة الارتباط في آخر إطار مفكوك"
+
+#: os-xgs-npu
+msgid "associations the engine took"
+msgstr "ارتباطات أخذها المحرّك"
+
+#: os-xgs-npu
+msgid "associations declined by the port that owns one of their ends"
+msgstr "ارتباطات رفضها المنفذ الذي يملك أحد طرفيها"
+
+#: os-xgs-npu
+msgid "offers made to a port that owns neither end: not refusals"
+msgstr "عروض قُدّمت إلى منفذ لا يملك أيًّا من الطرفين: ليست رفضًا"
+
+#: os-xgs-npu
+msgid "associations taken out again"
+msgstr "ارتباطات أُخرجت من جديد"
+
+#: os-xgs-npu
+msgid "installs the engine answered with an error"
+msgstr "عمليات تثبيت ردّ عليها المحرّك بخطأ"
+
+#: os-xgs-npu
+msgid "offers declined for want of a free place in the engine"
+msgstr "عروض رُفضت لعدم وجود مكان شاغر في المحرّك"
+
+#: os-xgs-npu
+msgid "outbound installs given up: the kernel let the association go meanwhile"
+msgstr "عمليات تثبيت صادرة أُلغيت: تخلّت النواة عن الارتباط في أثناء ذلك"
+
+#: os-xgs-npu
+msgid "outbound installs whose sequence numbers overlapped those of the kernel: should read 0"
+msgstr "عمليات تثبيت صادرة تداخلت أرقام تسلسلها مع أرقام النواة: ينبغي أن يكون 0"
+
+#: os-xgs-npu
+msgid "microseconds the last outbound association took to install"
+msgstr "ما استغرقه تثبيت آخر ارتباط صادر، بالميكروثانية"
+
+#: os-xgs-npu
+msgid "microseconds of the last outbound install spent waiting for packets inside the kernel cipher"
+msgstr "ما قضاه آخر تثبيت صادر في انتظار الحزم التي داخل خوارزمية التشفير في النواة، بالميكروثانية"
+
+#: os-xgs-npu
+msgid "associations the kernel offered to a front port that owns an end"
+msgstr "ارتباطات عرضتها النواة على منفذ أمامي يملك أحد طرفيها"
+
+#: os-xgs-npu
+msgid "offers of inbound associations"
+msgstr "عروض ارتباطات واردة"
+
+#: os-xgs-npu
+msgid "offers of outbound associations"
+msgstr "عروض ارتباطات صادرة"
+
+#: os-xgs-npu
+msgid "decrypt associations installed in the engine"
+msgstr "ارتباطات فك تشفير مثبّتة في المحرّك"
+
+#: os-xgs-npu
+msgid "encrypt associations installed in the engine"
+msgstr "ارتباطات تشفير مثبّتة في المحرّك"
+
+#: os-xgs-npu
+msgid "decrypt associations the engine refused, or with no free place"
+msgstr "ارتباطات فك تشفير رفضها المحرّك، أو لم يكن لها مكان شاغر"
+
+#: os-xgs-npu
+msgid "encrypt associations declined"
+msgstr "ارتباطات تشفير رُفضت"
+
+#: os-xgs-npu
+msgid "decrypt associations the kernel removed later"
+msgstr "ارتباطات فك تشفير أزالتها النواة لاحقًا"
+
+#: os-xgs-npu
+msgid "encrypt associations the kernel removed later"
+msgstr "ارتباطات تشفير أزالتها النواة لاحقًا"
+
+#: os-xgs-npu
+msgid "inbound associations with extended sequence numbers left to the kernel"
+msgstr "ارتباطات واردة بأرقام تسلسل ممتدة تُركت للنواة"
+
+#: os-xgs-npu
+msgid "inbound associations with extended sequence numbers in the engine"
+msgstr "ارتباطات واردة بأرقام تسلسل ممتدة في المحرّك"
+
+#: os-xgs-npu
+msgid "outbound associations with extended sequence numbers in the engine"
+msgstr "ارتباطات صادرة بأرقام تسلسل ممتدة في المحرّك"
+
+#: os-xgs-npu
+msgid "decrypt associations left to the kernel: a replay window the engine does not take"
+msgstr "ارتباطات فك تشفير تُركت للنواة: نافذة منع إعادة لا يأخذها المحرّك"
+
+#: os-xgs-npu
+msgid "test offers the engine accepted"
+msgstr "عروض اختبار قبلها المحرّك"
+
+#: os-xgs-npu
+msgid "test offers the engine refused"
+msgstr "عروض اختبار رفضها المحرّك"
+
+#: os-xgs-npu
+msgid "times what tunnel flows encrypted was added to the lifetime of an association"
+msgstr "مرات أُضيف فيها ما شفّرته تدفقات الأنفاق إلى عمر ارتباط"
+
+#: os-xgs-npu
+msgid "times the engine was asked for the counts of an association: stays 0"
+msgstr "مرات سُئل فيها المحرّك عن أعداد ارتباط: يبقى 0"
+
+#: os-xgs-npu
+msgid "times the counts of an association were handed to the kernel"
+msgstr "مرات سُلّمت فيها أعداد ارتباط إلى النواة"
+
+#: os-xgs-npu
+msgid "engine counts taken as a new start rather than told to the kernel: stays 0"
+msgstr "أعداد من المحرّك عُدّت بدايةً جديدة بدلًا من أن تُبلَّغ بها النواة: يبقى 0"
+
+#: os-xgs-npu
+msgid "frames the engine decrypted, delivered to IP"
+msgstr "إطارات فكّ المحرّك تشفيرها، سُلّمت إلى IP"
+
+#: os-xgs-npu
+msgid "decrypted frames carrying IPv6 inside"
+msgstr "إطارات مفكوكة تحمل IPv6 في داخلها"
+
+#: os-xgs-npu
+msgid "frames that did not parse as ESP"
+msgstr "إطارات تعذّر تحليلها على أنها ESP"
+
+#: os-xgs-npu
+msgid "decrypted packets the enc0 rules refused"
+msgstr "حزم مفكوكة رفضتها قواعد enc0"
+
+#: os-xgs-npu
+msgid "decrypted frames dropped: enc0 does not exist"
+msgstr "إطارات مفكوكة أُسقطت: enc0 غير موجود"
+
+#: os-xgs-npu
+msgid "decrypted frames whose association the kernel no longer has"
+msgstr "إطارات مفكوكة لم يعد ارتباطها لدى النواة"
+
+#: os-xgs-npu
+msgid "decrypted frames that name no association of the driver"
+msgstr "إطارات مفكوكة لا تسمّي أيًّا من ارتباطات المشغّل"
+
+#: os-xgs-npu
+msgid "decrypted packets the network stack would not queue"
+msgstr "حزم مفكوكة لم يقبل مكدّس الشبكة إدخالها في الطابور"
+
+#: os-xgs-npu
+msgid "ESP frames handed to the engine to encrypt"
+msgstr "إطارات ESP سُلّمت إلى المحرّك ليشفّرها"
+
+#: os-xgs-npu
+msgid "forwarded packets handed to the engine to encrypt"
+msgstr "حزم ممرَّرة سُلّمت إلى المحرّك ليشفّرها"
+
+#: os-xgs-npu
+msgid "packets of this host handed to the engine to encrypt"
+msgstr "حزم من هذا المضيف سُلّمت إلى المحرّك ليشفّرها"
+
+#: os-xgs-npu
+msgid "packets handed to the engine in place of the kernel cipher"
+msgstr "حزم سُلّمت إلى المحرّك بدلًا من خوارزمية التشفير في النواة"
+
+#: os-xgs-npu
+msgid "frames the kernel marked as needing no IPsec, sent as they were"
+msgstr "إطارات علّمتها النواة بأنها لا تحتاج إلى IPsec، أُرسلت كما هي"
+
+#: os-xgs-npu
+msgid "frames for an association this port does not hold: dropped, never sent in the clear"
+msgstr "إطارات لارتباط لا يحمله هذا المنفذ: أُسقطت، ولم تُرسل دون تشفير قط"
+
+#: os-xgs-npu
+msgid "frames written with the NAT-T UDP header"
+msgstr "إطارات كُتبت بترويسة UDP الخاصة بـNAT-T"
+
+#: os-xgs-npu
+msgid "frames too big for the port once encrypted, dropped"
+msgstr "إطارات أكبر مما يتسع له المنفذ بعد تشفيرها، أُسقطت"
+
+#: os-xgs-npu
+msgid "packets dropped: not ready, a bundle, a short packet, or IPv6 inside"
+msgstr "حزم أُسقطت: عدم الجاهزية، أو مجموعة ارتباطات، أو حزمة قصيرة، أو IPv6 في داخلها"
+
+#: os-xgs-npu
+msgid "packets dropped: no buffer for the encrypted frame"
+msgstr "حزم أُسقطت: لا مخزن للإطار المشفّر"
+
+#: os-xgs-npu
+msgid "packets dropped, not encrypted: the association leaving, a bundle, IPv6 inside, no memory"
+msgstr "حزم أُسقطت ولم تُشفَّر: مغادرة الارتباط، أو مجموعة ارتباطات، أو IPv6 في داخلها، أو نفاد الذاكرة"
+
+#: os-xgs-npu
+msgid "connections a policy covers put in the flow table with their association"
+msgstr "اتصالات تشملها سياسة وُضعت في جدول التدفقات مع ارتباطها"
+
+#: os-xgs-npu
+msgid "connections a policy covers that were not accelerated, for any reason"
+msgstr "اتصالات تشملها سياسة ولم تُسرَّع، لأي سبب"
+
+#: os-xgs-npu
+msgid "connections not accelerated: the association the kernel would use is not in the engine"
+msgstr "اتصالات لم تُسرَّع: الارتباط الذي ستستعمله النواة ليس في المحرّك"
+
+#: os-xgs-npu
+msgid "connections not accelerated: not one ESP tunnel over IPv4 with matching ends"
+msgstr "اتصالات لم تُسرَّع: ليس نفق ESP واحدًا عبر IPv4 بطرفين مطابقين"
+
+#: os-xgs-npu
+msgid "connections not accelerated: a frame came in the clear where the policy wants it decrypted"
+msgstr "اتصالات لم تُسرَّع: وصل إطار غير مشفّر حيث تطلب السياسة فكّ تشفيره"
+
+#: os-xgs-npu
+msgid "polls on which a tunnelled connection waited for its other direction"
+msgstr "استطلاعات انتظر فيها اتصال عبر نفق اتجاهه الآخر"
+
+#: os-xgs-npu
+msgid "polls on which a connection was held back, only its encrypting direction in hardware"
+msgstr "استطلاعات أُرجئ فيها اتصال ليس في العتاد منه إلا اتجاه التشفير"
+
+#: os-xgs-npu
+msgid "directions moved to the successor of an association being removed"
+msgstr "اتجاهات نُقلت إلى الارتباط الذي يخلف ارتباطًا تجري إزالته"
+
+#: os-xgs-npu
+msgid "tunnelled connections taken out: their association went with no successor"
+msgstr "اتصالات عبر نفق أُخرجت: ذهب ارتباطها دون ارتباط يخلفه"
+
+#: os-xgs-npu
+msgid "tunnelled connections taken out because the kernel policies changed"
+msgstr "اتصالات عبر نفق أُخرجت لأن سياسات النواة تغيّرت"
+
+#: os-xgs-npu
+msgid "tunnelled connections the once-a-second audit took out"
+msgstr "اتصالات عبر نفق أخرجها التدقيق الذي يجري كل ثانية"
+
+#: os-xgs-npu
 msgid "IPsec in the engine"
 msgstr "IPsec في المحرك"
 
@@ -65075,6 +65367,14 @@ msgstr "على منفذ يقرؤه كشف التسلل في وضع IPS"
 #: os-xgs-npu
 msgid "Inspected, on a port the Intrusion Detection reads in IPS mode"
 msgstr "مفحوص، على منفذ يقرؤه كشف التسلل في وضع IPS"
+
+#: os-xgs-npu
+msgid "On a port in netmap mode: the Intrusion Detection in IPS mode, or Zenarmor"
+msgstr "على منفذ في وضع netmap: كشف التسلل في وضع IPS، أو Zenarmor"
+
+#: os-xgs-npu
+msgid "Inspected, on a port in netmap mode: the Intrusion Detection in IPS mode, or Zenarmor"
+msgstr "مفحوص، على منفذ في وضع netmap: كشف التسلل في وضع IPS، أو Zenarmor"
 
 #: os-xgs-npu
 msgid "IPv6 that pf translates"
@@ -72738,6 +73038,10 @@ msgstr "«عملاء RADIUS» مفعّل دون سرّ: «الإعدادات»،
 #: os-openwisp
 msgid "RADIUS clients is on, but os-freeradius is not installed, so no access point is made a client: it is in System: Firmware: Plugins."
 msgstr "«عملاء RADIUS» مفعّل، لكن os-freeradius غير مثبّت، فلا تُجعل أي نقطة وصول عميلًا: تجده في «النظام: البرنامج الثابت: المكونات الإضافية»."
+
+#: os-openwisp
+msgid "RADIUS clients is on, but the self-check switched it off until a later check passes: os-freeradius is installed, and FreeRADIUS is left as it is - no client added, changed or taken out. What the check found:"
+msgstr "«عملاء RADIUS» مفعّل، لكن الفحص الذاتي أطفأه حتى ينجح فحص لاحق: os-freeradius مثبّت، ويُترك FreeRADIUS كما هو - لا يُضاف عميل ولا يُغيَّر ولا يُزال. ما وجده الفحص:"
 
 #: os-openwisp
 msgid "RADIUS secret"
