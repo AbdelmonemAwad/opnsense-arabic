@@ -57602,6 +57602,298 @@ msgid "Flows"
 msgstr "التدفقات"
 
 #: os-xgs-npu
+msgid "packets left to the kernel cipher: their association is not in the engine"
+msgstr "حزم تُركت لخوارزمية التشفير في النواة: ارتباطها ليس في المحرّك"
+
+#: os-xgs-npu
+msgid "IPv4 packets of this host too big for the tunnel with DF set, fragmented all the same"
+msgstr "حزم IPv4 من هذا المضيف أكبر مما يتسع له النفق مع تعيين DF، جُزّئت رغم ذلك"
+
+#: os-xgs-npu
+msgid "IPv6 packets of this host too big for the tunnel, dropped"
+msgstr "حزم IPv6 من هذا المضيف أكبر مما يتسع له النفق، أُسقطت"
+
+#: os-xgs-npu
+msgid "packets dropped: no next hop yet for the far end of the tunnel"
+msgstr "حزم أُسقطت: لا قفزة تالية بعد للطرف الآخر من النفق"
+
+#: os-xgs-npu
+msgid "packets too big for the tunnel with DF set: answered with ICMP and dropped"
+msgstr "حزم أكبر مما يتسع له النفق مع تعيين DF: رُدّ عليها بـICMP وأُسقطت"
+
+#: os-xgs-npu
+msgid "packets too big for the tunnel without DF: fragmented before encryption"
+msgstr "حزم أكبر مما يتسع له النفق دون DF: جُزّئت قبل التشفير"
+
+#: os-xgs-npu
+msgid "setting: 1 accepts the associations the kernel offers, 0 declines them all"
+msgstr "إعداد: 1 يقبل الارتباطات التي تعرضها النواة، و0 يرفضها كلها"
+
+#: os-xgs-npu
+msgid "setting: what of a tunnelled connection the coprocessor forwards: 0 none, 1 outbound, 2 both"
+msgstr "إعداد: ما يمرّره المعالج المساعد من اتصال عبر نفق: 0 لا شيء، 1 الصادر، 2 الاتجاهان"
+
+#: os-xgs-npu
+msgid "setting: 1 takes inbound associations with extended sequence numbers, 0 does not"
+msgstr "إعداد: 1 يأخذ الارتباطات الواردة بأرقام تسلسل ممتدة، و0 لا يأخذها"
+
+#: os-xgs-npu
+msgid "setting: 1 puts decrypt associations in the engine"
+msgstr "إعداد: 1 يضع ارتباطات فك التشفير في المحرّك"
+
+#: os-xgs-npu
+msgid "setting: 1 puts encrypt associations in the engine"
+msgstr "إعداد: 1 يضع ارتباطات التشفير في المحرّك"
+
+#: os-xgs-npu
+msgid "setting, a test aid: each offer handed to the engine and taken straight back"
+msgstr "إعداد، وسيلة اختبار: يُسلَّم كل عرض إلى المحرّك ثم يُسحب منه فورًا"
+
+#: os-xgs-npu
+msgid "1 once an association runs through the driver: it stays loaded until a restart"
+msgstr "1 بعد أن يجري ارتباط عبر المشغّل: يبقى محمّلًا حتى إعادة التشغيل"
+
+#: os-xgs-npu
+msgid "the association word of the last decrypted frame"
+msgstr "كلمة الارتباط في آخر إطار مفكوك"
+
+#: os-xgs-npu
+msgid "associations the engine took"
+msgstr "ارتباطات أخذها المحرّك"
+
+#: os-xgs-npu
+msgid "associations declined by the port that owns one of their ends"
+msgstr "ارتباطات رفضها المنفذ الذي يملك أحد طرفيها"
+
+#: os-xgs-npu
+msgid "offers made to a port that owns neither end: not refusals"
+msgstr "عروض قُدّمت إلى منفذ لا يملك أيًّا من الطرفين: ليست رفضًا"
+
+#: os-xgs-npu
+msgid "associations taken out again"
+msgstr "ارتباطات أُخرجت من جديد"
+
+#: os-xgs-npu
+msgid "installs the engine answered with an error"
+msgstr "عمليات تثبيت ردّ عليها المحرّك بخطأ"
+
+#: os-xgs-npu
+msgid "offers declined for want of a free place in the engine"
+msgstr "عروض رُفضت لعدم وجود مكان شاغر في المحرّك"
+
+#: os-xgs-npu
+msgid "outbound installs given up: the kernel let the association go meanwhile"
+msgstr "عمليات تثبيت صادرة أُلغيت: تخلّت النواة عن الارتباط في أثناء ذلك"
+
+#: os-xgs-npu
+msgid "outbound installs whose sequence numbers overlapped those of the kernel: should read 0"
+msgstr "عمليات تثبيت صادرة تداخلت أرقام تسلسلها مع أرقام النواة: ينبغي أن يكون 0"
+
+#: os-xgs-npu
+msgid "microseconds the last outbound association took to install"
+msgstr "ما استغرقه تثبيت آخر ارتباط صادر، بالميكروثانية"
+
+#: os-xgs-npu
+msgid "microseconds of the last outbound install spent waiting for packets inside the kernel cipher"
+msgstr "ما قضاه آخر تثبيت صادر في انتظار الحزم التي داخل خوارزمية التشفير في النواة، بالميكروثانية"
+
+#: os-xgs-npu
+msgid "associations the kernel offered to a front port that owns an end"
+msgstr "ارتباطات عرضتها النواة على منفذ أمامي يملك أحد طرفيها"
+
+#: os-xgs-npu
+msgid "offers of inbound associations"
+msgstr "عروض ارتباطات واردة"
+
+#: os-xgs-npu
+msgid "offers of outbound associations"
+msgstr "عروض ارتباطات صادرة"
+
+#: os-xgs-npu
+msgid "decrypt associations installed in the engine"
+msgstr "ارتباطات فك تشفير مثبّتة في المحرّك"
+
+#: os-xgs-npu
+msgid "encrypt associations installed in the engine"
+msgstr "ارتباطات تشفير مثبّتة في المحرّك"
+
+#: os-xgs-npu
+msgid "decrypt associations the engine refused, or with no free place"
+msgstr "ارتباطات فك تشفير رفضها المحرّك، أو لم يكن لها مكان شاغر"
+
+#: os-xgs-npu
+msgid "encrypt associations declined"
+msgstr "ارتباطات تشفير رُفضت"
+
+#: os-xgs-npu
+msgid "decrypt associations the kernel removed later"
+msgstr "ارتباطات فك تشفير أزالتها النواة لاحقًا"
+
+#: os-xgs-npu
+msgid "encrypt associations the kernel removed later"
+msgstr "ارتباطات تشفير أزالتها النواة لاحقًا"
+
+#: os-xgs-npu
+msgid "inbound associations with extended sequence numbers left to the kernel"
+msgstr "ارتباطات واردة بأرقام تسلسل ممتدة تُركت للنواة"
+
+#: os-xgs-npu
+msgid "inbound associations with extended sequence numbers in the engine"
+msgstr "ارتباطات واردة بأرقام تسلسل ممتدة في المحرّك"
+
+#: os-xgs-npu
+msgid "outbound associations with extended sequence numbers in the engine"
+msgstr "ارتباطات صادرة بأرقام تسلسل ممتدة في المحرّك"
+
+#: os-xgs-npu
+msgid "decrypt associations left to the kernel: a replay window the engine does not take"
+msgstr "ارتباطات فك تشفير تُركت للنواة: نافذة منع إعادة لا يأخذها المحرّك"
+
+#: os-xgs-npu
+msgid "test offers the engine accepted"
+msgstr "عروض اختبار قبلها المحرّك"
+
+#: os-xgs-npu
+msgid "test offers the engine refused"
+msgstr "عروض اختبار رفضها المحرّك"
+
+#: os-xgs-npu
+msgid "times what tunnel flows encrypted was added to the lifetime of an association"
+msgstr "مرات أُضيف فيها ما شفّرته تدفقات الأنفاق إلى عمر ارتباط"
+
+#: os-xgs-npu
+msgid "times the engine was asked for the counts of an association: stays 0"
+msgstr "مرات سُئل فيها المحرّك عن أعداد ارتباط: يبقى 0"
+
+#: os-xgs-npu
+msgid "times the counts of an association were handed to the kernel"
+msgstr "مرات سُلّمت فيها أعداد ارتباط إلى النواة"
+
+#: os-xgs-npu
+msgid "engine counts taken as a new start rather than told to the kernel: stays 0"
+msgstr "أعداد من المحرّك عُدّت بدايةً جديدة بدلًا من أن تُبلَّغ بها النواة: يبقى 0"
+
+#: os-xgs-npu
+msgid "frames the engine decrypted, delivered to IP"
+msgstr "إطارات فكّ المحرّك تشفيرها، سُلّمت إلى IP"
+
+#: os-xgs-npu
+msgid "decrypted frames carrying IPv6 inside"
+msgstr "إطارات مفكوكة تحمل IPv6 في داخلها"
+
+#: os-xgs-npu
+msgid "frames that did not parse as ESP"
+msgstr "إطارات تعذّر تحليلها على أنها ESP"
+
+#: os-xgs-npu
+msgid "decrypted packets the enc0 rules refused"
+msgstr "حزم مفكوكة رفضتها قواعد enc0"
+
+#: os-xgs-npu
+msgid "decrypted frames dropped: enc0 does not exist"
+msgstr "إطارات مفكوكة أُسقطت: enc0 غير موجود"
+
+#: os-xgs-npu
+msgid "decrypted frames whose association the kernel no longer has"
+msgstr "إطارات مفكوكة لم يعد ارتباطها لدى النواة"
+
+#: os-xgs-npu
+msgid "decrypted frames that name no association of the driver"
+msgstr "إطارات مفكوكة لا تسمّي أيًّا من ارتباطات المشغّل"
+
+#: os-xgs-npu
+msgid "decrypted packets the network stack would not queue"
+msgstr "حزم مفكوكة لم يقبل مكدّس الشبكة إدخالها في الطابور"
+
+#: os-xgs-npu
+msgid "ESP frames handed to the engine to encrypt"
+msgstr "إطارات ESP سُلّمت إلى المحرّك ليشفّرها"
+
+#: os-xgs-npu
+msgid "forwarded packets handed to the engine to encrypt"
+msgstr "حزم ممرَّرة سُلّمت إلى المحرّك ليشفّرها"
+
+#: os-xgs-npu
+msgid "packets of this host handed to the engine to encrypt"
+msgstr "حزم من هذا المضيف سُلّمت إلى المحرّك ليشفّرها"
+
+#: os-xgs-npu
+msgid "packets handed to the engine in place of the kernel cipher"
+msgstr "حزم سُلّمت إلى المحرّك بدلًا من خوارزمية التشفير في النواة"
+
+#: os-xgs-npu
+msgid "frames the kernel marked as needing no IPsec, sent as they were"
+msgstr "إطارات علّمتها النواة بأنها لا تحتاج إلى IPsec، أُرسلت كما هي"
+
+#: os-xgs-npu
+msgid "frames for an association this port does not hold: dropped, never sent in the clear"
+msgstr "إطارات لارتباط لا يحمله هذا المنفذ: أُسقطت، ولم تُرسل دون تشفير قط"
+
+#: os-xgs-npu
+msgid "frames written with the NAT-T UDP header"
+msgstr "إطارات كُتبت بترويسة UDP الخاصة بـNAT-T"
+
+#: os-xgs-npu
+msgid "frames too big for the port once encrypted, dropped"
+msgstr "إطارات أكبر مما يتسع له المنفذ بعد تشفيرها، أُسقطت"
+
+#: os-xgs-npu
+msgid "packets dropped: not ready, a bundle, a short packet, or IPv6 inside"
+msgstr "حزم أُسقطت: عدم الجاهزية، أو مجموعة ارتباطات، أو حزمة قصيرة، أو IPv6 في داخلها"
+
+#: os-xgs-npu
+msgid "packets dropped: no buffer for the encrypted frame"
+msgstr "حزم أُسقطت: لا مخزن للإطار المشفّر"
+
+#: os-xgs-npu
+msgid "packets dropped, not encrypted: the association leaving, a bundle, IPv6 inside, no memory"
+msgstr "حزم أُسقطت ولم تُشفَّر: مغادرة الارتباط، أو مجموعة ارتباطات، أو IPv6 في داخلها، أو نفاد الذاكرة"
+
+#: os-xgs-npu
+msgid "connections a policy covers put in the flow table with their association"
+msgstr "اتصالات تشملها سياسة وُضعت في جدول التدفقات مع ارتباطها"
+
+#: os-xgs-npu
+msgid "connections a policy covers that were not accelerated, for any reason"
+msgstr "اتصالات تشملها سياسة ولم تُسرَّع، لأي سبب"
+
+#: os-xgs-npu
+msgid "connections not accelerated: the association the kernel would use is not in the engine"
+msgstr "اتصالات لم تُسرَّع: الارتباط الذي ستستعمله النواة ليس في المحرّك"
+
+#: os-xgs-npu
+msgid "connections not accelerated: not one ESP tunnel over IPv4 with matching ends"
+msgstr "اتصالات لم تُسرَّع: ليس نفق ESP واحدًا عبر IPv4 بطرفين مطابقين"
+
+#: os-xgs-npu
+msgid "connections not accelerated: a frame came in the clear where the policy wants it decrypted"
+msgstr "اتصالات لم تُسرَّع: وصل إطار غير مشفّر حيث تطلب السياسة فكّ تشفيره"
+
+#: os-xgs-npu
+msgid "polls on which a tunnelled connection waited for its other direction"
+msgstr "استطلاعات انتظر فيها اتصال عبر نفق اتجاهه الآخر"
+
+#: os-xgs-npu
+msgid "polls on which a connection was held back, only its encrypting direction in hardware"
+msgstr "استطلاعات أُرجئ فيها اتصال ليس في العتاد منه إلا اتجاه التشفير"
+
+#: os-xgs-npu
+msgid "directions moved to the successor of an association being removed"
+msgstr "اتجاهات نُقلت إلى الارتباط الذي يخلف ارتباطًا تجري إزالته"
+
+#: os-xgs-npu
+msgid "tunnelled connections taken out: their association went with no successor"
+msgstr "اتصالات عبر نفق أُخرجت: ذهب ارتباطها دون ارتباط يخلفه"
+
+#: os-xgs-npu
+msgid "tunnelled connections taken out because the kernel policies changed"
+msgstr "اتصالات عبر نفق أُخرجت لأن سياسات النواة تغيّرت"
+
+#: os-xgs-npu
+msgid "tunnelled connections the once-a-second audit took out"
+msgstr "اتصالات عبر نفق أخرجها التدقيق الذي يجري كل ثانية"
+
+#: os-xgs-npu
 msgid "IPsec in the engine"
 msgstr "IPsec في المحرك"
 
@@ -57738,6 +58030,10 @@ msgid "A title and a description are needed."
 msgstr "يلزم عنوان ووصف."
 
 #: os-xgs-npu
+msgid "Preview the answer before sending it."
+msgstr "عاين الإجابة قبل إرسالها."
+
+#: os-xgs-npu
 msgid "Sending"
 msgstr "الإرسال"
 
@@ -57846,6 +58142,10 @@ msgid "written by hand"
 msgstr "مكتوب يدويًا"
 
 #: os-xgs-npu
+msgid "owner survey"
+msgstr "استبيان المالكين"
+
+#: os-xgs-npu
 msgid "seen again"
 msgstr "تكرر"
 
@@ -57932,6 +58232,226 @@ msgstr "البصمة"
 #: os-xgs-npu
 msgid "Look now"
 msgstr "ابحث الآن"
+
+#: os-xgs-npu
+msgid "At home"
+msgstr "في المنزل"
+
+#: os-xgs-npu
+msgid "A small office or business"
+msgstr "مكتب صغير أو عمل تجاري"
+
+#: os-xgs-npu
+msgid "A lab, for learning or testing"
+msgstr "مختبر، للتعلّم أو التجربة"
+
+#: os-xgs-npu
+msgid "A larger network"
+msgstr "شبكة أكبر"
+
+#: os-xgs-npu
+msgid "Somewhere else"
+msgstr "مكان آخر"
+
+#: os-xgs-npu
+msgid "Less than a week"
+msgstr "أقل من أسبوع"
+
+#: os-xgs-npu
+msgid "A week to a month"
+msgstr "من أسبوع إلى شهر"
+
+#: os-xgs-npu
+msgid "One to six months"
+msgstr "من شهر إلى ستة أشهر"
+
+#: os-xgs-npu
+msgid "More than six months"
+msgstr "أكثر من ستة أشهر"
+
+#: os-xgs-npu
+msgid "Front panel and display"
+msgstr "اللوحة الأمامية والشاشة"
+
+#: os-xgs-npu
+msgid "Offload to the coprocessor"
+msgstr "التفريغ إلى المعالج المساعد"
+
+#: os-xgs-npu
+msgid "IPsec in the coprocessor"
+msgstr "IPsec في المعالج المساعد"
+
+#: os-xgs-npu
+msgid "Works"
+msgstr "يعمل"
+
+#: os-xgs-npu
+msgid "Does not work"
+msgstr "لا يعمل"
+
+#: os-xgs-npu
+msgid "Not tried"
+msgstr "لم يُجرَّب"
+
+#: os-xgs-npu
+msgid "Not on this model"
+msgstr "غير موجود في هذا الطراز"
+
+#: os-xgs-npu
+msgid "Support for more models"
+msgstr "دعم طرازات أكثر"
+
+#: os-xgs-npu
+msgid "Every expansion module"
+msgstr "كل بطاقات التوسعة"
+
+#: os-xgs-npu
+msgid "Inspection (IDS/IPS) at full speed"
+msgstr "الفحص (IDS/IPS) بالسرعة الكاملة"
+
+#: os-xgs-npu
+msgid "High availability (CARP, pfsync)"
+msgstr "التوفر العالي (CARP وpfsync)"
+
+#: os-xgs-npu
+msgid "A pfSense version"
+msgstr "نسخة لـpfSense"
+
+#: os-xgs-npu
+msgid "Clearer documentation"
+msgstr "توثيق أوضح"
+
+#: os-xgs-npu
+msgid "More languages"
+msgstr "لغات أكثر"
+
+#: os-xgs-npu
+msgid "Something else"
+msgstr "شيء آخر"
+
+#: os-xgs-npu
+msgid "Not answered"
+msgstr "بلا إجابة"
+
+#: os-xgs-npu
+msgid "Sent to the relay exactly as it stands here. The relay adds it as one comment on the Owner survey issue of os-xgs-npu, with a line before it that names the appliance and its model, and, when a GitHub name is given, a line after it that mentions that name, and takes out the link-local IPv6 addresses the appliance leaves in, as it does for every report."
+msgstr "يُرسل إلى الوسيط كما هو هنا بالضبط. ويضيفه الوسيط تعليقًا واحدًا على الـIssue «Owner survey» في os-xgs-npu، يسبقه سطر يسمّي الجهاز وطرازه، ويليه، إن أُعطي اسم على GitHub، سطر يشير إلى ذلك الاسم، ويحذف منه عناوين IPv6 للارتباط المحلي التي يتركها الجهاز، كما يفعل مع كل تقرير."
+
+#: os-xgs-npu
+msgid "The e-mail address written in the survey goes to the relay only, never into the comment."
+msgstr "عنوان البريد الإلكتروني المكتوب في الاستبيان يذهب إلى الوسيط وحده، ولا يُكتب في التعليق أبدًا."
+
+#: os-xgs-npu
+msgid "GitHub name to mention"
+msgstr "اسم GitHub للإشارة إليه"
+
+#: os-xgs-npu
+msgid "Also sent"
+msgstr "يُرسل أيضًا"
+
+#: os-xgs-npu
+msgid "What else?"
+msgstr "ماذا أيضًا؟"
+
+#: os-xgs-npu
+msgid "Optional: tell the project how this appliance does and what you would like next. Any question may be left empty."
+msgstr "اختياري: أخبر المشروع كيف يعمل هذا الجهاز، وما تودّ أن تراه بعد ذلك. يمكن ترك أي سؤال فارغًا."
+
+#: os-xgs-npu
+msgid "Say what this appliance is: its model, board, coprocessor software and releases, as every report does"
+msgstr "اذكر ما هذا الجهاز: طرازه ولوحته وبرمجيات المعالج المساعد والإصدارات، كما يفعل كل تقرير"
+
+#: os-xgs-npu
+msgid "Where does this firewall run?"
+msgstr "أين يعمل جدار الحماية هذا؟"
+
+#: os-xgs-npu
+msgid "How long has it run os-xgs-npu?"
+msgstr "منذ متى يشغّل os-xgs-npu؟"
+
+#: os-xgs-npu
+msgid "What works, and what does not?"
+msgstr "ما الذي يعمل، وما الذي لا يعمل؟"
+
+#: os-xgs-npu
+msgid "What would you like next?"
+msgstr "ما الذي تودّ أن تراه بعد ذلك؟"
+
+#: os-xgs-npu
+msgid "Anything else you want to tell the project"
+msgstr "أي شيء آخر تريد أن تقوله للمشروع"
+
+#: os-xgs-npu
+msgid "I can test new releases on this appliance"
+msgstr "أستطيع تجربة الإصدارات الجديدة على هذا الجهاز"
+
+#: os-xgs-npu
+msgid "Your GitHub name, to be mentioned under your answer (optional)"
+msgstr "اسمك على GitHub، ليُشار إليه تحت إجابتك (اختياري)"
+
+#: os-xgs-npu
+msgid "GitHub then tells you of a reply. Left empty, the answer names nobody."
+msgstr "فيُعلمك GitHub عندئذٍ بأي رد. وإن تُرك فارغًا، فلا تسمّي الإجابة أحدًا."
+
+#: os-xgs-npu
+msgid "Your e-mail address, for a reply from the project (optional)"
+msgstr "عنوان بريدك الإلكتروني، ليردّ عليك المشروع (اختياري)"
+
+#: os-xgs-npu
+msgid "It goes to the relay only, never into the comment, which anybody can read. The contact address saved for problem reports is not sent with an answer: left empty, the answer carries none."
+msgstr "يذهب إلى الوسيط وحده، ولا يُكتب أبدًا في التعليق الذي يستطيع أي أحد قراءته. ولا يُرسل عنوان التواصل المحفوظ لتقارير المشاكل مع الإجابة: فإن تُرك هذا الحقل فارغًا، فلا تحمل الإجابة أي عنوان."
+
+#: os-xgs-npu
+msgid "Want to contribute? Small tasks that need no appliance are listed here:"
+msgstr "هل تريد أن تساهم؟ مهام صغيرة لا تحتاج إلى جهاز مدرجة هنا:"
+
+#: os-xgs-npu
+msgid "Small tasks for contributors"
+msgstr "مهام صغيرة للمساهمين"
+
+#: os-xgs-npu
+msgid "Addresses, MACs, serial numbers and names are taken out of it, as out of every report. Preview shows exactly what is sent, and nothing leaves this appliance before you press Send there. It goes through the relay as one comment on the Owner survey issue of the project: no GitHub account is needed."
+msgstr "تُحذف منه العناوين وعناوين MAC والأرقام التسلسلية والأسماء، كما تُحذف من كل تقرير. تعرض «معاينة» ما يُرسل بالضبط، ولا يخرج شيء من هذا الجهاز قبل أن تضغط «إرسال» هناك. ويذهب عبر الوسيط تعليقًا واحدًا على الـIssue «Owner survey» في المشروع: لا يلزم حساب على GitHub."
+
+#: os-xgs-npu
+msgid "Owner survey"
+msgstr "استبيان المالكين"
+
+#: os-xgs-npu
+msgid "This answer was sent already."
+msgstr "أُرسلت هذه الإجابة من قبل."
+
+#: os-xgs-npu
+msgid "The GitHub name is left out: it is not a name GitHub allows."
+msgstr "حُذف اسم GitHub: ليس اسمًا يسمح به GitHub."
+
+#: os-xgs-npu
+msgid "The GitHub name is left out: it is one of this appliance's own names, which no report sends."
+msgstr "حُذف اسم GitHub: إنه أحد أسماء هذا الجهاز نفسه، التي لا يرسلها أي تقرير."
+
+#: os-xgs-npu
+msgid "The e-mail address is left out: it is not a valid address."
+msgstr "حُذف عنوان البريد الإلكتروني: ليس عنوانًا صالحًا."
+
+#: os-xgs-npu
+msgid "What would be sent changed since the preview: preview it again."
+msgstr "تغيّر ما سيُرسل منذ المعاينة: عاينه مرة أخرى."
+
+#: os-xgs-npu
+msgid "Thank you: your answer is on the Owner survey issue."
+msgstr "شكرًا لك: إجابتك على الـIssue «Owner survey»."
+
+#: os-xgs-npu
+msgid "The answer was not sent:"
+msgstr "لم تُرسل الإجابة:"
+
+#: os-xgs-npu
+msgid "It is kept in the list below, to send again from there."
+msgstr "وهي محفوظة في القائمة أدناه، لإرسالها مرة أخرى من هناك."
+
+#: os-xgs-npu
+msgid "Take the survey"
+msgstr "شارك في الاستبيان"
 
 #: os-xgs-npu
 msgid "Nothing to list: the installed version is the newest, or no check has run."
@@ -58556,6 +59076,10 @@ msgstr "زر الطاقة"
 #: os-xgs-npu
 msgid "a reboot"
 msgstr "إعادة تشغيل عادية"
+
+#: os-watchdog
+msgid "a restart without an orderly shutdown"
+msgstr "إعادة تشغيل دون إيقاف منظّم"
 
 #: os-xgs-npu
 msgid "a sleep state"
@@ -63103,6 +63627,14 @@ msgid "Its idle timeout or RADIUS accounting is given what the coprocessor carri
 msgstr "مهلة الخمول فيها أو محاسبة RADIUS تُعطى ما يحمله المعالج المساعد."
 
 #: os-xgs-npu
+msgid "Its voucher data limit is counted from the states of pf, and Count hardware traffic in pf is off."
+msgstr "حدّ بيانات القسيمة فيها يُعدّ من حالات pf، و«عدّ حركة العتاد في pf» مُطفأ."
+
+#: os-xgs-npu
+msgid "Its idle timeout, RADIUS accounting or voucher data limit is given what the coprocessor carries."
+msgstr "مهلة الخمول فيها أو محاسبة RADIUS أو حد بيانات القسيمة يُعطى ما يحمله المعالج المساعد."
+
+#: os-xgs-npu
 msgid "Clients now: %s"
 msgstr "العملاء الآن: %s"
 
@@ -63567,6 +64099,26 @@ msgid "raised"
 msgstr "مرفوع"
 
 #: os-xgs-npu
+msgid "Status light"
+msgstr "ضوء الحالة"
+
+#: os-xgs-npu
+msgid "lit green"
+msgstr "مضاء بالأخضر"
+
+#: os-xgs-npu
+msgid "blinking green"
+msgstr "يومض بالأخضر"
+
+#: os-xgs-npu
+msgid "lit red"
+msgstr "مضاء بالأحمر"
+
+#: os-xgs-npu
+msgid "blinking red"
+msgstr "يومض بالأحمر"
+
+#: os-xgs-npu
 msgid "U-Boot built"
 msgstr "تاريخ بناء U-Boot"
 
@@ -63987,8 +64539,16 @@ msgid "not available"
 msgstr "غير متاح"
 
 #: os-watchdog
+msgid "cause not readable on this CPU"
+msgstr "السبب غير مقروء على هذا المعالج"
+
+#: os-watchdog
 msgid "Not available on this host."
 msgstr "غير متاح على هذا المضيف."
+
+#: os-watchdog
+msgid "The cause is not readable on this CPU: this plugin reads the record of the chipset only on AMD processors of family 17h or later."
+msgstr "السبب غير مقروء على هذا المعالج: لا يقرأ هذا المكوّن الإضافي سجل الشريحة إلا على معالجات AMD من العائلة 17h وما بعدها."
 
 #: os-watchdog
 msgid "os-xgs-npu arms the watchdog of this host, by its own setting in XGS: Settings. While its watchdog script is installed this plugin leaves the timer to it and only shows it; the settings below take over once that script is removed."
@@ -64985,8 +65545,16 @@ msgid "The Captive Portal lets a client through and stops it again in the firewa
 msgstr "تسمح بوابة الدخول للعميل بالمرور وتوقفه من جديد داخل جدار الحماية، حيث لا يمرّ الاتصال الذي يمرّره المعالج المساعد، لذلك تبقى كل منطقة مفعّلة مع جدار الحماية كأنها مدرجة في «لا تُفرَّغ أبدًا». مع تفعيل هذا، يُعطى كل عميل يسجّل دخوله للمعالج المساعد مستخدمًا حيًّا خاصًّا به، خلال ثانيتين من دخوله؛ وتوضع اتصالاته في العتاد معه، وحين تنتهي جلسته - بخروج أو انتهاء مهلة أو قطع - يعيدها المعالج المساعد كلها دفعة واحدة ولا تُصنع من جديد. مهلة الخمول ومحاسبة RADIUS تقرآن ما عدّه جدار الحماية لكل عميل، وهذا يفوته ما يحمله المعالج المساعد: فالمنطقة التي فيها إحداهما لا تعمل في العتاد إلا حيث تُضاف عدّادات المعالج المساعد إلى عدّادات البوابة نفسها، بتعديل على أحد ملفات البوابة لا يُجرى إلا على إصداراته التي يعرفها هذا المكوّن الإضافي. وأي منطقة أخرى تبقى مع جدار الحماية، والسطر أدناه يقول السبب. مفعّل في التثبيت الجديد."
 
 #: os-xgs-npu
+msgid "The Captive Portal lets a client through and stops it again in the firewall, where a connection the coprocessor forwards no longer passes, so every enabled zone is kept with the firewall as if it were listed under Never offloaded. With this on, each client that logs in is given to the coprocessor as a live user of its own, within two seconds of its login; its connections are put in hardware with it, and when its session ends - a logout, a timeout, a disconnect - the coprocessor gives all of them back at once and they are not made again. The idle timeout and RADIUS accounting read what the firewall counted for each client, which misses what the coprocessor carries: a zone with either runs in hardware only where the coprocessor's counts are added to the portal's own, by a change to one of the portal's files that is made only on the versions of it this plugin knows. A voucher's data limit counts from pf's states: a zone that uses a limited voucher server runs in hardware only while Count hardware traffic in pf is on. Any other zone stays with the firewall, and the row below says why. On in a new install."
+msgstr "تسمح بوابة الدخول للعميل بالمرور وتوقفه من جديد داخل جدار الحماية، حيث لا يمرّ الاتصال الذي يمرّره المعالج المساعد، لذلك تبقى كل منطقة مفعّلة مع جدار الحماية كأنها مدرجة في «لا تُفرَّغ أبدًا». مع تفعيل هذا، يُعطى كل عميل يسجّل دخوله للمعالج المساعد مستخدمًا حيًّا خاصًّا به، خلال ثانيتين من دخوله؛ وتوضع اتصالاته في العتاد معه، وحين تنتهي جلسته - بخروج أو انتهاء مهلة أو قطع - يعيدها المعالج المساعد كلها دفعة واحدة ولا تُصنع من جديد. مهلة الخمول ومحاسبة RADIUS تقرآن ما عدّه جدار الحماية لكل عميل، وهذا يفوته ما يحمله المعالج المساعد: فالمنطقة التي فيها إحداهما لا تعمل في العتاد إلا حيث تُضاف عدّادات المعالج المساعد إلى عدّادات البوابة نفسها، بتعديل على أحد ملفات البوابة لا يُجرى إلا على إصداراته التي يعرفها هذا المكوّن الإضافي. حدّ بيانات القسيمة يُعدّ من حالات pf: فالمنطقة التي تستعمل خادم قسائم محدودًا لا تعمل في العتاد إلا ما دام «عدّ حركة العتاد في pf» مفعّلًا. وأي منطقة أخرى تبقى مع جدار الحماية، والسطر أدناه يقول السبب. مفعّل في التثبيت الجديد."
+
+#: os-xgs-npu
 msgid "Report, in the XGS log, what no normal day looks like - never block it. Every minute the firewall's connections are read every ten seconds, and for each host that opened any: a port scan (one host trying 100 ports or more on one address within a minute) and a sweep (one host reaching 256 new addresses or more) are reported at once; and a host that sends, receives or opens far more than it usually does - six spreads above its own moving mean, and above a floor of 200 MB sent, 1 GB received or 500 connections a minute - is reported once it has an hour of history. The same host is reported for the same thing at most once in ten minutes. On the XGS 3300 the volumes include what the coprocessor forwarded when \"Count hardware traffic in pf\" is on; on the XGS 136 a connection in hardware stops adding to them, so there the patterns are what is complete. Each check reads the whole state table six times a minute: on a firewall with hundreds of thousands of connections, that is work to weigh. Each report is also kept for os-netreport to send. On in a new install."
 msgstr "يبلّغ في سجل XGS عمّا لا يشبه يومًا عاديًا - ولا يحجبه أبدًا. كل دقيقة تُقرأ اتصالات جدار الحماية كل عشر ثوانٍ، ولكل مضيف فتح أي اتصال: يُبلَّغ فورًا عن فحص المنافذ (مضيف يجرّب 100 منفذ أو أكثر على عنوان واحد خلال دقيقة) وعن المسح (مضيف يصل إلى 256 عنوانًا جديدًا أو أكثر)؛ ويُبلَّغ عن المضيف الذي يرسل أو يستقبل أو يفتح أكثر بكثير مما اعتاد - ستة انحرافات فوق متوسطه المتحرك، وفوق حد أدنى قدره 200 MB مرسلة أو 1 GB مستقبلة أو 500 اتصال في الدقيقة - متى صار له تاريخ ساعة. لا يُبلَّغ عن المضيف نفسه للأمر نفسه أكثر من مرة كل عشر دقائق. على XGS 3300 تشمل الأحجام ما مرّره المعالج المساعد متى كان «عدّ حركة العتاد في pf» مفعّلًا؛ وعلى XGS 136 يتوقف الاتصال الذي في العتاد عن الإضافة إليها، فالأنماط هناك هي المكتملة. كل فحص يقرأ جدول الحالات كله ست مرات في الدقيقة: على جدار حماية بمئات الآلاف من الاتصالات، هذا عمل يُحسب حسابه. ويُحفظ كل تنبيه أيضًا ليرسله os-netreport. مفعّل في التثبيت الجديد."
+
+#: os-xgs-npu
+msgid "Report, in the XGS log, what no normal day looks like - never block it. Every minute the firewall's connections are read every ten seconds, and for each host that opened any: a port scan (one host trying 100 ports or more on one address within a minute) and a sweep (one host reaching 256 new addresses or more) are reported at once; and a host that sends, receives or opens far more than it usually does - six spreads above its own moving mean, and above a floor of 200 MB sent, 1 GB received or 500 connections a minute - is reported once it has an hour of history. The same host is reported for the same thing at most once in ten minutes. The volumes include what the coprocessor forwarded while \"Count hardware traffic in pf\" is on, as it is in a new install; with it off, a connection in hardware stops adding to them, so the volumes undercount and the patterns are what is complete. Each check reads the whole state table six times a minute: on a firewall with hundreds of thousands of connections, that is work to weigh. Each report is also kept for os-netreport to send. On in a new install."
+msgstr "يبلّغ في سجل XGS عمّا لا يشبه يومًا عاديًا - ولا يحجبه أبدًا. كل دقيقة تُقرأ اتصالات جدار الحماية كل عشر ثوانٍ، ولكل مضيف فتح أي اتصال: يُبلَّغ فورًا عن فحص المنافذ (مضيف يجرّب 100 منفذ أو أكثر على عنوان واحد خلال دقيقة) وعن المسح (مضيف يصل إلى 256 عنوانًا جديدًا أو أكثر)؛ ويُبلَّغ عن المضيف الذي يرسل أو يستقبل أو يفتح أكثر بكثير مما اعتاد - ستة انحرافات فوق متوسطه المتحرك، وفوق حد أدنى قدره 200 MB مرسلة أو 1 GB مستقبلة أو 500 اتصال في الدقيقة - متى صار له تاريخ ساعة. لا يُبلَّغ عن المضيف نفسه للأمر نفسه أكثر من مرة كل عشر دقائق. تشمل الأحجام ما مرّره المعالج المساعد ما دام «عدّ حركة العتاد في pf» مفعّلًا، كما هو في التثبيت الجديد؛ ومع إيقافه يتوقف الاتصال الذي في العتاد عن الإضافة إليها، فتنقص الأحجام عمّا مرّ فعلًا وتبقى الأنماط هي المكتملة. كل فحص يقرأ جدول الحالات كله ست مرات في الدقيقة: على جدار حماية بمئات الآلاف من الاتصالات، هذا عمل يُحسب حسابه. ويُحفظ كل تنبيه أيضًا ليرسله os-netreport. مفعّل في التثبيت الجديد."
 
 #: os-xgs-npu
 msgid "Each new connection the coprocessor carries is inspected by the Intrusion Detection first: every frame of it goes to Suricata through oxips0, the coprocessor's inspector interface, until Suricata has let a quarter more than its own stream depth through (1 MiB by default; a save sets the coprocessor's depth to it, so Suricata reaches its own and stops following the connection first), and the rest then runs in hardware. What Suricata drops never reaches its destination. It needs the Intrusion Detection on in IPS mode (Services: Intrusion Detection: Administration), on any interface: oxips0 is added to the interfaces it inspects without being assigned, and Suricata takes up a connection whose first frames it did not see. It does nothing while the Intrusion Detection is off or in IDS mode: connections then run in hardware as without it. On in a new install. It needs \"Cut in hardware\" on as well. Turned on, the coprocessor's inspector function is made at the next reboot; after that, a save applies it to the connections made from then on, and so does every boot. A connection's first frames, before it is in hardware, cross this firewall and are inspected only where the Intrusion Detection inspects the interface they arrive on. An experiment, measured on the XGS 3300 and the XGS 136."
@@ -65075,6 +65643,14 @@ msgstr "على منفذ يقرؤه كشف التسلل في وضع IPS"
 #: os-xgs-npu
 msgid "Inspected, on a port the Intrusion Detection reads in IPS mode"
 msgstr "مفحوص، على منفذ يقرؤه كشف التسلل في وضع IPS"
+
+#: os-xgs-npu
+msgid "On a port in netmap mode: the Intrusion Detection in IPS mode, or Zenarmor"
+msgstr "على منفذ في وضع netmap: كشف التسلل في وضع IPS، أو Zenarmor"
+
+#: os-xgs-npu
+msgid "Inspected, on a port in netmap mode: the Intrusion Detection in IPS mode, or Zenarmor"
+msgstr "مفحوص، على منفذ في وضع netmap: كشف التسلل في وضع IPS، أو Zenarmor"
 
 #: os-xgs-npu
 msgid "IPv6 that pf translates"
@@ -65859,6 +66435,187 @@ msgstr "كيف تُعطى كلمة المرور: PAP يرسلها، وASCII يج
 #: os-xgs-npu
 msgid "The TACACS+ method must be PAP, ASCII or CHAP."
 msgstr "يجب أن تكون طريقة TACACS+ هي PAP أو ASCII أو CHAP."
+
+# ---- os-xgs-npu: phase 3, package 3.11 - a password of the day for the Captive Portal, a server type of
+# System: Access: Servers with its own page, and a voucher's data limit on XGS: Settings, with its check
+# and its line on the page. A voucher is القسيمة, its server خادم القسائم and the secret السر, as
+# OPNsense's own entries have them.
+
+#: os-xgs-npu
+msgid "zone %s"
+msgstr "المنطقة %s"
+
+#: os-xgs-npu
+msgid "Voucher data limits"
+msgstr "حدود بيانات القسائم"
+
+#: os-xgs-npu
+msgid "How much a voucher of the Captive Portal may carry, sent and received together, over all its sessions: one line each, as Guests = 2 GB for every voucher of the voucher server named Guests in System: Access: Servers, or Guests/Lobby = 500 MB for the vouchers of its group Lobby, which wins over its server's line. Sizes in MB or GB, of 1,000,000 and 1,000,000,000 bytes; a size of 0 is no limit, as 0 is no timeout in the portal's own settings, so Guests/Staff = 0 GB frees the group Staff from the line of Guests. A voucher that reaches its limit is expired, as Expire on Services: Captive Portal: Vouchers does, and its sessions are disconnected; it stays expired if its limit is raised later. What each connection carried is read from pf's states every five seconds, and sooner while a voucher nears its limit, so a voucher goes over it by what it carries until the next look; the XGS log says by how much. A voucher is counted from when a limit names its server. A zone that uses a limited voucher server runs in hardware only while Count hardware traffic in pf is on, which gives pf what the coprocessor carries; there a limited voucher's clients start with the firewall, where each packet is counted as it passes, are given to the coprocessor once the rate they carry puts the limit far, and come back to the firewall near it. Empty: no limit, as OPNsense has it."
+msgstr "كم يمكن أن تحمل قسيمة من قسائم بوابة الدخول، المرسَل والمستقبَل معًا، في كل جلساتها: سطر لكل حد، مثل Guests = 2 GB لكل قسائم خادم القسائم المسمّى Guests في النظام: الوصول: الخوادم، أو Guests/Lobby = 500 MB لقسائم مجموعته Lobby، وسطر المجموعة يغلب سطر خادمها. الأحجام بـ MB أو GB، أي 1,000,000 و1,000,000,000 بايت؛ والحجم 0 يعني بلا حد، كما يعني 0 بلا مهلة في إعدادات البوابة نفسها، فالسطر Guests/Staff = 0 GB يُعفي المجموعة Staff من سطر Guests. القسيمة التي تبلغ حدها تنتهي صلاحيتها، كما يفعل زر «الانتهاء» في الخدمات: بوابة الدخول: القسائم، وتُقطع جلساتها؛ وتبقى منتهية وإن رُفع حدها لاحقًا. يُقرأ ما حمله كل اتصال من حالات pf كل خمس ثوانٍ، وأسرع من ذلك حين تقترب القسيمة من حدها، فتتجاوز القسيمة حدها بقدر ما تحمله حتى القراءة التالية؛ وسجل XGS يقول بكم. وتُعدّ القسيمة منذ أن يذكر حدٌّ خادمَها. المنطقة التي تستعمل خادم قسائم محدودًا لا تعمل في العتاد إلا ما دام «عدّ حركة العتاد في pf» مفعّلًا، وهو ما يعطي pf ما يحمله المعالج المساعد؛ وهناك يبدأ عملاء القسيمة المحدودة مع جدار الحماية، حيث تُعدّ كل حزمة وهي تمرّ، ويُعطَون للمعالج المساعد حين يُظهر معدّل ما يحملونه أن الحد بعيد، ويعودون إلى جدار الحماية قرب الحد. فارغ: بلا حد، كما في OPNsense."
+
+#: os-xgs-npu
+msgid "One line for each limit, as Guests = 2 GB for every voucher of a voucher server, or Guests/Lobby = 500 MB for one group of it: the server's name, a slash and the group's name if one, an equals sign, and a size in MB or GB."
+msgstr "سطر لكل حد، مثل Guests = 2 GB لكل قسائم خادم قسائم، أو Guests/Lobby = 500 MB لمجموعة واحدة منه: اسم الخادم، ثم شرطة مائلة واسم المجموعة إن كانت، ثم علامة يساوي، ثم حجم بـ MB أو GB."
+
+#: os-xgs-npu
+msgid "Voucher data limits now"
+msgstr "حدود بيانات القسائم الآن"
+
+#: os-xgs-npu
+msgid "What the watcher of the limits last found: the vouchers it counts, those it stopped, and any line whose server is not a voucher server."
+msgstr "ما وجده مراقب الحدود آخر مرة: القسائم التي يعدّها، والتي أوقفها، وكل سطر ليس خادمه خادم قسائم."
+
+#: os-xgs-npu
+msgid "Password of the day"
+msgstr "كلمة مرور اليوم"
+
+#: os-xgs-npu
+msgid "What every password of the day is made from: 16 to 128 letters, digits and signs, without spaces, quotes, &, < or >. Type a long random one, and keep it as you keep a RADIUS secret: whoever has it can work out the passwords of every day. A new secret gives new passwords from now on."
+msgstr "ما تُصنع منه كل كلمة مرور لليوم: من 16 إلى 128 حرفًا ورقمًا ورمزًا، بلا مسافات ولا علامات اقتباس ولا &، < أو >. اكتب سرًّا طويلًا عشوائيًّا، واحفظه كما تحفظ سر RADIUS: من يملكه يستطيع أن يستخرج كلمات مرور كل الأيام. والسر الجديد يعطي كلمات مرور جديدة من الآن."
+
+#: os-xgs-npu
+msgid "The secret must be 16 to 128 letters, digits and signs, without spaces, quotes, &, < or >."
+msgstr "يجب أن يكون السر من 16 إلى 128 حرفًا ورقمًا ورمزًا، بلا مسافات ولا علامات اقتباس ولا &، < أو >."
+
+#: os-xgs-npu
+msgid "Changes at"
+msgstr "تتغير عند"
+
+#: os-xgs-npu
+msgid "The time of day, HH:MM by the clock of this firewall, at which the password of the day changes."
+msgstr "وقت اليوم، HH:MM بساعة جدار الحماية هذا، الذي تتغير فيه كلمة مرور اليوم."
+
+#: os-xgs-npu
+msgid "The change must be a time of day as HH:MM, from 00:00 to 23:59."
+msgstr "يجب أن يكون التغيير وقتًا من اليوم بصيغة HH:MM، من 00:00 إلى 23:59."
+
+#: os-xgs-npu
+msgid "How many characters a password of the day has, 4 to 32."
+msgstr "كم حرفًا في كلمة مرور اليوم، من 4 إلى 32."
+
+#: os-xgs-npu
+msgid "The password length must be a number from 4 to 32."
+msgstr "يجب أن يكون طول كلمة المرور رقمًا من 4 إلى 32."
+
+#: os-xgs-npu
+msgid "Characters"
+msgstr "الأحرف"
+
+#: os-xgs-npu
+msgid "Letters and digits, easy to read"
+msgstr "حروف وأرقام سهلة القراءة"
+
+#: os-xgs-npu
+msgid "Digits only"
+msgstr "أرقام فقط"
+
+#: os-xgs-npu
+msgid "Letters and digits are those of the simple passwords of vouchers, without 0, O, 1, I or l, which are easily mistaken for one another; capitals and small letters differ. Digits only are easier to type on a phone, and easier to guess: keep them long."
+msgstr "الحروف والأرقام هي التي في كلمات المرور البسيطة للقسائم، بلا 0 وO و1 وI وl التي يسهل الخلط بينها؛ والحروف الكبيرة غير الصغيرة. والأرقام وحدها أسهل كتابة على الهاتف، وأسهل تخمينًا: فاجعلها طويلة."
+
+#: os-xgs-npu
+msgid "The characters must be letters and digits, or digits only."
+msgstr "يجب أن تكون الأحرف حروفًا وأرقامًا، أو أرقامًا فقط."
+
+#: os-xgs-npu
+msgid "User name"
+msgstr "اسم المستخدم"
+
+#: os-xgs-npu
+msgid "The user name a guest gives with the password, as guest, in capitals or not. Empty: any user name is taken, and only the password counts."
+msgstr "اسم المستخدم الذي يكتبه الضيف مع كلمة المرور، مثل guest، بحروف كبيرة أو صغيرة. فارغ: يُقبل أي اسم مستخدم، ولا يُعتدّ إلا بكلمة المرور."
+
+#: os-xgs-npu
+msgid "The user name must be at most 64 characters on one line."
+msgstr "يجب ألا يزيد اسم المستخدم على 64 حرفًا في سطر واحد."
+
+#: os-xgs-npu
+msgid "End sessions at the change"
+msgstr "إنهاء الجلسات عند التغيير"
+
+#: os-xgs-npu
+msgid "A session begun with a password ends when that password changes, so a guest of one day logs in again with the password of the next. Off: a session lasts as the timeouts of the zone say."
+msgstr "الجلسة التي بدأت بكلمة مرور تنتهي حين تتغير كلمة المرور تلك، فيسجّل ضيف اليوم دخوله من جديد بكلمة مرور اليوم التالي. معطّل: تدوم الجلسة كما تقول مهل المنطقة."
+
+#: os-xgs-npu
+msgid "XGS: Password of the Day"
+msgstr "XGS: كلمة مرور اليوم"
+
+#: os-xgs-npu
+msgid "Allow reading the password in force and the next of each Password of the day server, as given to the Captive Portal's guests"
+msgstr "السماح بقراءة كلمة المرور النافذة والتالية لكل خادم من نوع كلمة مرور اليوم، كما تُعطى لضيوف بوابة الدخول"
+
+#: os-xgs-npu
+msgid "Password of the Day"
+msgstr "كلمة مرور اليوم"
+
+#: os-xgs-npu
+msgid "not enabled"
+msgstr "غير مفعّلة"
+
+#: os-xgs-npu
+msgid "No zone picks it yet."
+msgstr "لا منطقة تختاره بعد."
+
+#: os-xgs-npu
+msgid "from %s until %s"
+msgstr "من %s حتى %s"
+
+#: os-xgs-npu
+msgid "user name: %s"
+msgstr "اسم المستخدم: %s"
+
+#: os-xgs-npu
+msgid "sessions end at the change"
+msgstr "تنتهي الجلسات عند التغيير"
+
+#: os-xgs-npu
+msgid "No password: the server has no valid secret. Set one in System: Access: Servers."
+msgstr "لا كلمة مرور: ليس للخادم سر صالح. اضبطه في النظام: الوصول: الخوادم."
+
+#: os-xgs-npu
+msgid "Each server of the type Password of the day in System: Access: Servers has one password a day, made from its secret, which changes at the time it names. A Captive Portal zone that picks the server under Authenticate using lets in whoever gives the password in force. Only the portal's login takes it: picked for any other service of the firewall, it refuses everyone."
+msgstr "لكل خادم من نوع كلمة مرور اليوم في النظام: الوصول: الخوادم كلمة مرور واحدة في اليوم، تُصنع من سره، وتتغير في الوقت الذي يحدده. ومنطقة بوابة الدخول التي تختار الخادم في «المصادقة باستخدام» تُدخل من يعطي كلمة المرور النافذة. ولا يقبلها إلا دخول البوابة: فإن اختيرت لأي خدمة أخرى في جدار الحماية رفضت الجميع."
+
+#: os-xgs-npu
+msgid "No server of the type Password of the day yet: add one in System: Access: Servers, then pick it for a zone in Services: Captive Portal."
+msgstr "لا خادم من نوع كلمة مرور اليوم بعد: أضف واحدًا في النظام: الوصول: الخوادم، ثم اختره لمنطقة في الخدمات: بوابة الدخول."
+
+#: os-xgs-npu
+msgid "Captive Portal zones"
+msgstr "مناطق بوابة الدخول"
+
+#: os-xgs-npu
+msgid "Password now"
+msgstr "كلمة المرور الآن"
+
+#: os-xgs-npu
+msgid "Next password"
+msgstr "كلمة المرور التالية"
+
+#: os-xgs-npu
+msgid "Read at"
+msgstr "قُرئت في"
+
+#: os-xgs-npu
+msgid "Not read yet: the watcher runs every minute."
+msgstr "لم يُقرأ بعد: المراقب يعمل كل دقيقة."
+
+#: os-xgs-npu
+msgid "No limit is set."
+msgstr "لم يُضبط أي حد."
+
+#: os-xgs-npu
+msgid "Vouchers counted: %s. Over their limit: %s."
+msgstr "القسائم المعدودة: %s. التي تجاوزت حدها: %s."
+
+#: os-xgs-npu
+msgid "Not a voucher server, so not limited: %s"
+msgstr "ليس خادم قسائم، فلا حد له: %s"
+
+#: os-xgs-npu
+msgid "Not read for %s minutes: the watcher may not be running."
+msgstr "لم يُقرأ منذ %s دقيقة: ربما لا يعمل المراقب."
 
 #: os-trafficpriority
 msgid "A class marks connections that come in on its interfaces and match it with its DSCP, both ways, written by pf. A connection keeps the mark it opened with: a change reaches new connections."
@@ -72740,12 +73497,20 @@ msgid "RADIUS clients is on, but os-freeradius is not installed, so no access po
 msgstr "«عملاء RADIUS» مفعّل، لكن os-freeradius غير مثبّت، فلا تُجعل أي نقطة وصول عميلًا: تجده في «النظام: البرنامج الثابت: المكونات الإضافية»."
 
 #: os-openwisp
+msgid "RADIUS clients is on, but the self-check switched it off until a later check passes: os-freeradius is installed, and FreeRADIUS is left as it is - no client added, changed or taken out. What the check found:"
+msgstr "«عملاء RADIUS» مفعّل، لكن الفحص الذاتي أطفأه حتى ينجح فحص لاحق: os-freeradius مثبّت، ويُترك FreeRADIUS كما هو - لا يُضاف عميل ولا يُغيَّر ولا يُزال. ما وجده الفحص:"
+
+#: os-openwisp
 msgid "RADIUS secret"
 msgstr "سرّ RADIUS"
 
 #: os-openwisp
 msgid "RADIUS: %s access points are clients of Services: FreeRADIUS."
 msgstr "RADIUS: %s من نقاط الوصول عملاء في «الخدمات: FreeRADIUS»."
+
+#: os-openwisp
+msgid "RADIUS: %s access points stay clients of Services: FreeRADIUS, which the self-check leaves as it is until a later check passes; they are taken out within the hour after that."
+msgstr "RADIUS: يبقى %s من نقاط الوصول عملاء في «الخدمات: FreeRADIUS»، ويترك الفحص الذاتي FreeRADIUS كما هو حتى ينجح فحص لاحق؛ وتُزال خلال الساعة التي تلي ذلك."
 
 #: os-openwisp
 msgid "RADIUS: the access points are made clients of Services: FreeRADIUS after the first read."
@@ -72854,6 +73619,10 @@ msgstr "اختبار الاتصال"
 #: os-openwisp
 msgid "Test saves Server, API token and Timeout, then tries them; while OpenWISP is on, they are read from the next minute. Enable and RADIUS clients are put in force by Apply."
 msgstr "يحفظ «اختبار» «الخادم» و«رمز API» و«المهلة»، ثم يجرّبها؛ وما دام OpenWISP مفعّلًا، تُقرأ من الدقيقة التالية. أما «تفعيل» و«عملاء RADIUS» فيجعلهما «تطبيق» ساريين."
+
+#: os-openwisp
+msgid "The check looks again within the hour; each look, and what it found, is in the system log under os-openwisp."
+msgstr "يُعاد الفحص خلال الساعة؛ ويُكتب كل فحص وما وجده في سجل النظام تحت os-openwisp."
 
 #: os-openwisp
 msgid "The server's last answer would take out %s of them, more than half: none is taken out until Apply."
