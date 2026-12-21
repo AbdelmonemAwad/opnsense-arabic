@@ -1,15 +1,15 @@
 {
- "_readme": "Terminology for the Arabic (ar_SA) translation of os-linkhealth. Every entry is the wording the owner's own Arabic already uses, harvested from his OPNsense translation (opnsense-arabic/ar_SA.po, byte-identical to the OPNsense.mo installed on the firewall at /usr/local/share/locale/ar_SA/LC_MESSAGES/, verified 2026-09-21) and from his os-netreport catalogues. Keys are English terms; each value carries 'ar' (use this), 'src' (where it comes from) and, where the choice is not obvious, 'note'. 'src: chosen' marks a term none of his catalogues contains - it is this glossary's own proposal, built to sit beside his wording, and the note says why.",
+ "_readme": "Terminology for the Arabic (ar_SA) translation of os-linkhealth. Every entry is the wording the existing Arabic catalogues already use, harvested from this repository's OPNsense translation (opnsense-arabic/ar_SA.po, byte-identical to the OPNsense.mo installed on the firewall at /usr/local/share/locale/ar_SA/LC_MESSAGES/, verified 2026-09-21) and from os-netreport's catalogues. Keys are English terms; each value carries 'ar' (use this), 'src' (where it comes from) and, where the choice is not obvious, 'note'. 'src: chosen' marks a term none of those catalogues contains - it is this glossary's own proposal, built to sit beside their wording, and the note says why.",
  "_style": [
   "Formal but unhurried; no exclamation marks that are not in the English; no marketing tone.",
-  "Say 'could not' with تعذّر, as he does: 'The test message could not be sent.' -> تعذّر إرسال الرسالة التجريبية.",
-  "Passive/impersonal for things the plugin did: أُرسل، تُخزَّن، لم يُرسل - as in his os-netreport strings.",
-  "Enable = تفعيل, never تمكين (his deliberate decision; تفعيل is in 665 strings and تمكين in none).",
-  "Threshold = العتبة; الحد is kept for 'limit' only (his rules.py).",
-  "Plugin = المكوّن الإضافي; switch (the device) = المبدّل; entry = الإدخال (his rules.py).",
+  "Say 'could not' with تعذّر, as os-netreport does: 'The test message could not be sent.' -> تعذّر إرسال الرسالة التجريبية.",
+  "Passive/impersonal for things the plugin did: أُرسل، تُخزَّن، لم يُرسل - as in os-netreport's strings.",
+  "Enable = تفعيل, never تمكين (تفعيل is in 665 strings of the catalogue and تمكين in none).",
+  "Threshold = العتبة; الحد is kept for 'limit' only (rules.py).",
+  "Plugin = المكوّن الإضافي; switch (the device) = المبدّل; entry = الإدخال (rules.py).",
   "Latin script and Latin digits stay as they are: numbers, ppm, dBm, mA, igb0, crc_errs, 10GBASE-SR, SFP+, RJ45, LLDP, CRC, MAC, PCI, SMBIOS, led(4), OPNsense, Monit, node_exporter, LCDproc, PortA1, Port9.",
-  "He writes acronyms unchanged inside Arabic and inflects around them: 'عنوان MAC', 'خدمة LLDP', 'أقصى TTL'. Do the same for CRC, LLDP, SFP+, MTU.",
-  "He keeps the shadda in عدّاد/عدّادات and مفعّل; keep it."
+  "The catalogue writes acronyms unchanged inside Arabic and inflects around them: 'عنوان MAC', 'خدمة LLDP', 'أقصى TTL'. Do the same for CRC, LLDP, SFP+, MTU.",
+  "The catalogue keeps the shadda in عدّاد/عدّادات and مفعّل; keep it."
  ],
  "_do_not_translate": [
   "igb0, ix1, igb8 and every other interface name",
@@ -22,13 +22,13 @@
  ],
  "_conflicts": [
   "firewall: جدار الحماية, as the top-level menu says it; os-netreport once said الجدار الناري, and since the review of 2026-12-19 no string does. Use جدار الحماية.",
-  "link: his catalogue says الارتباط wherever link means the Ethernet link itself (Link State, Link Type, Link Parameters, Link MTU, link speed) and الرابط/رابط where it means a PPP or logical link. This plugin only ever means the first - use الارتباط.",
-  "vendor: OPNsense 'Vendor' -> المُصنّع; os-netreport 'vendor' (a device's OUI maker) -> الشركة المصنّعة; OPNsense 'Manufacturer' -> الشركة المصنعة. For the transceiver's Vendor field use المُصنّع, which is what his GUI prints under that exact label.",
-  "packet loss: his catalogue carries both فقد الحزم and فقدان الحزم. The gateway column his GUI actually shows is فقد الحزم - use that.",
+  "link: the catalogue says الارتباط wherever link means the Ethernet link itself (Link State, Link Type, Link Parameters, Link MTU, link speed) and الرابط/رابط where it means a PPP or logical link. This plugin only ever means the first - use الارتباط.",
+  "vendor: OPNsense 'Vendor' -> المُصنّع; os-netreport 'vendor' (a device's OUI maker) -> الشركة المصنّعة; OPNsense 'Manufacturer' -> الشركة المصنعة. For the transceiver's Vendor field use المُصنّع, which is what the Arabic GUI prints under that exact label.",
+  "packet loss: the catalogue carries both فقد الحزم and فقدان الحزم. The gateway column the Arabic GUI actually shows is فقد الحزم - use that.",
   "driver: 'Driver' -> المشغّل everywhere since the review of 2026-12-19 (it was برنامج التشغيل, and التعريف in a few strings). Use المشغّل; أداة التعريف stays where the English means identification.",
   "total: OPNsense 'Total' -> الإجمالي; os-netreport 'total' -> المجموع. This is a GUI string, so use الإجمالي.",
   "physical: 'Physical'/'physical' -> فعلي (the physical interface = الواجهة الفعلية), but 'the physical device' -> الجهاز المادي. Use فعلي for ports and interfaces, مادي only where the English means 'in the metal'.",
-  "Enabled: the bare string 'Enabled' is مفعل in his catalogue while every other occurrence is مفعّل (قاعدة مفعّلة، معلومات / مفعّل). The shadda is almost certainly missing by accident - write مفعّل."
+  "Enabled: the bare string 'Enabled' is مفعل in the catalogue while every other occurrence is مفعّل (قاعدة مفعّلة، معلومات / مفعّل). The shadda is almost certainly missing by accident - write مفعّل."
  ],
  "port": {
   "ar": "المنفذ",
@@ -42,17 +42,17 @@
  "physical port": {
   "ar": "المنفذ الفعلي",
   "src": "OPNsense ar_SA 'Physical' -> فعلي",
-  "note": "Plural المنافذ الفعلية; matches his الواجهة الفعلية for 'physical interface'."
+  "note": "Plural المنافذ الفعلية; matches the catalogue's الواجهة الفعلية for 'physical interface'."
  },
  "interface": {
   "ar": "الواجهة",
   "src": "OPNsense ar_SA 'Interface'",
-  "note": "Plural الواجهات. Do not use الواجهة الأمامية for anything here - he uses that for 'frontend'."
+  "note": "Plural الواجهات. Do not use الواجهة الأمامية for anything here - the catalogue uses that for 'frontend'."
  },
  "socket": {
   "ar": "المقبس",
   "src": "chosen",
-  "note": "Silent in his catalogues. المقبس is the ordinary Arabic for a physical jack, and the page needs a word distinct from المنفذ, which it already spends on 'port'."
+  "note": "Silent in the catalogues. المقبس is the ordinary Arabic for a physical jack, and the page needs a word distinct from المنفذ, which it already spends on 'port'."
  },
  "cable": {
   "ar": "الكابل",
@@ -61,7 +61,7 @@
  "transceiver": {
   "ar": "وحدة الإرسال والاستقبال",
   "src": "chosen",
-  "note": "Silent in his catalogues. Long, but it is the transparent term and he does not shy from long exact ones (عرض النطاق الترددي، المكوّن الإضافي). SFP/SFP+ stay Latin beside it."
+  "note": "Silent in the catalogues. Long, but it is the transparent term and the catalogues do not shy from long exact ones (عرض النطاق الترددي، المكوّن الإضافي). SFP/SFP+ stay Latin beside it."
  },
  "module (transceiver)": {
   "ar": "الوحدة",
@@ -71,12 +71,12 @@
  "appliance": {
   "ar": "الجهاز",
   "src": "OPNsense ar_SA 'your Infoblox appliance' -> جهاز Infoblox",
-  "note": "Same word he uses for 'device'; context on this page always makes it the box itself."
+  "note": "Same word the catalogue uses for 'device'; context on this page always makes it the box itself."
  },
  "chassis": {
   "ar": "الهيكل",
   "src": "chosen",
-  "note": "Silent in his catalogues. الهيكل is the standard Arabic for a chassis and leaves الجهاز free for 'appliance'."
+  "note": "Silent in the catalogues. الهيكل is the standard Arabic for a chassis and leaves الجهاز free for 'appliance'."
  },
  "chassis label": {
   "ar": "التسمية على الهيكل",
@@ -95,7 +95,7 @@
  "front panel": {
   "ar": "اللوحة الأمامية",
   "src": "chosen",
-  "note": "Silent in his catalogues. Do not reach for الواجهة الأمامية: he already spends that on 'frontend'."
+  "note": "Silent in the catalogues. Do not reach for الواجهة الأمامية: the catalogue already spends that on 'frontend'."
  },
  "faceplate": {
   "ar": "اللوحة الأمامية",
@@ -105,7 +105,7 @@
  "bay": {
   "ar": "الحيّز",
   "src": "chosen",
-  "note": "Silent in his catalogues (his only 'slot' is 'short slot time'). الحيّز reads as the space a module sits in and does not collide with المنفذ or الفتحة."
+  "note": "Silent in the catalogues (their only 'slot' is 'short slot time'). الحيّز reads as the space a module sits in and does not collide with المنفذ or الفتحة."
  },
  "chip": {
   "ar": "الشريحة",
@@ -118,7 +118,7 @@
  "link": {
   "ar": "الارتباط",
   "src": "OPNsense ar_SA 'Link State' -> حالة الارتباط",
-  "note": "See _conflicts: الرابط is his word for a PPP or logical link, not for this one."
+  "note": "See _conflicts: الرابط is the catalogue's word for a PPP or logical link, not for this one."
  },
  "link state": {
   "ar": "حالة الارتباط",
@@ -127,7 +127,7 @@
  "no link": {
   "ar": "بلا ارتباط",
   "src": "chosen",
-  "note": "Built on his الارتباط; reads as a state badge."
+  "note": "Built on the catalogue's الارتباط; reads as a state badge."
  },
  "down (link)": {
   "ar": "متوقف",
@@ -147,7 +147,7 @@
  "enable (verb)": {
   "ar": "تفعيل",
   "src": "OPNsense ar_SA 'Enable'",
-  "note": "Never تمكين - his standing decision."
+  "note": "Never تمكين - the catalogue's term throughout."
  },
  "speed": {
   "ar": "السرعة",
@@ -161,7 +161,7 @@
  "downshift": {
   "ar": "هبوط السرعة",
   "src": "chosen",
-  "note": "Silent in his catalogues. The plugin means a port settling below the fastest speed it advertises; هبوط السرعة says exactly that without inventing a fault."
+  "note": "Silent in the catalogues. The plugin means a port settling below the fastest speed it advertises; هبوط السرعة says exactly that without inventing a fault."
  },
  "media": {
   "ar": "الوسيط",
@@ -193,7 +193,7 @@
  "frames in": {
   "ar": "الإطارات الواردة",
   "src": "OPNsense ar_SA 'Packets In' -> الحزم الواردة",
-  "note": "Built on his واردة/صادرة pattern."
+  "note": "Built on the catalogue's واردة/صادرة pattern."
  },
  "frames out": {
   "ar": "الإطارات الصادرة",
@@ -224,7 +224,7 @@
  "errors in": {
   "ar": "أخطاء واردة",
   "src": "OPNsense ar_SA 'Errors In'",
-  "note": "Exactly his wording on the interface statistics page."
+  "note": "Exactly the catalogue's wording on the interface statistics page."
  },
  "errors out": {
   "ar": "أخطاء صادرة",
@@ -241,7 +241,7 @@
  "counter": {
   "ar": "العدّاد",
   "src": "OPNsense ar_SA 'Counters' -> العدّادات",
-  "note": "Keep the shadda, as he writes it."
+  "note": "Keep the shadda, as the catalogue writes it."
  },
  "hardware counters": {
   "ar": "عدّادات العتاد",
@@ -270,7 +270,7 @@
  "verdict": {
   "ar": "الحكم",
   "src": "chosen",
-  "note": "Silent in his catalogues. الحكم keeps the English word's honesty: it is a judgement the plugin issues, not a measurement it read. Do not soften it to التقييم or الحالة."
+  "note": "Silent in the catalogues. الحكم keeps the English word's honesty: it is a judgement the plugin issues, not a measurement it read. Do not soften it to التقييم or الحالة."
  },
  "judge (verb)": {
   "ar": "الحكم على",
@@ -280,7 +280,7 @@
  "clean": {
   "ar": "سليم",
   "src": "os-netreport ar_SA 'healthy' -> سليم ✅",
-  "note": "Drop his emoji: this is a table badge, not a mail report."
+  "note": "Drop the emoji: this is a table badge, not a mail report."
  },
  "watch (state)": {
   "ar": "تحت المراقبة",
@@ -324,7 +324,7 @@
  "optics": {
   "ar": "القياسات البصرية",
   "src": "chosen",
-  "note": "Silent in his catalogues. بصري is the standard Arabic for optical; القياسات keeps it to what the plugin actually reads."
+  "note": "Silent in the catalogues. بصري is the standard Arabic for optical; القياسات keeps it to what the plugin actually reads."
  },
  "temperature": {
   "ar": "درجة الحرارة",
@@ -333,17 +333,17 @@
  "supply voltage": {
   "ar": "جهد التغذية",
   "src": "chosen",
-  "note": "Silent in his catalogues; جهد is the standard Arabic for voltage."
+  "note": "Silent in the catalogues; جهد is the standard Arabic for voltage."
  },
  "voltage": {
   "ar": "الجهد",
   "src": "chosen",
-  "note": "Silent in his catalogues. Do not reuse الطاقة, which he spends on mains power in the dashboard widgets."
+  "note": "Silent in the catalogues. Do not reuse الطاقة, which the catalogue spends on mains power in the dashboard widgets."
  },
  "receive power": {
   "ar": "قدرة الاستقبال",
   "src": "OPNsense ar_SA 'Transmit power' -> قدرة الإرسال",
-  "note": "Built on his قدرة الإرسال. Note he uses الطاقة for mains power - that is a different word from this one."
+  "note": "Built on the catalogue's قدرة الإرسال. Note the catalogue uses الطاقة for mains power - that is a different word from this one."
  },
  "transmit power": {
   "ar": "قدرة الإرسال",
@@ -352,7 +352,7 @@
  "transmit bias": {
   "ar": "تيار الانحياز",
   "src": "chosen",
-  "note": "Silent in his catalogues; the SFP figure is a bias current in mA."
+  "note": "Silent in the catalogues; the SFP figure is a bias current in mA."
  },
  "module flags": {
   "ar": "أعلام الوحدة",
@@ -375,7 +375,7 @@
  "part number": {
   "ar": "رقم القطعة",
   "src": "chosen",
-  "note": "Silent in his catalogues."
+  "note": "Silent in the catalogues."
  },
  "serial number": {
   "ar": "الرقم التسلسلي",
@@ -398,7 +398,7 @@
  "sweep": {
   "ar": "الجولة",
   "src": "chosen",
-  "note": "Silent in his catalogues. الجولة reads as one pass of the collector over every port; المسح would suggest scanning, and الدورة is already spent on 'cycle'."
+  "note": "Silent in the catalogues. الجولة reads as one pass of the collector over every port; المسح would suggest scanning, and الدورة is already spent on 'cycle'."
  },
  "cycle": {
   "ar": "الدورة",
@@ -412,7 +412,7 @@
  "baseline": {
   "ar": "خط الأساس",
   "src": "chosen",
-  "note": "Silent in his catalogues; خط الأساس is the standard term."
+  "note": "Silent in the catalogues; خط الأساس is the standard term."
  },
  "poll interval": {
   "ar": "فاصل الاستطلاع",
@@ -421,12 +421,12 @@
  "interval": {
   "ar": "الفاصل الزمني",
   "src": "OPNsense ar_SA 'Interval'",
-  "note": "His compound pattern is فاصل + noun: فاصل الفحص، فاصل الاستطلاع."
+  "note": "The catalogue's compound pattern is فاصل + noun: فاصل الفحص، فاصل الاستطلاع."
  },
  "threshold": {
   "ar": "العتبة",
   "src": "OPNsense ar_SA 'Threshold'",
-  "note": "الحد stays for 'limit' - his rules.py says so explicitly."
+  "note": "الحد stays for 'limit' - rules.py says so explicitly."
  },
  "override": {
   "ar": "تجاوز",
@@ -436,7 +436,7 @@
  "settings": {
   "ar": "الإعدادات",
   "src": "OPNsense ar_SA 'Settings'",
-  "note": "Also his word for 'configuration' (تجاوز ملف الإعدادات)."
+  "note": "Also the catalogue's word for 'configuration' (تجاوز ملف الإعدادات)."
  },
  "general": {
   "ar": "عام",
@@ -445,7 +445,7 @@
  "integration": {
   "ar": "التكامل",
   "src": "chosen",
-  "note": "Silent in his catalogues; the Settings tab heading over the node_exporter option."
+  "note": "Silent in the catalogues; the Settings tab heading over the node_exporter option."
  },
  "firewall": {
   "ar": "جدار الحماية",
@@ -464,7 +464,7 @@
  "firmware": {
   "ar": "البرنامج الثابت",
   "src": "OPNsense ar_SA 'Firmware'",
-  "note": "Singular, always - his rules.py unified it."
+  "note": "Singular, always - rules.py unified it."
  },
  "widget": {
   "ar": "الأداة",
@@ -491,7 +491,7 @@
  "switch (the device)": {
   "ar": "المبدّل",
   "src": "OPNsense ar_SA rules.py",
-  "note": "Never المحوّل - that is his word for an adapter."
+  "note": "Never المحوّل - that is the catalogue's word for an adapter."
  },
  "alert": {
   "ar": "تنبيه",
@@ -505,7 +505,7 @@
  "mail (verb)": {
   "ar": "إرسال بريد",
   "src": "OPNsense ar_SA 'E-Mail Alert' -> تنبيه بالبريد الإلكتروني",
-  "note": "'nothing is mailed' -> لا يُرسل أي بريد, which is how he puts it in os-netreport."
+  "note": "'nothing is mailed' -> لا يُرسل أي بريد, which is how os-netreport puts it."
  },
  "send alerts to": {
   "ar": "إرسال التنبيهات إلى",
@@ -518,7 +518,7 @@
  "cooldown": {
   "ar": "مهلة التهدئة",
   "src": "chosen",
-  "note": "Silent in his catalogues. مهلة is his word for a timeout, and التهدئة carries the 'one message per port, then quiet' sense."
+  "note": "Silent in the catalogues. مهلة is the catalogue's word for a timeout, and التهدئة carries the 'one message per port, then quiet' sense."
  },
  "test": {
   "ar": "اختبار",
@@ -572,7 +572,7 @@
  "LED": {
   "ar": "مؤشر LED",
   "src": "chosen",
-  "note": "Keep LED Latin inside the Arabic, the way he writes عنوان MAC and خدمة LLDP. 'identification LED' -> مؤشر LED للتعريف."
+  "note": "Keep LED Latin inside the Arabic, the way the catalogue writes عنوان MAC and خدمة LLDP. 'identification LED' -> مؤشر LED للتعريف."
  },
  "light": {
   "ar": "الضوء",
@@ -643,12 +643,12 @@
  "could not (be read, started, saved)": {
   "ar": "تعذّر",
   "src": "os-netreport ar_SA 'The test message could not be sent.' -> تعذّر إرسال الرسالة التجريبية",
-  "note": "His standard opening for a failure the plugin is reporting about itself."
+  "note": "os-netreport's standard opening for a failure the plugin is reporting about itself."
  },
  "leave empty": {
   "ar": "اتركه فارغًا",
   "src": "os-netreport ar_SA 'Leave empty to use the default recipients' -> اتركه فارغًا",
-  "note": "Feminine اتركها when the noun is feminine, as he does for كلمة المرور."
+  "note": "Feminine اتركها when the noun is feminine, as os-netreport does for كلمة المرور."
  },
  "at most a minute from now": {
   "ar": "خلال دقيقة على الأكثر",

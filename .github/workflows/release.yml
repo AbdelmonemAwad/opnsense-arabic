@@ -12,7 +12,7 @@
 name: release
 
 # How a tag becomes a release a firewall installs (since 2026-11-07). An annotated tag on main, its
-# message the release's notes, is pushed; this makes its release a draft and starts the owner's private
+# message the release's notes, is pushed; this makes its release a draft and starts the project's private
 # signing repository, which adds the tag's archive, its manifest and the manifest's signature to the
 # draft and publishes it. A firewall installs a release only as signed (SIGNED RELEASES in
 # self-update.py), so a release is not made by hand with `gh release create`: published unsigned, it
