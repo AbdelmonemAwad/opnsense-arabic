@@ -58058,6 +58058,10 @@ msgid "Contact address"
 msgstr "عنوان التواصل"
 
 #: os-xgs-npu
+msgid "Report relay"
+msgstr "الوسيط"
+
+#: os-xgs-npu
 msgid "Optional. Given, it travels with each report to the relay, which keeps it beside the issue so the project can ask you about it; it is never written into the issue, which anybody can read. Empty, nobody can reach you about a report."
 msgstr "اختياري. إن أُعطي، يذهب مع كل تقرير إلى الوسيط، الذي يحفظه بجانب الـIssue ليتمكن المشروع من سؤالك عنها؛ ولا يُكتب أبدًا في الـIssue التي يستطيع أي أحد قراءتها. إن تُرك فارغًا، فلا أحد يستطيع التواصل معك بشأن تقرير."
 
