@@ -73939,6 +73939,10 @@ msgstr "حظر الأجهزة"
 msgid "Automatic isolation"
 msgstr "العزل التلقائي"
 
+#: os-portguard
+msgid "Isolation"
+msgstr "العزل"
+
 #: os-hotspotpolicy
 msgid "Zone policies"
 msgstr "سياسات المناطق"
