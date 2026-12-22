@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: OPNsense\n"
-"PO-Revision-Date: 2026-12-22 12:49+0000\n"
+"PO-Revision-Date: 2026-12-22 15:48+0000\n"
 "Last-Translator: Abdelmonem Awad <eg2@live.com>\n"
 "Language-Team: Arabic\n"
 "Language: ar_SA\n"
@@ -64292,12 +64292,24 @@ msgid "built on this appliance"
 msgstr "بُني على هذا الجهاز"
 
 #: os-xgs-npu
+msgid "took the signed prebuilt module from the library"
+msgstr "أُخذت الوحدة الجاهزة الموقّعة من المكتبة"
+
+#: os-xgs-npu
+msgid "rebuilt on this appliance"
+msgstr "أُعيد بناؤها على هذا الجهاز"
+
+#: os-xgs-npu
 msgid "no run recorded yet"
 msgstr "لا تشغيل مسجّل بعد"
 
 #: os-xgs-npu
 msgid "last built"
 msgstr "آخر بناء"
+
+#: os-xgs-npu
+msgid "last installed from the library"
+msgstr "آخر تثبيت من المكتبة"
 
 # ---- os-watchdog: System: Hardware Watchdog - the timer, who arms it, and why the host last reset.
 # The reset causes are the bits of the AMD chipset's record, as reset_reason.py names them; the
