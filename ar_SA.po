@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: OPNsense\n"
-"PO-Revision-Date: 2026-12-21 22:18+0000\n"
+"PO-Revision-Date: 2026-12-22 12:49+0000\n"
 "Last-Translator: Abdelmonem Awad <eg2@live.com>\n"
 "Language-Team: Arabic\n"
 "Language: ar_SA\n"
@@ -57517,6 +57517,14 @@ msgstr "تغييرات"
 #: os-xgs-npu
 msgid "The update failed."
 msgstr "فشل التحديث."
+
+#: os-xgs-npu
+msgid "Not installed yet: the signed driver module of this release is still being built, which takes some ten minutes after a release is published. Nothing was changed; update again in a few minutes."
+msgstr "لم يُثبَّت بعد: وحدة المشغّل الموقّعة لهذا الإصدار ما زالت تُبنى، ويستغرق ذلك نحو عشر دقائق بعد نشر الإصدار. لم يتغيّر شيء؛ حدّث مرة أخرى بعد دقائق."
+
+#: os-xgs-npu
+msgid "Waiting for its module"
+msgstr "ينتظر وحدة المشغّل"
 
 #: os-xgs-npu
 msgid "Installed. The coprocessor driver takes effect at the next boot."
