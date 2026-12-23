@@ -27,8 +27,8 @@
 
 # Arabic translation of the OPNsense GUI
 
-A complete Arabic (`ar_SA`) translation of the OPNsense web interface: ~~14,467 strings~~ ~~15,721 strings~~ ~~16,177
-strings~~ ~~18,483 strings~~ 18,674 strings (2026-12-20), which covers the core GUI of OPNsense 26.7, the plugins that ship with it and the menus,
+A complete Arabic (`ar_SA`) translation of the OPNsense web interface: 18,681 strings (2026-12-22, release
+1.0.23), which covers the core GUI of OPNsense 26.7, the plugins that ship with it and the menus,
 forms, help texts, validation messages and dashboard widgets - and, since 2026-10-22, the pages of
 the Sophos XGS plugins too (below).
 
@@ -61,13 +61,25 @@ agree; [GLOSSARY.md](GLOSSARY.md) (in Arabic) lists the decisions and their sour
 
 Arabic is not in the list of GUI languages yet, so the installer also adds it to
 `/usr/local/etc/inc/system.inc` (a copy of the original is kept as `system.inc.orig-ar`).
-Run as root on the firewall:
+
+Install one of this translation's signed [releases](https://github.com/AbdelmonemAwad/opnsense-arabic/releases).
+Take three files of the latest release - `opnsense-arabic-<tag>.tar.gz`, `release.json` and
+`release.json.sig` - and the release key's public half, `xgs-release-key-13ed7f86.pub`, from this
+repository's `release-keys/` (its fingerprint is on
+[Is your copy official?](https://npuforge.org/official/#signed-releases)). In the folder that holds
+them, as root on the firewall:
 
 ```sh
-fetch -o /tmp/ar.tar.gz https://github.com/AbdelmonemAwad/opnsense-arabic/archive/refs/heads/main.tar.gz
-tar -xzf /tmp/ar.tar.gz -C /tmp
-sh /tmp/opnsense-arabic-main/install.sh
+openssl pkeyutl -verify -pubin -inkey xgs-release-key-13ed7f86.pub -rawin -in release.json -sigfile release.json.sig
+sha256 opnsense-arabic-<tag>.tar.gz
+tar -xzf opnsense-arabic-<tag>.tar.gz -C /tmp
+sh /tmp/opnsense-arabic-<tag>/install.sh
 ```
+
+Run the last two lines only when OpenSSL answers "Signature Verified Successfully" and `sha256` prints
+the digest that `release.json` gives as `sha256` - the checks an update makes. Once it is installed,
+**XGS: Updates** takes its later releases ([Updates](#updates)); its *Plugins* tab updates this
+translation but does not install it where it is not installed.
 
 Then choose **العربية (Arabic)** under **System > Settings > General > Language**.
 
@@ -83,6 +95,16 @@ things behind so that nothing has to be run again after an update:
 
 Both run `install.sh --reapply` from the copy kept in `/usr/local/share/opnsense-arabic`. It adds only
 what is missing: a catalog already in place is left alone.
+
+### Building from main (development, unsigned)
+
+`main` is not a release, and nothing signs it. To try it:
+
+```sh
+fetch -o /tmp/ar.tar.gz https://github.com/AbdelmonemAwad/opnsense-arabic/archive/refs/heads/main.tar.gz
+tar -xzf /tmp/ar.tar.gz -C /tmp
+sh /tmp/opnsense-arabic-main/install.sh
+```
 
 ## The Sophos XGS plugins
 
@@ -170,7 +192,7 @@ throwaway keys: what is taken and refused, and what an update installs - and on 
 
 ## ترجمة عربية لواجهة OPNsense
 
-ترجمة كاملة لواجهة OPNsense إلى العربية (~~14,467 نصًا~~ ~~16,177 نصًا~~ ~~18,483 نصًا~~ 18,674 نصًا في 2026-12-20) لإصدار 26.7. التثبيت بالأوامر أعلاه، ثم
+ترجمة كاملة لواجهة OPNsense إلى العربية (18,681 نصًا في 2026-12-22، الإصدار 1.0.23) لإصدار 26.7. التثبيت من أحد الإصدارات الموقّعة بالأوامر أعلاه، ثم
 اختيار «العربية» من **النظام ← الإعدادات ← عام ← اللغة**. الملاحظات والتصحيحات مرحّب بها عبر
 Issues أو Pull Requests.
 
