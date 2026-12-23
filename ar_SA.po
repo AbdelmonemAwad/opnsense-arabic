@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: OPNsense\n"
-"PO-Revision-Date: 2026-12-22 15:48+0000\n"
+"PO-Revision-Date: 2026-12-23 05:33+0000\n"
 "Last-Translator: Abdelmonem Awad <eg2@live.com>\n"
 "Language-Team: Arabic\n"
 "Language: ar_SA\n"
@@ -63991,6 +63991,10 @@ msgstr "المحتوى"
 #: os-xgs-npu
 msgid "Read-only. Not offered: choosing the boot copy (U-Boot environment, a mistake leaves the coprocessor unbootable), restarting the coprocessor alone (stops an XGS 3300 host, issue 768), writing its flash or eMMC. Safe changes have their own pages: PoE on XGS: Ports, port identify on Link Health."
 msgstr "للقراءة فقط. غير متاح: اختيار نسخة الإقلاع (إعدادات U-Boot، والخطأ فيها يمنع المعالج المساعد من الإقلاع)، وإعادة تشغيل المعالج المساعد وحده (توقف مضيف XGS 3300، المشكلة 768)، والكتابة في ذاكرته الوميضية أو eMMC. التغييرات الآمنة لها صفحاتها: PoE في XGS: Ports، وتعريف المنفذ في Link Health."
+
+#: os-xgs-npu
+msgid "Read-only. Not offered: choosing the boot copy (U-Boot environment, a mistake leaves the coprocessor unbootable), restarting the coprocessor alone (every front port stops until it is taken up again; since 0.1.0-alpha.14 the host of an XGS 3300 stays up through such a reset, #1030), writing its flash or eMMC. Safe changes have their own pages: PoE on XGS: Ports, port identify on Link Health."
+msgstr "للقراءة فقط. غير متاح: اختيار نسخة الإقلاع (إعدادات U-Boot، والخطأ فيها يمنع المعالج المساعد من الإقلاع)، وإعادة تشغيل المعالج المساعد وحده (تتوقف كل المنافذ الأمامية حتى يُستعاد في مكانه؛ ومنذ 0.1.0-alpha.14 يبقى مضيف XGS 3300 عاملًا خلال إعادة الضبط هذه، #1030)، والكتابة في ذاكرته الوميضية أو eMMC. التغييرات الآمنة لها صفحاتها: PoE في XGS: Ports، وتعريف المنفذ في Link Health."
 
 # ---- os-xgs-npu: XGS: Overview and IPsec - the coprocessor console page, its fast-path counters,
 # watchdog and memory errors, PCIe ordering, and each association counts (2026-10-25).
