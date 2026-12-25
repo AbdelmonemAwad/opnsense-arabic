@@ -73954,8 +73954,8 @@ msgid "switched off by the self-check: something it relies on in OPNsense change
 msgstr "أطفأه الفحص الذاتي: تغيّر شيء يعتمد عليه في OPNsense. يعود للعمل حين ينجح فحص لاحق: كل ساعة، وعند الإقلاع أو التحديث التالي."
 
 # ---- the plugins' self-check (os-xgs-npu docs/selfcheck.md, 2026-12-02): the warning in OPNsense's status, the
-# bell in its header, while a part of a plugin is switched off, or a check of one that only warns fails, and the
-# names of the parts it lists
+# bell in its header, while a part of a plugin is switched off, the switch of one is not done yet, or a check of one
+# that only warns fails, and the names of the parts it lists
 
 #: os-appcontrol os-clientless os-configaudit os-fallbackcrypto os-fanctl os-filetypes os-frontpanel os-hotspotpolicy os-kernelfollow os-linkhealth os-netreport os-openwisp os-pimd os-portguard os-sflow os-useridentity os-watchdog os-whoisonline
 msgid "Something %1$s relies on in OPNsense changed, found by its check at boot or after an update. Switched off until a later check passes: %2$s. The rest of %1$s works."
@@ -73964,6 +73964,14 @@ msgstr "وجد فحص %1$s عند الإقلاع أو بعد تحديث أن ش�
 #: os-modsecurity os-quota os-trafficpriority
 msgid "Something %1$s relies on in OPNsense changed, found by its check at boot or after an update. Nothing was switched off, but this needs attention: %2$s. The system log says why."
 msgstr "وجد فحص %1$s عند الإقلاع أو بعد تحديث أن شيئًا يعتمد عليه في OPNsense قد تغيّر. لم يُطفأ شيء، لكن هذا يحتاج إلى انتباه: %2$s. والسبب في سجل النظام."
+
+#: os-appcontrol os-fallbackcrypto os-fanctl os-frontpanel os-kernelfollow os-linkhealth os-netreport os-portguard os-useridentity os-watchdog
+msgid "Something %1$s relies on in OPNsense changed, found by its check at boot or after an update. Switching this off, or on again, is not done yet and is tried every hour: %2$s. The system log says why."
+msgstr "وجد فحص %1$s عند الإقلاع أو بعد تحديث أن شيئًا يعتمد عليه في OPNsense قد تغيّر. لم يكتمل بعد إطفاء ما يلي أو إعادة تشغيله، وتُعاد المحاولة كل ساعة: %2$s. والسبب في سجل النظام."
+
+#: os-appcontrol os-fallbackcrypto os-portguard
+msgid "not yet switched off, or on again, by the self-check: something it relies on in OPNsense changed. It is tried every hour, and at the next boot or update; until then it may be as it was."
+msgstr "لم يُكمل الفحص الذاتي بعد إطفاءه أو إعادة تشغيله: تغيّر شيء يعتمد عليه في OPNsense. تُعاد المحاولة كل ساعة، وعند الإقلاع أو التحديث التالي؛ وحتى ذلك الحين قد يبقى كما كان."
 
 #: os-quota
 msgid "Quota blocks"
