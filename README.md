@@ -90,8 +90,8 @@ things behind so that nothing has to be run again after an update:
   package writes `system.inc`. An update that only installs packages does not reboot, so this is
   the part that keeps Arabic in the list straight after one;
 - a **boot hook**, `/usr/local/etc/rc.syshook.d/start/59-opnsense-arabic`, which does the same at every
-  boot, and puts the catalog back if anything removed it. ~~It runs before the plugins that add their
-  own Arabic strings to the catalog.~~ Since 2026-10-22 those strings are in the catalog itself.
+  boot, and puts the catalog back if anything removed it. The plugins' own strings are in the catalog
+  itself since 2026-10-22 ([below](#the-sophos-xgs-plugins)).
 
 Both run `install.sh --reapply` from the copy kept in `/usr/local/share/opnsense-arabic`. It adds only
 what is missing: a catalog already in place is left alone.
@@ -112,7 +112,9 @@ Since 2026-10-22 the Arabic of the plugins' pages is here, in `ar_SA.po`, with t
 ([issue 5](https://github.com/AbdelmonemAwad/opnsense-arabic/issues/5)): 1,254 strings added from
 their own tables, each marked with the plugin it came from (`#: os-xgs-npu`, and so on). Until then
 each plugin kept its own table and merged it into the installed catalog at install, at every boot
-and from a pkg trigger; those tables and merges are gone from the plugins' new releases.
+and from a pkg trigger; those tables and merges are gone from the plugins' new releases. The plugins
+written since keep their Arabic here too: in 1.0.23, strings of 23 plugins carry that mark,
+os-xgs-npu's 1,222 the most.
 
 | plugin | its strings | added here | already translated here |
 |---|---|---|---|
@@ -132,8 +134,12 @@ and from a pkg trigger; those tables and merges are gone from the plugins' new r
   *read* and *not read* meant "was read" in os-xgs-npu and os-fanctl and "are being read" on
   os-frontpanel's keys card, so os-frontpanel has its own two strings now, *being read* - تُقرأ and
   *not being read* - لا تُقرأ (2026-10-22).
-- **A string added to a plugin's page needs its Arabic here first.** Each plugin's checks read this
-  catalog from `main` and fail a page string without Arabic in it.
+- **A string added to a plugin's page needs its Arabic here.** Each plugin's checks read this
+  catalog from `main` and fail a page string without Arabic in it on a pull request from a branch of
+  the plugin's own repository. On a contributor's pull request from a fork, and on the plugin's
+  `main`, it is a warning: the string shows in English until its Arabic is here. The issue
+  *Strings waiting for Arabic* lists such strings of the plugins `tools/waiting.py` reads, written
+  weekly and at every push to `main`.
 - os-netreport's reports are written in its own language files, and its GUI in the languages other
   than Arabic is still merged by it; only the GUI's Arabic moved here.
 - os-linkhealth's terminology notes moved here too: `i18n/glossary-os-linkhealth.json`.
