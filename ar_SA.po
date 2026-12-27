@@ -63413,6 +63413,36 @@ msgstr "جهاز Sophos XGS مكتبي، بلا لوحة أمامية"
 msgid "This model has no front panel: no display and no keys, so there is nothing for this plugin to light. If yours has one, choose a driver and a port by hand and send what worked."
 msgstr "لا لوحة أمامية لهذا الطراز: لا شاشة ولا أزرار، فليس لهذا المكوّن الإضافي ما يُضيئه. وإن كانت في جهازك لوحة، فاختر المُشغِّل والمنفذ يدويًا وأرسل ما نجح."
 
+# Every XGS model with a display (2026-12-27): their entries in panels.json.
+
+#: os-frontpanel
+msgid "XGS 4300, 4380, 4500 and 4580 front panel"
+msgstr "اللوحة الأمامية للطرز XGS 4300 و4380 و4500 و4580"
+
+#: os-frontpanel
+msgid "XGS 5500, 5510, 5580, 6500, 6510 and 6580 front panel"
+msgstr "اللوحة الأمامية للطرز XGS 5500 و5510 و5580 و6500 و6510 و6580"
+
+#: os-frontpanel
+msgid "XGS 7500, 7580 and 8500 front panel"
+msgstr "اللوحة الأمامية للطرز XGS 7500 و7580 و8500"
+
+#: os-frontpanel
+msgid "XGS 2180, 2380, 3180 and 3380 front panel"
+msgstr "اللوحة الأمامية للطرز XGS 2180 و2380 و3180 و3380"
+
+#: os-frontpanel
+msgid "Proposed from the XGS panels read so far: 20 characters by 2 lines at 9600, on the second serial port. Press Test after applying: two lines of text read right on the panel confirm it on this model. If the text starts in the wrong place, Align the text, on the Buttons tab, moves it."
+msgstr "مقترحة من لوحات XGS المقروءة حتى الآن: 20 محرفًا في سطرين على 9600، عبر المنفذ التسلسلي الثاني. اضغط «اختبار» بعد التطبيق: سطران من النص يُقرآن صحيحين على اللوحة يؤكدان ذلك على هذا الطراز. وإن بدأ النص من غير موضعه، فإن «محاذاة النص» في تبويب الأزرار تنقله."
+
+#: os-frontpanel
+msgid "No entry names this model. The XGS panels read so far are 20 characters by 2 lines at 9600, so that is proposed here; older XG models keep 16x2 at 2400. Press Test after applying: two lines of text read right on the panel confirm it."
+msgstr "لا مُدخل يذكر هذا الطراز. لوحات XGS المقروءة حتى الآن من 20 محرفًا في سطرين على 9600، فهذا هو المقترح هنا؛ وتبقى طرز XG الأقدم على 16x2 وعلى 2400. اضغط «اختبار» بعد التطبيق: سطران من النص يُقرآن صحيحين على اللوحة يؤكدان ذلك."
+
+#: os-frontpanel
+msgid "Line speed"
+msgstr "سرعة الخط"
+
 # ---- os-xgs-npu: nothing leaves an appliance unless its owner chooses - problem reports wait to be
 # sent and the appliance is not counted until the owner says so; XGS: Overview asks once.
 
