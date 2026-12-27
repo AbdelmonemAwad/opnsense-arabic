@@ -74286,3 +74286,75 @@ msgstr "سجلات الإقلاع"
 #: os-xgs-npu
 msgid "Allow reading, downloading, keeping and deleting the boot records and choosing how boots are shown"
 msgstr "السماح بقراءة سجلات الإقلاع وتنزيلها والاحتفاظ بها وحذفها، واختيار طريقة عرض الإقلاع"
+
+# Connections pf translates at both ends, and the copies for a packet capture (2026-12-28).
+
+#: os-xgs-npu
+msgid "The coprocessor sends this firewall a copy of every frame it forwards itself - one as it arrived at a port and one as it left the other - and each copy is shown to a packet capture on that port: tcpdump, or Interfaces: Diagnostics: Packet Capture. So a connection in hardware can be seen there both ways, as if this firewall had forwarded it. The copies go nowhere else: the firewall, its rules and its counters never see them, and forwarding was measured unchanged with them on. Every frame was copied on the XGS 136 and on an XGS 3300 whose coprocessor runs vendor version 23, at the rates measured, up to 1 Gbit/s; on one running vendor version 22 only part of them were, and which part changed from one boot to the next. On an XGS 2100, 2300, 3100 or 3300, a connection whose packets may have to be split into fragments passes through this firewall while the copies are on: one from a port of a larger MTU to a port of a smaller one, and any through an IPsec tunnel. Turn it on while you look and off after. Applied when you save, and at every boot."
+msgstr "يرسل المعالج المساعد إلى جدار الحماية هذا نسخة من كل إطار يمرّره بنفسه - واحدة كما وصل إلى منفذ وأخرى كما خرج من الآخر - وتُعرض كل نسخة على التقاط الحزم في ذلك المنفذ: tcpdump، أو الواجهات: التشخيص: التقاط الحزم. فيمكن أن يُرى هناك اتصال في العتاد في الاتجاهين، كأن جدار الحماية هذا هو من مرّره. ولا تذهب النسخ إلى أي مكان آخر: جدار الحماية وقواعده وعدّاداته لا تراها أبدًا، وقد قيس التمرير وهي مفعّلة فلم يتغير. نُسخ كل إطار على XGS 136 وعلى XGS 3300 يعمل معالجه المساعد بالإصدار 23 من برنامج المورّد، بالسرعات التي قيست، حتى 1 جيجابت/ث؛ أما على جهاز يعمل بالإصدار 22 فلم يُنسخ إلا جزء منها، وتغيّر هذا الجزء من إقلاع إلى آخر. وعلى XGS 2100 أو 2300 أو 3100 أو 3300 يمرّ عبر جدار الحماية هذا، ما دامت النسخ مفعّلة، كل اتصال قد يلزم تقسيم حزمه إلى أجزاء: من منفذ ذي MTU أكبر إلى منفذ ذي MTU أصغر، وكل ما يمرّ عبر نفق IPsec. فعّله ما دمت تنظر وأطفئه بعدها. يُطبَّق عند الحفظ وعند كل إقلاع."
+
+#: os-xgs-npu
+msgid "Source and destination both translated by pf, as with NAT reflection"
+msgstr "المصدر والوجهة يترجمهما pf معًا، كما في انعكاس NAT"
+
+# The names of the sensors and the fans on Fan Control (2026-12-28).
+
+#: os-fanctl
+msgid "hottest of {n} processor readings"
+msgstr "الأسخن بين {n} من قراءات المعالج"
+
+#: os-fanctl
+msgid "hottest of %s processor readings"
+msgstr "الأسخن بين %s من قراءات المعالج"
+
+#: os-fanctl
+msgid "coprocessor memory"
+msgstr "ذاكرة المعالج المساعد"
+
+#: os-fanctl
+msgid "processor (amdtemp)"
+msgstr "المعالج (amdtemp)"
+
+#: os-fanctl
+msgid "processor (board)"
+msgstr "المعالج (اللوحة)"
+
+#: os-fanctl
+msgid "switch chip"
+msgstr "شريحة المبدّل"
+
+#: os-fanctl
+msgid "module PHY"
+msgstr "شريحة PHY للوحدة"
+
+#: os-fanctl
+msgid "CPU fan"
+msgstr "مروحة المعالج"
+
+#: os-fanctl
+msgid "chassis fan"
+msgstr "مروحة الهيكل"
+
+#: os-fanctl
+msgid "processor die {n}"
+msgstr "شريحة المعالج {n}"
+
+#: os-fanctl
+msgid "coprocessor core {n}"
+msgstr "نواة المعالج المساعد {n}"
+
+#: os-fanctl
+msgid "coprocessor die {n}"
+msgstr "شريحة المعالج المساعد {n}"
+
+#: os-fanctl
+msgid "Port{n} PHY"
+msgstr "شريحة PHY للمنفذ Port{n}"
+
+#: os-fanctl
+msgid "memory module {n}"
+msgstr "وحدة الذاكرة {n}"
+
+#: os-fanctl
+msgid "fan {n}"
+msgstr "المروحة {n}"
