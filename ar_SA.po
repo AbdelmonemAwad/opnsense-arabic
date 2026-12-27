@@ -74358,3 +74358,45 @@ msgstr "وحدة الذاكرة {n}"
 #: os-fanctl
 msgid "fan {n}"
 msgstr "المروحة {n}"
+
+# The limits and the inspection of Hotspot Policy as measured, a password hash, a tunable, and a first start (2026-12-28).
+
+#: os-hotspotpolicy
+msgid "An upload limit acts on the upload's way out of this firewall. A client's download sends its acknowledgements through the same pipe, so while it downloads and uploads at once both run below their limits: about 13 of 20 Mbit/s down and 8.5 of 10 up in the lab on an XGS 136."
+msgstr "يعمل حدّ الرفع حيث يخرج الرفع من جدار الحماية هذا. ويرسل تنزيلُ العميل إشعارات الاستلام عبر القناة نفسها، فإذا نزّل ورفع في آن واحد جرى كلاهما دون حدّه: نحو 13 من 20 Mbit/s تنزيلًا و8.5 من 10 رفعًا في المختبر على XGS 136."
+
+#: os-hotspotpolicy
+msgid "Hand what the zone's logged-in clients send past this firewall, and the replies, to Suricata (Services: Intrusion Detection) in its Divert (IPS) mode: through this zone's rules alone, so Intrusion Detection's list of interfaces is not changed and Suricata is not restarted. It needs Intrusion Detection on, with Divert (IPS) as its mode, which this plugin never changes; until then the policy is in force without inspection, and its row says so. Intrusion Detection's own Apply does not load this plugin's rules again: after you turn it on or off or change its mode, Apply here, or a zone stays as it was - one still handed to Suricata reaches nothing past this firewall. While Suricata is not running, what is handed to it is dropped: the zone's clients reach nothing past this firewall over IPv4. IPv6 is not inspected: the plugin's rules do not hand it over yet, so it passes as without inspection. What they send to the firewall itself is not inspected by it."
+msgstr "تسليم ما يرسله عملاء المنطقة المسجَّل دخولهم وراء جدار الحماية هذا، والردود عليه، إلى Suricata («الخدمات: كشف التسلل») في وضعه Divert ‏(IPS): عبر قواعد هذه المنطقة وحدها، فلا تتغيّر قائمة واجهات كشف التسلل ولا يُعاد تشغيل Suricata. ويحتاج ذلك كشفَ التسلل مُفعَّلًا ووضعُه Divert ‏(IPS)، وهو ما لا يغيّره هذا المكوّن الإضافي أبدًا؛ وحتى ذلك الحين تسري السياسة دون فحص، ويذكر ذلك صفُّها. و«تطبيق» الخاص بكشف التسلل لا يعيد تحميل قواعد هذا المكوّن الإضافي: بعد أن تفعّله أو تطفئه أو تغيّر وضعه، نفّذ «تطبيق» هنا، وإلا بقيت المنطقة على حالها - فالمنطقة التي ما زالت تُسلَّم إلى Suricata لا يصل عملاؤها إلى شيء وراء جدار الحماية هذا. وما دام Suricata لا يعمل، يُسقَط ما يُسلَّم إليه: فلا يصل عملاء المنطقة إلى شيء وراء جدار الحماية هذا عبر IPv4. ولا يُفحص IPv6: لا تسلّمه قواعد هذا المكوّن الإضافي بعد، فيمرّ كما يمرّ دون فحص. وما يرسلونه إلى جدار الحماية نفسه لا يفحصه هذا الخيار."
+
+#: os-hotspotpolicy
+msgid "How much each logged-in client may download at most, in Mbit/s with up to three decimals (0.5 is 500 kbit/s), from 0.1 to 4000; empty: no limit. Apply makes its pipes in Firewall: Shaper, IPv4 and IPv6, each client's address a queue of its own."
+msgstr "أقصى ما يمكن لكل عميل مسجَّل دخوله تنزيله، بوحدة Mbit/s وبما يصل إلى ثلاث خانات عشرية (0.5 تعني 500 kbit/s)، من 0.1 إلى 4000؛ فارغ: بلا حدّ. ويُنشئ «تطبيق» قنواته في «جدار الحماية: مُشكّل حركة المرور»، لـ IPv4 وIPv6، ولعنوان كل عميل طابور خاص به."
+
+#: os-hotspotpolicy
+msgid "How much each logged-in client may upload at most, as Download. The limit acts on the upload's way out of this firewall."
+msgstr "أقصى ما يمكن لكل عميل مسجَّل دخوله رفعه، كما في التنزيل. ويعمل الحدّ حيث يخرج الرفع من جدار الحماية هذا."
+
+#: os-hotspotpolicy
+msgid "Inspected zones' connections carry the tag %s too, which XGS: Settings names, so they stay with the host, where Suricata sees them whole."
+msgstr "تحمل اتصالات المناطق المفحوصة الوسم %s أيضًا، الذي تذكره «XGS: الإعدادات»، فتبقى مع المضيف، حيث يراها Suricata كاملة."
+
+#: os-hotspotpolicy
+msgid "Inspection hands a zone's IPv4 traffic past this firewall to Suricata through its own rules, in Intrusion Detection's Divert (IPS) mode: each zone on its own, and Intrusion Detection's settings as you set them. IPv6 is not inspected: the plugin's rules do not hand it over yet, so it passes as without inspection. Intrusion Detection's own Apply does not load these rules again: after you turn it on or off or change its mode, Apply here. Suricata's alerts and blocks are on its own pages, Services: Intrusion Detection. Turning inspection on or off cuts the zone's connections at Apply, so each opens again under the new rules."
+msgstr "يسلّم الفحص حركة IPv4 للمنطقة وراء جدار الحماية هذا إلى Suricata عبر قواعد المنطقة نفسها، في وضع Divert ‏(IPS) لكشف التسلل: كل منطقة على حدة، وإعدادات كشف التسلل كما ضبطتها أنت. ولا يُفحص IPv6: لا تسلّمه قواعد هذا المكوّن الإضافي بعد، فيمرّ كما يمرّ دون فحص. و«تطبيق» الخاص بكشف التسلل لا يعيد تحميل هذه القواعد: بعد أن تفعّله أو تطفئه أو تغيّر وضعه، نفّذ «تطبيق» هنا. وتنبيهات Suricata وما يحظره في صفحاته الخاصة، «الخدمات: كشف التسلل». ويقطع تفعيل الفحص أو إطفاؤه اتصالات المنطقة عند «تطبيق»، فيُفتح كل منها من جديد بالقواعد الجديدة."
+
+#: os-hotspotpolicy
+msgid "os-xgs-npu is installed: the connections of a zone with a limit carry the tag %s, which XGS: Settings names in Never offloaded by a rule's tag, so they stay with the host, where pf's pipes see them. In the lab on an XGS 3300 a download through a 20 Mbit/s limit kept to 19.4 Mbit/s, an upload through a 10 Mbit/s limit to 9.7."
+msgstr "os-xgs-npu مثبت: تحمل اتصالات المنطقة التي لها حدّ الوسم %s، الذي تذكره «XGS: الإعدادات» في «لا تُفرَّغ أبدًا: وسم قاعدة»، فتبقى مع المضيف، حيث تراها قنوات pf. في المختبر على XGS 3300 التزم تنزيلٌ عبر حدّ 20 Mbit/s بـ 19.4 Mbit/s، ورفعٌ عبر حدّ 10 Mbit/s بـ 9.7."
+
+#: os-configaudit
+msgid "It is none of the kinds OPNsense makes: Argon2id, bcrypt or SHA-512 crypt. Set the password again."
+msgstr "ليست التجزئة من الأنواع التي ينشئها OPNsense: Argon2id أو bcrypt أو SHA-512 crypt. عيّن كلمة المرور من جديد."
+
+#: os-fallbackcrypto
+msgid "System: Settings: Tunables has a hint.aesni.0.disabled row that this page did not write. Apply removes it."
+msgstr "في النظام: الإعدادات: المتغيرات القابلة للضبط صفّ hint.aesni.0.disabled لم تكتبه هذه الصفحة. و«تطبيق» يزيله."
+
+#: os-xgs-npu
+msgid "First start from the factory configuration: OPNsense prints templates...failed at every such start, so it is not counted."
+msgstr "أول بدء من إعدادات المصنع: يطبع OPNsense السطر templates...failed عند كل بدء كهذا، فلا يُحتسب."
