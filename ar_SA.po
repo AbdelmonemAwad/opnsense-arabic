@@ -74404,3 +74404,119 @@ msgstr "أول بدء من إعدادات المصنع: يطبع OPNsense الس
 #: os-trafficpriority
 msgid "A marked connection through an IPsec tunnel stays with the host too. While a class has a queue in the switch, every IPv4 connection has a mark, so the host carries every IPv4 connection that goes through a tunnel."
 msgstr "ويبقى الاتصال الموسوم الذي يمر عبر نفق IPsec مع المضيف أيضًا. وما دام لفئةٍ طابورٌ في المبدّل، يحمل كل اتصال IPv4 وسمًا، فيتولى المضيف كل اتصال IPv4 يمر عبر نفق."
+
+#: os-fanctl
+msgid "Watch only - never write to the chip"
+msgstr "مراقبة فقط - لا كتابة إلى الشريحة أبدًا"
+
+#: os-fanctl
+msgid "Follow the temperature curve"
+msgstr "اتباع منحنى الحرارة"
+
+#: os-fanctl
+msgid "Hold one fixed duty"
+msgstr "تثبيت نسبة تشغيل واحدة"
+
+#: os-fanctl
+msgid "Standard - the curve the board chose itself"
+msgstr "قياسي - المنحنى الذي اختارته اللوحة بنفسها"
+
+#: os-fanctl
+msgid "Quiet - the lower curve of the same board"
+msgstr "هادئ - المنحنى الأخفض للوحة نفسها"
+
+#: os-fanctl
+msgid "Use channel names as the chip reports them, such as SYSFAN."
+msgstr "استخدم أسماء القنوات كما تبلغ عنها الشريحة، مثل SYSFAN."
+
+#: os-fanctl
+msgid "Choose from the sensor groups this machine reports."
+msgstr "اختر من مجموعات المستشعرات التي يبلغ عنها هذا الجهاز."
+
+#: os-fanctl
+msgid "A decision is made every 2 to 120 seconds."
+msgstr "يُتخذ القرار كل 2 إلى 120 ثانية."
+
+#: os-fanctl
+msgid "The floor is a percentage between 20 and 100."
+msgstr "الحد الأدنى نسبة مئوية بين 20 و100."
+
+#: os-fanctl
+msgid "A duty is a percentage between 20 and 100."
+msgstr "نسبة التشغيل نسبة مئوية بين 20 و100."
+
+#: os-fanctl
+msgid "Write the curve as degrees:percent pairs, such as 40:60,50:75,60:90,70:100 - between two and eight of them."
+msgstr "اكتب المنحنى أزواجًا على صورة درجة:نسبة، مثل 40:60,50:75,60:90,70:100 - من زوجين إلى ثمانية أزواج."
+
+#: os-fanctl
+msgid "The limit is a temperature between 40 and 100 C."
+msgstr "الحد درجة حرارة بين 40 و100 C."
+
+#: os-fanctl
+msgid "The panic point is a temperature between 45 and 110 C."
+msgstr "نقطة الطوارئ درجة حرارة بين 45 و110 C."
+
+#: os-fanctl
+msgid "The hysteresis is 0 to 20 C."
+msgstr "الهامش من 0 إلى 20 C."
+
+#: os-fanctl
+msgid "The dwell is 0 to 600 seconds."
+msgstr "مدة الثبات من 0 إلى 600 ثانية."
+
+#: os-fanctl
+msgid "The step is 1 to 25 percent."
+msgstr "الخطوة من 1 إلى 25 في المئة."
+
+#: os-linkhealth
+msgid "The poll interval must be between 60 and 3600 seconds."
+msgstr "يجب أن يكون فاصل الاستطلاع بين 60 و3600 ثانية."
+
+#: os-linkhealth
+msgid "The number of frames must be between 1 and 100000000."
+msgstr "يجب أن يكون عدد الإطارات بين 1 و100000000."
+
+#: os-linkhealth
+msgid "The rate must be between 1 and 1000000 parts per million."
+msgstr "يجب أن يكون المعدل بين 1 و1000000 جزء في المليون."
+
+#: os-linkhealth
+msgid "The number of link changes must be between 1 and 1000."
+msgstr "يجب أن يكون عدد تغييرات الارتباط بين 1 و1000."
+
+#: os-linkhealth
+msgid "The period must be between 60 and 86400 seconds."
+msgstr "يجب أن تكون الفترة بين 60 و86400 ثانية."
+
+#: os-linkhealth
+msgid "The cooldown must be between 1 and 168 hours."
+msgstr "يجب أن تكون مهلة التهدئة بين 1 و168 ساعة."
+
+#: os-linkhealth
+msgid "The number of frames must be between 100 and 1000000."
+msgstr "يجب أن يكون عدد الإطارات بين 100 و1000000."
+
+#: os-linkhealth
+msgid "The payload must be between 64 and 8972 bytes."
+msgstr "يجب أن تكون الحمولة بين 64 و8972 بايت."
+
+#: os-linkhealth
+msgid "The time limit must be between 5 and 300 seconds."
+msgstr "يجب أن يكون الحد الزمني بين 5 و300 ثانية."
+
+#: os-linkhealth
+msgid "Enter the name the kernel gives the port, such as igb0 or ix1."
+msgstr "أدخل الاسم الذي تعطيه النواة للمنفذ، مثل igb0 أو ix1."
+
+#: os-linkhealth
+msgid "This port already has an entry."
+msgstr "لهذا المنفذ إدخال بالفعل."
+
+#: os-linkhealth
+msgid "Enter the address of a single neighbour, without a netmask."
+msgstr "أدخل عنوان جار واحد، دون قناع الشبكة."
+
+#: os-watchdog
+msgid "How long the host may stop before the timer resets it. watchdogd asks for this at every pat, once a second; 128 is what has run on the Sophos XGS 136 and 3300. On an Intel timer it takes about twice as long: that one resets the host when it has run out a second time."
+msgstr "المدة التي يمكن أن يتوقف فيها المضيف قبل أن يعيد المؤقّت تشغيله. يطلبها watchdogd في كل نبضة، مرة كل ثانية؛ والقيمة 128 هي ما عمل على Sophos XGS 136 و3300. وعلى مؤقّت Intel تطول إلى نحو الضعف: فهو يعيد تشغيل المضيف حين تنتهي المدة مرة ثانية."
