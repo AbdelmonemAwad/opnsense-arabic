@@ -74400,3 +74400,7 @@ msgstr "في النظام: الإعدادات: المتغيرات القابلة
 #: os-xgs-npu
 msgid "First start from the factory configuration: OPNsense prints templates...failed at every such start, so it is not counted."
 msgstr "أول بدء من إعدادات المصنع: يطبع OPNsense السطر templates...failed عند كل بدء كهذا، فلا يُحتسب."
+
+#: os-trafficpriority
+msgid "A marked connection through an IPsec tunnel stays with the host too. While a class has a queue in the switch, every IPv4 connection has a mark, so the host carries every IPv4 connection that goes through a tunnel."
+msgstr "ويبقى الاتصال الموسوم الذي يمر عبر نفق IPsec مع المضيف أيضًا. وما دام لفئةٍ طابورٌ في المبدّل، يحمل كل اتصال IPv4 وسمًا، فيتولى المضيف كل اتصال IPv4 يمر عبر نفق."
