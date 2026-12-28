@@ -74544,3 +74544,15 @@ msgstr "كل نوع مضبوط على «السجل» أو «حظر» يُكتب 
 #: os-filetypes
 msgid "Match a file by its first bytes, whatever its name. Scripts and documents with macros have none of their own to match: a script is plain text, and a document with macros begins as its plain form does."
 msgstr "مطابقة الملف ببايتاته الأولى، أيًّا كان اسمه. وليس للسكربتات ولا للمستندات ذات وحدات الماكرو بايتات أولى خاصة بها تُطابَق: فالسكربت نص عادي، والمستند ذو وحدات الماكرو يبدأ كما تبدأ صيغته العادية."
+
+#: os-pimd
+msgid "no IPv4 address yet"
+msgstr "لا عنوان IPv4 لها بعد"
+
+#: os-pimd
+msgid "not taken by pimd yet"
+msgstr "لم يأخذها pimd بعد"
+
+#: os-pimd
+msgid "One without an IPv4 address, as while its DHCP or PPPoE has no answer, is taken when it has one; the others run meanwhile."
+msgstr "الواجهة التي لا عنوان IPv4 لها، كأن لم يصل جواب DHCP أو PPPoE بعد، يأخذها pimd حين تحصل على عنوان؛ وتعمل الأخرى في هذه الأثناء."
