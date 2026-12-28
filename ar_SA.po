@@ -74520,3 +74520,27 @@ msgstr "أدخل عنوان جار واحد، دون قناع الشبكة."
 #: os-watchdog
 msgid "How long the host may stop before the timer resets it. watchdogd asks for this at every pat, once a second; 128 is what has run on the Sophos XGS 136 and 3300. On an Intel timer it takes about twice as long: that one resets the host when it has run out a second time."
 msgstr "المدة التي يمكن أن يتوقف فيها المضيف قبل أن يعيد المؤقّت تشغيله. يطلبها watchdogd في كل نبضة، مرة كل ثانية؛ والقيمة 128 هي ما عمل على Sophos XGS 136 و3300. وعلى مؤقّت Intel تطول إلى نحو الضعف: فهو يعيد تشغيل المضيف حين تنتهي المدة مرة ثانية."
+
+#: os-filetypes
+msgid "By content: RAR, 7-zip, gzip and cabinet. A disk image (iso) by its extension only, and so is a zip: Office documents and Android packages are zips too."
+msgstr "حسب المحتوى: RAR و7-zip وgzip وcabinet. وصورة القرص (iso) حسب امتدادها فقط، وكذلك ملف zip: فمستندات Office وحزم Android ملفات zip أيضًا."
+
+#: os-filetypes
+msgid "By content: Word, Excel and PowerPoint 2007+. A document with macros begins the same way, so this type takes those too."
+msgstr "حسب المحتوى: Word وExcel وPowerPoint 2007+. ويبدأ المستند ذو وحدات الماكرو بالطريقة نفسها، فيشمل هذا النوع تلك المستندات أيضًا."
+
+#: os-filetypes
+msgid "By extension only: a document with macros begins as its plain form does, so one renamed passes unless Office 2007+ documents are set too."
+msgstr "حسب الامتداد فقط: يبدأ المستند ذو وحدات الماكرو كما تبدأ صيغته العادية، فالمستند الذي غُيّر اسمه يمرّ ما لم يُضبط نوع «مستندات Office 2007+» أيضًا."
+
+#: os-filetypes
+msgid "By extension only: a script is plain text and has no first bytes of its own. js takes the scripts of every page served over HTTP too."
+msgstr "حسب الامتداد فقط: السكربت نص عادي، وليست له بايتات أولى خاصة به. ويشمل js أيضًا سكربتات كل صفحة تُقدَّم عبر HTTP."
+
+#: os-filetypes
+msgid "Each type set to Log or Block is written as Suricata rules - one for each kind of content, one for each extension - into the Intrusion Detection's rules, as the file os-filetypes.rules: Services: Intrusion Detection lists them under Rules, and its policies and its changes to a rule act on them as on any other. In force says what its installed rules do. A change here is written at Apply."
+msgstr "كل نوع مضبوط على «السجل» أو «حظر» يُكتب قواعدَ Suricata - قاعدة لكل نوع من المحتوى، وقاعدة لكل امتداد - ضمن قواعد كشف التسلل، في الملف os-filetypes.rules: تسردها «الخدمات: كشف التسلل» تحت «القواعد»، وتعمل عليها سياساته وتغييراته على القاعدة كما تعمل على أي قاعدة أخرى. ويبيّن «الساري» ما تفعله قواعد النوع المثبّتة. والتغيير هنا يُكتب عند «تطبيق»."
+
+#: os-filetypes
+msgid "Match a file by its first bytes, whatever its name. Scripts and documents with macros have none of their own to match: a script is plain text, and a document with macros begins as its plain form does."
+msgstr "مطابقة الملف ببايتاته الأولى، أيًّا كان اسمه. وليس للسكربتات ولا للمستندات ذات وحدات الماكرو بايتات أولى خاصة بها تُطابَق: فالسكربت نص عادي، والمستند ذو وحدات الماكرو يبدأ كما تبدأ صيغته العادية."
