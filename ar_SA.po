@@ -62282,6 +62282,18 @@ msgid "Processor, memory, uptime"
 msgstr "المعالج والذاكرة ومدة التشغيل"
 
 #: os-frontpanel
+msgid "OPNsense and kernel versions"
+msgstr "إصدار OPNsense والنواة"
+
+#: os-frontpanel
+msgid "Running driver"
+msgstr "إصدار المشغّل الذي يعمل"
+
+#: os-frontpanel
+msgid "Installed, and running from the next restart on:"
+msgstr "مثبّت، ويبدأ العمل من إعادة التشغيل التالية:"
+
+#: os-frontpanel
 msgid "Port health"
 msgstr "صحة المنافذ"
 
