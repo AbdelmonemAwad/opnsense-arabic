@@ -640,16 +640,16 @@ msgid "(src) Address"
 msgstr "عنوان (المصدر)"
 
 msgid "/tmp RAM disk"
-msgstr "قرص RAM لـ /tmp"
+msgstr "قرص RAM لـ ‎/tmp"
 
 msgid "/tmp RAM usage"
-msgstr "استخدام RAM لـ /tmp"
+msgstr "استخدام RAM لـ ‎/tmp"
 
 msgid "/var/log RAM disk"
-msgstr "قرص RAM لـ /var/log"
+msgstr "قرص RAM لـ ‎/var/log"
 
 msgid "/var/log RAM usage"
-msgstr "استخدام RAM لـ /var/log"
+msgstr "استخدام RAM لـ ‎/var/log"
 
 msgid "0 (none)"
 msgstr "0 (لا شيء)"
@@ -52564,14 +52564,14 @@ msgstr ""
 
 #: usr/local/opnsense/mvc/app/library/OPNsense/System/Status/ResolvConfOverrideStatus.php
 msgid "/etc/resolv.conf override"
-msgstr "تجاوز /etc/resolv.conf"
+msgstr "تجاوز ‎/etc/resolv.conf"
 
 #: usr/local/opnsense/mvc/app/library/OPNsense/System/Status/ResolvConfOverrideStatus.php
 msgid ""
 "The system may use custom content in /etc/resolv.conf to provide DNS "
 "resolution."
 msgstr ""
-"قد يستخدم النظام محتوى مخصصًا في /etc/resolv.conf لتوفير تحليل أسماء DNS."
+"قد يستخدم النظام محتوى مخصصًا في ‎/etc/resolv.conf لتوفير تحليل أسماء DNS."
 
 #: usr/local/opnsense/mvc/app/library/OPNsense/System/Status/RootLockStatus.php
 #, php-format
@@ -56231,7 +56231,7 @@ msgid ""
 "Set this if you wish to use /var/log as a RAM disk (memory file system "
 "disks) "
 msgstr ""
-"عيّن هذا إذا أردت استخدام /var/log كقرص RAM (أقراص نظام ملفات في الذاكرة) "
+"عيّن هذا إذا أردت استخدام ‎/var/log كقرص RAM (أقراص نظام ملفات في الذاكرة) "
 
 #: usr/local/www/firewall_nat_out.php
 msgid ""
@@ -60243,7 +60243,7 @@ msgstr "التثبيت لن ينزل تحت الحد الأدنى. القياس 
 
 #: os-fanctl
 msgid "Neither can go below the number fanctl-io itself enforces, and nothing on this page can lower that. If a fan is still turning at that duty, the honest reading is that this is as low as this machine will let anyone go: to measure further down, write the measurement into /usr/local/etc/fanctl/floor.conf on the firewall, which is a deliberate act by somebody in front of it."
-msgstr "لا يمكن لأيّ منهما النزول تحت الرقم الذي يفرضه fanctl-io نفسه، ولا شيء في هذه الصفحة يخفضه. إن كانت المروحة ما زالت تدور عند تلك النسبة، فالقراءة الصادقة أن هذا أدنى ما يسمح به هذا الجهاز لأي أحد: للقياس تحته، اكتب القياس في /usr/local/etc/fanctl/floor.conf على جدار الحماية، وهو فعل مقصود من شخص أمامه."
+msgstr "لا يمكن لأيّ منهما النزول تحت الرقم الذي يفرضه fanctl-io نفسه، ولا شيء في هذه الصفحة يخفضه. إن كانت المروحة ما زالت تدور عند تلك النسبة، فالقراءة الصادقة أن هذا أدنى ما يسمح به هذا الجهاز لأي أحد: للقياس تحته، اكتب القياس في ‎/usr/local/etc/fanctl/floor.conf على جدار الحماية، وهو فعل مقصود من شخص أمامه."
 
 #: os-fanctl
 msgid "The fans could not be handed back to the hardware. They may still be held at the last duty this plugin wrote. Power the appliance off and on to return them to firmware control - a warm reboot does not necessarily clear a fan register."
@@ -61489,7 +61489,7 @@ msgstr "يمكن أن يُطلب من المنفذ أن يومض لمدة تتر
 
 #: os-linkhealth
 msgid "This port has no identification LED: its driver registers no /dev/led entry for it."
-msgstr "لا يملك هذا المنفذ مؤشر LED للتعريف: لا يسجّل المشغّل الخاص به أي إدخال /dev/led له."
+msgstr "لا يملك هذا المنفذ مؤشر LED للتعريف: لا يسجّل المشغّل الخاص به أي إدخال ‎/dev/led له."
 
 #: os-linkhealth
 msgid "The warning rate must be higher than the watch rate."
@@ -61637,7 +61637,7 @@ msgstr "يتوقف الاختبار عند هذا الحد حتى لو لم تُ
 
 #: os-linkhealth
 msgid "Write the counters to /var/tmp/node_exporter/linkhealth.prom each cycle, when that directory exists. Nothing is written if node_exporter is not installed."
-msgstr "كتابة العدّادات إلى /var/tmp/node_exporter/linkhealth.prom في كل دورة، عند وجود ذلك المجلد. ولا يُكتب شيء إذا لم يكن node_exporter مثبتًا."
+msgstr "كتابة العدّادات إلى ‎/var/tmp/node_exporter/linkhealth.prom في كل دورة، عند وجود ذلك المجلد. ولا يُكتب شيء إذا لم يكن node_exporter مثبتًا."
 
 #: os-linkhealth
 msgid "Judge this port and alert on it. Clear this for a port that is knowingly unused or knowingly noisy."
@@ -62627,7 +62627,7 @@ msgstr "أدخل نوع اتصال كما يكتبه LCDproc، مثل ezio."
 
 #: os-frontpanel
 msgid "Enter the device node of a serial port, such as /dev/cuau1."
-msgstr "أدخل عقدة الجهاز لمنفذ تسلسلي، مثل /dev/cuau1."
+msgstr "أدخل عقدة الجهاز لمنفذ تسلسلي، مثل ‎/dev/cuau1."
 
 #: os-frontpanel
 msgid "Enter the size as columns by rows, such as 16x2."
@@ -64299,7 +64299,7 @@ msgstr "النسخة المبنية المحفوظة بجانبه مبنيّة �
 
 #: os-xgs-npu
 msgid "Not built yet for the newest kernel: the kernel follower has sent the next boot to /boot/kernel.old, which it is built for - one kernel behind, with the front ports up."
-msgstr "لم يُبنَ بعدُ للنواة الأحدث: وجّه متتبّع النواة الإقلاعَ التالي إلى /boot/kernel.old التي بُني لها - متأخرًا نواةً واحدة، والمنافذ الأمامية تعمل."
+msgstr "لم يُبنَ بعدُ للنواة الأحدث: وجّه متتبّع النواة الإقلاعَ التالي إلى ‎/boot/kernel.old التي بُني لها - متأخرًا نواةً واحدة، والمنافذ الأمامية تعمل."
 
 #: os-xgs-npu
 msgid "Not built for the kernel the next boot takes yet; the kernel follower is building it now."
@@ -64750,7 +64750,7 @@ msgstr "لا أرشيفات محمولة"
 
 #: os-kernelfollow
 msgid "os-xgs-npu follows its own two modules on this host with its own follower. This plugin leaves them to it and only shows them, and leaves the old kernel sources in /usr/src for it to remove."
-msgstr "يتتبّع os-xgs-npu وحدتيه على هذا المضيف بمتتبّعه الخاص. يتركهما هذا المكوّن الإضافي له ويكتفي بعرضهما، ويترك له حذف مصادر النوى القديمة في /usr/src."
+msgstr "يتتبّع os-xgs-npu وحدتيه على هذا المضيف بمتتبّعه الخاص. يتركهما هذا المكوّن الإضافي له ويكتفي بعرضهما، ويترك له حذف مصادر النوى القديمة في ‎/usr/src."
 
 #: os-kernelfollow
 msgid "A module the network needs could not be rebuilt, so the next boot takes the previous kernel, which it matches. The next run that rebuilds it cancels this."
@@ -64762,7 +64762,7 @@ msgstr "مطابقة"
 
 #: os-kernelfollow
 msgid "No module is registered. A plugin that installs one registers it in /usr/local/etc/kernelfollow.d."
-msgstr "لا توجد وحدة مسجّلة. المكوّن الإضافي الذي يثبّت وحدة يسجّلها في /usr/local/etc/kernelfollow.d."
+msgstr "لا توجد وحدة مسجّلة. المكوّن الإضافي الذي يثبّت وحدة يسجّلها في ‎/usr/local/etc/kernelfollow.d."
 
 #: os-kernelfollow
 msgid "Registered by"
@@ -66702,7 +66702,7 @@ msgstr "لا يجوز أن ينتهي الوصف بشرطة مائلة عكسي�
 
 #: os-trafficpriority
 msgid "A name for the class, shown after \"Traffic Priority:\" in OPNsense's rules file, /tmp/rules.debug. It cannot end with a backslash."
-msgstr "اسم للفئة، يظهر بعد «Traffic Priority:» في ملف قواعد OPNsense، /tmp/rules.debug. ولا يجوز أن ينتهي بشرطة مائلة عكسية."
+msgstr "اسم للفئة، يظهر بعد «Traffic Priority:» في ملف قواعد OPNsense، ‎/tmp/rules.debug. ولا يجوز أن ينتهي بشرطة مائلة عكسية."
 
 #: os-trafficpriority
 msgid "A number from 1 to 9999."
@@ -67006,7 +67006,7 @@ msgstr "تعذّر سؤال pf"
 
 #: os-trafficpriority
 msgid "pf refused the rule set of the last filter reload, and OPNsense loaded the one before it again: what pf holds of the classes is from that one. /tmp/rules.error says why."
-msgstr "رفض pf مجموعة القواعد في إعادة تحميل جدار الحماية الأخيرة، فأعاد OPNsense تحميل المجموعة التي قبلها: ما يحمله pf من الفئات هو منها. والسبب في /tmp/rules.error."
+msgstr "رفض pf مجموعة القواعد في إعادة تحميل جدار الحماية الأخيرة، فأعاد OPNsense تحميل المجموعة التي قبلها: ما يحمله pf من الفئات هو منها. والسبب في ‎/tmp/rules.error."
 
 #: os-trafficpriority
 msgid "port field not readable"
@@ -67514,7 +67514,7 @@ msgstr "نافذة قُطعت قبل تمامها: الاتصالات التي �
 
 #: os-useridentity
 msgid "0: no alert. An alert is a file in /var/db/os-useridentity/alerts, in os-xgs-npu's form, for os-netreport to send; the directory failing and an address newly shared are alerted too."
-msgstr "0: لا تنبيه. التنبيه ملف في /var/db/os-useridentity/alerts بصيغة os-xgs-npu، يرسله os-netreport؛ ويُنبَّه أيضًا حين يتعذر سؤال الدليل، وحين يصير عنوان مشتركًا."
+msgstr "0: لا تنبيه. التنبيه ملف في ‎/var/db/os-useridentity/alerts بصيغة os-xgs-npu، يرسله os-netreport؛ ويُنبَّه أيضًا حين يتعذر سؤال الدليل، وحين يصير عنوان مشتركًا."
 
 #: os-useridentity
 msgid "A group's name or distinguished name, on one line."
@@ -67602,7 +67602,7 @@ msgstr "كل عنوان مع المستخدم الذي رآه متحكم الن�
 
 #: os-useridentity
 msgid "Each mapping made, changed or ended, kept a file a day in /var/db/os-useridentity/history for this many days. 0: none is kept, only the live map."
-msgstr "كل ربط يُنشأ أو يتغير أو ينتهي يُحفظ في ملف لكل يوم في /var/db/os-useridentity/history هذا العدد من الأيام. 0: لا يُحفظ شيء، إلا الخريطة الحية."
+msgstr "كل ربط يُنشأ أو يتغير أو ينتهي يُحفظ في ملف لكل يوم في ‎/var/db/os-useridentity/history هذا العدد من الأيام. 0: لا يُحفظ شيء، إلا الخريطة الحية."
 
 #: os-useridentity
 msgid "Edit user"
@@ -68734,7 +68734,7 @@ msgstr "إخراجه الآن"
 
 #: os-blocklists
 msgid "The sources of what the Intrusion Detection IPS policy dropped on connections it saw established over TCP, each blocked by this page until the time after its last drop is over; its open connections are cut where Cut open connections is on, and on the coprocessor of a Sophos XGS where os-xgs-npu Cut in hardware is on and Direction is Both ways. Never the firewall itself, what it depends on or who manages it, nor Never block. Set in Settings: Block what the IPS drops, Keep an address, Outside addresses only and Never block. The list starts empty after a reboot where /var is kept in memory."
-msgstr "مصادر ما أسقطته سياسة IPS في كشف التسلل على اتصالات TCP رآها مُنشأة، تحظر هذه الصفحة كلًّا منها حتى تنقضي المدة التي تلي آخر إسقاط له؛ وتُقطع اتصالاته المفتوحة حيث يكون «قطع الاتصالات المفتوحة» مفعّلًا، وفي المعالج المساعد على Sophos XGS حيث يكون «القطع في العتاد» في os-xgs-npu مفعّلًا و«الاتجاه» «في الاتجاهين». ولا يدخلها أبدًا جدار الحماية نفسه، ولا ما يعتمد عليه أو من يديره، ولا ما في «لا يُحظر أبدًا». تُضبط في «الإعدادات»: «حظر ما يُسقطه IPS» و«إبقاء العنوان» و«العناوين الخارجية فقط» و«لا يُحظر أبدًا». وتبدأ القائمة فارغة بعد إعادة التشغيل حيث يُحفظ /var في الذاكرة."
+msgstr "مصادر ما أسقطته سياسة IPS في كشف التسلل على اتصالات TCP رآها مُنشأة، تحظر هذه الصفحة كلًّا منها حتى تنقضي المدة التي تلي آخر إسقاط له؛ وتُقطع اتصالاته المفتوحة حيث يكون «قطع الاتصالات المفتوحة» مفعّلًا، وفي المعالج المساعد على Sophos XGS حيث يكون «القطع في العتاد» في os-xgs-npu مفعّلًا و«الاتجاه» «في الاتجاهين». ولا يدخلها أبدًا جدار الحماية نفسه، ولا ما يعتمد عليه أو من يديره، ولا ما في «لا يُحظر أبدًا». تُضبط في «الإعدادات»: «حظر ما يُسقطه IPS» و«إبقاء العنوان» و«العناوين الخارجية فقط» و«لا يُحظر أبدًا». وتبدأ القائمة فارغة بعد إعادة التشغيل حيث يُحفظ ‎/var في الذاكرة."
 
 #: os-blocklists
 msgid "a connection not seen established: no application protocol recognised"
@@ -68814,7 +68814,7 @@ msgstr "حظر ما يُسقطه IPS"
 
 #: os-blocklists
 msgid "Block for a while the source of what the Intrusion Detection's IPS policy drops: each alert it logs as blocked over a connection it saw established puts the address that sent the dropped traffic into a list of the plugin's own, IPS drops (blocklists_ids), blocked like the other lists in the Direction set here. Its open connections are cut where Cut open connections is on - on a Sophos XGS with os-xgs-npu's Cut in hardware on, and Direction Both ways, on the coprocessor too. Only in IPS mode (Netmap or Divert): IDS mode logs nothing as blocked. An alert's source can be forged, so only an alert over TCP, on a connection whose application protocol Suricata recognised (it does so only once the connection is established with the real address) and with packets both ways past the handshake, enters: a lone SYN, a scan's or one forged with another's address, never does; nor one of Suricata's own decoder, stream and application-layer event rules (signature ids 2200000-2299999), which drop one packet, not a connection. Never entered: an address of the firewall's own (every interface's, its virtual IPs and the external addresses of its 1:1 and outbound NAT), loopback, multicast, unspecified or link-local; its gateways and their monitor addresses; its DNS servers; its VPN peers (IPsec remote gateways, WireGuard endpoints, OpenVPN remotes); an address with a connection open to its web GUI or SSH; and what Never block holds. Taken from the moment it is turned on: nothing logged before. At most 200 addresses enter at a reading of the log, every three seconds, and 10,000 are held: past them, those dropped longest ago leave first. Turned off, every address leaves at once. Where /var is kept in memory, a reboot starts the list empty."
-msgstr "حظر مصدر ما تُسقطه سياسة IPS في كشف التسلل لفترة من الوقت: كل تنبيه يسجّله محظورًا على اتصال رآه مُنشأً يُدخل العنوان الذي أرسل الحركة المُسقطة إلى قائمة خاصة بالمكوّن الإضافي، «ما يُسقطه IPS» (blocklists_ids)، تُحظر كغيرها من القوائم في «الاتجاه» المضبوط هنا. وتُقطع اتصالاته المفتوحة حيث يكون «قطع الاتصالات المفتوحة» مفعّلًا - وعلى Sophos XGS، مع تفعيل «القطع في العتاد» في os-xgs-npu و«الاتجاه» «في الاتجاهين»، في المعالج المساعد أيضًا. في وضع IPS فقط (Netmap أو Divert): وضع IDS لا يسجّل شيئًا محظورًا. ويمكن تزوير مصدر التنبيه، لذا لا يدخل إلا تنبيه على TCP، على اتصال تعرّف Suricata على بروتوكول تطبيقه (ولا يفعل ذلك إلا بعد أن يُنشأ الاتصال بالعنوان الحقيقي) وفيه حزم في الاتجاهين بعد المصافحة: أما حزمة SYN منفردة، من فحص أو مزوّرة بعنوان غير مرسلها، فلا تدخل أبدًا؛ ولا قاعدة من قواعد الأحداث الخاصة بـ Suricata للمفكّك والتيار وطبقة التطبيقات (أرقام التوقيع 2200000-2299999)، التي تُسقط حزمة واحدة لا اتصالًا. ولا يدخل أبدًا: عنوان لجدار الحماية نفسه (عنوان كل واجهة، وعناوين IP الافتراضية لديه، والعناوين الخارجية في NAT من نوع 1:1 وNAT الصادر)، وعناوين الاسترجاع (loopback) والبث المتعدد (multicast) وغير المحددة والمحلية للارتباط (link-local)؛ وبواباته وعناوين مراقبتها؛ وخوادم DNS لديه؛ ونظراء VPN لديه (البوابات البعيدة في IPsec، ونقاط نهاية WireGuard، والأطراف البعيدة في OpenVPN)؛ وأي عنوان له اتصال مفتوح بواجهة الويب أو SSH؛ وما يحويه «لا يُحظر أبدًا». يُؤخذ من لحظة تفعيله: لا شيء مما سُجّل قبلها. يدخل 200 عنوان على الأكثر في كل قراءة للسجل، كل ثلاث ثوانٍ، ويُحتجز 10,000 على الأكثر: وبعد بلوغها يخرج أولًا ما أُسقط منذ أطول مدة. وعند إطفائه تخرج كل العناوين فورًا. وحيث يُحفظ /var في الذاكرة، تبدأ القائمة فارغة بعد إعادة التشغيل."
+msgstr "حظر مصدر ما تُسقطه سياسة IPS في كشف التسلل لفترة من الوقت: كل تنبيه يسجّله محظورًا على اتصال رآه مُنشأً يُدخل العنوان الذي أرسل الحركة المُسقطة إلى قائمة خاصة بالمكوّن الإضافي، «ما يُسقطه IPS» (blocklists_ids)، تُحظر كغيرها من القوائم في «الاتجاه» المضبوط هنا. وتُقطع اتصالاته المفتوحة حيث يكون «قطع الاتصالات المفتوحة» مفعّلًا - وعلى Sophos XGS، مع تفعيل «القطع في العتاد» في os-xgs-npu و«الاتجاه» «في الاتجاهين»، في المعالج المساعد أيضًا. في وضع IPS فقط (Netmap أو Divert): وضع IDS لا يسجّل شيئًا محظورًا. ويمكن تزوير مصدر التنبيه، لذا لا يدخل إلا تنبيه على TCP، على اتصال تعرّف Suricata على بروتوكول تطبيقه (ولا يفعل ذلك إلا بعد أن يُنشأ الاتصال بالعنوان الحقيقي) وفيه حزم في الاتجاهين بعد المصافحة: أما حزمة SYN منفردة، من فحص أو مزوّرة بعنوان غير مرسلها، فلا تدخل أبدًا؛ ولا قاعدة من قواعد الأحداث الخاصة بـ Suricata للمفكّك والتيار وطبقة التطبيقات (أرقام التوقيع 2200000-2299999)، التي تُسقط حزمة واحدة لا اتصالًا. ولا يدخل أبدًا: عنوان لجدار الحماية نفسه (عنوان كل واجهة، وعناوين IP الافتراضية لديه، والعناوين الخارجية في NAT من نوع 1:1 وNAT الصادر)، وعناوين الاسترجاع (loopback) والبث المتعدد (multicast) وغير المحددة والمحلية للارتباط (link-local)؛ وبواباته وعناوين مراقبتها؛ وخوادم DNS لديه؛ ونظراء VPN لديه (البوابات البعيدة في IPsec، ونقاط نهاية WireGuard، والأطراف البعيدة في OpenVPN)؛ وأي عنوان له اتصال مفتوح بواجهة الويب أو SSH؛ وما يحويه «لا يُحظر أبدًا». يُؤخذ من لحظة تفعيله: لا شيء مما سُجّل قبلها. يدخل 200 عنوان على الأكثر في كل قراءة للسجل، كل ثلاث ثوانٍ، ويُحتجز 10,000 على الأكثر: وبعد بلوغها يخرج أولًا ما أُسقط منذ أطول مدة. وعند إطفائه تخرج كل العناوين فورًا. وحيث يُحفظ ‎/var في الذاكرة، تبدأ القائمة فارغة بعد إعادة التشغيل."
 
 #: os-blocklists
 msgid "Keep an address (minutes)"
@@ -70598,7 +70598,7 @@ msgstr "عزل الأجهزة عبر API"
 
 #: os-portguard
 msgid "Lets a caller isolate a device through the API, and let it go - POST /api/portguard/service/isolate and /api/portguard/service/release, with the device's IP address or MAC address, a reason, and a time from 1 to 43200 minutes - as Wazuh's active response does (see the plugin's README). Its key is that of a user made under System: Access: Users holding the privilege Firewall: Port Guard: isolate by API alone, which reaches those two calls and nothing else. An IP address is taken to the MAC address the ARP or NDP table shows at it at the time of the call: a device behind another router, and one not in those tables, is refused, and so is everything automatic isolation never isolates, the address the call comes from, and an address the same caller isolated a device for that another device has now. The device is isolated as above, shown on the Isolated devices tab with the caller's name and reason, and let go when its time ends, when its caller lets it go, or by Undo. The caller is told only whether it was done and a short reason; every call refused is written to the system log. Turned off, every device isolated by API is let go. Off by default."
-msgstr "يسمح لطالبٍ أن يعزل جهازًا عبر API وأن يفك عزله - POST إلى /api/portguard/service/isolate و/api/portguard/service/release، بعنوان IP للجهاز أو عنوان MAC، وسبب، ومدة من 1 إلى 43200 دقيقة - كما تفعل الاستجابة النشطة في Wazuh (انظر README المكوّن الإضافي). ومفتاحه مفتاح مستخدم يُنشأ في «النظام: الوصول: المستخدمون» ولا يحمل إلا صلاحية «جدار الحماية: حارس المنافذ: العزل عبر API»، فلا يصل إلا إلى هذين الطلبين. ويُترجم عنوان IP إلى عنوان MAC الذي يظهره له جدول ARP أو NDP وقت الطلب: فيُرفض الجهاز الذي خلف موجّه آخر، والجهاز الذي ليس في هذين الجدولين، ويُرفض كذلك كل ما لا يعزله العزل التلقائي أبدًا، والعنوان الذي يأتي منه الطلب، وعنوانٌ عزل الطالب نفسه جهازًا عليه ثم صار لجهاز آخر. ويُعزل الجهاز كما سبق، ويظهر في تبويب «الأجهزة المعزولة» باسم الطالب وسببه، ويُفك عزله حين تنتهي مدته، أو حين يفكه طالبه، أو بزر «تراجع». ولا يُخبَر الطالب إلا هل نُفّذ طلبه، مع سبب قصير؛ ويُكتب كل طلب مرفوض في سجل النظام. وعند الإطفاء يُفك عزل كل جهاز عُزل عبر API. مطفأ افتراضيًا."
+msgstr "يسمح لطالبٍ أن يعزل جهازًا عبر API وأن يفك عزله - POST إلى ‎/api/portguard/service/isolate و‎/api/portguard/service/release، بعنوان IP للجهاز أو عنوان MAC، وسبب، ومدة من 1 إلى 43200 دقيقة - كما تفعل الاستجابة النشطة في Wazuh (انظر README المكوّن الإضافي). ومفتاحه مفتاح مستخدم يُنشأ في «النظام: الوصول: المستخدمون» ولا يحمل إلا صلاحية «جدار الحماية: حارس المنافذ: العزل عبر API»، فلا يصل إلا إلى هذين الطلبين. ويُترجم عنوان IP إلى عنوان MAC الذي يظهره له جدول ARP أو NDP وقت الطلب: فيُرفض الجهاز الذي خلف موجّه آخر، والجهاز الذي ليس في هذين الجدولين، ويُرفض كذلك كل ما لا يعزله العزل التلقائي أبدًا، والعنوان الذي يأتي منه الطلب، وعنوانٌ عزل الطالب نفسه جهازًا عليه ثم صار لجهاز آخر. ويُعزل الجهاز كما سبق، ويظهر في تبويب «الأجهزة المعزولة» باسم الطالب وسببه، ويُفك عزله حين تنتهي مدته، أو حين يفكه طالبه، أو بزر «تراجع». ولا يُخبَر الطالب إلا هل نُفّذ طلبه، مع سبب قصير؛ ويُكتب كل طلب مرفوض في سجل النظام. وعند الإطفاء يُفك عزل كل جهاز عُزل عبر API. مطفأ افتراضيًا."
 
 #: os-portguard
 msgid "Devices isolated by API at most"
@@ -72256,7 +72256,7 @@ msgstr "يُستثنى المعامل أو Cookie أو الترويسة من ق�
 
 #: os-modsecurity
 msgid "A path from /, such as /api/ - letters, digits and . _ ~ % - / only."
-msgstr "مسار يبدأ بـ /، مثل /api/ - من الحروف والأرقام و. _ ~ % - / فقط."
+msgstr "مسار يبدأ بـ /، مثل ‎/api/ - من الحروف والأرقام و. _ ~ % - / فقط."
 
 #: os-modsecurity
 msgid "A site has %d further content types at most."
@@ -72364,7 +72364,7 @@ msgstr "يقتصر على نوع"
 
 #: os-modsecurity
 msgid "Only for requests to this path or under it, such as /api/ or /admin/upload.php - /admin takes /admin and /admin/..., never /administrator. The path without its query, as the browser sent it, letters and digits as they are written. Empty: every request of the site."
-msgstr "للطلبات إلى هذا المسار أو ما تحته فقط، مثل /api/ أو /admin/upload.php - فالمسار /admin يشمل /admin و/admin/... ولا يشمل /administrator أبدًا. المسار دون الاستعلام، كما أرسله المتصفح، والحروف والأرقام كما كُتبت. فارغ: كل طلب للموقع."
+msgstr "للطلبات إلى هذا المسار أو ما تحته فقط، مثل ‎/api/ أو ‎/admin/upload.php - فالمسار ‎/admin يشمل ‎/admin و‎/admin/... ولا يشمل ‎/administrator أبدًا. المسار دون الاستعلام، كما أرسله المتصفح، والحروف والأرقام كما كُتبت. فارغ: كل طلب للموقع."
 
 #: os-modsecurity
 msgid "Only under the path"
@@ -73465,7 +73465,7 @@ msgstr "سرّ من 8 إلى 128 محرفًا: حروف وأرقام ورموز�
 
 #: os-openwisp
 msgid "API token of an account on the server that manages the organizations to show, with permission to view them and nothing more: the plugin only reads. The server gives an account its token at /api/v1/users/token/. Kept in this firewall's configuration, never shown: left empty at a save, the one saved stays."
-msgstr "رمز API لحساب على الخادم يدير المؤسسات المراد عرضها، بصلاحية عرضها لا أكثر: فالمكوّن الإضافي يقرأ فقط. ويعطي الخادمُ الحسابَ رمزه في /api/v1/users/token/. يُحفظ في إعدادات جدار الحماية هذا، ولا يُعرض أبدًا: إن تُرك فارغًا عند الحفظ، يبقى المحفوظ."
+msgstr "رمز API لحساب على الخادم يدير المؤسسات المراد عرضها، بصلاحية عرضها لا أكثر: فالمكوّن الإضافي يقرأ فقط. ويعطي الخادمُ الحسابَ رمزه في ‎/api/v1/users/token/. يُحفظ في إعدادات جدار الحماية هذا، ولا يُعرض أبدًا: إن تُرك فارغًا عند الحفظ، يبقى المحفوظ."
 
 #: os-openwisp
 msgid "Access point"
@@ -74596,3 +74596,102 @@ msgstr "بيتا، إصدار تجريبي"
 #: os-trafficpriority
 msgid "Through an IPsec tunnel a connection of a class stays with the host, which writes the mark into the tunnel's own header as well. The other connections of a tunnel go into hardware from os-xgs-npu 1.0.0-beta.1 on; before that, the host carries every one of them while a class has a queue in the switch."
 msgstr "عبر نفق IPsec يبقى اتصال الفئة مع المضيف، فيكتب الوسم في ترويسة النفق نفسه أيضًا. أما بقية اتصالات النفق فتدخل العتاد بدءًا من os-xgs-npu 1.0.0-beta.1؛ وقبل ذلك يتولى المضيف كل واحد منها ما دام لفئةٍ طابورٌ في المبدّل."
+
+# ---- os-xgs-npu: XGS: Overview, the system disk where it is an eMMC (os-xgs-npu#1218) - the wear the
+# card estimates for itself, and the settings of OPNsense's own that would write less to it.
+
+#: os-xgs-npu
+msgid "System disk"
+msgstr "قرص النظام"
+
+#: os-xgs-npu
+msgid "Estimated life used"
+msgstr "المستهلك من العمر المقدّر"
+
+#: os-xgs-npu
+msgid "type A"
+msgstr "النوع A"
+
+#: os-xgs-npu
+msgid "type B"
+msgstr "النوع B"
+
+#: os-xgs-npu
+msgid "Reserved blocks"
+msgstr "الكتل الاحتياطية"
+
+#: os-xgs-npu
+msgid "not defined by the card"
+msgstr "لا تعرّفه البطاقة"
+
+#: os-xgs-npu
+msgid "a value the standard reserves"
+msgstr "قيمة يحجزها المعيار"
+
+#: os-xgs-npu
+msgid "beyond its estimated life"
+msgstr "تجاوزت عمرها المقدّر"
+
+#: os-xgs-npu
+msgid "warning: %s of them used"
+msgstr "تحذير: استُهلك %s منها"
+
+#: os-xgs-npu
+msgid "urgent"
+msgstr "عاجل"
+
+#: os-xgs-npu
+msgid "not read from the card"
+msgstr "لم يُقرأ من البطاقة"
+
+#: os-xgs-npu
+msgid "not kept by a card before eMMC 5.0"
+msgstr "لا تحفظه بطاقة أقدم من eMMC 5.0"
+
+#: os-xgs-npu
+msgid "Settings that write less to it"
+msgstr "إعدادات تقلّل الكتابة عليه"
+
+#: os-xgs-npu
+msgid "Each is chosen on its own page; nothing here changes it."
+msgstr "يُختار كلٌّ منها في صفحته، ولا يغيّره شيء هنا."
+
+#: os-xgs-npu
+msgid "on: the logs go to memory, and are lost at each reboot"
+msgstr "مشغّل: تُكتب السجلات في الذاكرة، وتضيع عند كل إعادة تشغيل"
+
+#: os-xgs-npu
+msgid "on: temporary files go to memory, and take more of it as they grow"
+msgstr "مشغّل: تُكتب الملفات المؤقتة في الذاكرة، وتأخذ منها أكثر كلما كبرت"
+
+#: os-xgs-npu
+msgid "off: nothing is paged out to the eMMC, not even when memory runs short"
+msgstr "متوقف: لا يُنقل شيء من الذاكرة إلى eMMC، ولا حتى حين تنفد الذاكرة"
+
+#: os-xgs-npu
+msgid "a target: the logs are in memory now, and only a copy elsewhere outlives a reboot"
+msgstr "وجهة: السجلات في الذاكرة الآن، ولا يبقى منها بعد إعادة التشغيل إلا نسخة في مكان آخر"
+
+#: os-xgs-npu
+msgid "7 or fewer: the logs are in memory now, and old ones hold less of it"
+msgstr "7 أو أقل: السجلات في الذاكرة الآن، فتشغل القديمة منها مساحة أقل"
+
+#: os-xgs-npu
+msgid "off: its graphs are no longer written every minute, nor drawn"
+msgstr "متوقف: لا تُكتب بيانات رسومه كل دقيقة، ولا تُرسم"
+
+#: os-xgs-npu
+msgid "off: the flows are no longer written to the eMMC, and Insight shows none"
+msgstr "متوقف: لا تُكتب التدفقات على eMMC، ولا يعرض Insight شيئًا منها"
+
+#: os-xgs-npu
+msgid "The eMMC that holds the system is near the end of its estimated life."
+msgstr "شارفت شريحة eMMC التي تحمل النظام على نهاية عمرها المقدّر."
+
+#: os-xgs-npu
+msgid "The eMMC that holds the system is at the end of its estimated life."
+msgstr "بلغت شريحة eMMC التي تحمل النظام نهاية عمرها المقدّر."
+
+#: os-xgs-npu
+msgid "Keep a copy of the configuration off the appliance; its wear is under System disk below."
+msgstr "احتفظ بنسخة من الإعدادات خارج الجهاز؛ وتآكلها مبيّن أدناه تحت «قرص النظام»."
