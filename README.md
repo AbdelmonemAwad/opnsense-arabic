@@ -19,7 +19,7 @@
 
 # Arabic translation of the OPNsense GUI
 
-A complete Arabic (`ar_SA`) translation of the OPNsense web interface: 18,766 strings (2026-12-31, release
+A complete Arabic (`ar_SA`) translation of the OPNsense web interface: 18,769 strings (2026-12-31, release
 1.0.24), which covers the core GUI of OPNsense 26.7, the plugins that ship with it and the menus,
 forms, help texts, validation messages and dashboard widgets - and, since 2026-10-22, the pages of
 the Sophos XGS plugins too (below).
