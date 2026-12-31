@@ -19,8 +19,8 @@
 
 # Arabic translation of the OPNsense GUI
 
-A complete Arabic (`ar_SA`) translation of the OPNsense web interface: 18,681 strings (2026-12-22, release
-1.0.23), which covers the core GUI of OPNsense 26.7, the plugins that ship with it and the menus,
+A complete Arabic (`ar_SA`) translation of the OPNsense web interface: 18,766 strings (2026-12-31, release
+1.0.24), which covers the core GUI of OPNsense 26.7, the plugins that ship with it and the menus,
 forms, help texts, validation messages and dashboard widgets - and, since 2026-10-22, the pages of
 the Sophos XGS plugins too (below).
 
@@ -105,8 +105,8 @@ Since 2026-10-22 the Arabic of the plugins' pages is here, in `ar_SA.po`, with t
 their own tables, each marked with the plugin it came from (`#: os-xgs-npu`, and so on). Until then
 each plugin kept its own table and merged it into the installed catalog at install, at every boot
 and from a pkg trigger; those tables and merges are gone from the plugins' new releases. The plugins
-written since keep their Arabic here too: in 1.0.23, strings of 23 plugins carry that mark,
-os-xgs-npu's 1,222 the most.
+written since keep their Arabic here too: in 1.0.24, strings of 23 plugins carry that mark,
+os-xgs-npu's 1,232 the most.
 
 | plugin | its strings | added here | already translated here |
 |---|---|---|---|
@@ -143,9 +143,13 @@ The GUI stays left to right after this; the page layout is a separate project:
 
 ## Status and plans
 
-The aim is to get Arabic into OPNsense itself, where translations are maintained on POEditor.
-Until then this repository is where corrections go. If a term reads wrong or a sentence is
-awkward, open an issue or a pull request against `ar_SA.po`.
+Arabic is complete in OPNsense's own translation project on POEditor since 2026-12-30: all 13,010 strings of
+its template. It comes into OPNsense when the languages are next taken from there. Until a release of OPNsense
+has it, this repository is the way to install it; it also holds what the template does not have, the other
+strings of the running interface and those of the Sophos XGS plugins.
+
+Corrections go here. If a term reads wrong or a sentence is awkward, open an issue or a pull request against
+`ar_SA.po`; a string that is in OPNsense's template too is then corrected on POEditor as well.
 
 ## In the XGS image
 
@@ -193,6 +197,9 @@ throwaway keys: what is taken and refused, and what an update installs - and on 
 ترجمة كاملة لواجهة OPNsense إلى العربية (18,681 نصًا في 2026-12-22، الإصدار 1.0.23) لإصدار 26.7. التثبيت من أحد الإصدارات الموقّعة بالأوامر أعلاه، ثم
 اختيار «العربية» من **النظام ← الإعدادات ← عام ← اللغة**. الملاحظات والتصحيحات مرحّب بها عبر
 Issues أو Pull Requests.
+
+والعربية كاملة في مشروع ترجمة OPNsense نفسه على POEditor منذ 2026-12-30: نصوص القالب كلها، وعددها 13,010. تدخل
+OPNsense حين تُؤخذ اللغات من هناك في المرة القادمة، وحتى ذلك الحين يبقى هذا المستودع طريق تثبيتها.
 
 ## License
 
