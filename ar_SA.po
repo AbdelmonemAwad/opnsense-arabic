@@ -74935,3 +74935,151 @@ msgstr "بلغت شريحة eMMC التي تحمل النظام نهاية عم�
 #: os-xgs-npu
 msgid "Keep a copy of the configuration off the appliance; its wear is under System disk below."
 msgstr "احتفظ بنسخة من الإعدادات خارج الجهاز؛ وتآكلها مبيّن أدناه تحت «قرص النظام»."
+
+#: os-xgs-npu
+msgid "frames taken off the receive rings"
+msgstr "إطارات أُخذت من حلقات الاستقبال"
+
+#: os-xgs-npu
+msgid "frames the ring reported"
+msgstr "إطارات أبلغت عنها الحلقة"
+
+#: os-xgs-npu
+msgid "times the read index was moved past a gap"
+msgstr "مرات نُقل فيها مؤشر القراءة إلى ما بعد فجوة"
+
+#: os-xgs-npu
+msgid "descriptors skipped by a resync"
+msgstr "واصفات تخطّتها إعادة المزامنة"
+
+#: os-xgs-npu
+msgid "times a receive grant was held back at the ring size"
+msgstr "مرات لم تزد فيها الإطارات المسموح باستقبالها على حجم الحلقة"
+
+#: os-xgs-npu
+msgid "frames posted to the coprocessor"
+msgstr "إطارات سُلّمت إلى المعالج المساعد"
+
+#: os-xgs-npu
+msgid "output-queue service passes that found work"
+msgstr "مرات فُحص فيها طابور الإخراج فوُجد فيه عمل"
+
+#: os-xgs-npu
+msgid "interrupts delivered"
+msgstr "مقاطعات وصلت"
+
+#: os-xgs-npu
+msgid "interrupts that found the ring empty"
+msgstr "مقاطعات وجدت الحلقة فارغة"
+
+#: os-xgs-npu
+msgid "receive watchdog runs"
+msgstr "مرات عمل فيها مراقب الاستقبال"
+
+#: os-xgs-npu
+msgid "bytes received"
+msgstr "بايتات مستلَمة"
+
+#: os-xgs-npu
+msgid "bytes posted"
+msgstr "بايتات مسلَّمة"
+
+#: os-xgs-npu
+msgid "frames the receive path dropped"
+msgstr "إطارات أسقطها مسار الاستقبال"
+
+#: os-xgs-npu
+msgid "malformed frames"
+msgstr "إطارات بنيتها غير سليمة"
+
+#: os-xgs-npu
+msgid "frames with no receive buffer"
+msgstr "إطارات لم يتوفر لها مخزن استقبال مؤقت"
+
+#: os-xgs-npu
+msgid "flow candidates seen in punted frames"
+msgstr "تدفقات مرشّحة للتسريع، رُئيت في إطارات مرّرها المعالج المساعد إلى المضيف"
+
+#: os-xgs-npu
+msgid "flows accelerated on their own, by the sweep and between sweeps"
+msgstr "تدفقات سُرّعت تلقائيًّا، في كل مسح وبين مسح وآخر"
+
+#: os-xgs-npu
+msgid "IPsec associations the kernel offered to a front port"
+msgstr "ارتباطات IPsec عرضتها النواة على منفذ أمامي"
+
+#: os-xgs-npu
+msgid "ports 1-10 at 10,240 bytes, confirmed"
+msgstr "المنافذ من 1 إلى 10 على 10,240 بايت، وقد تأكّد ذلك"
+
+#: os-xgs-npu
+msgid "set by the network agent from each port's MTU"
+msgstr "يضبطها وكيل الشبكة حسب MTU كل منفذ"
+
+#: os-xgs-npu
+msgid "off on the settings page: the switch ports stay at 2,048 bytes"
+msgstr "معطّلة في صفحة الإعدادات: تبقى منافذ المبدّل على 2,048 بايت"
+
+#: os-xgs-npu
+msgid "not set: the coprocessor's port control did not answer on this boot"
+msgstr "لم تُضبط: لم يُجب التحكم في المنافذ في المعالج المساعد في هذا الإقلاع"
+
+#: os-xgs-npu
+msgid "not set: the coprocessor did not come up on this boot"
+msgstr "لم تُضبط: لم يعمل المعالج المساعد في هذا الإقلاع"
+
+#: os-xgs-npu
+msgid "not set: the coprocessor's console stayed busy"
+msgstr "لم تُضبط: بقيت وحدة تحكم المعالج المساعد مشغولة"
+
+#: os-xgs-npu
+msgid "not set: the coprocessor's console was kept for the watch over it"
+msgstr "لم تُضبط: كانت وحدة تحكم المعالج المساعد محجوزة لمراقبته"
+
+#: os-xgs-npu
+msgid "not set: no Linux prompt on the coprocessor's console"
+msgstr "لم تُضبط: لم يظهر محث Linux على وحدة تحكم المعالج المساعد"
+
+#: os-xgs-npu
+msgid "not set: no UART at I/O port 0x3e8 for the coprocessor's console"
+msgstr "لم تُضبط: لا توجد وحدة UART على منفذ الإدخال والإخراج 0x3e8 لوحدة تحكم المعالج المساعد"
+
+#: os-xgs-npu
+msgid "not confirmed after three rounds on ports"
+msgstr "لم يتأكّد الضبط بعد ثلاث محاولات على المنافذ"
+
+#: os-xgs-npu
+msgid "at boot"
+msgstr "عند الإقلاع"
+
+#: os-xgs-npu
+msgid "completed"
+msgstr "مكتملة"
+
+#: os-xgs-npu
+msgid "not completed"
+msgstr "غير مكتملة"
+
+#: os-xgs-npu
+msgid "Heartbeats"
+msgstr "النبضات"
+
+#: os-xgs-npu
+msgid "fw_cfg cannot be read back from the coprocessor: this is what it was last given."
+msgstr "لا يمكن قراءة fw_cfg من المعالج المساعد: هذه آخر قيمة أُعطيت له."
+
+#: os-xgs-npu
+msgid "XGS 87 to 138. The host's AMD crypto engine (ccp) fails every AES-GCM operation it is given, so a tunnel the coprocessor does not take would drop every packet. On, IPsec's sessions go to the CPU's AES instructions and ccp stays loaded for its random-number source. Applied at every boot; leave it on."
+msgstr "في XGS 87 إلى 138. محرك التشفير AMD في المضيف (ccp) يُفشل كل عملية AES-GCM تُعطى له، فالنفق الذي لا يأخذه المعالج المساعد سيُسقط كل حزمة. عند التفعيل تذهب جلسات IPsec إلى تعليمات AES في المعالج، ويبقى ccp محمّلًا كمصدر للأرقام العشوائية. يُطبَّق عند كل إقلاع؛ اتركه مفعّلًا."
+
+#: os-xgs-npu
+msgid "XGS 87 to 138. How often the receive rings are emptied by the clock, under the coprocessor's doorbells when they are on, alone when they are off. 1 to 100; with the doorbells off 1 is measured best (773 Mbit/s into the host on one stream, against 18 at 10). Applied at once and kept for every boot."
+msgstr "في XGS 87 إلى 138. كم مرة تُفرِّغ الساعةُ حلقات الاستقبال، تحت أجراس المعالج المساعد حين تكون مفعّلة، ووحدها حين تكون معطّلة. من 1 إلى 100؛ مع تعطيل الأجراس القيمة 1 هي الأفضل قياسًا (773 Mbit/s إلى المضيف في تدفق واحد، مقابل 18 عند 10). يُطبَّق فورًا ويُحفظ لكل إقلاع."
+
+#: os-xgs-npu
+msgid "XGS 87 to 138. How many frames one poll may take, shared by the four receive queues. 4 to 4096; 1024 empties every ring in one poll. Applied at once and kept for every boot."
+msgstr "في XGS 87 إلى 138. عدد الإطارات التي يجوز أن يأخذها استطلاع واحد، موزّعة على طوابير الاستقبال الأربعة. من 4 إلى 4096؛ القيمة 1024 تُفرغ كل حلقة في استطلاع واحد. يُطبَّق فورًا ويُحفظ لكل إقلاع."
+
+#: os-xgs-npu
+msgid "XGS 87 to 138. The coprocessor rings a doorbell when it has put frames on a receive queue, and the host empties the rings then instead of waiting for the poll: 948 Mbit/s into the host on one stream with the poll at 10 ms, where the poll alone gave 270. On by default. Takes effect at the next reboot."
+msgstr "في XGS 87 إلى 138. يقرع المعالج المساعد جرسًا حين يضع إطارات في طابور استقبال، فيفرّغ المضيف الحلقات عندها بدل انتظار الاستطلاع: 948 Mbit/s إلى المضيف في تدفق واحد والاستطلاع كل 10 ms، حيث أعطى الاستطلاع وحده 270. مفعّل افتراضيًا. يسري عند إعادة التشغيل التالية."
