@@ -58916,7 +58916,7 @@ msgstr "رخصة BSD-2-Clause"
 
 #: os-xgs-npu
 msgid "An independent project, not affiliated with Deciso B.V. or Sophos Ltd."
-msgstr "مشروع مستقل لا يتبع Deciso B.V. ولا Sophos Ltd."
+msgstr "مشروع مستقل لا يتبع Deciso B.V.‎ ولا Sophos Ltd.‎"
 
 #: os-xgs-npu
 msgid "This board's limits"
@@ -59668,7 +59668,7 @@ msgstr "مستقل."
 
 #: os-xgs-npu
 msgid "This project is not affiliated with, endorsed by or sponsored by Deciso B.V., Sophos Ltd. or Marvell, and their names are used only to say what this software runs on and works with. OPNsense is a registered trademark of Deciso B.V.; Sophos and XGS are trademarks of Sophos Ltd.; Marvell, ARMADA, OCTEON and Cavium are trademarks of Marvell. Every other name belongs to whoever owns it."
-msgstr "هذا المشروع غير تابع لشركة Deciso B.V. ولا Sophos Ltd. ولا Marvell، ولا تؤيده ولا ترعاه أيٌّ منها، وتُذكر أسماؤها فقط لبيان ما يعمل عليه هذا البرنامج وما يعمل معه. OPNsense علامة تجارية مسجلة لشركة Deciso B.V.؛ وSophos وXGS علامتان تجاريتان لشركة Sophos Ltd.؛ وMarvell وARMADA وOCTEON وCavium علامات تجارية لشركة Marvell. وكل اسم آخر لمالكه."
+msgstr "هذا المشروع غير تابع لشركة Deciso B.V.‎ ولا Sophos Ltd.‎ ولا Marvell، ولا تؤيده ولا ترعاه أيٌّ منها، وتُذكر أسماؤها فقط لبيان ما يعمل عليه هذا البرنامج وما يعمل معه. OPNsense علامة تجارية مسجلة لشركة Deciso B.V.‎؛ وSophos وXGS علامتان تجاريتان لشركة Sophos Ltd.‎؛ وMarvell وARMADA وOCTEON وCavium علامات تجارية لشركة Marvell. وكل اسم آخر لمالكه."
 
 #: os-xgs-npu
 msgid "No Sophos software or firmware is distributed here. The drivers are written by this project; where code of a vendor was read to learn how the hardware behaves, or a fact was read from software on the appliance, the provenance pages say what was read and why."
@@ -59700,7 +59700,7 @@ msgstr "بترخيص مستودعها."
 
 #: os-xgs-npu
 msgid "OPNsense belongs to Deciso B.V. and is under its own licence; its footer below is left as it is."
-msgstr "‏OPNsense ملك لشركة Deciso B.V. وبترخيصه الخاص؛ وتذييله في الأسفل متروك كما هو."
+msgstr "‏OPNsense ملك لشركة Deciso B.V.‎ وبترخيصه الخاص؛ وتذييله في الأسفل متروك كما هو."
 
 #: os-xgs-npu
 msgid "About"
@@ -60791,7 +60791,7 @@ msgstr "الأعلى"
 
 #: os-fanctl
 msgid "An independent project, not affiliated with Deciso B.V."
-msgstr "مشروع مستقل لا يتبع Deciso B.V."
+msgstr "مشروع مستقل لا يتبع Deciso B.V.‎"
 
 #: os-fanctl
 msgid "the board drives its fans itself; its curve is chosen on the Settings tab"
