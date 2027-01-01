@@ -56839,7 +56839,7 @@ msgstr "تنبيه الأجهزة الجديدة"
 
 #: os-netreport/controllers/OPNsense/NetReport/forms/general.xml
 msgid "Temperature warning (°C)"
-msgstr "حد التحذير للحرارة (°C)"
+msgstr "حد التحذير للحرارة (‎°C)"
 
 #: os-netreport/controllers/OPNsense/NetReport/forms/general.xml
 msgid "Disk usage warning (%)"
@@ -57539,6 +57539,10 @@ msgid "Installed. The driver it built is the one running, so nothing waits for a
 msgstr "ثُبّت. المشغّل الذي بناه هو العامل الآن، فلا شيء ينتظر إعادة تشغيل."
 
 #: os-xgs-npu
+msgid "Installed. The driver in place is the one running, so nothing waits for a reboot."
+msgstr "ثُبّت. المشغّل الموجود هو العامل الآن، فلا شيء ينتظر إعادة تشغيل."
+
+#: os-xgs-npu
 msgid "Installed. The driver is the one running, but its boot steps changed: they take effect at the next boot."
 msgstr "ثُبِّت. المشغّل هو العامل الآن، لكن خطوات الإقلاع تغيّرت، وتسري عند الإقلاع التالي."
 
@@ -58143,6 +58147,66 @@ msgid "module and kernel"
 msgstr "الوحدة والنواة"
 
 #: os-xgs-npu
+msgid "driver put back"
+msgstr "أُعيد المشغّل السابق"
+
+#: os-xgs-npu
+msgid "again"
+msgstr "من جديد"
+
+#: os-xgs-npu
+msgid "driver loaded"
+msgstr "حُمّل المشغّل"
+
+#: os-xgs-npu
+msgid "handshake done"
+msgstr "تمّت المصافحة"
+
+#: os-xgs-npu
+msgid "fast path up"
+msgstr "المسار السريع يعمل"
+
+#: os-xgs-npu
+msgid "NetAgent answers"
+msgstr "وكيل الشبكة يجيب"
+
+#: os-xgs-npu
+msgid "ports bound"
+msgstr "رُبطت المنافذ"
+
+#: os-xgs-npu
+msgid "front ports"
+msgstr "المنافذ الأمامية"
+
+#: os-xgs-npu
+msgid "reset pulsed"
+msgstr "أُعيد ضبط المعالج المساعد"
+
+#: os-xgs-npu
+msgid "facility table"
+msgstr "جدول المرافق"
+
+#: os-xgs-npu
+msgid "command channel"
+msgstr "قناة الأوامر"
+
+#: os-xgs-npu
+msgid "offload on"
+msgstr "التفريغ مفعّل"
+
+#: os-xgs-npu
+msgid "fast path stopped"
+msgstr "توقّف المسار السريع"
+
+#: os-xgs-npu
+msgid "front port receiving nothing"
+msgstr "منفذ أمامي لا يستقبل شيئًا"
+
+#: os-xgs-npu
+msgid "untested model"
+msgstr "طراز غير مُجرّب"
+
+#: os-xgs-npu
 msgid "kernel panic"
 msgstr "انهيار النواة"
 
@@ -58700,7 +58764,7 @@ msgstr "قُرئت على المعالج المساعد في"
 
 #: os-xgs-npu
 msgid "Read on the coprocessor every five minutes, from the modules' own memory: their identity, and where a module reports them its temperature, supply voltage, laser bias and the light it sends and receives. A received light below -11.1 dBm - the weakest a 10GBASE-SR receiver is meant to accept - is shown in red."
-msgstr "تُقرأ على المعالج المساعد كل خمس دقائق من ذاكرة الوحدات نفسها: هويتها، وإن كانت الوحدة تذكرها، حرارتها وجهد التغذية وتيار انحياز الليزر والضوء الذي ترسله وتستقبله. يظهر الضوء المستقبَل الأضعف من -11.1 dBm - أضعف ما يُفترض أن يقبله مستقبِل 10GBASE-SR - باللون الأحمر."
+msgstr "تُقرأ على المعالج المساعد كل خمس دقائق من ذاكرة الوحدات نفسها: هويتها، وإن كانت الوحدة تذكرها، حرارتها وجهد التغذية وتيار انحياز الليزر والضوء الذي ترسله وتستقبله. يظهر الضوء المستقبَل الأضعف من ‎-11.1 dBm - أضعف ما يُفترض أن يقبله مستقبِل 10GBASE-SR - باللون الأحمر."
 
 #: os-xgs-npu
 msgid "Serial number"
@@ -58936,7 +59000,7 @@ msgstr "كم اتصالًا يتسع له جدول التدفقات في الم�
 
 #: os-xgs-npu
 msgid "How many of the coprocessor's transmit queues the host sends on. 0 lets the driver choose: as many as the host has CPUs, up to seven on an XGS 3300 and four on an XGS 136. 1 sends everything on one queue, as every build before 2026-10-18 did. Takes effect at the next reboot."
-msgstr "على كم طابور إرسال من طوابير المعالج المساعد يرسل المضيف. القيمة 0 تترك الاختيار للمشغّل: بعدد معالجات المضيف، حتى سبعة في XGS 3300 وأربعة في XGS 136. القيمة 1 ترسل كل شيء على طابور واحد كما كان كل إصدار قبل 2026-10-18. يسري عند إعادة التشغيل التالية."
+msgstr "على كم طابور إرسال من طوابير المعالج المساعد يرسل المضيف. القيمة 0 تترك الاختيار للمشغّل: بعدد معالجات المضيف، حتى سبعة في XGS 3300 وأربعة في XGS 136. القيمة 1 ترسل كل شيء على طابور واحد كما كان كل إصدار قبل ‎2026-10-18. يسري عند إعادة التشغيل التالية."
 
 #: os-xgs-npu
 msgid "Up to date with the newest release."
@@ -59212,7 +59276,7 @@ msgstr "لم تُعِد خلفية التدفقات شيئًا مقروءًا"
 
 #: os-xgs-npu
 msgid "Addresses, networks and ports whose connections the coprocessor never forwards by itself: they always pass through the firewall, as they would without offloading. An address (192.168.1.10, 2001:db8::5), a network (10.0.0.0/8, 2001:db8::/32) or a port (port 22), one per line or separated by commas; either end of a connection can match. Applied when you save - the connections in hardware that it names go back to the firewall at once - and at every boot. A connection can also be handed back by itself, from Offloaded Flows. At most 64 entries."
-msgstr "عناوين وشبكات ومنافذ لا يمرّر المعالج المساعد اتصالاتها بنفسه أبدًا: تمرّ دائمًا عبر جدار الحماية كما لو لم يكن هناك تفريغ. عنوان (192.168.1.10، 2001:db8::5) أو شبكة (10.0.0.0/8، 2001:db8::/32) أو منفذ (port 22)، واحد في كل سطر أو مفصولة بفواصل؛ ويكفي أن يطابق أحد طرفي الاتصال. تُطبَّق عند الحفظ - فتعود الاتصالات المطابقة التي في العتاد إلى جدار الحماية فورًا - وعند كل إقلاع. ويمكن أيضًا إعادة اتصال بمفرده من صفحة التدفقات المُفرَّغة. 64 مدخلًا على الأكثر."
+msgstr "عناوين وشبكات ومنافذ لا يمرّر المعالج المساعد اتصالاتها بنفسه أبدًا: تمرّ دائمًا عبر جدار الحماية كما لو لم يكن هناك تفريغ. عنوان (192.168.1.10، ‎2001:db8::5) أو شبكة (10.0.0.0/8، ‎2001:db8::/32) أو منفذ (port 22)، واحد في كل سطر أو مفصولة بفواصل؛ ويكفي أن يطابق أحد طرفي الاتصال. تُطبَّق عند الحفظ - فتعود الاتصالات المطابقة التي في العتاد إلى جدار الحماية فورًا - وعند كل إقلاع. ويمكن أيضًا إعادة اتصال بمفرده من صفحة التدفقات المُفرَّغة. 64 مدخلًا على الأكثر."
 
 #: os-xgs-npu
 msgid "Cut open connections when listed"
@@ -59657,6 +59721,18 @@ msgstr "د"
 #: os-xgs-npu
 msgid "load"
 msgstr "الحمل"
+
+#: os-xgs-npu
+msgid "Copy {name}"
+msgstr "النسخة {name}"
+
+#: os-xgs-npu
+msgid "load {load}"
+msgstr "الحمل {load}"
+
+#: os-xgs-npu
+msgid "load {load} on {n} cores"
+msgstr "الحمل {load} (الأنوية: {n})"
 
 #: os-xgs-npu
 msgid "cores"
@@ -61957,7 +62033,7 @@ msgstr "قفصا SFP التابعان للمبدّل، بسرعة 1G. لا وص�
 
 #: os-linkhealth
 msgid "The sockets, their labels and their bays are measured: every oxp port was matched to its printed label with a cable on the appliance this project is developed on (os-xgs-npu, 2026-10-13). The left-to-right ORDER of the bays and the two-row arrangement of the copper block are drawn from the appliance's documented layout and have not yet been checked against the metal; a photograph of the front, or the owner's word, confirms it."
-msgstr "المقابس وملصقاتها وفتحاتها مقيسة: كل منفذ oxp طُوبق مع ملصقه المطبوع بكابل على الجهاز الذي يُطوَّر عليه هذا المشروع (os-xgs-npu، 2026-10-13). أما ترتيب الفتحات من اليسار إلى اليمين وترتيب الصفّين في كتلة المنافذ النحاسية فمأخوذان من التخطيط الموثّق للجهاز ولم يُراجَعا بعد على المعدن؛ صورة للواجهة الأمامية أو كلمة المالك تؤكّدهما."
+msgstr "المقابس وملصقاتها وفتحاتها مقيسة: كل منفذ oxp طُوبق مع ملصقه المطبوع بكابل على الجهاز الذي يُطوَّر عليه هذا المشروع (13 أكتوبر 2026، os-xgs-npu). أما ترتيب الفتحات من اليسار إلى اليمين وترتيب الصفّين في كتلة المنافذ النحاسية فمأخوذان من التخطيط الموثّق للجهاز ولم يُراجَعا بعد على المعدن؛ صورة للواجهة الأمامية أو كلمة المالك تؤكّدهما."
 
 #: os-linkhealth
 msgid "Eight RJ45 in a block of two rows of four, Port1 above Port2 and so on across; the switch chip drives their LEDs from the coprocessor, so the host cannot blink them."
@@ -62121,11 +62197,11 @@ msgstr "بطاقة لا يصفها هذا الجدول بعد"
 
 #: os-linkhealth
 msgid "The panel lights are the switch's, driven from the coprocessor; the host asks the coprocessor's own identify tool over os-xgs-npu's management link, by the printed label. Confirmed by eye on an XGS 136 on 2026-10-17."
-msgstr "مصابيح اللوحة تابعة للمبدّل ويقودها المعالج المساعد؛ المضيف يطلب من أداة التعريف الخاصة بالمعالج المساعد عبر وصلة الإدارة في os-xgs-npu، بالتسمية المطبوعة. أُكِّد بالعين على XGS 136 في 2026-10-17."
+msgstr "مصابيح اللوحة تابعة للمبدّل ويقودها المعالج المساعد؛ المضيف يطلب من أداة التعريف الخاصة بالمعالج المساعد عبر وصلة الإدارة في os-xgs-npu، بالتسمية المطبوعة. أُكِّد بالعين على XGS 136 في ‎2026-10-17."
 
 #: os-linkhealth
 msgid "The light is lit by the coprocessor's identify tool over the management link, by the printed label; confirmed by eye on an XGS 136 on 2026-10-17."
-msgstr "يُضاء المصباح بأداة التعريف الخاصة بالمعالج المساعد عبر وصلة الإدارة، بالتسمية المطبوعة؛ أُكِّد بالعين على XGS 136 في 2026-10-17."
+msgstr "يُضاء المصباح بأداة التعريف الخاصة بالمعالج المساعد عبر وصلة الإدارة، بالتسمية المطبوعة؛ أُكِّد بالعين على XGS 136 في ‎2026-10-17."
 
 #: os-linkhealth
 msgid "The light is lit by the coprocessor's identify tool, reached over its console through os-xgs-npu, by the printed label; not yet confirmed by eye."
@@ -62201,7 +62277,7 @@ msgstr "تعذّرت قراءة حالة سلامة الارتباط."
 
 #: os-linkhealth
 msgid "The light is lit by the coprocessor's identify tool, reached over its console through os-xgs-npu, by the printed label; confirmed by eye on an XGS 3300 on 2026-10-17."
-msgstr "يُضاء المصباح بأداة التعريف الخاصة بالمعالج المساعد، التي يُوصَل إليها عبر وحدة التحكم الخاصة به من خلال os-xgs-npu، بالتسمية المطبوعة؛ أُكِّد بالعين على XGS 3300 في 2026-10-17."
+msgstr "يُضاء المصباح بأداة التعريف الخاصة بالمعالج المساعد، التي يُوصَل إليها عبر وحدة التحكم الخاصة به من خلال os-xgs-npu، بالتسمية المطبوعة؛ أُكِّد بالعين على XGS 3300 في ‎2026-10-17."
 
 #: os-linkhealth
 msgid "An expansion module's lights are lit by the same identify tool, by the name the coprocessor's board file gives the port; not yet confirmed by eye."
@@ -62209,7 +62285,7 @@ msgstr "مصابيح بطاقة التوسعة تُضاء بأداة التعر�
 
 #: os-linkhealth
 msgid "The panel lights are the switch's, driven from the coprocessor; the host asks the coprocessor's own identify tool over its console, through os-xgs-npu, by the printed label. Confirmed by eye on an XGS 3300 on 2026-10-17."
-msgstr "مصابيح اللوحة تابعة للمبدّل ويقودها المعالج المساعد؛ المضيف يطلب من أداة التعريف الخاصة بالمعالج المساعد عبر وحدة التحكم الخاصة به، من خلال os-xgs-npu، بالتسمية المطبوعة. أُكِّد بالعين على XGS 3300 في 2026-10-17."
+msgstr "مصابيح اللوحة تابعة للمبدّل ويقودها المعالج المساعد؛ المضيف يطلب من أداة التعريف الخاصة بالمعالج المساعد عبر وحدة التحكم الخاصة به، من خلال os-xgs-npu، بالتسمية المطبوعة. أُكِّد بالعين على XGS 3300 في ‎2026-10-17."
 
 #: os-linkhealth
 msgid "Eight RJ45 in a block of two rows of four, Port1 above Port2 and so on across; the switch chip drives their LEDs from the coprocessor, and identify blinks one through the coprocessor's own tool."
@@ -62229,7 +62305,7 @@ msgstr "متصل، والحركة أقل من أن يُحكم عليها"
 
 #: os-linkhealth
 msgid "An expansion module's lights are lit by the same identify tool, by the name the coprocessor's board file gives the port; confirmed by eye on an XGS 3300 on 2026-10-17."
-msgstr "مصابيح بطاقة التوسعة تُضاء بأداة التعريف نفسها، بالاسم الذي يعطيه ملف لوحة المعالج المساعد للمنفذ؛ أُكِّد بالعين على XGS 3300 في 2026-10-17."
+msgstr "مصابيح بطاقة التوسعة تُضاء بأداة التعريف نفسها، بالاسم الذي يعطيه ملف لوحة المعالج المساعد للمنفذ؛ أُكِّد بالعين على XGS 3300 في ‎2026-10-17."
 
 #: os-linkhealth
 msgid "Ports with link"
@@ -62683,7 +62759,7 @@ msgstr "اللوحة الأمامية لـSophos XG / XGS"
 
 #: os-frontpanel
 msgid "XG 330 rev 2 (smbios version 330r2), 2026-09-21: the display is verified - LCDd initialised the panel with no errors and live CPU, memory and uptime screens were photographed on it. The keypad is verified too: all four keys reported, measured one button at a time at ReportLevel 5 with the screen held still, three presses and three events each. The map above is that measurement and not LCDproc's default order, which puts Enter on 4,1 - where this panel has its down arrow."
-msgstr "XG 330 rev 2 (إصدار smbios 330r2)، 2026-09-21: الشاشة مُتحقَّق منها - هيّأ LCDd اللوحة بلا أخطاء، وصُوّرت عليها شاشات المعالج والذاكرة ومدة التشغيل حيّة. والمفاتيح مُتحقَّق منها أيضًا: أبلغت المفاتيح الأربعة جميعها، وقيست زرًّا واحدًا في كل مرة عند ReportLevel 5 والشاشة ثابتة، ثلاث ضغطات وثلاثة أحداث لكل منها. والخريطة أعلاه هي ذلك القياس لا ترتيب LCDproc الافتراضي، الذي يضع Enter على 4,1 - حيث تضع هذه اللوحة سهمها السفلي."
+msgstr "XG 330 rev 2 (إصدار smbios 330r2)، ‎2026-09-21: الشاشة مُتحقَّق منها - هيّأ LCDd اللوحة بلا أخطاء، وصُوّرت عليها شاشات المعالج والذاكرة ومدة التشغيل حيّة. والمفاتيح مُتحقَّق منها أيضًا: أبلغت المفاتيح الأربعة جميعها، وقيست زرًّا واحدًا في كل مرة عند ReportLevel 5 والشاشة ثابتة، ثلاث ضغطات وثلاثة أحداث لكل منها. والخريطة أعلاه هي ذلك القياس لا ترتيب LCDproc الافتراضي، الذي يضع Enter على 4,1 - حيث تضع هذه اللوحة سهمها السفلي."
 
 #: os-frontpanel
 msgid "ConnectionType=ezio fixes the line at 2400 baud by itself - the driver reported 'serial: using speed: 2400' with no Speed option set, so this entry deliberately does not write one."
@@ -62747,7 +62823,7 @@ msgstr "خدمة المُورّد نفسها تضبط المنفذ بـ `stty is
 
 #: os-frontpanel
 msgid "A rate sweep that sets the speed on the .init device and then writes through a fresh open of the port is not a reliable way to test this - that method is how every candidate rate once looked wrong. LCDd opens the port once and sets it with tcsetattr, which is why the decisive test was LCDd itself with Speed set."
-msgstr "كنس المعدلات الذي يضبط السرعة على جهاز .init ثم يكتب عبر فتح جديد للمنفذ ليس طريقة موثوقة لاختبار هذا — فبها بدا كل معدل مُرشّح خاطئًا من قبل. فـ LCDd يفتح المنفذ مرة واحدة ويضبطه بـ tcsetattr، ولهذا كان الاختبار الفاصل هو LCDd نفسه مع ضبط Speed."
+msgstr "كنس المعدلات الذي يضبط السرعة على جهاز ‎.init ثم يكتب عبر فتح جديد للمنفذ ليس طريقة موثوقة لاختبار هذا — فبها بدا كل معدل مُرشّح خاطئًا من قبل. فـ LCDd يفتح المنفذ مرة واحدة ويضبطه بـ tcsetattr، ولهذا كان الاختبار الفاصل هو LCDd نفسه مع ضبط Speed."
 
 #: os-frontpanel
 msgid "Heartbeat stays off, as on the XG 330: the panel has no programmable character for it."
@@ -62783,7 +62859,7 @@ msgstr "اللوحة الأمامية لجهاز XGS 3100 (اللوحة الأم
 
 #: os-frontpanel
 msgid "XGS 3100 (board AMDA0202-0003), 2026-10-30: the display is verified at 9600 - its owner read two lines of text right on the panel at 20x2 and lined them up with Align the text, and the ruler came up with its G in the top left corner, which is where offset 24 starts the text (os-xgs-npu issue 901). The key codes are the XGS 3300's and were not measured on this model."
-msgstr "XGS 3100 (اللوحة الأم AMDA0202-0003)، 2026-10-30: الشاشة مُتحقَّق منها على 9600 - قرأ مالكها سطرين من النص صحيحين على اللوحة بمقاس 20x2 وحاذاهما بـ«محاذاة النص»، وظهرت المسطرة وحرفها G في الزاوية العليا اليسرى، وهو الموضع الذي يبدأ عنده النص مع الإزاحة 24 (القضية 901 في os-xgs-npu). ورموز المفاتيح هي رموز XGS 3300، ولم تُقَس على هذا الطراز."
+msgstr "XGS 3100 (اللوحة الأم AMDA0202-0003)، ‎2026-10-30: الشاشة مُتحقَّق منها على 9600 - قرأ مالكها سطرين من النص صحيحين على اللوحة بمقاس 20x2 وحاذاهما بـ«محاذاة النص»، وظهرت المسطرة وحرفها G في الزاوية العليا اليسرى، وهو الموضع الذي يبدأ عنده النص مع الإزاحة 24 (القضية 901 في os-xgs-npu). ورموز المفاتيح هي رموز XGS 3300، ولم تُقَس على هذا الطراز."
 
 #: os-frontpanel
 msgid "Front panel (LCDd and the screen client)"
@@ -62991,7 +63067,7 @@ msgstr "اكتب البايت برقمين ست عشريين، مثل 41."
 
 #: os-frontpanel
 msgid "XGS 3300 (smbios XGS, version 17), 2026-10-02: the display is verified at 9600 - LCDd with hd44780, ConnectionType=ezio and Speed=9600 drew two lines of text, read on the panel as correct. The keys were measured on 2026-10-17: Enter, Esc, up and down were pressed in turn and the bridge sent A, B, C and D, one byte per press, without being asked. Size: 20 columns by 2 lines - 20x2 was set on the settings page on 2026-10-13 and the panel paints it, and the GIFAR bridge on this board drives a 20x2 HD44780 (os-xgs-npu's hardware page); the entry had said 16x2, the XG 330's size, until then."
-msgstr "XGS 3300 (smbios XGS، الإصدار 17)، 2026-10-02: الشاشة مُتحقَّق منها على 9600 - رسم LCDd مع hd44780 وConnectionType=ezio وSpeed=9600 سطرين من النص قُرئا على اللوحة صحيحين. قيست الأزرار في 2026-10-17: ضُغط Enter وEsc والسهم العلوي والسفلي بالتتابع فأرسل الجسر A وB وC وD، بايتًا لكل ضغطة، دون أن يُسأل. المقاس: 20 عمودًا في سطرين - ضُبط 20x2 في صفحة الإعدادات في 2026-10-13 واللوحة ترسمه، وجسر GIFAR في هذه اللوحة يقود شاشة HD44780 بمقاس 20x2 (صفحة العتاد في os-xgs-npu)؛ وكان المدخل يقول 16x2، مقاس XG 330، حتى ذلك الحين."
+msgstr "XGS 3300 (smbios XGS، الإصدار 17)، ‎2026-10-02: الشاشة مُتحقَّق منها على 9600 - رسم LCDd مع hd44780 وConnectionType=ezio وSpeed=9600 سطرين من النص قُرئا على اللوحة صحيحين. قيست الأزرار في ‎2026-10-17: ضُغط Enter وEsc والسهم العلوي والسفلي بالتتابع فأرسل الجسر A وB وC وD، بايتًا لكل ضغطة، دون أن يُسأل. المقاس: 20 عمودًا في سطرين - ضُبط 20x2 في صفحة الإعدادات في ‎2026-10-13 واللوحة ترسمه، وجسر GIFAR في هذه اللوحة يقود شاشة HD44780 بمقاس 20x2 (صفحة العتاد في os-xgs-npu)؛ وكان المدخل يقول 16x2، مقاس XG 330، حتى ذلك الحين."
 
 #: os-frontpanel
 msgid "Choose the screen this button shows."
@@ -63503,7 +63579,7 @@ msgstr "القطع في العتاد"
 
 #: os-xgs-npu
 msgid "A connection that a watched block list or a listed TLS fingerprint cuts is dropped on the coprocessor at once, both ways, before its pf state is killed as always - and kept there while its sender goes on sending, so those frames never reach this firewall. For that, connections are made in hardware with the coprocessor asking each one's verdict for every frame, which was measured to cost nothing. Off, they are made to forward without asking, as before 2026-10-23: a cut takes the connection out of hardware and pf drops what follows here. Tunnel connections are made the second way either way. Applied when you save, to the connections made from then on, and at every boot."
-msgstr "الاتصال الذي تقطعه قائمة حظر مراقَبة أو بصمة TLS مُدرجة يُسقَط على المعالج المساعد فورًا، في الاتجاهين، قبل أن تُقتل حالته في pf كالمعتاد - ويبقى هناك ما دام مرسله يواصل الإرسال، فلا تصل تلك الإطارات إلى جدار الحماية هذا أبدًا. ولذلك تُبنى الاتصالات في العتاد بحيث يسأل المعالج المساعد عن حكم كلٍّ منها في كل إطار، وقد قيس ذلك فلم تظهر له كلفة. عند الإيقاف تُبنى لتُمرَّر دون سؤال، كما كانت قبل 2026-10-23: يُخرج القطعُ الاتصالَ من العتاد ويُسقط pf ما يتبعه هنا. واتصالات الأنفاق تُبنى بالطريقة الثانية في الحالتين. يُطبَّق عند الحفظ، على الاتصالات التي تُبنى بعده، وعند كل إقلاع."
+msgstr "الاتصال الذي تقطعه قائمة حظر مراقَبة أو بصمة TLS مُدرجة يُسقَط على المعالج المساعد فورًا، في الاتجاهين، قبل أن تُقتل حالته في pf كالمعتاد - ويبقى هناك ما دام مرسله يواصل الإرسال، فلا تصل تلك الإطارات إلى جدار الحماية هذا أبدًا. ولذلك تُبنى الاتصالات في العتاد بحيث يسأل المعالج المساعد عن حكم كلٍّ منها في كل إطار، وقد قيس ذلك فلم تظهر له كلفة. عند الإيقاف تُبنى لتُمرَّر دون سؤال، كما كانت قبل ‎2026-10-23: يُخرج القطعُ الاتصالَ من العتاد ويُسقط pf ما يتبعه هنا. واتصالات الأنفاق تُبنى بالطريقة الثانية في الحالتين. يُطبَّق عند الحفظ، على الاتصالات التي تُبنى بعده، وعند كل إقلاع."
 
 # ---- os-xgs-npu: inspection, then hardware (discovery 4) - each new connection inspected by the
 # Intrusion Detection on oxips0 before the coprocessor carries the rest, set on XGS: Settings.
@@ -64040,7 +64116,7 @@ msgstr "للقراءة فقط. غير متاح: اختيار نسخة الإقل
 
 #: os-xgs-npu
 msgid "Read-only. Not offered: choosing the boot copy (U-Boot environment, a mistake leaves the coprocessor unbootable), restarting the coprocessor alone (every front port stops until it is taken up again; since 0.1.0-alpha.14 the host of an XGS 3300 stays up through such a reset, #1030), writing its flash or eMMC. Safe changes have their own pages: PoE on XGS: Ports, port identify on Link Health."
-msgstr "للقراءة فقط. غير متاح: اختيار نسخة الإقلاع (إعدادات U-Boot، والخطأ فيها يمنع المعالج المساعد من الإقلاع)، وإعادة تشغيل المعالج المساعد وحده (تتوقف كل المنافذ الأمامية حتى يُستعاد في مكانه؛ ومنذ 0.1.0-alpha.14 يبقى مضيف XGS 3300 عاملًا خلال إعادة الضبط هذه، #1030)، والكتابة في ذاكرته الوميضية أو eMMC. التغييرات الآمنة لها صفحاتها: PoE في XGS: Ports، وتعريف المنفذ في Link Health."
+msgstr "للقراءة فقط. غير متاح: اختيار نسخة الإقلاع (إعدادات U-Boot، والخطأ فيها يمنع المعالج المساعد من الإقلاع)، وإعادة تشغيل المعالج المساعد وحده (تتوقف كل المنافذ الأمامية حتى يُستعاد في مكانه؛ ومنذ ‎0.1.0-alpha.14 يبقى مضيف XGS 3300 عاملًا خلال إعادة الضبط هذه، #1030)، والكتابة في ذاكرته الوميضية أو eMMC. التغييرات الآمنة لها صفحاتها: PoE في XGS: Ports، وتعريف المنفذ في Link Health."
 
 # ---- os-xgs-npu: XGS: Overview and IPsec - the coprocessor console page, its fast-path counters,
 # watchdog and memory errors, PCIe ordering, and each association counts (2026-10-25).
@@ -64320,6 +64396,14 @@ msgstr "تعذّرت قراءة النواة التي يُقلع بها الإق
 #: os-xgs-npu
 msgid "No driver module is installed."
 msgstr "لا وحدة مثبّتة للمشغّل."
+
+#: os-xgs-npu
+msgid "The driver of the installed release did not work here, so the one that last worked is in its place."
+msgstr "لم يعمل مشغّل الإصدار المثبَّت هنا، فأُعيد إلى مكانه المشغّل السابق الذي كان يعمل."
+
+#: os-xgs-npu
+msgid "The driver that last worked did no better here than the one of the installed release, so the driver is not the reason. The one of the installed release is in place."
+msgstr "المشغّل السابق لم يعمل هنا أيضًا، فليس مشغّل الإصدار المثبَّت هو السبب، وهو الموجود الآن."
 
 #: os-xgs-npu
 msgid "Last run of the kernel follower"
@@ -65132,7 +65216,7 @@ msgstr "كتابة كل حزمة تحظرها القواعد في سجل جدا�
 
 #: os-portguard
 msgid "The device's MAC address, 02:00:00:aa:bb:cc - or its first three to five bytes, to block every device of one maker. A device that changes its address (private Wi-Fi addresses do) is blocked only under the one listed."
-msgstr "عنوان MAC للجهاز، 02:00:00:aa:bb:cc - أو أول ثلاثة إلى خمسة بايتات منه لحظر كل أجهزة صانع واحد. الجهاز الذي يغيّر عنوانه (كما تفعل عناوين Wi-Fi الخاصة) لا يُحظر إلا تحت العنوان المُدرج."
+msgstr "عنوان MAC للجهاز، ‎02:00:00:aa:bb:cc - أو أول ثلاثة إلى خمسة بايتات منه لحظر كل أجهزة صانع واحد. الجهاز الذي يغيّر عنوانه (كما تفعل عناوين Wi-Fi الخاصة) لا يُحظر إلا تحت العنوان المُدرج."
 
 #: os-portguard
 msgid "A listed device is stopped at the firewall: nothing it sends passes through it, and nothing reaches it through it. Two devices behind the same switch still reach each other - their frames never come to the firewall."
@@ -65200,11 +65284,11 @@ msgstr "تعديل الجهاز"
 
 #: os-portguard
 msgid "A whole MAC address, 02:00:00:aa:bb:cc - or its first three to five bytes, to block every device of one maker. A device that changes its address (private Wi-Fi addresses do) is blocked only under the one listed."
-msgstr "عنوان MAC كامل، مثل 02:00:00:aa:bb:cc - أو بايتاته الثلاثة إلى الخمسة الأولى، لحجب كل أجهزة صانع واحد. والجهاز الذي يغيّر عنوانه (كما تفعل عناوين Wi-Fi الخاصة) لا يُحجب إلا تحت العنوان المُدرج."
+msgstr "عنوان MAC كامل، مثل ‎02:00:00:aa:bb:cc - أو بايتاته الثلاثة إلى الخمسة الأولى، لحجب كل أجهزة صانع واحد. والجهاز الذي يغيّر عنوانه (كما تفعل عناوين Wi-Fi الخاصة) لا يُحجب إلا تحت العنوان المُدرج."
 
 #: os-portguard
 msgid "A MAC address, 02:00:00:aa:bb:cc, or its first three to five bytes for every device of one maker."
-msgstr "عنوان MAC، مثل 02:00:00:aa:bb:cc، أو بايتاته الثلاثة إلى الخمسة الأولى لكل أجهزة صانع واحد."
+msgstr "عنوان MAC، مثل ‎02:00:00:aa:bb:cc، أو بايتاته الثلاثة إلى الخمسة الأولى لكل أجهزة صانع واحد."
 
 #: os-portguard
 msgid "This address is listed already."
@@ -66394,7 +66478,7 @@ msgstr "ملف شهادات إلى النظام: الثقة"
 
 #: os-xgs-npu
 msgid "DER (.der, .cer, .crt), PKCS#7 (.p7b, .p7c) or PKCS#12 (.pfx, .p12), or PEM. System: Trust imports PEM text alone; this page reads the others on the firewall into PEM and hands each certificate to Trust, which checks and stores it as any import."
-msgstr "DER (.der، .cer، .crt)، أو PKCS#7 (.p7b، .p7c)، أو PKCS#12 (.pfx، .p12)، أو PEM. صفحة النظام: الثقة تستورد نص PEM وحده؛ وهذه الصفحة تقرأ الصيغ الأخرى على جدار الحماية إلى PEM، وتسلّم كل شهادة إلى الثقة، التي تفحصها وتحفظها كأي استيراد."
+msgstr "DER (.der، ‎.cer، ‎.crt)، أو PKCS#7 (.p7b، ‎.p7c)، أو PKCS#12 (.pfx، ‎.p12)، أو PEM. صفحة النظام: الثقة تستورد نص PEM وحده؛ وهذه الصفحة تقرأ الصيغ الأخرى على جدار الحماية إلى PEM، وتسلّم كل شهادة إلى الثقة، التي تفحصها وتحفظها كأي استيراد."
 
 #: os-xgs-npu
 msgid "The PKCS#12 file's, or an encrypted PEM key's. Used to open the file and not kept."
@@ -66902,11 +66986,11 @@ msgstr "الاتصالات التي تصل أول حزمة منها بهذه ا�
 
 #: os-trafficpriority
 msgid "Port connections come from, mostly left empty: a number, a name, a range (10000-20000) or an alias of ports."
-msgstr "المنفذ الذي تأتي منه الاتصالات، ويُترك فارغًا غالبًا: رقم، أو اسم، أو نطاق (10000-20000)، أو اسم مستعار لمنافذ."
+msgstr "المنفذ الذي تأتي منه الاتصالات، ويُترك فارغًا غالبًا: رقم، أو اسم، أو نطاق (‎10000-20000)، أو اسم مستعار لمنافذ."
 
 #: os-trafficpriority
 msgid "Port connections go to: a number, a name (sip, https), a range (10000-20000) or an alias of ports."
-msgstr "المنفذ الذي تذهب إليه الاتصالات: رقم، أو اسم (sip، https)، أو نطاق (10000-20000)، أو اسم مستعار لمنافذ."
+msgstr "المنفذ الذي تذهب إليه الاتصالات: رقم، أو اسم (sip، https)، أو نطاق (‎10000-20000)، أو اسم مستعار لمنافذ."
 
 #: os-trafficpriority
 msgid "Set DSCP"
@@ -68814,7 +68898,7 @@ msgstr "حظر ما يُسقطه IPS"
 
 #: os-blocklists
 msgid "Block for a while the source of what the Intrusion Detection's IPS policy drops: each alert it logs as blocked over a connection it saw established puts the address that sent the dropped traffic into a list of the plugin's own, IPS drops (blocklists_ids), blocked like the other lists in the Direction set here. Its open connections are cut where Cut open connections is on - on a Sophos XGS with os-xgs-npu's Cut in hardware on, and Direction Both ways, on the coprocessor too. Only in IPS mode (Netmap or Divert): IDS mode logs nothing as blocked. An alert's source can be forged, so only an alert over TCP, on a connection whose application protocol Suricata recognised (it does so only once the connection is established with the real address) and with packets both ways past the handshake, enters: a lone SYN, a scan's or one forged with another's address, never does; nor one of Suricata's own decoder, stream and application-layer event rules (signature ids 2200000-2299999), which drop one packet, not a connection. Never entered: an address of the firewall's own (every interface's, its virtual IPs and the external addresses of its 1:1 and outbound NAT), loopback, multicast, unspecified or link-local; its gateways and their monitor addresses; its DNS servers; its VPN peers (IPsec remote gateways, WireGuard endpoints, OpenVPN remotes); an address with a connection open to its web GUI or SSH; and what Never block holds. Taken from the moment it is turned on: nothing logged before. At most 200 addresses enter at a reading of the log, every three seconds, and 10,000 are held: past them, those dropped longest ago leave first. Turned off, every address leaves at once. Where /var is kept in memory, a reboot starts the list empty."
-msgstr "حظر مصدر ما تُسقطه سياسة IPS في كشف التسلل لفترة من الوقت: كل تنبيه يسجّله محظورًا على اتصال رآه مُنشأً يُدخل العنوان الذي أرسل الحركة المُسقطة إلى قائمة خاصة بالمكوّن الإضافي، «ما يُسقطه IPS» (blocklists_ids)، تُحظر كغيرها من القوائم في «الاتجاه» المضبوط هنا. وتُقطع اتصالاته المفتوحة حيث يكون «قطع الاتصالات المفتوحة» مفعّلًا - وعلى Sophos XGS، مع تفعيل «القطع في العتاد» في os-xgs-npu و«الاتجاه» «في الاتجاهين»، في المعالج المساعد أيضًا. في وضع IPS فقط (Netmap أو Divert): وضع IDS لا يسجّل شيئًا محظورًا. ويمكن تزوير مصدر التنبيه، لذا لا يدخل إلا تنبيه على TCP، على اتصال تعرّف Suricata على بروتوكول تطبيقه (ولا يفعل ذلك إلا بعد أن يُنشأ الاتصال بالعنوان الحقيقي) وفيه حزم في الاتجاهين بعد المصافحة: أما حزمة SYN منفردة، من فحص أو مزوّرة بعنوان غير مرسلها، فلا تدخل أبدًا؛ ولا قاعدة من قواعد الأحداث الخاصة بـ Suricata للمفكّك والتيار وطبقة التطبيقات (أرقام التوقيع 2200000-2299999)، التي تُسقط حزمة واحدة لا اتصالًا. ولا يدخل أبدًا: عنوان لجدار الحماية نفسه (عنوان كل واجهة، وعناوين IP الافتراضية لديه، والعناوين الخارجية في NAT من نوع 1:1 وNAT الصادر)، وعناوين الاسترجاع (loopback) والبث المتعدد (multicast) وغير المحددة والمحلية للارتباط (link-local)؛ وبواباته وعناوين مراقبتها؛ وخوادم DNS لديه؛ ونظراء VPN لديه (البوابات البعيدة في IPsec، ونقاط نهاية WireGuard، والأطراف البعيدة في OpenVPN)؛ وأي عنوان له اتصال مفتوح بواجهة الويب أو SSH؛ وما يحويه «لا يُحظر أبدًا». يُؤخذ من لحظة تفعيله: لا شيء مما سُجّل قبلها. يدخل 200 عنوان على الأكثر في كل قراءة للسجل، كل ثلاث ثوانٍ، ويُحتجز 10,000 على الأكثر: وبعد بلوغها يخرج أولًا ما أُسقط منذ أطول مدة. وعند إطفائه تخرج كل العناوين فورًا. وحيث يُحفظ ‎/var في الذاكرة، تبدأ القائمة فارغة بعد إعادة التشغيل."
+msgstr "حظر مصدر ما تُسقطه سياسة IPS في كشف التسلل لفترة من الوقت: كل تنبيه يسجّله محظورًا على اتصال رآه مُنشأً يُدخل العنوان الذي أرسل الحركة المُسقطة إلى قائمة خاصة بالمكوّن الإضافي، «ما يُسقطه IPS» (blocklists_ids)، تُحظر كغيرها من القوائم في «الاتجاه» المضبوط هنا. وتُقطع اتصالاته المفتوحة حيث يكون «قطع الاتصالات المفتوحة» مفعّلًا - وعلى Sophos XGS، مع تفعيل «القطع في العتاد» في os-xgs-npu و«الاتجاه» «في الاتجاهين»، في المعالج المساعد أيضًا. في وضع IPS فقط (Netmap أو Divert): وضع IDS لا يسجّل شيئًا محظورًا. ويمكن تزوير مصدر التنبيه، لذا لا يدخل إلا تنبيه على TCP، على اتصال تعرّف Suricata على بروتوكول تطبيقه (ولا يفعل ذلك إلا بعد أن يُنشأ الاتصال بالعنوان الحقيقي) وفيه حزم في الاتجاهين بعد المصافحة: أما حزمة SYN منفردة، من فحص أو مزوّرة بعنوان غير مرسلها، فلا تدخل أبدًا؛ ولا قاعدة من قواعد الأحداث الخاصة بـ Suricata للمفكّك والتيار وطبقة التطبيقات (أرقام التوقيع ‎2200000-2299999)، التي تُسقط حزمة واحدة لا اتصالًا. ولا يدخل أبدًا: عنوان لجدار الحماية نفسه (عنوان كل واجهة، وعناوين IP الافتراضية لديه، والعناوين الخارجية في NAT من نوع 1:1 وNAT الصادر)، وعناوين الاسترجاع (loopback) والبث المتعدد (multicast) وغير المحددة والمحلية للارتباط (link-local)؛ وبواباته وعناوين مراقبتها؛ وخوادم DNS لديه؛ ونظراء VPN لديه (البوابات البعيدة في IPsec، ونقاط نهاية WireGuard، والأطراف البعيدة في OpenVPN)؛ وأي عنوان له اتصال مفتوح بواجهة الويب أو SSH؛ وما يحويه «لا يُحظر أبدًا». يُؤخذ من لحظة تفعيله: لا شيء مما سُجّل قبلها. يدخل 200 عنوان على الأكثر في كل قراءة للسجل، كل ثلاث ثوانٍ، ويُحتجز 10,000 على الأكثر: وبعد بلوغها يخرج أولًا ما أُسقط منذ أطول مدة. وعند إطفائه تخرج كل العناوين فورًا. وحيث يُحفظ ‎/var في الذاكرة، تبدأ القائمة فارغة بعد إعادة التشغيل."
 
 #: os-blocklists
 msgid "Keep an address (minutes)"
@@ -68838,11 +68922,11 @@ msgstr "لا يُحظر أبدًا"
 
 #: os-blocklists
 msgid "Addresses and networks never put into IPS drops, whatever the IPS drops from them - your own exceptions, such as a partner's or a monitoring service's: each entered on its own, as 198.51.100.7, 198.51.100.0/24 or 2001:db8::/48. An address held that is in them leaves at the next reading."
-msgstr "عناوين وشبكات لا تُدخَل أبدًا إلى «ما يُسقطه IPS»، أيًّا كان ما يُسقطه IPS منها - استثناءاتك أنت، كعناوين شريك أو خدمة مراقبة: يُدخَل كلٌّ منها وحده، مثل 198.51.100.7 أو 198.51.100.0/24 أو 2001:db8::/48. والعنوان المحتجز الذي يقع فيها يخرج عند القراءة التالية."
+msgstr "عناوين وشبكات لا تُدخَل أبدًا إلى «ما يُسقطه IPS»، أيًّا كان ما يُسقطه IPS منها - استثناءاتك أنت، كعناوين شريك أو خدمة مراقبة: يُدخَل كلٌّ منها وحده، مثل 198.51.100.7 أو 198.51.100.0/24 أو ‎2001:db8::/48. والعنوان المحتجز الذي يقع فيها يخرج عند القراءة التالية."
 
 #: os-blocklists
 msgid "Each is an address or a network, such as 198.51.100.7, 198.51.100.0/24 or 2001:db8::/48."
-msgstr "كلٌّ منها عنوان أو شبكة، مثل 198.51.100.7 أو 198.51.100.0/24 أو 2001:db8::/48."
+msgstr "كلٌّ منها عنوان أو شبكة، مثل 198.51.100.7 أو 198.51.100.0/24 أو ‎2001:db8::/48."
 
 #: os-blocklists
 msgid "Keep an address from 5 minutes to 10080 (a week)."
@@ -69254,7 +69338,7 @@ msgstr "لا تتسع دورة بهذا الطول لأكثر من %d دقيقة
 
 #: os-quota
 msgid "A time quota counts minutes of use: a minute of the clock in which the host moved more than this many kilobytes, both ways together (1 KB = 1,000 bytes), so a device that only keeps itself connected in the background uses none. 0: any byte makes a minute of use. Empty: the plugin's own value, 100 KB in this release - a first value, until a measurement of idle devices sets it; left empty, a later release's value applies."
-msgstr "حصة الوقت تعدّ دقائق الاستخدام: الدقيقة من دقائق الساعة التي نقل فيها المضيف أكثر من هذا العدد من الكيلوبايتات، في الاتجاهين معًا (1 KB = 1,000 بايت)، فالجهاز الذي لا يفعل إلا أن يبقى متصلًا في الخلفية لا يستهلك منها شيئًا. 0: أي بايت يجعل الدقيقة دقيقة استخدام. فارغ: قيمة المكوّن الإضافي نفسه، 100 KB في هذا الإصدار - قيمة أولى، إلى أن يحدّدها قياس للأجهزة الخاملة؛ وإن بقي فارغًا سرت قيمة الإصدار اللاحق."
+msgstr "حصة الوقت تعدّ دقائق الاستخدام: الدقيقة من دقائق الساعة التي نقل فيها المضيف أكثر من هذا العدد من الكيلوبايتات، في الاتجاهين معًا (‎1 KB = 1,000 بايت)، فالجهاز الذي لا يفعل إلا أن يبقى متصلًا في الخلفية لا يستهلك منها شيئًا. 0: أي بايت يجعل الدقيقة دقيقة استخدام. فارغ: قيمة المكوّن الإضافي نفسه، 100 KB في هذا الإصدار - قيمة أولى، إلى أن يحدّدها قياس للأجهزة الخاملة؛ وإن بقي فارغًا سرت قيمة الإصدار اللاحق."
 
 #: os-quota
 msgid "Allow access to quotas: the volume and time each host used this cycle, the reset of its count, the quotas and their settings"
@@ -69314,7 +69398,7 @@ msgstr "كيلوبايتات، من 0 إلى 1000000، أو فارغًا لقي�
 
 #: os-quota
 msgid "Megabytes the host may move in a cycle, both ways together and to the firewall itself too (1 MB = 1,000,000 bytes; 1000 is 1 GB). Empty: no volume limit."
-msgstr "الميغابايتات التي يجوز للمضيف أن ينقلها في الدورة، في الاتجاهين معًا، ويشمل ذلك ما يذهب إلى جدار الحماية نفسه (1 MB = 1,000,000 بايت؛ و1000 تعني 1 GB). فارغ: لا حد للحجم."
+msgstr "الميغابايتات التي يجوز للمضيف أن ينقلها في الدورة، في الاتجاهين معًا، ويشمل ذلك ما يذهب إلى جدار الحماية نفسه (‎1 MB = 1,000,000 بايت؛ و1000 تعني 1 GB). فارغ: لا حد للحجم."
 
 #: os-quota
 msgid "Megabytes, from 1 to 1000000000, or empty for no volume limit."
@@ -70861,7 +70945,7 @@ msgstr "أدخل المضيف: عنوان IPv4 أو IPv6، أو عنوان MAC."
 
 #: os-quota
 msgid "Megabytes the quota allows in a cycle, both ways together and to the firewall itself too (1 MB = 1,000,000 bytes; 1000 is 1 GB). Empty: no volume limit."
-msgstr "الميغابايتات التي تسمح بها الحصة في الدورة، في الاتجاهين معًا، ويشمل ذلك ما يذهب إلى جدار الحماية نفسه (1 MB = 1,000,000 بايت؛ و1000 تعني 1 GB). فارغ: لا حد للحجم."
+msgstr "الميغابايتات التي تسمح بها الحصة في الدورة، في الاتجاهين معًا، ويشمل ذلك ما يذهب إلى جدار الحماية نفسه (‎1 MB = 1,000,000 بايت؛ و1000 تعني 1 GB). فارغ: لا حد للحجم."
 
 #: os-quota
 msgid "Minutes of use the quota allows in a cycle: minutes in which its host or its user moved more than Settings' Minute of use above, all its addresses together - a group's, minutes in which one of its addresses did, so its idle members do not add up to one. Empty: no time limit."
@@ -71533,7 +71617,7 @@ msgstr "حسب المحتوى: Word وExcel وPowerPoint 2007+. ويسمّي lib
 
 #: os-filetypes
 msgid "By content: RAR, 7-zip, gzip and cabinet. A zip and a disk image (iso) by their extensions only: libmagic names a zip as data in the part of it Suricata holds."
-msgstr "حسب المحتوى: RAR و7-zip وgzip وcabinet. وملف zip وصورة القرص (iso) حسب امتداديهما فقط: يسمّي libmagic ملف zip «بيانات» في الجزء الذي يحتفظ به Suricata منه."
+msgstr "حسب المحتوى: RAR و‎7-zip وgzip وcabinet. وملف zip وصورة القرص (iso) حسب امتداديهما فقط: يسمّي libmagic ملف zip «بيانات» في الجزء الذي يحتفظ به Suricata منه."
 
 #: os-filetypes
 msgid "By extension"
@@ -72396,11 +72480,11 @@ msgstr "معرّفات القواعد"
 
 #: os-modsecurity
 msgid "Rule ids from 1, a range from its lower id, %d at most - and none of the Core Rule Set's start (901000-901999), its anomaly scores' evaluation (949000-949999, 959000-959999), its reports (980000-980999) or this plugin's own (18000-19999): taking one of those away would turn Blocking off."
-msgstr "معرّفات قواعد تبدأ من 1، ونطاق يبدأ من معرّفه الأدنى، %d على الأكثر - وليس منها بدء Core Rule Set (901000-901999)، ولا تقييم درجات الشذوذ فيها (949000-949999، 959000-959999)، ولا تقاريرها (980000-980999)، ولا قواعد هذا المكوّن الإضافي نفسه (18000-19999): فرفع أيٍّ منها يُطفئ «الحظر»."
+msgstr "معرّفات قواعد تبدأ من 1، ونطاق يبدأ من معرّفه الأدنى، %d على الأكثر - وليس منها بدء Core Rule Set (901000-901999)، ولا تقييم درجات الشذوذ فيها (‎949000-949999، ‎959000-959999)، ولا تقاريرها (‎980000-980999)، ولا قواعد هذا المكوّن الإضافي نفسه (‎18000-19999): فرفع أيٍّ منها يُطفئ «الحظر»."
 
 #: os-modsecurity
 msgid "Rule ids, such as 942100, or ranges of them, such as 942100-942999."
-msgstr "معرّفات قواعد، مثل 942100، أو نطاقات منها، مثل 942100-942999."
+msgstr "معرّفات قواعد، مثل 942100، أو نطاقات منها، مثل ‎942100-942999."
 
 #: os-modsecurity
 msgid "Site"
@@ -72448,7 +72532,7 @@ msgstr "إصدارات OWASP Core Rule Set التي يأخذها «تثبيت»�
 
 #: os-modsecurity
 msgid "The rules of the Core Rule Set taken away, by their ids as the Incidents tab names them - 942100 - or a range of them, 942100-942999. Never the Core Rule Set's own start, its anomaly scores' evaluation or its reports: taking one of those away would turn Blocking off."
-msgstr "قواعد Core Rule Set المرفوعة، بمعرّفاتها كما يسمّيها تبويب «الحوادث» - 942100 - أو نطاق منها، 942100-942999. ولا يكون منها أبدًا بدء Core Rule Set نفسها، ولا تقييم درجات الشذوذ فيها، ولا تقاريرها: فرفع أيٍّ منها يُطفئ «الحظر»."
+msgstr "قواعد Core Rule Set المرفوعة، بمعرّفاتها كما يسمّيها تبويب «الحوادث» - 942100 - أو نطاق منها، ‎942100-942999. ولا يكون منها أبدًا بدء Core Rule Set نفسها، ولا تقييم درجات الشذوذ فيها، ولا تقاريرها: فرفع أيٍّ منها يُطفئ «الحظر»."
 
 #: os-modsecurity
 msgid "The site whose requests this exclusion is for. Its other sites keep every rule."
@@ -72872,7 +72956,7 @@ msgstr "المُجمِّع عنوان يستطيع الوكيل الإرسال �
 
 #: os-sflow
 msgid "A port as a number after one colon: 192.0.2.10:6343 or [2001:db8::10]:6343."
-msgstr "المنفذ رقم بعد علامة «:» واحدة: 192.0.2.10:6343 أو [2001:db8::10]:6343."
+msgstr "المنفذ رقم بعد علامة «:» واحدة: 192.0.2.10:6343 أو ‎[2001:db8::10]:6343."
 
 #: os-sflow
 msgid "A round failed:"
@@ -72880,7 +72964,7 @@ msgstr "فشلت جولة:"
 
 #: os-sflow
 msgid "An IPv4 or IPv6 address, with a port after it where it is not 6343: 192.0.2.10, 192.0.2.10:6343, 2001:db8::10 or [2001:db8::10]:6343."
-msgstr "عنوان IPv4 أو IPv6، يليه المنفذ حيث لا يكون 6343: 192.0.2.10 أو 192.0.2.10:6343 أو 2001:db8::10 أو [2001:db8::10]:6343."
+msgstr "عنوان IPv4 أو IPv6، يليه المنفذ حيث لا يكون 6343: 192.0.2.10 أو 192.0.2.10:6343 أو ‎2001:db8::10 أو ‎[2001:db8::10]:6343."
 
 #: os-sflow
 msgid "Apply in Settings starts it"
@@ -73057,7 +73141,7 @@ msgstr "الواجهات التي تُرسَل عدّاداتها، كلٌّ م�
 
 #: os-sflow
 msgid "Where the samples go, over UDP: up to two collectors, each given the same datagrams. An IPv4 or IPv6 address, with its port after a colon where it is not sFlow's own, 6343 - an IPv6 address with a port in brackets: 192.0.2.10, 192.0.2.10:6343, 2001:db8::10 or [2001:db8::10]:6343."
-msgstr "وجهة العيّنات، عبر UDP: حتى مُجمِّعين اثنين، يتلقى كلٌّ منهما مخططات البيانات نفسها. عنوان IPv4 أو IPv6، يليه منفذه بعد نقطتين حيث لا يكون منفذ sFlow نفسه، 6343 - ويوضع عنوان IPv6 مع منفذ بين قوسين معقوفين: 192.0.2.10 أو 192.0.2.10:6343 أو 2001:db8::10 أو [2001:db8::10]:6343."
+msgstr "وجهة العيّنات، عبر UDP: حتى مُجمِّعين اثنين، يتلقى كلٌّ منهما مخططات البيانات نفسها. عنوان IPv4 أو IPv6، يليه منفذه بعد نقطتين حيث لا يكون منفذ sFlow نفسه، 6343 - ويوضع عنوان IPv6 مع منفذ بين قوسين معقوفين: 192.0.2.10 أو 192.0.2.10:6343 أو ‎2001:db8::10 أو ‎[2001:db8::10]:6343."
 
 #: os-clientless
 msgid "A browser sends its credentials with every request, and a one-time password in them is good for less than a minute, so a sign-in is remembered: for 60 minutes without a request by default, 5 to 1440. Then the browser asks again."
@@ -73149,7 +73233,7 @@ msgstr "تسجيلات الدخول الفاشلة المسموح بها"
 
 #: os-clientless
 msgid "Failed sign-ins from one address before it is refused: 5 by default, 3 to 20 - an IPv6 address counted by its /64. The same wrong credentials sent again within a minute count once."
-msgstr "تسجيلات الدخول الفاشلة من عنوان واحد قبل أن يُرفض: 5 افتراضيًا، من 3 إلى 20 - ويُعدّ عنوان IPv6 بحسب /64 الخاص به. وبيانات الاعتماد الخاطئة نفسها إذا أُرسلت مرة أخرى خلال دقيقة تُعدّ مرة واحدة."
+msgstr "تسجيلات الدخول الفاشلة من عنوان واحد قبل أن يُرفض: 5 افتراضيًا، من 3 إلى 20 - ويُعدّ عنوان IPv6 بحسب ‎/64 الخاص به. وبيانات الاعتماد الخاطئة نفسها إذا أُرسلت مرة أخرى خلال دقيقة تُعدّ مرة واحدة."
 
 #: os-clientless
 msgid "Give Guacamole's address, or turn it off."
@@ -73209,7 +73293,7 @@ msgstr "دقائق، من 5 إلى 1440."
 
 #: os-clientless
 msgid "Networks or addresses, such as 198.51.100.0/24 or 2001:db8::/48."
-msgstr "شبكات أو عناوين، مثل 198.51.100.0/24 أو 2001:db8::/48."
+msgstr "شبكات أو عناوين، مثل 198.51.100.0/24 أو ‎2001:db8::/48."
 
 #: os-clientless
 msgid "No sign-in since the bridge started: the last 20 are kept, the audit log has them all (System: Log Files: Audit)."
@@ -73995,6 +74079,162 @@ msgstr "وجد فحص قوائم الحظر عند الإقلاع أو بعد ت
 msgid "switched off by the self-check: something it relies on in OPNsense changed. It is switched on again when a later check passes: every hour, and at the next boot or update."
 msgstr "أطفأه الفحص الذاتي: تغيّر شيء يعتمد عليه في OPNsense. يعود للعمل حين ينجح فحص لاحق: كل ساعة، وعند الإقلاع أو التحديث التالي."
 
+#: os-blocklists
+msgid "%s - %s entries, %s cut now, %s in all"
+msgstr "⁨%s⁩ - المدخلات %s، قُطع الآن %s، وإجمالًا %s"
+
+#: os-blocklists
+msgid "%s addresses, from the recent additions fetched %s"
+msgstr "%s عنوان، من الإضافات الأخيرة المجلوبة في ‎%s"
+
+#: os-blocklists
+msgid "%s addresses, from the whole export fetched %s"
+msgstr "%s عنوان، من التصدير الكامل المجلوب في ‎%s"
+
+#: os-blocklists
+msgid "%s addresses, from the whole export fetched %s and the recent additions fetched %s"
+msgstr "%s عنوان، من التصدير الكامل المجلوب في ‎%s والإضافات الأخيرة المجلوبة في ‎%s"
+
+#: os-blocklists
+msgid "%s handed back from hardware now"
+msgstr "%s أُعيد من العتاد الآن"
+
+#: os-blocklists
+msgid "Addresses Sentinel IPS has scored as bad actors - a long list, refreshed often."
+msgstr "عناوين قيّمها Sentinel IPS جهاتٍ ضارة - قائمة طويلة تُحدَّث كثيرًا."
+
+#: os-blocklists
+msgid "Addresses reported for attacks on SSH, mail, web and other services in the last 48 hours; IPv4 and IPv6."
+msgstr "عناوين أُبلغ عن هجمات منها على SSH والبريد والويب وخدمات أخرى في آخر 48 ساعة، IPv4 وIPv6."
+
+#: os-blocklists
+msgid "Block Lists is off: nothing fetched"
+msgstr "قوائم الحظر مُطفأة: لم يُجلب شيء"
+
+#: os-blocklists
+msgid "Command servers of botnets (Dridex, Emotet, QakBot and others) seen active, as abuse.ch recommends blocking them."
+msgstr "خوادم قيادة لشبكات الأجهزة المخترَقة (Dridex وEmotet وQakBot وغيرها) شوهدت نشطة، كما يوصي abuse.ch بحظرها."
+
+#: os-blocklists
+msgid "Command-and-control servers of malware reported to abuse.ch's ThreatFox in the last six months, as addresses. Fetched with an abuse.ch Auth-Key: its whole export once a day, its recent additions as often as Fetch the lists says."
+msgstr "خوادم قيادة وتحكم لبرمجيات خبيثة أُبلغ عنها ThreatFox لدى abuse.ch في الأشهر الستة الأخيرة، بصيغة عناوين. تُجلب بمفتاح abuse.ch Auth-Key: التصدير الكامل مرة في اليوم، والإضافات الأخيرة بالوتيرة المحددة في «جلب القوائم»."
+
+#: os-blocklists
+msgid "Hosts Proofpoint's Emerging Threats has seen compromised and attacking."
+msgstr "مضيفون رآهم Emerging Threats من Proofpoint مخترَقين ويهاجمون غيرهم."
+
+#: os-blocklists
+msgid "Intrusion Detection is off"
+msgstr "كشف التسلل مُطفأ"
+
+#: os-blocklists
+msgid "Networks hijacked or leased by spammers and cyber-criminals; Spamhaus says nothing legitimate is in them."
+msgstr "شبكات اختطفها أو استأجرها مرسلو البريد المزعج ومجرمو الإنترنت، ويقول Spamhaus إنه لا شيء مشروعًا فيها."
+
+#: os-blocklists
+msgid "The same list for IPv6."
+msgstr "القائمة نفسها لـ IPv6."
+
+#: os-blocklists
+msgid "The sources of what the Intrusion Detection's IPS policy dropped over TCP, each for a while after its last drop (Settings: Block what the IPS drops)."
+msgstr "مصادر ما أسقطته سياسة IPS في كشف التسلل عبر TCP، كلٌّ منها لفترة بعد آخر إسقاط له (الإعدادات: «حظر ما يُسقطه IPS»)."
+
+#: os-blocklists
+msgid "ThreatFox is not chosen: nothing fetched"
+msgstr "قائمة ThreatFox غير مختارة: لم يُجلب شيء"
+
+#: os-blocklists
+msgid "abuse.ch Auth-Key saved is not one (letters, digits, . _ ~ -): nothing fetched"
+msgstr "المفتاح المحفوظ ليس مفتاح abuse.ch Auth-Key (حروف وأرقام، وقد يحوي . _ ~ أو -): لم يُجلب شيء"
+
+#: os-blocklists
+msgid "abuse.ch refused the Auth-Key at %s (HTTP %s): nothing is sent before %s, or the next Apply"
+msgstr "رفض abuse.ch مفتاح Auth-Key في ‎%s (HTTP %s): لا يُرسل شيء قبل ‎%s، أو قبل «تطبيق» التالي"
+
+#: os-blocklists
+msgid "config.xml could not be read: nothing fetched"
+msgstr "تعذّرت قراءة config.xml: لم يُجلب شيء"
+
+#: os-blocklists
+msgid "fingerprints listed: %s"
+msgstr "البصمات المُدرجة: %s"
+
+#: os-blocklists
+msgid "how many were handed back from hardware now is not known, tried again at the next run"
+msgstr "لا يُعرف كم أُعيد من العتاد الآن، وتُعاد المحاولة في التشغيل التالي"
+
+#: os-blocklists
+msgid "its alias is not an external one, Apply makes it one: nothing fetched"
+msgstr "اسمها المستعار ليس خارجيًا، و«تطبيق» يجعله كذلك: لم يُجلب شيء"
+
+#: os-blocklists
+msgid "its alias is not there yet, Apply makes it: nothing fetched"
+msgstr "اسمها المستعار غير موجود بعد، و«تطبيق» ينشئه: لم يُجلب شيء"
+
+#: os-blocklists
+msgid "its alias is switched off: nothing fetched"
+msgstr "اسمها المستعار مُعطَّل: لم يُجلب شيء"
+
+#: os-blocklists
+msgid "no abuse.ch Auth-Key saved: nothing fetched"
+msgstr "لا مفتاح abuse.ch Auth-Key محفوظ: لم يُجلب شيء"
+
+#: os-blocklists
+msgid "no fingerprint listed"
+msgstr "لا بصمة مُدرجة"
+
+#: os-blocklists
+msgid "no list watched"
+msgstr "لا قائمة مراقَبة"
+
+#: os-blocklists
+msgid "no pf table by this name - is the alias loaded?"
+msgstr "لا جدول pf بهذا الاسم - هل حُمِّل الاسم المستعار؟"
+
+#: os-blocklists
+msgid "not a JA4 fingerprint: %s"
+msgstr "ليست بصمة JA4: %s"
+
+#: os-blocklists
+msgid "nothing fetched yet"
+msgstr "لم يُجلب شيء بعد"
+
+#: os-blocklists
+msgid "nothing is cut, the self-check switched the block rules off"
+msgstr "لا يُقطع شيء، فقد أطفأ الفحص الذاتي قواعد الحظر"
+
+#: os-blocklists
+msgid "pf's table not filled: %s"
+msgstr "لم يُملأ جدول pf: %s"
+
+#: os-blocklists
+msgid "the Intrusion Detection does not log TLS"
+msgstr "كشف التسلل لا يسجّل TLS"
+
+#: os-blocklists
+msgid "the Intrusion Detection's TLS log has no JA4"
+msgstr "سجل TLS في كشف التسلل لا يحوي JA4"
+
+#: os-blocklists
+msgid "the list is kept"
+msgstr "أُبقيت القائمة كما هي"
+
+#: os-blocklists
+msgid "the open connections could not be read, tried again at the next run"
+msgstr "تعذّرت قراءة الاتصالات المفتوحة، وتُعاد المحاولة في التشغيل التالي"
+
+#: os-blocklists
+msgid "the open connections could not be read: nothing is cut"
+msgstr "تعذّرت قراءة الاتصالات المفتوحة: لا يُقطع شيء"
+
+#: os-blocklists
+msgid "the recent additions not fetched at %s: %s"
+msgstr "لم تُجلب الإضافات الأخيرة في ‎%s: %s"
+
+#: os-blocklists
+msgid "the whole export not fetched at %s: %s"
+msgstr "لم يُجلب التصدير الكامل في ‎%s: %s"
+
 # ---- the plugins' self-check (os-xgs-npu docs/selfcheck.md, 2026-12-02): the warning in OPNsense's status, the
 # bell in its header, while a part of a plugin is switched off, the switch of one is not done yet, or a check of one
 # that only warns fails, and the names of the parts it lists
@@ -74535,7 +74775,7 @@ msgstr "المدة التي يمكن أن يتوقف فيها المضيف قب�
 
 #: os-filetypes
 msgid "By content: RAR, 7-zip, gzip and cabinet. A disk image (iso) by its extension only, and so is a zip: Office documents and Android packages are zips too."
-msgstr "حسب المحتوى: RAR و7-zip وgzip وcabinet. وصورة القرص (iso) حسب امتدادها فقط، وكذلك ملف zip: فمستندات Office وحزم Android ملفات zip أيضًا."
+msgstr "حسب المحتوى: RAR و‎7-zip وgzip وcabinet. وصورة القرص (iso) حسب امتدادها فقط، وكذلك ملف zip: فمستندات Office وحزم Android ملفات zip أيضًا."
 
 #: os-filetypes
 msgid "By content: Word, Excel and PowerPoint 2007+. A document with macros begins the same way, so this type takes those too."
