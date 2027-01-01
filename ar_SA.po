@@ -75107,3 +75107,111 @@ msgstr "يسأل المضيفُ المسارَ السريع في المعالج 
 #: os-linkhealth
 msgid "broken frames are not counted on this port"
 msgstr "الإطارات التالفة لا تُعدّ على هذا المنفذ"
+
+#: os-linkhealth
+msgid "No neighbour has been seen on this port, so there is nothing to send test traffic to. Connect the cable, let one sweep pass, and try again. On a port that leads out to a provider nobody is offered: set a test neighbour for it on the Settings tab."
+msgstr "لم يُرَ أي جار على هذا المنفذ، فليس هناك جهة تُرسَل إليها حركة الاختبار. صِل الكابل، ودع جولة واحدة تمرّ، ثم حاول مرة أخرى. والمنفذ الذي يخرج إلى مزوّد خدمة لا يُعرض عليه أحد: اضبط له جار اختبار في لسان الإعدادات."
+
+#: os-linkhealth
+msgid "The address the cable test floods, which has to be a device reached through this port. Leave empty to pick one of those seen behind the port when the test is started. A port that leads out to a provider shows nobody, so it is tested only with an address set here."
+msgstr "العنوان الذي يُغرقه اختبار الكابل، ويجب أن يكون جهازًا يُوصَل إليه عبر هذا المنفذ. اتركه فارغًا لاختيار واحد ممن رُصدوا خلف المنفذ عند بدء الاختبار. والمنفذ الذي يخرج إلى مزوّد خدمة لا يُظهر أحدًا، فلا يُختبر إلا بعنوان يُضبط هنا."
+
+#: os-linkhealth
+msgid "Who is behind a port in a bridge is read from the address table of the bridge, and behind any other port from the ARP table. A port that leads out to a provider shows nobody."
+msgstr "يُقرأ من يقع خلف منفذ في جسر من جدول عناوين الجسر، ومن يقع خلف أي منفذ آخر من جدول ARP. والمنفذ الذي يخرج إلى مزوّد خدمة لا يُظهر أحدًا."
+
+#: os-linkhealth
+msgid "CRC errors"
+msgstr "أخطاء CRC"
+
+#: os-linkhealth
+msgid "alignment errors"
+msgstr "أخطاء محاذاة"
+
+#: os-linkhealth
+msgid "symbol errors"
+msgstr "أخطاء رموز"
+
+#: os-linkhealth
+msgid "sequence errors"
+msgstr "أخطاء تسلسل"
+
+#: os-linkhealth
+msgid "length errors"
+msgstr "أخطاء طول"
+
+#: os-linkhealth
+msgid "jabber frames"
+msgstr "إطارات طويلة معطوبة"
+
+#: os-linkhealth
+msgid "fragmented frames"
+msgstr "أجزاء إطارات"
+
+#: os-linkhealth
+msgid "undersized frames"
+msgstr "إطارات أقصر من اللازم"
+
+#: os-linkhealth
+msgid "oversized frames"
+msgstr "إطارات أطول من اللازم"
+
+#: os-linkhealth
+msgid "receive errors"
+msgstr "أخطاء استقبال"
+
+#: os-linkhealth
+msgid "external collisions"
+msgstr "تصادمات خارجية"
+
+#: os-linkhealth
+msgid "missed packets"
+msgstr "حزم فائتة"
+
+#: os-linkhealth
+msgid "no receive buffer"
+msgstr "لا مخزن استقبال شاغر"
+
+#: os-linkhealth
+msgid "illegal byte errors"
+msgstr "أخطاء بايتات غير صالحة"
+
+#: os-linkhealth
+msgid "illegal symbol errors"
+msgstr "أخطاء رموز غير صالحة"
+
+#: os-linkhealth
+msgid "local link faults"
+msgstr "أعطال ارتباط في هذا الطرف"
+
+#: os-linkhealth
+msgid "remote link faults"
+msgstr "أعطال ارتباط في الطرف الآخر"
+
+#: os-linkhealth
+msgid "short discards"
+msgstr "إطارات قصيرة أُسقطت"
+
+#: os-linkhealth
+msgid "checksum errors"
+msgstr "أخطاء مجموع التحقق"
+
+#: os-linkhealth
+msgid "illegal bytes"
+msgstr "بايتات غير صالحة"
+
+#: os-linkhealth
+msgid "receive discards"
+msgstr "إطارات أُسقطت عند الاستقبال"
+
+#: os-linkhealth
+msgid "runt frames"
+msgstr "إطارات قصيرة معطوبة"
+
+#: os-linkhealth
+msgid "receive overflow"
+msgstr "فيض مخزن الاستقبال"
+
+#: os-linkhealth
+msgid "unsupported operations"
+msgstr "عمليات غير مدعومة"
