@@ -65808,6 +65808,10 @@ msgid "On a port in netmap mode: the Intrusion Detection in IPS mode, or Zenarmo
 msgstr "على منفذ في وضع netmap: كشف التسلل في وضع IPS، أو Zenarmor"
 
 #: os-xgs-npu
+msgid "Handed to the Intrusion Detection by a firewall rule (Divert-to)"
+msgstr "تُسلّمه قاعدة في جدار الحماية إلى كشف التسلل (Divert-to)"
+
+#: os-xgs-npu
 msgid "Inspected, on a port in netmap mode: the Intrusion Detection in IPS mode, or Zenarmor"
 msgstr "مفحوص، على منفذ في وضع netmap: كشف التسلل في وضع IPS، أو Zenarmor"
 
